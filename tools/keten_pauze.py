@@ -51,7 +51,10 @@ def hervat():
     for k in ketens(): pids += [p.pid for p in boom(k)]
     klaar = []
     for pid in set(pids):
-        try: psutil.Process(pid).resume(); klaar.append(pid)
+        try:
+            pr = psutil.Process(pid)
+            for _ in range(5): pr.resume()      # Windows telt pauzes op; vaker hervatten kan geen kwaad
+            klaar.append(pid)
         except (psutil.NoSuchProcess, psutil.AccessDenied): pass
     STAAT.unlink(missing_ok=True)
     print("hervat:", klaar or "niets")
