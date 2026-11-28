@@ -90,6 +90,9 @@ ps.C["agent"] = dict(broek=(30, 35, 60), shirt=(40, 50, 95), haar=(70, 50, 40), 
 def zi(tekst): return next(i for i, z in enumerate(Z) if z[2].startswith(tekst))
 I_HOOK, I_WAAROM, I_KAUW, I_DADZ = zi("What if"), zi("Why do I"), zi("Dad drops"), zi("It was an")
 I_MELK, I_MOMZ, I_GARY, I_BUUR, I_SLOT = zi("Mom puts"), zi("I just"), zi("And your neighbor"), zi("Nice weather"), zi("And that's only")
+T_LOOP0, T_LOOP1 = kw(I_HOOK, "walk", -0.2), kw(I_HOOK, "and", 0.0)          # 28 nov (momentwachter): "You walk outside" -> je loopt echt
+T_ZEGT = kw(I_GARY, "says", -0.1)                                           # 28 nov (momentwachter): je ziet Gary zijn zin zeggen
+T_TROMP = kw(I_MELK, "Trumpets", -0.05)                                      # fanfare + nootjes als "Trumpets play" gezegd wordt
 T_HEALTH = 0.0                                             # 27 nov (shortregels): HUD vanaf het eerste beeld
 T_DROP = kw(I_KAUW, "drops", -0.1); T_DING = kw(I_KAUW, "Ding", -0.05)
 T_POLITIE = kw(I_KAUW, "police", -0.4); T_PUTS = kw(I_MELK, "puts", -0.1); T_FRIDGE = kw(I_MELK, "fridge", 0.2)
@@ -158,18 +161,37 @@ def hoofd(naam, x, y, s, *_):
 def rhand(naam, x, y, s, hoek):
     S = s * ps.C[naam].get("groot", 1.0); heup = y - 78 * S - 14 * S; sch = heup - 105 * S + 22 * S
     return x + 44 * S + math.sin(math.radians(hoek)) * 82 * S, sch + math.cos(math.radians(hoek)) * 82 * S
+HOEK = {"zwaai": (None, 150), "wijs": (None, 100), "vast": (None, 70), "juich": (-160, 160), "duim": (None, 125), "hoofdhanden": (-172, 172),
+        "armen-open": (-75, 75), "schrik": (-128, 128)}
+def _handen(naam, x, y, s, geb):
+    """handpunten van een gebaar (figuurwachter: moeten in beeld zijn)"""
+    if geb is None or geb == "rennen": return []
+    if isinstance(geb, tuple): hk = (geb[1], geb[2]); g_ = "hoek"
+    else: hk = HOEK.get(geb, (None, None)); g_ = geb
+    S = s * ps.C[naam].get("groot", 1.0); sch = y - 175 * S; uit = []
+    for kant, h in ((-1, hk[0]), (1, hk[1])):
+        if h is None: continue
+        L_ = 82 * S * ps.ARMLANG.get(naam, 1.0)
+        uit.append((x + kant * 44 * S + math.sin(math.radians(h)) * L_, sch + math.cos(math.radians(h)) * L_, g_))
+    return uit
 def teken(img, figs, t, nu):                                # figs: (naam, x, y, s, gebaar, kijk, loop)
-    laag = Image.new("RGBA", (W * SS, H * SS), (0, 0, 0, 0)); d = ImageDraw.Draw(laag); koppen = {}
+    koppen = {}
     sp = LIJF.get(Z[nu][4]) if nu is not None and Z[nu][4] != "N" else None
     for naam, x, y, s, geb, kijk, loop in figs:
         if sp == naam and nu in ACTIE and geb != "vast": geb = ACTIE[nu]
         emo = emotie(t, nu) if (sp is None or naam == sp) else None
+        laag = Image.new("RGBA", (W * SS, H * SS), (0, 0, 0, 0)); d = ImageDraw.Draw(laag)   # 28 nov: eigen laag per poppetje (figuurwachter)
         hx, hy = ps.poppetje(d, naam, x, y, s, t, loop=loop, kijk=kijk, mond=luid(t, naam), knipper=(t + hash(naam) % 7 * 0.4) % 3.4 < 0.13,
                              verbaasd=emo == "schrik", boos=emo == "verdriet", gebaar=geb if loop is None or geb == "vast" else "rennen")
+        laag = laag.resize((W, H), Image.LANCZOS); img.paste(laag, (0, 0), laag)
         koppen[naam] = (hx, hy); S = s * ps.C[naam].get("groot", 1)
         GEZ[naam] = (*hoofd(naam, x, y, s), S); GEB[naam] = "rennen" if loop is not None else geb
         WACHT.persoon(naam, y, 306 * S)
-    laag = laag.resize((W, H), Image.LANCZOS); img.paste(laag, (0, 0), laag); return koppen
+        kx, ky = hoofd(naam, x, y, s); lijf = (x - 48 * S, y - 197 * S, x + 48 * S, y - 92 * S)
+        FW.figuur(naam, laag, (kx, ky, 60 * S), lijf, _handen(naam, x, y, s, GEB[naam]), kleur=ps.C[naam]["shirt"], diepte=y)
+    return koppen
+from figuurwachter import Figuurwachter
+FW = Figuurwachter()
 
 # ---------- game-dingen ----------
 def gloed(img, cx, cy, r, kl=(255, 230, 90), sterk=0.55):
@@ -205,11 +227,23 @@ def pijl(img, cx, cy, t, s=1.0):                           # gele game-pijl die 
     gloed(img, cx, cy, 130 * s, sterk=0.45); d = ImageDraw.Draw(img)
     pts = [(cx - w * 0.45, cy - h / 2), (cx + w * 0.45, cy - h / 2), (cx + w * 0.45, cy), (cx + w, cy), (cx, cy + h / 2), (cx - w, cy), (cx - w * 0.45, cy)]
     d.polygon(pts, fill=(255, 214, 40), outline=INK); d.line(pts + [pts[0]], fill=INK, width=max(3, int(5 * s)))
+def ballon(img, x, y, tekst, sch=1.0, naam="ballon"):       # tekstballon (uit de lange GTA-video)
+    d = ImageDraw.Draw(img); f = font(FB, int(42 * sch)); w = d.textlength(tekst, font=f)
+    WACHT.plaats(naam, (x - w / 2 - 26, y - 44 * sch, x + w / 2 + 26, y + 34 * sch), op="beeld"); SCHERM.append(tekst)
+    d.rounded_rectangle((x - w / 2 - 26, y - 44 * sch, x + w / 2 + 26, y + 34 * sch), 26, fill=(255, 255, 255), outline=INK, width=5)
+    d.polygon([(x + 60, y + 30 * sch), (x + 120, y + 90 * sch), (x + 100, y + 32 * sch)], fill=(255, 255, 255), outline=INK)
+    d.text((x - w / 2, y - 30 * sch), tekst, font=f, fill=INK)
 def cirkel(img, cx, cy, t):
     gloed(img, cx, cy - 30, 230, sterk=0.5); d = ImageDraw.Draw(img); p = 1 + 0.06 * math.sin(t * 5)
     WACHT.plaats("cirkel", (cx - 170, cy - 45, cx + 170, cy + 45), op="vloer")
     d.ellipse((cx - 170 * p, cy - 45 * p, cx + 170 * p, cy + 45 * p), fill=(255, 220, 60), outline=(200, 150, 20), width=6)
     d.ellipse((cx - 125 * p, cy - 30 * p, cx + 125 * p, cy + 30 * p), fill=(255, 240, 140))
+def noten(img, cx, cy, u):                                 # muzieknootjes die opstijgen: de trompetten van de missie
+    d = ImageDraw.Draw(img); WACHT.plaats("noten", (cx - 260, cy - 260, cx + 260, cy + 60), op="beeld")
+    for k, (dx, fase) in enumerate(((-200, 0.0), (-70, 0.35), (70, 0.15), (200, 0.5))):
+        v = (u * 0.8 + fase) % 1.0; x = cx + dx + math.sin((u + k) * 4) * 18; y = cy + 40 - v * 300
+        d.ellipse((x - 22, y - 16, x + 22, y + 16), fill=(255, 214, 40), outline=INK, width=5)
+        d.line((x + 18, y, x + 18, y - 80), fill=INK, width=7); d.line((x + 18, y - 80, x + 46, y - 58), fill=INK, width=7)
 AUTOINFO = {"politieauto": dict(regio=(395, 252, 870, 360), glas=(0.08, 0.45, 0.45), raam=(735, 312, 95), voor=1)}
 KHOOFD = {}
 def _khoofd(n):
@@ -262,7 +296,8 @@ Y = 1320
 def figuren(n, t):
     s = lambda naam, y=Y, f=0.92: schaal(BGN[n], naam, y, f)
     if n == "straat":
-        f = [("you", 780, Y, s("you"), None, -0.6, None)]
+        a = ps.ease(min(1, max(0, t - T_LOOP0) / (T_LOOP1 - T_LOOP0))); loop = (t - T_LOOP0) * 2.2 if 0 < a < 1 else None
+        f = [("you", 600 + 180 * a, Y, s("you"), None, -0.6 if loop is None else 0.9, loop)]
         if t >= Z[I_KAUW][0] - 0.6:
             geb = ("hoek", -16, 20) if T_DROP - 0.2 <= t < T_DROP + 0.5 else None
             f.append(("dad", 300, Y, s("dad"), geb, 0.6, None))
@@ -304,28 +339,41 @@ ZIE = {"real life": ["minimap"], "health bar": ["health"], "gum wrapper": ["kauw
        "police car": ["in:agent@politieauto"], "milk": ["melk"], "fridge": ["koelkast"], "mission complete": ["tekst:MISSION COMPLETE"], "gary": ["buur"],
        "four hundred": ["tekst:x400"], "day thirty": ["tekst:DAY 30"]}
 TW = Tekstwachter(Z, ZIE, lijf=LIJF)
+from momentwachter import Momentwachter
+STAAT = set()
+MW = Momentwachter(SW, {"you walk outside": ["you:rennen"], "health bar over your head": ["health"], "why do i have a health bar": ["you:hoofdhanden"],
+                        "dad drops a gum wrapper": ["papier-valt"], "ding": ["ster"], "one star": ["ster"], "a police car shows up": ["politieauto"],
+                        "it was an accident": ["dad:armen-open"], "mom puts the milk in the fridge": ["melk-in-koelkast"], "trumpets play": ["fanfare"],
+                        "mission complete": ["tekst:MISSION COMPLETE"], "i just bought milk": ["mom:armen-open"], "gary says the same sentence": ["buur", "tekst:NICE WEATHER TODAY, HUH?"],
+                        "four hundred times a day": ["tekst:x400"], "nice weather today huh": ["buur:zwaai"], "only day one": ["tekst:DAY 1"],
+                        "day thirty is way worse": ["tekst:DAY 30: ???"]})
+EIND_VRAAG = "WOULD YOU SURVIVE DAY 30?"; EINDTEKSTEN = set()
 
 def frame(t):
     t_b = min(t, Z[-1][1] + 1.2)
     sc = scene(t_b); n = sc["naam"]; nu = nu_i(t_b); bgn = BGN[n]
-    img = bg(bgn).copy(); WACHT.begin("v-" + bgn, t_b); GEZ.clear(); GEB.clear(); SCHERM.clear()
+    img = bg(bgn).copy(); WACHT.begin("v-" + bgn, t_b); GEZ.clear(); GEB.clear(); SCHERM.clear(); STAAT.clear(); FW.begin(t)
     if n == "straat" and t_b >= T_POLITIE:
         a = ps.ease(min(1, (t_b - T_POLITIE) / 1.4)); x = 1500 + (800 - 1500) * a
         auto(img, "politieauto", 300, x, 1080, "stoep", True, "agent", t_b)
     if n == "keuken":
-        if T_MISSIE - 1.0 <= t_b < T_MISSIE + 2.5: cirkel(img, 640, 1330, t_b)
+        if T_TROMP <= t_b < T_MISSIE + 2.5: cirkel(img, 640, 1330, t_b)
         WACHT.plaats("koelkast", (835, 420, 1060, 955), op="beeld")
         if t_b >= T_FRIDGE - 0.3:                                                     # koelkast open, melk staat erin
             d = ImageDraw.Draw(img); d.rectangle((850, 440, 1050, 940), fill=(245, 250, 255), outline=INK, width=6)
             for yy in (600, 760): d.line((858, yy, 1042, yy), fill=(190, 205, 220), width=6)
             gloed(img, 950, 560, 120, kl=(255, 255, 230), sterk=0.4)
-            zet(img, "melk", 70, 950, 596, op="aan:koelkast")
+            if t_b >= T_FRIDGE: zet(img, "melk", 70, 950, 596, op="aan:koelkast"); STAAT.add("melk-in-koelkast")   # 28 nov: niet tegelijk ook in de hand
     if n == "straat" and t_b < T_DROP: pass
     if n == "straat" and t_b < Z[I_KAUW][0]: pijl(img, 560, 470, t_b, 1.1)               # gele pijl boven de school: het leven is een game
     figs = figuren(n, t_b); koppen = teken(img, figs, t_b, nu)
+    if n == "keuken" and T_TROMP <= t_b < T_MISSIE: noten(img, 640, 470, t_b - T_TROMP); STAAT.add("fanfare")   # vóór mama (eerst verstopt erachter)
+    if n == "gary" and T_ZEGT <= t_b < Z[I_BUUR][0] - 0.1:                            # dezelfde zin steeds opnieuw: ballonnen stapelen zich op
+        for k in range(min(3, 1 + int((t_b - T_ZEGT) / 1.0))): ballon(img, 470, 600 - 90 * k, "NICE WEATHER TODAY, HUH?", ps.pop((t_b - T_ZEGT - k) / 0.3), naam="ballon")
     if n == "straat" and t_b >= T_DROP and "dad" in koppen:                         # kauwgompapiertje valt uit papa's hand op de stoep
         f_ = [f for f in figs if f[0] == "dad"][0]; hx, hy = rhand("dad", f_[1], f_[2], f_[3], 20); u = min(1, (t_b - T_DROP) / 0.5)
         x_, y_ = hx, hy + (Y - 8 - hy) * u * u; d = ImageDraw.Draw(img)
+        if u < 1: STAAT.add("papier-valt")
         WACHT.plaats("kauwgompapiertje", (x_ - 26, y_ - 16, x_ + 26, y_), op="stoep" if u >= 1 else "aan:lucht")
         d.rectangle((x_ - 26, y_ - 16, x_ + 26, y_), fill=(210, 215, 225), outline=INK, width=3)
     if n == "keuken" and t_b < T_FRIDGE:                                              # melk in mama's hand
@@ -333,7 +381,8 @@ def frame(t):
         zet(img, "melk", 90, hx, hy + 50, op="hand:mom", punt=(hx, hy), voor=True)
     if n == "straat" and t_b >= T_HEALTH and "you" in GEZ: balkje(img, GEZ["you"][0], GEZ["you"][1] - 40 * GEZ["you"][2] - 60, "HEALTH 100%", 1.0)
     if n == "straat" and t_b >= T_DING and "dad" in GEZ: sterren(img, GEZ["dad"][0], GEZ["dad"][1] - 40 * GEZ["dad"][2] - 60, 1, t_b)
-    img = camera(img, t)
+    voor_camera = img
+    img = camera(img, t); FW.einde(voor_camera, CROP[0], bg(bgn))
     LABELS.clear(); cx0, cy0, cx1, cy1 = CROP[0]; zm_ = W / (cx1 - cx0)
     GEZICHTEN[:] = [(k_, ((v[0] - cx0) * zm_, (v[1] + 60 * v[2] - cy0) * zm_, 66 * v[2] * zm_)) for k_, v in GEZ.items() if k_ != "agent"]
     if TEKST_AAN:
@@ -350,10 +399,14 @@ def frame(t):
         if n == "gary" and t_b >= T_400: kop(img, "x400", 880, 560, 120, KL["geel"], ps.pop((t_b - T_400) / 0.3))
         if n == "slot": kop(img, "DAY 1", W / 2, 300, 90, KL["groen"], 1.0)
         if n == "slot" and t_b >= T_DAG30: kop(img, "DAY 30: ???", W / 2, 420, 110, (235, 60, 60), ps.pop((t_b - T_DAG30) / 0.3))
+        if t_b >= EIND - 3.2:                              # 28 nov (shortregels VRAAG): keuzevraag in beeld -> reacties
+            p_ = ps.pop((t_b - (EIND - 3.2)) / 0.3); kop(img, "WOULD YOU SURVIVE", W / 2, 1150, 78, (255, 255, 255), p_); kop(img, "DAY 30?", W / 2, 1250, 78, (255, 255, 255), p_)
+            kop(img, "TELL ME IN THE COMMENTS", W / 2, 1345, 48, KL["geel"], p_); EINDTEKSTEN.add(EIND_VRAAG)
         if t <= Z[-1][1] + 0.3: ondertitel(img, t)
     WACHT.einde(gezichten={k_: (v[0], v[1] + 60 * v[2], 60 * v[2]) for k_, v in GEZ.items()})
     TW.zie(t, nu_i(t), voorwerpen=WACHT.dit_frame, teksten=list(SCHERM), koppen={k_: (v[0], v[1] + 60 * v[2]) for k_, v in GEZ.items()},
            gebaren=dict(GEB), crop=CROP[0])
+    MW.zie(t, STAAT | {x[0] for x in WACHT.dit_frame} | {f"{k_}:{g_}" for k_, g_ in GEB.items() if isinstance(g_, str)} | {"tekst:" + x for x in SCHERM} | set(GEZ))
     return img
 
 # ---------- geluid: echte opnames (CC0, ../geluiden) + zelfgemaakt; alleen wat je ziet ----------
@@ -377,7 +430,7 @@ def geluid():
     x = np.arange(int(1.4 * GSR)) / GSR; fan = sum(np.sign(np.sin(2 * np.pi * f * (x - o))) * (x > o) * np.exp(-np.maximum(0, x - o) * 2.2) * 0.12 for f, o in ((523, 0), (659, 0.15), (784, 0.3), (1047, 0.45)))
     zet_(T_DROP + 0.45, "papier", _fade(_drukste(_laad("papier"), 0.4)), 0.4, "kauwgompapiertje")
     zet_(T_DING, "ding", ding, 0.6, "ster"); zet_(T_POLITIE + 0.2, "sirene", sir, 0.45, "politieauto")
-    zet_(T_MISSIE, "fanfare", fan, 0.5, "cirkel")
+    zet_(T_TROMP, "fanfare", fan, 0.5, "noten")
     zet_(T_FRIDGE - 0.1, "deur", _fade(_laad("klik")), 0.6, "koelkast")
     for q in np.arange(T_PUTS + 0.1, T_PUTS + 1.3, 0.3): zet_(q, "stappen", _fade(_drukste(_laad("stappen"), 0.25)), 0.3, "mom")
     uit /= max(1, np.abs(uit).max() / 0.9); sf.write(HIER / "sfx.wav", uit, GSR)
@@ -391,9 +444,10 @@ def geluidcheck():
 if __name__ == "__main__":
     if "--tekst" in sys.argv:
         from shortregels import controleer
-        frame(0.3); print("SHORTREGELS:", controleer(Z, EIND, [n_ for n_, b_ in WACHT.dit_frame], SW) or "alles goed (haak, lengte, loop)")
         for i in range(int(EIND * 6)): frame(i / 6)
         print("TEKSTWACHTER:", TW.schrijf(HIER / "TEKSTWACHTER.md"), "fouten (zie TEKSTWACHTER.md)")
+        print("MOMENTWACHTER:", MW.schrijf(HIER / "MOMENTWACHTER.md"), "fouten (zie MOMENTWACHTER.md)")
+        print("FIGUURWACHTER:", FW.schrijf(HIER / "FIGUURWACHTER.md"), "fouten (zie FIGUURWACHTER.md)")
         print("SCENEWACHTER:", WACHT.schrijf(HIER / "SCENEWACHTER.md"), "fouten"); print("LAYOUT:", sorted(LAYOUT) or "alles past"); sys.exit()
     if "--plaat" in sys.argv:
         ims = [frame(min(EIND - 0.3, z[0] + 0.7 * (z[1] - z[0]))).resize((270, 480)) for z in Z]
@@ -401,7 +455,8 @@ if __name__ == "__main__":
         pl.save(HIER / "plaat.jpg", quality=85); print("plaat.jpg"); print("LAYOUT:", sorted(LAYOUT) or "alles past")
         print("SCENEWACHTER:", WACHT.schrijf(HIER / "SCENEWACHTER.md"), "fouten"); sys.exit()
     from shortregels import controleer
-    frame(0.3); print("SHORTREGELS:", controleer(Z, EIND, [n_ for n_, b_ in WACHT.dit_frame], SW) or "alles goed (haak, lengte, loop)")
+    frame(0.3); start = sorted({x[0] for x in WACHT.dit_frame}); frame(EIND - 1.0)
+    sr = controleer(Z, EIND, voorwerpen_bij_start=start, woorden=SW, teksten_eind=list(EINDTEKSTEN)); print("SHORTREGELS:", sr or "alles goed", "| eerste beeld:", start)
     geluid(); gf = geluidcheck(); print("GELUIDCHECK:", gf or "elk geluid hoort bij iets in beeld")
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                           "-i", str(HIER / "stem.wav"), "-i", str(HIER / "sfx.wav"), "-filter_complex",
@@ -412,5 +467,9 @@ if __name__ == "__main__":
     p.stdin.close(); p.wait(); print("LAYOUT:", sorted(LAYOUT) or "alles past")
     print("SCENEWACHTER:", WACHT.schrijf(HIER / "SCENEWACHTER.md"), "fouten (zie SCENEWACHTER.md)")
     print("TEKSTWACHTER:", TW.schrijf(HIER / "TEKSTWACHTER.md"), "fouten (zie TEKSTWACHTER.md)")
+    print("MOMENTWACHTER:", MW.schrijf(HIER / "MOMENTWACHTER.md"), "fouten (zie MOMENTWACHTER.md)")
+    print("FIGUURWACHTER:", FW.schrijf(HIER / "FIGUURWACHTER.md"), "fouten (zie FIGUURWACHTER.md)")
     blad(HIER / "short-gta.mp4", Z, HIER / "TEKSTCONTROLE.jpg"); print("TEKSTCONTROLE.jpg: per zin begin/midden/eind (zelf nakijken)")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(HIER / "short-gta.mp4"), "-vf", "scale=720:1280", "-c:v", "libx264", "-b:v", "1100k",
+                    "-c:a", "aac", "-b:a", "128k", str(HIER / "short-gta-720.mp4")])
     print("KLAAR short-gta.mp4", round(EIND, 1), "s")
