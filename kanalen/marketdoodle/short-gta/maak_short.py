@@ -315,7 +315,7 @@ def _doel(t):
     cx, cy, zm = 540, 1100, 1.0 + min(0.1, (t - sc["t"]) * 0.03)
     if n == "straat":
         if t < 1.2: cx, cy, zm = 720, 950, 1.7 - 0.45 * (t / 1.2)                     # snelle zoom uit in de eerste seconde
-        elif t < Z[I_KAUW][0]: cx, cy, zm = 680, 950, 1.2
+        elif t < Z[I_KAUW][0] - 1.2: cx, cy, zm = 680, 950, 1.2         # 28 nov (figuurwachter): eerder uitzoomen, papa staat dan heel in beeld
         else: cx, cy, zm = 540, 1050, 1.0
     if n == "keuken": cx, cy, zm = 600, 960, 1.05
     if n == "gary": cx, cy, zm = 560, 1000, 1.15
