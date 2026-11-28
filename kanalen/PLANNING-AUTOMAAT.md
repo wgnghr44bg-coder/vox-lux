@@ -26,7 +26,6 @@ het beste met de hype mee te gaan ... alles automatisch zonder bericht, ik vertr
 
 | Kanaal | Ma | Di | Wo | Do | Vr | Za | Zo |
 |---|---|---|---|---|---|---|---|
-| 2026-11-28 | BlackswanVault | lang + short | Bitcoin (al ingepland) | lang 17:00, short 19:00 | stond al klaar | online: lang _dJmQs0VNt0, short gtqCj_lhfm4 (automaat 23:30: run te laat, niets extra) |
 | Market Doodle | short 17:30 | short 17:30 | short 17:30 | short 17:30 | short 17:30 | **lang 17:00** + short 17:30 | short 17:30 |
 | BlackswanVault | bij hype: lang 17:00 + short 18:30, anders short 18:30 of niets | idem | idem | idem | idem | idem | idem |
 | Sleep Archives | | | | | | **slaapvideo 21:00** | |
@@ -42,7 +41,9 @@ De regisseur vult dit elke ochtend in, met de nieuwste dag bovenaan. De automate
 | 2026-11-29 | BlackswanVault | lang + short | **CoreWeave: kredietmarkt prijst ~70% kans op wanbetaling** (CDS kort boven Lehman-piek 2008). Lang: "Is CoreWeave the AI Bubble's Lehman Moment?" Eerste zin: "While everyone watches Nvidia, the credit market is pricing a seventy percent chance that CoreWeave, the company renting Nvidia chips to Big Tech, can't pay its debt." Short: "CoreWeave's Default Risk Just Passed Lehman's 2008 Peak", frame 1 = het getal 70% + de Lehman-vergelijking. Bronnen: Bloomberg/CDS-data via TradingView, 24/7 Wall St (25-27 nov); noemen dat CoreWeave zegt aan zijn leenvoorwaarden te voldoen. | lang 17:00, short 18:30 | Groot vers nieuws, past bij Studio-trend "AI-bubbel / scheurtjes in AI-uitgaven"; Ask Studio koos dit boven Binance-hack, Nvidia-China en S&P-correctie. Ma 30 nov staan al AI-uitgaven ($700B) en Harvard ingepland: samen een AI-bubbel-reeks; eindscherm/links naar elkaar. | gepland |
 | 2026-11-29 | Sleep Archives | niets | — | — | Op pauze door de eigenaar (`~/.sleep-stil`). Za 28 nov ging Ice Age (z1E4tQDqMG0) om 21:00 online. | niets |
 | 2026-11-28 | Market Doodle | lang + short | GTA 6 echt leven | lang 17:00, short ±18:15 | GTA 6-hype (eigenaar zette ze zelf online) | online: lang fqN3ZBbJ_tM, short e9bXZ2wQiS0 (automaat 23:20: niets extra, max 1 short per dag) |
+| 2026-11-28 | BlackswanVault | lang + short | Bitcoin (al ingepland) | lang 17:00, short 19:00 | stond al klaar | online: lang _dJmQs0VNt0, short gtqCj_lhfm4 (automaat 23:30: run te laat, niets extra) |
 
 ## Wijzigingen in de planning
+- 2026-11-28 23:30 (regisseur): statusregel BlackswanVault 28 nov stond per ongeluk in de tabel "Vaste plekken per week"; verplaatst naar het Dagplan. Verder niets veranderd.
 - 2026-11-29 (regisseur): geen tijdwijziging. Ask Studio BlackswanVault: zondag piek 19:00-20:00, lang 16:30-17:00 en short 18:30-19:00 is goed. Market Doodle: 17:30 houden.
 - 2026-11-28: eerste versie. Market Doodle short 17:30 (Ask Studio), BlackswanVault 17:00/18:30 (Ask Studio), Sleep za 21:00 (op pauze).
