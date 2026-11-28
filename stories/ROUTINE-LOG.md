@@ -484,3 +484,6 @@ ValueError: empty separator)
 
 - 2026-11-27 08:40 ntfy-seintje verstuurd: Grote hype: Market Doodle
 - 2026-11-28 22:52 routine-lokaal: pearl-harbor-1941: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
+- 2026-11-28 22:53 bewaker: keten gestart voor pearl-harbor-1941
+- 2026-11-28 22:53 eigenaar: Sleep Archives weer aan ("Ja, zet aan"); bewaker ingeschakeld, Pearl Harbor wordt vannacht opnieuw gemaakt. Alle drie de kanalen automatisch.
+- 2026-11-28 22:53 routine-lokaal: pearl-harbor-1941: opnieuw maken voor 2026-12-05 21:00 (eigen stem, nieuwe toon)
