@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-28 15:03",
+ "bijgewerkt": "2026-11-28 15:33",
  "kanalen": {
   "weken": [
    {
@@ -2239,7 +2239,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-28 15:03)"
+   "tekst": "draait nu (2026-11-28 15:33)"
   },
   {
    "naam": "Git",
@@ -2259,7 +2259,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 14:48: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 15:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2276,8 +2276,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-28 15:03",
-   "volgende": "2026-11-28 15:33"
+   "laatst": "2026-11-28 15:33",
+   "volgende": "2026-11-28 16:03"
   },
   "hype": {
    "aan": true,
@@ -2287,17 +2287,17 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-11-24 13:10",
-   "volgende": "2026-11-28 15:10"
+   "volgende": "2026-11-28 16:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-28 14:48",
-   "volgende": "2026-11-28 15:18"
+   "laatst": "2026-11-28 15:18",
+   "volgende": "2026-11-28 15:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-11-28 13:25",
-   "volgende": "2026-11-28 15:25"
+   "laatst": "2026-11-28 15:25",
+   "volgende": "2026-11-28 17:25"
   }
  },
  "kanaal": {
@@ -2349,7 +2349,7 @@
     "duur": "2:10:23",
     "privacy": "public",
     "publiceer": "2026-11-17T20:00:19Z",
-    "views": 84,
+    "views": 85,
     "verwerkt": "processed"
    },
    {
@@ -2403,7 +2403,7 @@
     "duur": "2:03:36",
     "privacy": "public",
     "publiceer": "2026-10-28T00:27:13Z",
-    "views": 1463,
+    "views": 1460,
     "verwerkt": "processed"
    }
   ],
@@ -2808,8 +2808,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-11-28 15:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 14:48: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-28 15:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4743,7 +4743,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-11-28 13:25",
+  "bijgewerkt": "2026-11-28 15:25",
   "titels": [
    {
     "map": "egypte-toetanchamon",
@@ -4904,24 +4904,24 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-28 15:03",
+  "bijgewerkt": "2026-11-28 15:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 14933245,
-    "week": 153726798,
+    "5uur": 13809899,
+    "week": 153612583,
     "per_dag": {
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Sat 28-11": 21072497,
-     "Sat 21-11": 2289173,
+     "Sat 21-11": 2174958,
      "Sun 22-11": 4647735
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 59829,
+    "stap_kost": 59094,
     "naam": "hoofd",
     "week_reset": ""
    },
