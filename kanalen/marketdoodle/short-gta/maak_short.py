@@ -98,8 +98,9 @@ T_DROP = kw(I_KAUW, "drops", -0.1); T_DING = kw(I_KAUW, "Ding", -0.05)
 T_POLITIE = kw(I_KAUW, "police", -0.4); T_PUTS = kw(I_MELK, "puts", -0.1); T_FRIDGE = kw(I_MELK, "fridge", 0.2)
 T_MISSIE = kw(I_MELK, "Mission", -0.05); T_400 = kw(I_GARY, "Four", -0.1); T_DAG30 = kw(I_SLOT, "thirty", -0.1)
 def Zs(i): return Z[i][0] - 0.1
-SC = [dict(t=0, naam="straat"), dict(t=Zs(I_MELK), naam="keuken"), dict(t=Zs(I_GARY), naam="gary"), dict(t=Zs(I_SLOT), naam="slot")]
-BGN = {"straat": "straat", "keuken": "keuken", "gary": "straat", "slot": "straat"}
+T_INTRO = kw(I_HOOK, "You", -0.15)                         # 28 nov (Studio): eerste 2,7 s = de chaos zelf (politie, ster), daarna het verhaal
+SC = [dict(t=0, naam="intro"), dict(t=T_INTRO, naam="straat"), dict(t=Zs(I_MELK), naam="keuken"), dict(t=Zs(I_GARY), naam="gary"), dict(t=Zs(I_SLOT), naam="slot")]
+BGN = {"intro": "straat", "straat": "straat", "keuken": "keuken", "gary": "straat", "slot": "straat"}
 def scene(t): return SC[max(i for i in range(len(SC)) if SC[i]["t"] <= t)]
 PLAATS = {}
 def nu_i(t): return max((i for i, z in enumerate(Z) if z[0] - 0.05 <= t <= z[1] + 0.25), default=None)
@@ -302,6 +303,7 @@ def figuren(n, t):
             geb = ("hoek", -16, 20) if T_DROP - 0.2 <= t < T_DROP + 0.5 else None
             f.append(("dad", 300, Y, s("dad"), geb, 0.6, None))
         return f
+    if n == "intro": return [("you", 320, Y, s("you"), "hoofdhanden", 0.6, None), ("dad", 600, Y, s("dad"), "armen-open", -0.3, None)]
     if n == "keuken":
         a = ps.ease(min(1, max(0, t - T_PUTS) / 1.3)); x = 260 + (640 - 260) * a; loop = (t - T_PUTS) * 2.2 if 0 < a < 1 else None
         return [("mom", x, Y, s("mom"), "vast" if t < T_FRIDGE else None, 0.9 if t < T_FRIDGE + 0.5 else -0.6, loop)]
@@ -313,8 +315,9 @@ def figuren(n, t):
 def _doel(t):
     sc = scene(t); n = sc["naam"]; nu = nu_i(t)
     cx, cy, zm = 540, 1100, 1.0 + min(0.1, (t - sc["t"]) * 0.03)
+    if n == "intro": cx, cy, zm = 540, 1000, 1.1 - 0.1 * min(1, t / 2.7)               # snelle zoom uit tijdens de chaos
     if n == "straat":
-        if t < 1.2: cx, cy, zm = 720, 950, 1.7 - 0.45 * (t / 1.2)                     # snelle zoom uit in de eerste seconde
+        if False: pass
         elif t < Z[I_KAUW][0] - 1.2: cx, cy, zm = 680, 950, 1.2         # 28 nov (figuurwachter): eerder uitzoomen, papa staat dan heel in beeld
         else: cx, cy, zm = 540, 1050, 1.0
     if n == "keuken": cx, cy, zm = 600, 960, 1.05
@@ -347,12 +350,13 @@ MW = Momentwachter(SW, {"you walk outside": ["you:rennen"], "health bar over you
                         "mission complete": ["tekst:MISSION COMPLETE"], "i just bought milk": ["mom:armen-open"], "gary says the same sentence": ["buur", "tekst:NICE WEATHER TODAY, HUH?"],
                         "four hundred times a day": ["tekst:x400"], "nice weather today huh": ["buur:zwaai"], "only day one": ["tekst:DAY 1"],
                         "day thirty is way worse": ["tekst:DAY 30: ???"]})
-EIND_VRAAG = "WOULD YOU SURVIVE DAY 30?"; EINDTEKSTEN = set()
+EIND_VRAAG = "GARY IS THE WORST PART. PROVE ME WRONG"; EINDTEKSTEN = set()
 
 def frame(t):
     t_b = min(t, Z[-1][1] + 1.2)
     sc = scene(t_b); n = sc["naam"]; nu = nu_i(t_b); bgn = BGN[n]
     img = bg(bgn).copy(); WACHT.begin("v-" + bgn, t_b); GEZ.clear(); GEB.clear(); SCHERM.clear(); STAAT.clear(); FW.begin(t)
+    if n == "intro": auto(img, "politieauto", 300, 960 + 200 * (1 - ps.ease(min(1, t_b / 0.8))), 1080, "stoep", True, "agent", t_b); STAAT.add("politie-intro")
     if n == "straat" and t_b >= T_POLITIE:
         a = ps.ease(min(1, (t_b - T_POLITIE) / 1.4)); x = 1500 + (800 - 1500) * a
         auto(img, "politieauto", 300, x, 1080, "stoep", True, "agent", t_b)
@@ -379,6 +383,8 @@ def frame(t):
     if n == "keuken" and t_b < T_FRIDGE:                                              # melk in mama's hand
         f_ = figs[0]; hx, hy = rhand("mom", f_[1], f_[2], f_[3], 70)
         zet(img, "melk", 90, hx, hy + 50, op="hand:mom", punt=(hx, hy), voor=True)
+    if n == "intro":
+        balkje(img, GEZ["you"][0], GEZ["you"][1] - 40 * GEZ["you"][2] - 60, "HEALTH 100%", 1.0); sterren(img, GEZ["dad"][0], GEZ["dad"][1] - 40 * GEZ["dad"][2] - 60, 1, t_b)
     if n == "straat" and t_b >= T_HEALTH and "you" in GEZ: balkje(img, GEZ["you"][0], GEZ["you"][1] - 40 * GEZ["you"][2] - 60, "HEALTH 100%", 1.0)
     if n == "straat" and t_b >= T_DING and "dad" in GEZ: sterren(img, GEZ["dad"][0], GEZ["dad"][1] - 40 * GEZ["dad"][2] - 60, 1, t_b)
     voor_camera = img
@@ -389,6 +395,7 @@ def frame(t):
         minimap(img, t)
         for naam, (hx_, top_) in koppen.items():
             tekst, kl = NAAM[naam]; X = (hx_ - cx0) * zm_; Yl = (top_ - cy0) * zm_
+            if n == "intro": continue                                                 # health bar en ster staan al boven de koppen
             if naam == "you" and n == "straat" and t_b >= T_HEALTH: continue          # health bar staat al boven je hoofd
             if naam == "dad" and n == "straat" and t_b >= T_DING: continue            # ster staat boven papa
             if naam == "mom" and n == "keuken" and t_b >= T_MISSIE: continue          # MISSION COMPLETE staat boven mama
@@ -400,8 +407,8 @@ def frame(t):
         if n == "slot": kop(img, "DAY 1", W / 2, 300, 90, KL["groen"], 1.0)
         if n == "slot" and t_b >= T_DAG30: kop(img, "DAY 30: ???", W / 2, 420, 110, (235, 60, 60), ps.pop((t_b - T_DAG30) / 0.3))
         if t_b >= EIND - 3.2:                              # 28 nov (shortregels VRAAG): keuzevraag in beeld -> reacties
-            p_ = ps.pop((t_b - (EIND - 3.2)) / 0.3); kop(img, "WOULD YOU SURVIVE", W / 2, 1150, 78, (255, 255, 255), p_); kop(img, "DAY 30?", W / 2, 1250, 78, (255, 255, 255), p_)
-            kop(img, "TELL ME IN THE COMMENTS", W / 2, 1345, 48, KL["geel"], p_); EINDTEKSTEN.add(EIND_VRAAG)
+            p_ = ps.pop((t_b - (EIND - 3.2)) / 0.3); kop(img, "GARY IS THE", W / 2, 1150, 78, (255, 255, 255), p_); kop(img, "WORST PART.", W / 2, 1250, 78, (255, 255, 255), p_)
+            kop(img, "PROVE ME WRONG", W / 2, 1350, 64, KL["geel"], p_); EINDTEKSTEN.add(EIND_VRAAG)
         if t <= Z[-1][1] + 0.3: ondertitel(img, t)
     WACHT.einde(gezichten={k_: (v[0], v[1] + 60 * v[2], 60 * v[2]) for k_, v in GEZ.items()})
     TW.zie(t, nu_i(t), voorwerpen=WACHT.dit_frame, teksten=list(SCHERM), koppen={k_: (v[0], v[1] + 60 * v[2]) for k_, v in GEZ.items()},
@@ -429,6 +436,7 @@ def geluid():
     x = np.arange(int(2.0 * GSR)) / GSR; sir = np.sin(2 * np.pi * np.cumsum(np.where((x * 2) % 1 < 0.5, 700, 950)) / GSR) * 0.35 * np.minimum(1, x * 4)
     x = np.arange(int(1.4 * GSR)) / GSR; fan = sum(np.sign(np.sin(2 * np.pi * f * (x - o))) * (x > o) * np.exp(-np.maximum(0, x - o) * 2.2) * 0.12 for f, o in ((523, 0), (659, 0.15), (784, 0.3), (1047, 0.45)))
     zet_(T_DROP + 0.45, "papier", _fade(_drukste(_laad("papier"), 0.4)), 0.4, "kauwgompapiertje")
+    zet_(0.05, "sirene", sir, 0.4, "politieauto"); zet_(0.35, "ding", ding, 0.5, "ster")
     zet_(T_DING, "ding", ding, 0.6, "ster"); zet_(T_POLITIE + 0.2, "sirene", sir, 0.45, "politieauto")
     zet_(T_TROMP, "fanfare", fan, 0.5, "noten")
     zet_(T_FRIDGE - 0.1, "deur", _fade(_laad("klik")), 0.6, "koelkast")

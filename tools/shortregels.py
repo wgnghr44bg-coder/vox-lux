@@ -6,7 +6,8 @@ De drie regels uit de Studio-analyse (Shorts bleven steken op ± 1.200 views: 40
   2. LENGTE   30-38 seconden (28 nov, Studio-vergelijking: shorts verliezen kijkers in de laatste 10 s; was 35-45).
   3. LOOP     de laatste zin moet terugwijzen naar het begin: hij noemt het onderwerp van de vraag opnieuw (een
               kernwoord uit de eerste zin) of eindigt met een vervolg-haak ("never ends", "way worse", "day thirty" ...).
-  4. VRAAG    (28 nov, Studio: bijna geen reacties) in de laatste 3 s staat een keuze-/debatvraag in beeld (tekst met "?"),
+  4. VRAAG    (28 nov, Studio: bijna geen reacties) in de laatste 3 s staat een keuze-/debatvraag in beeld (tekst met "?",
+              of liever een stelling: "... IS THE WORST PART. PROVE ME WRONG" - tweede Studio-analyse: neutrale vraag = 0 reacties),
               bv. "WHICH POWER WOULD YOU PICK? 👇". Geef de schermteksten van het eind mee als teksten_eind.
 Gebruik in een Short-renderer (na het tekenen van frame(0.3)):
     from shortregels import controleer
@@ -36,5 +37,7 @@ def controleer(Z, eind, voorwerpen_bij_start=(), woorden=None, teksten_eind=None
     laatste = Z[-1][2].lower(); kern = {w for w in re.findall(r"[a-z0-9']+", z0.lower()) if w not in STOP and len(w) > 2}
     if not (kern & set(re.findall(r"[a-z0-9']+", laatste)) or any(v in laatste for v in VERVOLG)):
         fout.append(f'LOOP: laatste zin wijst niet terug naar het begin ("{Z[-1][2][:60]}")')
-    if not any("?" in (t or "") for t in (teksten_eind or [])): fout.append("VRAAG: aan het eind staat geen keuzevraag in beeld (bv. WHICH ... WOULD YOU PICK? 👇)")
+    DEBAT = ("PROVE ME WRONG", "CHANGE MY MIND", "FIGHT ME")      # 28 nov (Studio): een stelling lokt meer reacties uit dan een neutrale vraag
+    if not any("?" in (t or "") or any(d_ in (t or "").upper() for d_ in DEBAT) for t in (teksten_eind or [])):
+        fout.append("VRAAG: aan het eind staat geen keuzevraag/stelling in beeld (bv. ... IS THE WORST. PROVE ME WRONG)")
     return fout
