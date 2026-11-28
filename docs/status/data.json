@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-28 16:33",
+ "bijgewerkt": "2026-11-28 17:03",
  "kanalen": {
   "weken": [
    {
@@ -196,7 +196,7 @@
         "datum": "2026-11-28",
         "tijd": "17:00",
         "titel": "Bitcoin Just Lost Half Its Value. Here's Who Is Selling",
-        "stand": "gepland",
+        "stand": "online",
         "youtube": "_dJmQs0VNt0"
        },
        {
@@ -211,7 +211,7 @@
         "datum": "2026-11-28",
         "tijd": "17:00",
         "titel": "What If GTA 6 Was Real Life? (It Goes Wrong Fast)",
-        "stand": "gepland",
+        "stand": "online",
         "youtube": "fqN3ZBbJ_tM"
        },
        {
@@ -2251,7 +2251,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-28 16:33)"
+   "tekst": "draait nu (2026-11-28 17:03)"
   },
   {
    "naam": "Git",
@@ -2271,7 +2271,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 16:18: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 16:48: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2288,8 +2288,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-28 16:33",
-   "volgende": "2026-11-28 17:03"
+   "laatst": "2026-11-28 17:03",
+   "volgende": "2026-11-28 17:33"
   },
   "hype": {
    "aan": true,
@@ -2303,8 +2303,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-28 16:18",
-   "volgende": "2026-11-28 16:48"
+   "laatst": "2026-11-28 16:48",
+   "volgende": "2026-11-28 17:18"
   },
   "titels": {
    "aan": true,
@@ -2415,7 +2415,7 @@
     "duur": "2:03:36",
     "privacy": "public",
     "publiceer": "2026-10-28T00:27:13Z",
-    "views": 1463,
+    "views": 1466,
     "verwerkt": "processed"
    }
   ],
@@ -2635,7 +2635,9 @@
   "voortgang": null,
   "detail": "",
   "taken": [
-   "routine zonder Claude"
+   "routine zonder Claude",
+   "stem inspreken (OmniVoice)",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2643,6 +2645,14 @@
   {
    "naam": "routine zonder Claude",
    "stap": 0
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
   }
  ],
  "videokaart": {
@@ -2820,8 +2830,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-11-28 16:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:18: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-28 17:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:48: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4916,24 +4926,24 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-28 16:33",
+  "bijgewerkt": "2026-11-28 17:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 9456444,
-    "week": 153612583,
+    "5uur": 9431845,
+    "week": 153942684,
     "per_dag": {
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Sat 28-11": 21072497,
-     "Sat 21-11": 2174958,
+     "Sat 28-11": 22089958,
+     "Sat 21-11": 1487599,
      "Sun 22-11": 4647735
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 58197,
+    "stap_kost": 56573,
     "naam": "hoofd",
     "week_reset": ""
    },
