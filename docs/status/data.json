@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-28 22:33",
+ "bijgewerkt": "2026-11-28 23:03",
  "kanalen": {
   "weken": [
    {
@@ -1988,9 +1988,9 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "Onderwerp & planning",
+    "wat": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
+    "map": "pearl-harbor-1941",
+    "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
@@ -2233,7 +2233,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-28 22:33)"
+   "tekst": "draait nu (2026-11-28 23:03)"
   },
   {
    "naam": "Git",
@@ -2253,7 +2253,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 22:18: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 22:48: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2270,8 +2270,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-28 22:33",
-   "volgende": "2026-11-28 23:03"
+   "laatst": "2026-11-28 23:03",
+   "volgende": "2026-11-28 23:33"
   },
   "hype": {
    "aan": true,
@@ -2285,8 +2285,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-28 22:18",
-   "volgende": "2026-11-28 22:48"
+   "laatst": "2026-11-28 22:48",
+   "volgende": "2026-11-28 23:18"
   },
   "titels": {
    "aan": true,
@@ -2325,7 +2325,7 @@
     "duur": "1:57:49",
     "privacy": "public",
     "publiceer": "2026-11-28T20:00:31Z",
-    "views": 0,
+    "views": 1,
     "verwerkt": "processed"
    },
    {
@@ -2593,8 +2593,8 @@
   "geplande": 1,
   "runs": {
    "goed": 3,
-   "totaal": 12,
-   "procent": 25
+   "totaal": 10,
+   "procent": 30
   },
   "fouten": 1,
   "zelfcontrole": {
@@ -2611,18 +2611,20 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 0,
+ "stap": 2,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 0,
-  "stapnaam": "Onderwerp & planning",
-  "voortgang": null,
-  "detail": "",
+  "map": "pearl-harbor-1941",
+  "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
+  "datum": "2026-12-05",
+  "thumb": "thumbs/pearl-harbor-1941.jpg",
+  "stap": 2,
+  "stapnaam": "Beelden maken",
+  "voortgang": 99,
+  "detail": "88 van 88 beelden",
   "taken": [
-   "routine zonder Claude"
+   "routine zonder Claude",
+   "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2630,11 +2632,19 @@
   {
    "naam": "routine zonder Claude",
    "stap": 0
+  },
+  {
+   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stap": 2
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
   }
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 1730,
+  "geheugen_mb": 758,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2721,36 +2731,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-11-24 14:18",
-   "tekst": "sitecontrole: NIET GOED: de keten maakt nog pearl-harbor-1941, maar dat staat niet bij 'daarna' op de site",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-25 00:35",
-   "tekst": "Claude: BlackswanVault Nvidia/Huang terug (j_fHa-ZcDxI) + Short (joO-JiKSDYU) openbaar op verzoek eigenaar (kanaal + AI-label gecontroleerd). Black Friday (c4xgBH1o4AE, 8de6ZH3YYp4) verzet naar do 26 ",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-25 08:10",
-   "tekst": "ntfy-seintje verstuurd: Grote hype: BlackswanVault",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-25 15:45",
-   "tekst": "nieuwswacht: GROOT Nvidia (2026-11-25): -8.9% op één dag -> BlackswanVault-video? (eigenaar beslist)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-25 15:45",
-   "tekst": "nieuwswacht: GROOT Nasdaq (2026-11-25): -4.5% op één dag -> BlackswanVault-video? (eigenaar beslist)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-11-25 15:45",
    "tekst": "nieuwswacht: GROOT S&P 500 (2026-11-25): -3.1% op één dag -> BlackswanVault-video? (eigenaar beslist)",
    "fout": false,
@@ -2803,16 +2783,53 @@
    "tekst": "ntfy-seintje verstuurd: Grote hype: Market Doodle",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-11-28 22:52",
+   "tekst": "routine-lokaal: pearl-harbor-1941: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-28 22:53",
+   "tekst": "bewaker: keten gestart voor pearl-harbor-1941",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-28 22:53",
+   "tekst": "eigenaar: Sleep Archives weer aan (\"Ja, zet aan\"); bewaker ingeschakeld, Pearl Harbor wordt vannacht opnieuw gemaakt. Alle drie de kanalen automatisch.",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-28 22:53",
+   "tekst": "routine-lokaal: pearl-harbor-1941: opnieuw maken voor 2026-12-05 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-28 22:53",
+   "tekst": "eigenaar: Sleep Archives op pauze (keten bevroren, bewaker uit).",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-11-28 22:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 22:18: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-28 23:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 22:48: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
- "opgelost": [],
+ "opgelost": [
+  {
+   "tijd": "2026-11-28 22:52",
+   "tekst": "routine-lokaal: pearl-harbor-1941: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  }
+ ],
  "video": [
   {
    "map": "alchemie-steen-der-wijzen",
@@ -3950,7 +3967,7 @@
    "datum": "2026-12-05",
    "reserve": false,
    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
-   "status": "bezig (2026-11-24, routine-lokaal)",
+   "status": "bezig (2026-11-28, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "oorlog",
@@ -4903,32 +4920,32 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-28 22:34",
+  "bijgewerkt": "2026-11-28 23:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1499636,
-    "week": 154639625,
+    "5uur": 3997973,
+    "week": 157137962,
     "per_dag": {
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Sat 28-11": 24274497,
+     "Sat 28-11": 26772833,
      "Sun 22-11": 4647735
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 48131,
+    "stap_kost": 44326,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 106277572,
+    "week": 105214371,
     "per_dag": {
-     "Sat 21-11": 4245100,
+     "Sat 21-11": 3181900,
      "Sun 22-11": 47155278,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
@@ -4941,7 +4958,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 81,
+    "week_pct": 80,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
