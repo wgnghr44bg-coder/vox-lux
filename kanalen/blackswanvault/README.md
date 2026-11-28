@@ -93,3 +93,4 @@ Eigenaar opent dagelijks Claude voor onderwerp en akkoord; zonder Claude maakt d
   - **Short, eerste 2 s:** geen cijferborden of tekstplaten en geen "Did you know..."; begin met actie of een beeldschok (GTA 6-Short 80% bleef kijken, Black Friday met cijfers 28,6%).
   - **Einde van elke video en Short:** een prikkelende stelling of keuzevraag, in de stem én in beeld (1 reactie in 7 dagen).
   - **Nooit na 20:00 NL publiceren** (er ging er een om 23:09 online).
+- **Ritme volgens Ask Studio (eigenaar 29 nov: "doe gewoon wat studio zegt"; vervangt "elke dag lang bij goed nieuws"):** 1-2 lange video's per week op do en/of zo 17:00, alleen het grootste nieuws. 3-4 Shorts per week op di/vr/za 18:00; hype van vandaag mag om 13:00. Nooit na 20:00.
