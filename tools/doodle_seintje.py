@@ -60,6 +60,8 @@ def video(tok, vid):
 
 def stuur(titel, tekst, acties="", bestand=None, tag="clapper"):
     """ntfy-bericht; met bestand gaat de video als bijlage mee (ntfy.sh: max 15 MB)."""
+    # 28 nov 2026 avond (eigenaar: "alles automatisch zonder bericht"): ~/.swan-ntfy.json "stil": true = geen ntfy-berichten
+    if json.loads((Path.home() / ".swan-ntfy.json").read_text()).get("stil"): return "stil"
     p = {"title": titel, "message": tekst, "tags": tag}
     if acties: p["actions"] = acties
     url = f"https://ntfy.sh/{topic()}"

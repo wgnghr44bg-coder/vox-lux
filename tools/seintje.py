@@ -8,7 +8,9 @@ from pathlib import Path
 import requests
 
 def seintje(titel, tekst, tag="clapper"):
-    topic = json.loads((Path.home() / ".swan-ntfy.json").read_text())["topic"]
+    # 28 nov 2026 avond (eigenaar: "alles automatisch zonder bericht"): ~/.swan-ntfy.json "stil": true = geen ntfy-berichten
+    inst = json.loads((Path.home() / ".swan-ntfy.json").read_text()); topic = inst["topic"]
+    if inst.get("stil"): return "stil"
     r = requests.post(f"https://ntfy.sh/{topic}", data=tekst.encode("utf-8"),
                       headers={"Title": titel.encode("utf-8"), "Tags": tag}, timeout=20)
     return r.status_code

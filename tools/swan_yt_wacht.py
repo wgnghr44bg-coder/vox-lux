@@ -253,6 +253,8 @@ def seintje(titel, tekst):
     """Melding op de telefoon via ntfy.sh (gratis). Geen privégegevens, alleen het onderwerp."""
     try:
         inst = json.loads((Path.home() / ".swan-ntfy.json").read_text()); topic = inst["topic"]
+        # 28 nov 2026 avond (eigenaar: "alles automatisch zonder bericht"): ~/.swan-ntfy.json "stil": true = geen ntfy-berichten
+        if inst.get("stil"): print("seintje overgeslagen (stil):", titel); return
         if inst.get("alleen_maken") and not titel.startswith("Grote hype"):   # eigenaar 23 nov avond: alleen "maken" (week_seintje.py) + "grote hype"
             print("seintje overgeslagen (alleen_maken):", titel); return
         for poging in range(3):                          # 24 nov: Nvidia-seintje kwam niet aan -> opnieuw proberen + uitslag in het log

@@ -1,0 +1,42 @@
+# Planning: drie kanalen, volledig automatisch
+
+Eigenaar, 28 nov 2026 (avond): "alles combineren alle 3 kanalen en een planning maken en duidelijk praten met studio ai om zo
+het beste met de hype mee te gaan ... alles automatisch zonder bericht, ik vertrouw dat jij alles goed gaat en dat je alles controleert".
+
+- **Geen berichten:** in `~/.swan-ntfy.json` staat `"stil": true`, dus geen enkel ntfy-bericht meer. Alles staat in de logboeken.
+- **Geen OK meer nodig:** de video's gaan op de geplande tijd vanzelf online.
+- **Wat blijft:** alle controles, en de regels voor geld, claims, bronnen en geheugen.
+
+## Dagritme (pc: één zware taak tegelijk)
+
+| Tijd (NL) | Taak | Wat |
+|---|---|---|
+| 07:30 dagelijks | `kanalen-regisseur` (Claude) | 1. Hype zoeken. 2. Ask Studio per kanaal één hype-vraag stellen. 3. **Dagplan** hieronder invullen (onderwerp, soort, tijd per kanaal). 4. Gisteren nalopen (zie "Controles na publicatie"). |
+| 08:30 dagelijks | `market-doodle-automaat` (Claude) | De short uit het dagplan maken, de poort, upload (17:30), TikTok. Op vrijdag ook de lange video (za 17:00). |
+| 12:15 dagelijks | `blackswan-automaat` (Claude) | Wat het dagplan zegt: lang 17:00 en/of short 18:30, of niets. |
+| 22:00-08:00 | `Sleep Archives bewaker` (pc) | Sleep-video's (1x per week, za 21:00). **Nu op pauze (eigenaar, 28 nov 23:15).** |
+| ma 07:00 | `youtube-studio-ronde` (Claude) | Uitgebreide Ask Studio-ronde voor alle drie: analyse, trending, tijden en frequentie, thumbnails. Past de regels en deze planning aan. |
+| — | `Market Doodle nee-wachter` (pc) | Uitgezet: er gaan geen berichten met een Nee-knop meer uit. |
+
+**Volgorde bij botsing:** BlackswanVault-hype gaat voor, dan Market Doodle, dan Sleep.
+- Overdag pauzeren de automaten de Sleep-keten met `tools/keten_pauze.py` (bevriezen, nooit stoppen).
+- Heeft de eigenaar Sleep op pauze gezet (`~/.sleep-stil`), dan blijft Sleep stil.
+
+## Vaste plekken per week
+
+| Kanaal | Ma | Di | Wo | Do | Vr | Za | Zo |
+|---|---|---|---|---|---|---|---|
+| Market Doodle | short 17:30 | short 17:30 | short 17:30 | short 17:30 | short 17:30 | **lang 17:00** + short 17:30 | short 17:30 |
+| BlackswanVault | bij hype: lang 17:00 + short 18:30, anders short 18:30 of niets | idem | idem | idem | idem | idem | idem |
+| Sleep Archives | | | | | | **slaapvideo 21:00** | |
+
+Studio of de regisseur passen dit aan als de cijfers iets anders zeggen, en schrijven dan hieronder waarom.
+
+## Dagplan
+De regisseur vult dit elke ochtend in, met de nieuwste dag bovenaan. De automaten lezen hun regel en volgen die.
+
+| Datum | Kanaal | Soort | Onderwerp | Tijd | Waarom (hype/Studio) | Status |
+|---|---|---|---|---|---|---|
+
+## Wijzigingen in de planning
+- 2026-11-28: eerste versie. Market Doodle short 17:30 (Ask Studio), BlackswanVault 17:00/18:30 (Ask Studio), Sleep za 21:00 (op pauze).

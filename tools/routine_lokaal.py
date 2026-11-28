@@ -50,7 +50,8 @@ def klaar_seintje(m, datum):
         log(f"{m.name}: seintje met Nee-knop mislukt ({e}), gewoon seintje")
     try:
         import json, urllib.request
-        topic = json.loads((Path.home() / ".swan-ntfy.json").read_text())["topic"]
+        inst = json.loads((Path.home() / ".swan-ntfy.json").read_text()); topic = inst["topic"]
+        if inst.get("stil"): return                       # 28 nov: eigenaar wil geen berichten
         titel = (re.search(r"^titel\s+(.+?)\s*\|", planning(m)[0], re.M) or [None, m.name])[1]
         req = urllib.request.Request(f"https://ntfy.sh/{topic}",
                                      data=f"{titel}\nKlaar en ingepland op YouTube: {datum} 21:00".encode("utf-8"),

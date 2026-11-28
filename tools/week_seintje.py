@@ -68,6 +68,7 @@ if __name__ == "__main__":
     tekst = "\n".join(regels) + "\nOpen Claude en zeg wat je wilt maken."
     print(kop); print(tekst)
     if "--droog" not in sys.argv:
-        topic = json.loads((Path.home() / ".swan-ntfy.json").read_text())["topic"]
+        inst = json.loads((Path.home() / ".swan-ntfy.json").read_text()); topic = inst["topic"]
+        if inst.get("stil"): print("stil: geen seintje"); sys.exit()
         requests.post(f"https://ntfy.sh/{topic}", data=tekst.encode("utf-8"), headers={"Title": kop.encode("utf-8"), "Tags": "clapper"}, timeout=20)
         print("seintje verstuurd")
