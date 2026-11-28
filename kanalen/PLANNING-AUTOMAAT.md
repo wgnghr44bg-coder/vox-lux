@@ -37,6 +37,7 @@ De regisseur vult dit elke ochtend in, met de nieuwste dag bovenaan. De automate
 
 | Datum | Kanaal | Soort | Onderwerp | Tijd | Waarom (hype/Studio) | Status |
 |---|---|---|---|---|---|---|
+| 2026-11-28 | Market Doodle | lang + short | GTA 6 echt leven | lang 17:00, short ±18:15 | GTA 6-hype (eigenaar zette ze zelf online) | online: lang fqN3ZBbJ_tM, short e9bXZ2wQiS0 (automaat 23:20: niets extra, max 1 short per dag) |
 
 ## Wijzigingen in de planning
 - 2026-11-28: eerste versie. Market Doodle short 17:30 (Ask Studio), BlackswanVault 17:00/18:30 (Ask Studio), Sleep za 21:00 (op pauze).
