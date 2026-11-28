@@ -4,7 +4,7 @@ De taak `youtube-studio-ronde` vult dit bestand aan, met de nieuwste ronde boven
 In Chrome: `https://studio.youtube.com/channel/UCpZH0qpHIzdjZTJLeO47mvA` (28 nov: authuser=3).
 
 ## Volgende onderwerpen (Studio)
-De keten kiest hier bovenaan voor de volgende vrije zaterdag (feestdagen en hype gaan voor).
+De keten kiest hier bovenaan voor de volgende vrije woensdag of zaterdag (feestdagen en hype gaan voor).
 1. **Surviving a Winter Night Trapped in the Arctic, 1895 | History for Sleep** (kou en afzondering = langste kijktijd)
 2. **Life Inside an 18th Century Scottish Lighthouse | History for Sleep** (zee en afzondering, zoals de Mayflower)
 3. **A Quiet Evening in a Roman Villa, 150 AD | History for Sleep** (rustige oudheid, geen veldslagen)
@@ -26,7 +26,7 @@ De keten kiest hier bovenaan voor de volgende vrije zaterdag (feestdagen en hype
 4. Shorts als etalage (30-60 s, één rustig weetje, link naar de lange video). Sleep staat nu stil, dus nog niet gedaan.
 5. Stem warm en menselijk; namen vooraf op uitspraak controleren.
 
-**Tijden en frequentie (advies):** 66% van de kijkers zit in de VS. Beste dagen do, vr, zo; tijd 20:00-23:30 NL. Studio raadt 1-2 lange video's per week aan (do en zo 21:00) en 2-3 Shorts (di/za 18:00). De eigenaar houdt Sleep op 1 per week (za 21:00, valt in het goede venster); dat blijft zo.
+**Tijden en frequentie (advies):** 66% van de kijkers zit in de VS. Beste dagen do, vr, zo; tijd 20:00-23:30 NL. Studio raadt 1-2 lange video's per week aan (do en zo 21:00) en 2-3 Shorts (di/za 18:00). UPDATE 28 nov ± 23:55: de eigenaar wil nu 2 per week, **wo en za 21:00** ("als dat past in planning"); dat gaat voor.
 
 **Thumbnails en titels (nieuwste: Ice Age, Thanksgiving 1621, Great Depression 1933):**
 - Tekst als "ICE AGE / 20,000 BC" leest als een schoolboek. Beter een sfeerzin ("THE FROZEN NIGHT", "A QUIET WINTER"), het jaartal klein in een goudkleurig kader.
