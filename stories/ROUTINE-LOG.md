@@ -475,3 +475,12 @@ ValueError: empty separator)
 - 2026-11-26 04:48 BlackswanVault: Anthropic-video (5C2MIFhR314) nieuwe thumbnail met Dario Amodei (CTR was 1,8% met logo), eigenaar akkoord 26 nov
 - 2026-11-26 04:49 eigenaar: Pearl Harbor-montage gepauzeerd (pc overdag vrij); gaat om 00:00 vanzelf verder.
 - 2026-11-26 04:55 BlackswanVault: Jensen-video (j_fHa-ZcDxI) thumbnail in kanaalstijl ($1 TRILLION / HE'S BACK., huang-f), eigenaar akkoord 26 nov; oude eigen thumbnail blijft als video10/thumbnail-definitief.jpg
+- 2026-11-27 00:00 eigenaar: Pearl Harbor-montage weer gestart (00:00).
+- 2026-11-27 08:00 nieuwswacht: GROOT Goud (2026-11-27) LANG: +4.0% op één dag -> BlackswanVault: Short + lange video? (eigenaar beslist)
+
+- 2026-11-27 08:00 ntfy-seintje verstuurd: Grote hype: BlackswanVault - Short + lange video
+
+- 2026-11-27 Doodle-hype: What If You Built A Snake That Can Fly!? 😳🐍 (52401 views/uur)
+
+- 2026-11-27 08:40 ntfy-seintje verstuurd: Grote hype: Market Doodle
+- 2026-11-28 22:52 routine-lokaal: pearl-harbor-1941: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
