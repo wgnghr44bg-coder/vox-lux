@@ -19,7 +19,8 @@ import requests
 NL = ZoneInfo("Europe/Amsterdam")
 STAAT = Path.home() / ".doodle-wacht.json"          # welke video's wachten op hun geplande tijd
 KANALEN = {"doodle": ("Market Doodle", "YT_REFRESH_TOKEN_ALTERAQON", "Short"),
-           "swan": ("BlackswanVault", "YT_WHATIF_REFRESH_TOKEN", "Video")}   # 28 nov: BlackswanVault ook automatisch
+           "swan": ("BlackswanVault", "YT_WHATIF_REFRESH_TOKEN", "Video"),
+           "sleep": ("Sleep Archives", "YT_REFRESH_TOKEN", "Slaapvideo")}   # 28 nov: alle drie automatisch   # 28 nov: BlackswanVault ook automatisch
 KANAAL = "Market Doodle"
 API = "https://www.googleapis.com/youtube/v3/videos"
 LOG = Path(__file__).resolve().parent.parent / "kanalen" / "marketdoodle" / "AUTOMAAT-LOG.md"
@@ -62,7 +63,7 @@ def stuur(titel, tekst, acties="", bestand=None, tag="clapper"):
     p = {"title": titel, "message": tekst, "tags": tag}
     if acties: p["actions"] = acties
     url = f"https://ntfy.sh/{topic()}"
-    if bestand and Path(bestand).exists() and Path(bestand).stat().st_size < 15_000_000:
+    if bestand and Path(bestand).is_file() and Path(bestand).stat().st_size < 15_000_000:
         p["filename"] = Path(bestand).name
         with open(bestand, "rb") as f:
             r = requests.put(url, params=p, data=f, timeout=180)

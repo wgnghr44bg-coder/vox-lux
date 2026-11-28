@@ -37,7 +37,17 @@ def log(t):
 
 
 def klaar_seintje(m, datum):
-    """Eigenaar 24 nov 2026: "geef seintje via ntfy als video klaar is". Alleen titel en datum, geen privégegevens."""
+    """Eigenaar 24 nov 2026: "geef seintje via ntfy als video klaar is". Alleen titel en datum, geen privégegevens.
+    28 nov 2026 (eigenaar: alle drie de kanalen automatisch): seintje met Bekijk- en Nee-knop (tools/doodle_seintje.py,
+    geen reactie = vanzelf online; Nee = blijft privé). Lukt dat niet, dan het oude seintje zonder knoppen."""
+    try:
+        vid = re.search(r"youtu\.be/([A-Za-z0-9_-]{11})", planning(m)[0])
+        titel = (re.search(r"^titel\s+(.+?)\s*\|", planning(m)[0], re.M) or [None, m.name])[1]
+        if vid:
+            sys.path.insert(0, str(HIER)); import doodle_seintje
+            doodle_seintje.aankondig(vid.group(1), "", titel, "sleep"); return
+    except BaseException as e:
+        log(f"{m.name}: seintje met Nee-knop mislukt ({e}), gewoon seintje")
     try:
         import json, urllib.request
         topic = json.loads((Path.home() / ".swan-ntfy.json").read_text())["topic"]
