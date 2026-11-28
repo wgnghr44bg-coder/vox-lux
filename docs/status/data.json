@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-28 13:33",
+ "bijgewerkt": "2026-11-28 14:03",
  "kanalen": {
   "weken": [
    {
@@ -2231,7 +2231,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-28 13:33)"
+   "tekst": "draait nu (2026-11-28 14:03)"
   },
   {
    "naam": "Git",
@@ -2251,7 +2251,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 13:18: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 13:48: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2268,8 +2268,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-28 13:33",
-   "volgende": "2026-11-28 14:03"
+   "laatst": "2026-11-28 14:03",
+   "volgende": "2026-11-28 14:33"
   },
   "hype": {
    "aan": true,
@@ -2283,8 +2283,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-28 13:18",
-   "volgende": "2026-11-28 13:48"
+   "laatst": "2026-11-28 13:48",
+   "volgende": "2026-11-28 14:18"
   },
   "titels": {
    "aan": true,
@@ -2395,7 +2395,7 @@
     "duur": "2:03:36",
     "privacy": "public",
     "publiceer": "2026-10-28T00:27:13Z",
-    "views": 1446,
+    "views": 1460,
     "verwerkt": "processed"
    }
   ],
@@ -2615,9 +2615,7 @@
   "voortgang": null,
   "detail": "",
   "taken": [
-   "routine zonder Claude",
-   "stem inspreken (OmniVoice)",
-   "video samenvoegen (ffmpeg)"
+   "routine zonder Claude"
   ],
   "eind": null
  },
@@ -2625,14 +2623,6 @@
   {
    "naam": "routine zonder Claude",
    "stap": 0
-  },
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
-   "stap": -1
   }
  ],
  "videokaart": {
@@ -2810,8 +2800,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-11-28 13:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 13:18: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-28 14:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 13:48: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4906,33 +4896,33 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-28 13:33",
+  "bijgewerkt": "2026-11-28 14:03",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 16256730,
-    "week": 150978716,
+    "5uur": 16678697,
+    "week": 151238390,
     "per_dag": {
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Sat 28-11": 17569087,
-     "Sat 21-11": 3044501,
+     "Sat 28-11": 17991054,
+     "Sat 21-11": 2882207,
      "Sun 22-11": 4647735
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 58113,
+    "stap_kost": 58179,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 123196113,
+    "week": 122508332,
     "per_dag": {
-     "Sat 21-11": 21163641,
+     "Sat 21-11": 20475861,
      "Sun 22-11": 47155278,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
