@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-28 16:03",
+ "bijgewerkt": "2026-11-28 16:33",
  "kanalen": {
   "weken": [
    {
@@ -1304,7 +1304,7 @@
   ]
  },
  "nl_hype": {
-  "bijgewerkt": "2026-11-28 08:20",
+  "bijgewerkt": "2026-11-28 16:05",
   "markt": [
    {
     "naam": "AEX",
@@ -1314,73 +1314,73 @@
    },
    {
     "naam": "ASML",
-    "pct": 3.2,
+    "pct": 2.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Shell",
-    "pct": 1.9,
+    "pct": 0.9,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "ING",
-    "pct": 1.7,
-    "groot": false,
-    "grens": 7
-   },
-   {
-    "naam": "Adyen",
-    "pct": 4.4,
-    "groot": false,
-    "grens": 10
-   },
-   {
-    "naam": "Prosus",
-    "pct": 2.6,
-    "groot": false,
-    "grens": 8
-   },
-   {
-    "naam": "Unilever",
-    "pct": -0.0,
-    "groot": false,
-    "grens": 6
-   },
-   {
-    "naam": "Ahold Delhaize",
-    "pct": 0.6,
-    "groot": false,
-    "grens": 6
-   },
-   {
-    "naam": "Heineken",
-    "pct": 0.6,
-    "groot": false,
-    "grens": 7
-   },
-   {
-    "naam": "Philips",
-    "pct": 1.6,
-    "groot": false,
-    "grens": 8
-   },
-   {
-    "naam": "ABN AMRO",
     "pct": 1.9,
     "groot": false,
     "grens": 7
    },
    {
+    "naam": "Adyen",
+    "pct": 1.6,
+    "groot": false,
+    "grens": 10
+   },
+   {
+    "naam": "Prosus",
+    "pct": 4.3,
+    "groot": false,
+    "grens": 8
+   },
+   {
+    "naam": "Unilever",
+    "pct": -0.2,
+    "groot": false,
+    "grens": 6
+   },
+   {
+    "naam": "Ahold Delhaize",
+    "pct": 0.1,
+    "groot": false,
+    "grens": 6
+   },
+   {
+    "naam": "Heineken",
+    "pct": -0.4,
+    "groot": false,
+    "grens": 7
+   },
+   {
+    "naam": "Philips",
+    "pct": 1.2,
+    "groot": false,
+    "grens": 8
+   },
+   {
+    "naam": "ABN AMRO",
+    "pct": 0.7,
+    "groot": false,
+    "grens": 7
+   },
+   {
     "naam": "BESI",
-    "pct": 3.0,
+    "pct": 1.5,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Bitcoin",
-    "pct": -0.3,
+    "pct": -0.7,
     "groot": false,
     "grens": 10
    },
@@ -1483,6 +1483,24 @@
   ],
   "nieuws": [
    {
+    "onderwerp": "Faillissementen",
+    "punten": 5,
+    "bronnen": [
+     "nu.nl"
+    ],
+    "wat": [
+     "faillissement"
+    ],
+    "koppen": [
+     {
+      "titel": "United Fidelity Bank omgevallen: grootste bankfaillissement in VS in twee jaar",
+      "bron": "nu.nl",
+      "link": "https://www.nu.nl/economie/6418081/united-fidelity-bank-omgevallen-grootste-bankfaillissement-in-vs-in-twee-jaar.html"
+     }
+    ],
+    "groot": false
+   },
+   {
     "onderwerp": "ECB",
     "punten": 4,
     "bronnen": [
@@ -1580,112 +1598,102 @@
   ],
   "kanalen_zoals_wij": [
    {
-    "id": "86i4QLEujMA",
-    "titel": "PORTFOLIO UPDATE - 5 VERSCHILLENDE AANDELEN GEKOCHT!",
-    "kanaal": "Geld op Geld",
-    "views": 9034,
-    "uren_oud": 39,
-    "per_uur": 234,
-    "keer_gewoon": 9.8,
+    "id": "eYHXKMbCrnA",
+    "titel": "SENTIMENT IS DRAMA, BITCOIN IN PROBLEMEN?",
+    "kanaal": "Focuss Op Financiën",
+    "views": 1112,
+    "uren_oud": 3,
+    "per_uur": 360,
+    "keer_gewoon": 16.4,
+    "uitschieter": true
+   },
+   {
+    "id": "nSHBna5QoMg",
+    "titel": "AMERIKAANSE ECONOMIE GROEIT HARDER DAN VERWACHT, MAAR VOOR HOELANG?",
+    "kanaal": "DoopieCash",
+    "views": 6757,
+    "uren_oud": 4,
+    "per_uur": 1750,
+    "keer_gewoon": 12.2,
     "uitschieter": true
    },
    {
     "id": "H8QByQKPwjA",
     "titel": "NASDAQ CRASH 2026?! DEZE 4 AANDELEN VIND IK MEEST INTERESSANT",
     "kanaal": "Investeren doe je zo",
-    "views": 4125,
-    "uren_oud": 142,
-    "per_uur": 29,
-    "keer_gewoon": 9.7,
+    "views": 4139,
+    "uren_oud": 150,
+    "per_uur": 28,
+    "keer_gewoon": 9.3,
+    "uitschieter": true
+   },
+   {
+    "id": "86i4QLEujMA",
+    "titel": "PORTFOLIO UPDATE - 5 VERSCHILLENDE AANDELEN GEKOCHT!",
+    "kanaal": "Geld op Geld",
+    "views": 9506,
+    "uren_oud": 46,
+    "per_uur": 205,
+    "keer_gewoon": 8.5,
     "uitschieter": true
    },
    {
     "id": "n9AO8-IqZto",
     "titel": "BODEM NEERGEZET OF CRASHEN WE VERDER?",
     "kanaal": "Focuss Op Financiën",
-    "views": 6551,
-    "uren_oud": 43,
-    "per_uur": 151,
-    "keer_gewoon": 6.9,
+    "views": 6982,
+    "uren_oud": 51,
+    "per_uur": 137,
+    "keer_gewoon": 6.2,
     "uitschieter": true
    },
    {
     "id": "cS9SJhPqMwg",
     "titel": "AANDELEN DALEN HARD... DIT GA IK NU DOEN!",
     "kanaal": "Geld op Geld",
-    "views": 9853,
-    "uren_oud": 62,
-    "per_uur": 160,
-    "keer_gewoon": 6.7,
-    "uitschieter": true
-   },
-   {
-    "id": "Uf9_XVEUxfw",
-    "titel": "De strategische situatie rond de Krim en Zuid-Oekraïne",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 51261,
-    "uren_oud": 21,
-    "per_uur": 2391,
-    "keer_gewoon": 6.1,
+    "views": 9898,
+    "uren_oud": 69,
+    "per_uur": 143,
+    "keer_gewoon": 6.0,
     "uitschieter": true
    },
    {
     "id": "tmdwUqt5FhQ",
     "titel": "CRASH OP DE BEURS: WAT MOETEN BELEGGERS NU DOEN?",
     "kanaal": "Focuss Op Financiën",
-    "views": 14301,
-    "uren_oud": 115,
-    "per_uur": 124,
-    "keer_gewoon": 5.6,
-    "uitschieter": true
-   },
-   {
-    "id": "6UN_71jkh-U",
-    "titel": "CRASH: IK INVESTEER €6000 EXTRA || PORTFOLIO SHOW #223",
-    "kanaal": "Focuss Op Financiën",
-    "views": 20141,
-    "uren_oud": 163,
-    "per_uur": 123,
-    "keer_gewoon": 5.6,
-    "uitschieter": true
-   },
-   {
-    "id": "lxRHYtOklZw",
-    "titel": "ONBETAALBAAR: HUIZENPRIJZEN BLIJVEN STIJGEN!",
-    "kanaal": "DoopieCash",
-    "views": 9558,
-    "uren_oud": 13,
-    "per_uur": 716,
+    "views": 14313,
+    "uren_oud": 123,
+    "per_uur": 116,
     "keer_gewoon": 5.3,
     "uitschieter": true
    },
    {
-    "id": "XohjhMNUjhM",
-    "titel": "US markten dicht! We maken ons op voor een BELANGRIJK EINDE!",
+    "id": "lxRHYtOklZw",
+    "titel": "HULP UIT ONVERWACHTE HOEK: HUIZENMARKT GERED?",
     "kanaal": "DoopieCash",
-    "views": 15080,
-    "uren_oud": 35,
-    "per_uur": 430,
-    "keer_gewoon": 3.2,
+    "views": 15583,
+    "uren_oud": 21,
+    "per_uur": 739,
+    "keer_gewoon": 5.2,
     "uitschieter": true
    },
    {
-    "id": "F7JLzeKrOAQ",
-    "titel": "Zo Gaan Wij Om Met Paniek Op De Beurs | De Aandeelhouder Podcast Afl. 308",
-    "kanaal": "DeAandeelHouder TV",
-    "views": 9177,
-    "uren_oud": 22,
-    "per_uur": 411,
-    "keer_gewoon": 3.2,
+    "id": "Uf9_XVEUxfw",
+    "titel": "De strategische situatie rond de Krim en Zuid-Oekraïne",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 55538,
+    "uren_oud": 29,
+    "per_uur": 1903,
+    "keer_gewoon": 5.0,
     "uitschieter": true
    },
    {
     "id": "TovyJV3uTSo",
     "titel": "De situatie in de oorlog tussen Rusland en Oekraïne",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 149189,
-    "uren_oud": 117,
-    "per_uur": 1273,
+    "views": 149750,
+    "uren_oud": 125,
+    "per_uur": 1198,
     "keer_gewoon": 3.2,
     "uitschieter": true
    },
@@ -1693,295 +1701,305 @@
     "id": "XegtxkympXI",
     "titel": "DE CYCLE IS GEBROKEN?! Q4 HAD HET MOETEN DOEN...",
     "kanaal": "DoopieCash",
-    "views": 25599,
-    "uren_oud": 61,
-    "per_uur": 417,
-    "keer_gewoon": 3.1,
+    "views": 26359,
+    "uren_oud": 69,
+    "per_uur": 382,
+    "keer_gewoon": 2.7,
     "uitschieter": true
    },
    {
     "id": "fa7os_1fLZ0",
     "titel": "Rusland bluft, de vraag is, trapt de NAVO er dan in...",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 53677,
-    "uren_oud": 45,
-    "per_uur": 1196,
-    "keer_gewoon": 3.0,
+    "views": 54374,
+    "uren_oud": 53,
+    "per_uur": 1033,
+    "keer_gewoon": 2.7,
     "uitschieter": true
    },
    {
     "id": "Kw5dkLFF3VM",
     "titel": "DE BEURS EXPLODEERT! S&P 500 +5%, NASDAQ +6%",
     "kanaal": "Geld op Geld",
-    "views": 7208,
-    "uren_oud": 108,
-    "per_uur": 67,
-    "keer_gewoon": 2.8,
+    "views": 7212,
+    "uren_oud": 116,
+    "per_uur": 62,
+    "keer_gewoon": 2.6,
     "uitschieter": true
+   },
+   {
+    "id": "XohjhMNUjhM",
+    "titel": "US markten dicht! We maken ons op voor een BELANGRIJK EINDE!",
+    "kanaal": "DoopieCash",
+    "views": 15558,
+    "uren_oud": 43,
+    "per_uur": 364,
+    "keer_gewoon": 2.5,
+    "uitschieter": true
+   },
+   {
+    "id": "F7JLzeKrOAQ",
+    "titel": "Zo Gaan Wij Om Met Paniek Op De Beurs | De Aandeelhouder Podcast Afl. 308",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 10666,
+    "uren_oud": 30,
+    "per_uur": 354,
+    "keer_gewoon": 1.8,
+    "uitschieter": false
    },
    {
     "id": "quRcu8XlNr0",
     "titel": "CEO Nvidia Terug! Markt Onderuit Na Korte Opleving....",
     "kanaal": "DoopieCash",
-    "views": 18562,
-    "uren_oud": 83,
-    "per_uur": 223,
-    "keer_gewoon": 1.7,
+    "views": 18615,
+    "uren_oud": 91,
+    "per_uur": 205,
+    "keer_gewoon": 1.4,
     "uitschieter": false
    },
    {
     "id": "8-FzUJP8qsg",
     "titel": "NVIDIA -50%! IS DIT HET MOMENT OM TOE TE SLAAN?!",
     "kanaal": "DoopieCash",
-    "views": 22138,
-    "uren_oud": 109,
-    "per_uur": 202,
-    "keer_gewoon": 1.5,
+    "views": 22250,
+    "uren_oud": 117,
+    "per_uur": 190,
+    "keer_gewoon": 1.3,
     "uitschieter": false
    },
    {
     "id": "1Xio79o14-c",
     "titel": "De strategische situatie rond de Krim en Zuid-Oekraïne (verbeterde geluidskwaliteit)",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 10919,
-    "uren_oud": 19,
-    "per_uur": 565,
-    "keer_gewoon": 1.4,
+    "views": 13153,
+    "uren_oud": 27,
+    "per_uur": 486,
+    "keer_gewoon": 1.3,
     "uitschieter": false
    },
    {
     "id": "4Cz9tvMKe5I",
     "titel": "Rusland dreigt de Krim te verliezen.",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 63545,
-    "uren_oud": 143,
-    "per_uur": 445,
+    "views": 63623,
+    "uren_oud": 151,
+    "per_uur": 423,
     "keer_gewoon": 1.1,
     "uitschieter": false
    },
    {
-    "id": "vAfCrbZngsY",
-    "titel": "Beursgang Antropic Laat De AI Bubbel Barsten!!",
-    "kanaal": "DoopieCash",
-    "views": 21966,
-    "uren_oud": 164,
-    "per_uur": 134,
-    "keer_gewoon": 1.0,
-    "uitschieter": false
-   },
-   {
-    "id": "VB-Fq3AIfkc",
-    "titel": "Hoe Jensen Huang in één uur de beurs op zijn kop zette | Beurs Update",
+    "id": "7mpj8eT0AxI",
+    "titel": "7 Belgische aandelentips die beleggers niet mogen onderschatten | Expert Talk",
     "kanaal": "DeAandeelHouder TV",
-    "views": 9010,
-    "uren_oud": 70,
-    "per_uur": 128,
+    "views": 578,
+    "uren_oud": 3,
+    "per_uur": 201,
     "keer_gewoon": 1.0,
     "uitschieter": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 50,
+  "aantal_koppen": 55,
   "youtube": [
    {
-    "onderwerp": "update",
-    "views_per_uur": 363,
+    "onderwerp": "huizenmarkt",
+    "views_per_uur": 740,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "PORTFOLIO UPDATE - 5 VERSCHILLENDE AANDELEN GEKOCHT! (Geld op Geld, 9,034 views)",
-     "Hoe Jensen Huang in één uur de beurs op zijn kop zette | Beurs Update (DeAandeelHouder TV, 9,010 views)"
+     "HULP UIT ONVERWACHTE HOEK: HUIZENMARKT GERED? (DoopieCash - Traden & Investeren, 15,583 views)",
+     "KOELT DE HUIZENMARKT EINDELIJK AF? 4 signalen die kopers nú moeten zien (GeldKompas, 87 views)"
     ]
    },
    {
     "onderwerp": "hard",
-    "views_per_uur": 172,
+    "views_per_uur": 153,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "AANDELEN DALEN HARD... DIT GA IK NU DOEN! (Geld op Geld, 9,853 views)",
-     "Het is niet slim om aandelen te kopen die net hard gedaald zijn (Rowan Nijboer, 448 views)"
+     "AANDELEN DALEN HARD... DIT GA IK NU DOEN! (Geld op Geld, 9,898 views)",
+     "Het is niet slim om aandelen te kopen die net hard gedaald zijn (Rowan Nijboer, 480 views)"
     ]
    },
    {
     "onderwerp": "asml",
-    "views_per_uur": 166,
+    "views_per_uur": 147,
     "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "ASML ontbloot tanden om exportrestricties VS: 'draconische maatregel' | BNR Beurs (BNR Beurs, 6,184 views)",
+     "ASML ontbloot tanden om exportrestricties VS: 'draconische maatregel' | BNR Beurs (BNR Beurs, 6,595 views)",
      "Pharming −16,5% na productiestop, ASML zakt op heffingen (Koersradar, 2 views)",
-     "Barst de AI-zeepbel? ASML, ASMI en Besi tot 57% onder hun record (Beleggenbeginthier, 9 views)"
+     "Barst de AI-zeepbel? ASML, ASMI en Besi tot 57% onder hun record (Beleggenbeginthier, 10 views)"
     ]
    },
    {
-    "onderwerp": "nederland",
-    "views_per_uur": 58,
+    "onderwerp": "amerikaanse",
+    "views_per_uur": 102,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "LEEG NEDERLAND — Vrijstaande huisjes vanaf €39.500: waarom wil NIEMAND ze? (Vergeten Nederland, 1,988 views)",
-     "BELEGGEN: het nieuwe sparen? 🤔  #nederland  #bitcoin #beleggen #crypto #spaartips #sparen (Nagerekend, 46 views)"
+     "Deze Amerikaanse hedgefondsen bepalen of jouw aandeel stijgt of daalt (BNR Beurs, 2,062 views)",
+     "De nieuwe Amerikaanse wooncrisis is een feit | Madelon Vos (Financiële Vrijheid, 11 views)"
     ]
    },
    {
-    "onderwerp": "crypto",
-    "views_per_uur": 35,
+    "onderwerp": "crash",
+    "views_per_uur": 22,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "Dealen met prijsdalingen: verkopen, vasthouden of bijkopen? | Crypto beleggen (CryptoCoiners, 2,154 views)",
-     "BELEGGEN: het nieuwe sparen? 🤔  #nederland  #bitcoin #beleggen #crypto #spaartips #sparen (Nagerekend, 46 views)"
+     "Dividend Donderdag tijdens de beurs crash? (Dividend Community, 499 views)",
+     "AI-Aandelen Kopen na de Crash? 6 Chipaandelen die Ik Volg (Tijd Voor Aandelen, 374 views)"
     ]
    },
    {
     "onderwerp": "etf",
-    "views_per_uur": 21,
+    "views_per_uur": 19,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "S&P 500 rendementen 2018-2026 #beleggen #etf #sp500 (BeleggenmetMartijn, 1,254 views)",
-     "Beleggen voor beginners: ETF #beleggen #trading #iex #etf (IEX, 54 views)"
+     "S&P 500 rendementen 2018-2026 #beleggen #etf #sp500 (BeleggenmetMartijn, 1,257 views)",
+     "Beleggen voor beginners: ETF #beleggen #trading #iex #etf (IEX, 56 views)"
     ]
    },
    {
     "onderwerp": "woningmarkt",
-    "views_per_uur": 5,
+    "views_per_uur": 7,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "De woningmarkt normaliseert! Laat je niet misleiden door de media!  #makelaars #podcast #tips (Niet te Koop, Toch Verkocht!, 71 views)",
-     "Black Friday komt naar de woningmarkt! (AVL woningbouw, 57 views)"
+     "Black Friday komt naar de woningmarkt! (AVL woningbouw, 135 views)",
+     "De woningmarkt normaliseert! Laat je niet misleiden door de media!  #makelaars #podcast #tips (Niet te Koop, Toch Verkocht!, 74 views)"
     ]
    }
   ],
   "top_videos": [
    {
     "id": "lxRHYtOklZw",
-    "titel": "ONBETAALBAAR: HUIZENPRIJZEN BLIJVEN STIJGEN!",
+    "titel": "HULP UIT ONVERWACHTE HOEK: HUIZENMARKT GERED?",
     "kanaal": "DoopieCash - Traden & Investeren",
-    "views": 9558,
-    "per_uur": 716,
-    "uren_oud": 13
+    "views": 15583,
+    "per_uur": 739,
+    "uren_oud": 21
    },
    {
     "id": "XegtxkympXI",
     "titel": "DE CYCLE IS GEBROKEN?! Q4 HAD HET MOETEN DOEN...",
     "kanaal": "DoopieCash - Traden & Investeren",
-    "views": 25599,
-    "per_uur": 417,
-    "uren_oud": 61
+    "views": 26359,
+    "per_uur": 382,
+    "uren_oud": 69
    },
    {
     "id": "F7JLzeKrOAQ",
     "titel": "Zo Gaan Wij Om Met Paniek Op De Beurs | De Aandeelhouder Podcast Afl. 308",
     "kanaal": "DeAandeelHouder TV",
-    "views": 9175,
-    "per_uur": 411,
-    "uren_oud": 22
+    "views": 10666,
+    "per_uur": 355,
+    "uren_oud": 30
    },
    {
     "id": "86i4QLEujMA",
     "titel": "PORTFOLIO UPDATE - 5 VERSCHILLENDE AANDELEN GEKOCHT!",
     "kanaal": "Geld op Geld",
-    "views": 9034,
-    "per_uur": 235,
-    "uren_oud": 39
+    "views": 9506,
+    "per_uur": 205,
+    "uren_oud": 46
+   },
+   {
+    "id": "7mpj8eT0AxI",
+    "titel": "7 Belgische aandelentips die beleggers niet mogen onderschatten | Expert Talk",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 578,
+    "per_uur": 201,
+    "uren_oud": 3
    },
    {
     "id": "QhYorVf_G9s",
     "titel": "ASML ontbloot tanden om exportrestricties VS: 'draconische maatregel' | BNR Beurs",
     "kanaal": "BNR Beurs",
-    "views": 6184,
-    "per_uur": 166,
-    "uren_oud": 37
+    "views": 6595,
+    "per_uur": 147,
+    "uren_oud": 45
    },
    {
     "id": "cS9SJhPqMwg",
     "titel": "AANDELEN DALEN HARD... DIT GA IK NU DOEN!",
     "kanaal": "Geld op Geld",
-    "views": 9853,
-    "per_uur": 160,
-    "uren_oud": 62
-   },
-   {
-    "id": "4qOpLTpjo_0",
-    "titel": "Stop met gokken op de beurs: De kracht van wachten",
-    "kanaal": "Dividend Community",
-    "views": 10258,
-    "per_uur": 159,
-    "uren_oud": 64
+    "views": 9898,
+    "per_uur": 143,
+    "uren_oud": 69
    },
    {
     "id": "n9AO8-IqZto",
     "titel": "BODEM NEERGEZET OF CRASHEN WE VERDER?",
     "kanaal": "Focuss Op Financiën",
-    "views": 6551,
-    "per_uur": 151,
-    "uren_oud": 43
+    "views": 6982,
+    "per_uur": 137,
+    "uren_oud": 51
    },
    {
-    "id": "VB-Fq3AIfkc",
-    "titel": "Hoe Jensen Huang in één uur de beurs op zijn kop zette | Beurs Update",
-    "kanaal": "DeAandeelHouder TV",
-    "views": 9010,
-    "per_uur": 128,
-    "uren_oud": 70
+    "id": "AfwWSrKJBfw",
+    "titel": "Deze Amerikaanse hedgefondsen bepalen of jouw aandeel stijgt of daalt",
+    "kanaal": "BNR Beurs",
+    "views": 2062,
+    "per_uur": 102,
+    "uren_oud": 20
    },
    {
     "id": "KhZI9OiAkIY",
     "titel": "Zo bouw ik mijn vermogen op met beleggen (en zo kun jij dat ook!) [afl 442]",
     "kanaal": "eenrijkerleven",
-    "views": 3865,
-    "per_uur": 98,
-    "uren_oud": 39
+    "views": 4226,
+    "per_uur": 90,
+    "uren_oud": 47
    },
    {
     "id": "UQLsJIeo5VQ",
     "titel": "Wie durft de beursdip te kopen?",
     "kanaal": "IEX",
-    "views": 1432,
-    "per_uur": 86,
-    "uren_oud": 17
-   },
-   {
-    "id": "kdwFLDs_bXE",
-    "titel": "Koperaandelen of liever toch kwaliteitsaandelen",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 3227,
-    "per_uur": 82,
-    "uren_oud": 39
-   },
-   {
-    "id": "YDsDDOzuNiA",
-    "titel": "De zeldzaamste beursweek in 30 jaar: wat nu? | #211",
-    "kanaal": "De Lange Termijn",
-    "views": 2893,
-    "per_uur": 63,
-    "uren_oud": 46
+    "views": 2042,
+    "per_uur": 84,
+    "uren_oud": 24
    },
    {
     "id": "B0LWBsmOKd0",
     "titel": "LEEG NEDERLAND — Vrijstaande huisjes vanaf €39.500: waarom wil NIEMAND ze?",
     "kanaal": "Vergeten Nederland",
-    "views": 1988,
-    "per_uur": 57,
-    "uren_oud": 35
+    "views": 3186,
+    "per_uur": 74,
+    "uren_oud": 43
    },
    {
-    "id": "KjiaIkfxHnA",
-    "titel": "Belegger vs. ChatGPT, reverse psychology",
-    "kanaal": "BeleggenmetMartijn",
-    "views": 566,
-    "per_uur": 43,
-    "uren_oud": 13
+    "id": "kdwFLDs_bXE",
+    "titel": "Koperaandelen of liever toch kwaliteitsaandelen",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 3330,
+    "per_uur": 71,
+    "uren_oud": 47
+   },
+   {
+    "id": "YDsDDOzuNiA",
+    "titel": "De zeldzaamste beursweek in 30 jaar: wat nu? | #211",
+    "kanaal": "De Lange Termijn",
+    "views": 3049,
+    "per_uur": 57,
+    "uren_oud": 54
+   },
+   {
+    "id": "OodRB2jyy4g",
+    "titel": "Dealen met prijsdalingen: verkopen, vasthouden of bijkopen? | Crypto beleggen",
+    "kanaal": "CryptoCoiners",
+    "views": 2195,
+    "per_uur": 31,
+    "uren_oud": 71
    }
   ]
  },
@@ -2233,7 +2251,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-28 16:03)"
+   "tekst": "draait nu (2026-11-28 16:33)"
   },
   {
    "naam": "Git",
@@ -2253,7 +2271,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 15:48: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 16:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2270,8 +2288,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-28 16:03",
-   "volgende": "2026-11-28 16:33"
+   "laatst": "2026-11-28 16:33",
+   "volgende": "2026-11-28 17:03"
   },
   "hype": {
    "aan": true,
@@ -2281,12 +2299,12 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-11-24 13:10",
-   "volgende": "2026-11-28 16:10"
+   "volgende": "2026-11-28 17:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-28 15:48",
-   "volgende": "2026-11-28 16:18"
+   "laatst": "2026-11-28 16:18",
+   "volgende": "2026-11-28 16:48"
   },
   "titels": {
    "aan": true,
@@ -2802,8 +2820,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-11-28 16:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:48: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-28 16:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4898,11 +4916,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-28 16:03",
+  "bijgewerkt": "2026-11-28 16:33",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 11628688,
+    "5uur": 9456444,
     "week": 153612583,
     "per_dag": {
      "Tue 24-11": 29948208,
