@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-28 20:33",
+ "bijgewerkt": "2026-11-28 21:03",
  "kanalen": {
   "weken": [
    {
@@ -2233,7 +2233,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-28 20:33)"
+   "tekst": "draait nu (2026-11-28 21:03)"
   },
   {
    "naam": "Git",
@@ -2253,7 +2253,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 20:18: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 20:48: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2270,8 +2270,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-28 20:33",
-   "volgende": "2026-11-28 21:03"
+   "laatst": "2026-11-28 21:03",
+   "volgende": "2026-11-28 21:33"
   },
   "hype": {
    "aan": true,
@@ -2285,8 +2285,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-28 20:18",
-   "volgende": "2026-11-28 20:48"
+   "laatst": "2026-11-28 20:48",
+   "volgende": "2026-11-28 21:18"
   },
   "titels": {
    "aan": true,
@@ -2298,10 +2298,10 @@
   "naam": "Sleep Archives",
   "abonnees": 25,
   "views_totaal": 4040,
-  "video_aantal": 18,
+  "video_aantal": 19,
   "week": {
-   "views": 563,
-   "uren": 123,
+   "views": 712,
+   "uren": 140,
    "abonnees": 3
   },
   "vorige_week": {
@@ -2323,8 +2323,8 @@
     "id": "z1E4tQDqMG0",
     "titel": "How People Survived the Ice Age | History for Sleep",
     "duur": "1:57:49",
-    "privacy": "private",
-    "publiceer": "2026-11-28T20:00:00Z",
+    "privacy": "public",
+    "publiceer": "2026-11-28T20:00:31Z",
     "views": 0,
     "verwerkt": "processed"
    },
@@ -2531,11 +2531,16 @@
     "dag": "2026-11-25",
     "views": 128,
     "abonnees": 0
+   },
+   {
+    "dag": "2026-11-26",
+    "views": 149,
+    "abonnees": 0
    }
   ],
   "maand": {
-   "views": 2159,
-   "uren": 424,
+   "views": 2308,
+   "uren": 441,
    "abonnees": 11
   },
   "vorige_maand": {
@@ -2544,8 +2549,8 @@
    "abonnees": 6
   },
   "jaar": {
-   "views": 4452,
-   "uren": 850,
+   "views": 4601,
+   "uren": 866,
    "abonnees": 23
   },
   "top": [
@@ -2553,14 +2558,14 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1099,
-    "uren": 262
+    "views": 1236,
+    "uren": 276
    },
    {
     "id": "qFRyJ6twOzY",
     "titel": "Life on the Oregon Trail, 1846 | History for Sleep",
     "duur": "1:47:15",
-    "views": 349,
+    "views": 350,
     "uren": 27
    },
    {
@@ -2572,15 +2577,15 @@
    }
   ],
   "partner": {
-   "uren": 849,
+   "uren": 866,
    "uren_doel": 4000,
    "abonnees": 25,
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 14.9,
+   "tempo_uren_per_dag": 15.5,
    "tempo_abonnees_per_dag": 0.39,
-   "datum_uren": "2027-06-28",
+   "datum_uren": "2027-06-19",
    "datum_abonnees": "2033-09-14"
   }
  },
@@ -2802,8 +2807,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-11-28 20:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:18: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-28 21:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4898,7 +4903,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-28 20:34",
+  "bijgewerkt": "2026-11-28 21:04",
   "accounts": [
    {
     "account": "hoofd",
@@ -4914,16 +4919,16 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 47510,
+    "stap_kost": 48134,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 109381842,
+    "week": 108563899,
     "per_dag": {
-     "Sat 21-11": 7349370,
+     "Sat 21-11": 6531428,
      "Sun 22-11": 47155278,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
@@ -4936,7 +4941,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 83,
+    "week_pct": 82,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
