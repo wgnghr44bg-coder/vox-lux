@@ -487,3 +487,4 @@ ValueError: empty separator)
 - 2026-11-28 22:53 bewaker: keten gestart voor pearl-harbor-1941
 - 2026-11-28 22:53 eigenaar: Sleep Archives weer aan ("Ja, zet aan"); bewaker ingeschakeld, Pearl Harbor wordt vannacht opnieuw gemaakt. Alle drie de kanalen automatisch.
 - 2026-11-28 22:53 routine-lokaal: pearl-harbor-1941: opnieuw maken voor 2026-12-05 21:00 (eigen stem, nieuwe toon)
+- 2026-11-28 22:53 eigenaar: Sleep Archives op pauze (keten bevroren, bewaker uit).

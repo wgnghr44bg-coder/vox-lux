@@ -7,12 +7,14 @@ eigenaar op 26 nov met de Pearl Harbor-montage deed. Bevroren ketens worden in ~
   python tools/keten_pauze.py status
   python tools/keten_pauze.py pauze
   python tools/keten_pauze.py hervat
+  python tools/keten_pauze.py pauze --eigenaar    # eigenaar zet Sleep stil; hervat dan alleen met --eigenaar
 """
 import json, sys
 from pathlib import Path
 import psutil
 
 STAAT = Path.home() / ".keten-pauze.json"
+STIL = Path.home() / ".sleep-stil"   # eigenaar zette Sleep op pauze: automaten mogen NIET hervatten (alleen "hervat --eigenaar")
 
 
 def ketens():
@@ -37,10 +39,14 @@ def pauze():
             except (psutil.NoSuchProcess, psutil.AccessDenied): pass
     oud = json.loads(STAAT.read_text()) if STAAT.exists() else []
     STAAT.write_text(json.dumps(sorted(set(oud + pids))))
+    if "--eigenaar" in sys.argv: STIL.write_text("eigenaar")
     print("gepauzeerd:", pids or "niets (geen Sleep-keten actief)")
 
 
 def hervat():
+    if STIL.exists() and "--eigenaar" not in sys.argv:
+        print("Sleep staat op pauze door de eigenaar: niet hervat"); return
+    STIL.unlink(missing_ok=True)
     pids = json.loads(STAAT.read_text()) if STAAT.exists() else []
     for k in ketens(): pids += [p.pid for p in boom(k)]
     klaar = []
