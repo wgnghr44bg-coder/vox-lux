@@ -220,3 +220,18 @@ Overzicht: `proef-pop-short/gebaren.jpg` (maken met `gebaren_demo.py`). Kies per
 
 
 - **TUSSENWEG (eigenaar 28 nov 2026 avond):** de dagelijkse automaat (`market-doodle-automaat`, 08:30) maakt de short, poort OPEN, uploadt privé met publishAt (19:00, hype 14:00) en stuurt via `tools/doodle_seintje.py aankondig` een ntfy-seintje met de 720p-video, Bekijk en "Nee niet plaatsen". Geen reactie = vanzelf online. Nee = blijft privé (nee-wachter, elke 5 min). Vrijdag ook de lange video voor za 17:00. TikTok plaatst de eigenaar zelf met de bijlage. Log: `AUTOMAAT-LOG.md`.
+- **ASK STUDIO (28 nov avond, zie STUDIO-ADVIES.md; vervangt de HAAK- en tijdregel):**
+  - **Eerste zin:** leest NIET de titel voor, maar valt midden in de actie. De titel staat op het scherm.
+    - GTA met koude opening: 64,8% bleef kijken.
+    - Superkrachten, die de titel voorlas: 56%.
+  - **Lengte en verloop:**
+    - 32-42 s.
+    - Een nieuwe wending rond seconde 15.
+    - Aan het eind een vraag of stelling, in beeld én in de stem.
+  - **Tijd:** 1 short per dag om 17:30 NL. Nooit meer dan 1 short per dag.
+  - **Lange video:**
+    - Zaterdag 17:00.
+    - Titel zonder "(It Goes Wrong Fast)".
+    - Thumbnail als split-screen met maximaal 2 panelen, zoals die van $1M, en geen 6-luik.
+  - **Gerelateerde video:** koppel de short in Studio aan de lange video.
+  - **Controle:** `tools/shortregels.py` controleert dit.
