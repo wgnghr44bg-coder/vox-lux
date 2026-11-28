@@ -88,3 +88,8 @@ Eigenaar opent dagelijks Claude voor onderwerp en akkoord; zonder Claude maakt d
 - **Short, seconde 0:** scherpe stelling + beweging + ondertiteling vanaf frame 1; doel ≥ 65% bleef kijken. Liefst een hard contrast ("$100B spent. $3B earned.").
 - **Thumbnail v3** (vervangt v2 voor nieuwe video's): donkerblauw/antraciet verloop met vignet i.p.v. vlak zwart; één accentkleur alleen voor het signaalwoord; 2-3 woorden die de titel aanvullen (niet herhalen), iets ruimer lettertype; gezicht close-up met oogcontact of duidelijke emotie en randlicht; GEEN logo linksboven; onderwerp reikt over het midden, tekst er strak naast. Bouw op `video6/thumb_v2.py` → `thumb_v3.py`.
 - **Titel:** kort (± 40 tekens), spanning of vraag, menselijk verhaal ("The Man Who Built NVIDIA Just Walked Away" had 8,4% CTR).
+- **Ask Studio 28 nov nacht (aanvulling):**
+  - **Thumbnailbeeld moet het verhaal vertellen:** bij een koersval geen opstijgende raket zonder meer, maar een dalende rode lijn of een bezorgd gezicht erbij. Eén onderwerp, niet drie (geen Trump + Huang + grafiek). Max 3-4 woorden, niet tegen de rand.
+  - **Short, eerste 2 s:** geen cijferborden of tekstplaten en geen "Did you know..."; begin met actie of een beeldschok (GTA 6-Short 80% bleef kijken, Black Friday met cijfers 28,6%).
+  - **Einde van elke video en Short:** een prikkelende stelling of keuzevraag, in de stem én in beeld (1 reactie in 7 dagen).
+  - **Nooit na 20:00 NL publiceren** (er ging er een om 23:09 online).

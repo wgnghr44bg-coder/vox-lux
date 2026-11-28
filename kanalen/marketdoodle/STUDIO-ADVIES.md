@@ -4,7 +4,18 @@ Elke maandag vult de taak `youtube-studio-ronde` dit bestand aan, met de nieuwst
 In Chrome: `https://studio.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw?authuser=2`.
 
 ## Volgende onderwerpen (Studio)
-De automaat kiest hier bovenaan en streept af wat gemaakt is. De eerste zin leest nooit de titel voor.
+De automaat kiest hier bovenaan en streept af wat gemaakt is. De eerste zin leest nooit letterlijk de titel voor, maar laat wél meteen de kern van het onderwerp zien (ronde 28 nov nacht).
+Nieuw uit de ronde van 28 nov nacht (bovenaan = eerst):
+1. **What If Everyone Could See Your Bank Account** (sociale geheimen = grote trend in de niche)
+   - Eerste zin: "Your date grabs the bill, and a glowing bank balance pops up over your head: twelve dollars and forty cents."
+2. **What If You Put $1,000 Into AI Five Years Ago** (vervolg op de NVIDIA-short, de best bekeken short)
+   - Eerste zin: "You find your old trading app, log in, and the screen starts flashing green." Cijfers eerst nakijken (koersen van vandaag).
+3. **What If Shopping Was Free But Prices Doubled Every Hour** (Black Friday + 'steeds erger'-trend)
+   - Eerste zin: "You walk out of the store with a free TV, and the price of a sandwich just hit two dollars."
+4. **What If Lying Made You Earn $1 Every Time** (geld-uitschieter in de niche, 1,3 mln weergaven)
+   - Eerste zin: "Your boss says the meeting will be short, and a dollar bill drops out of thin air into your hand."
+
+Oudere lijst (ronde 28 nov avond):
 1. **What If Your Life Had A Real Life GTA Wanted Level**
    - Eerste zin: "You accidentally bump a police car at a red light, and one glowing star suddenly appears above your head."
    - Lijkt veel op de GTA-short van 28 nov. Kies dit pas later, of met een duidelijk ander verhaal.
@@ -20,7 +31,48 @@ De automaat kiest hier bovenaan en streept af wat gemaakt is. De eerste zin lees
    - Eerste zin: "Your golden retriever looks you dead in the eyes at 7 AM and asks why you still haven't cleaned up his poop."
 7. **What If Gravity Reversed For Ten Seconds Every Hour**
    - Eerste zin: "Every single hour, a loud siren goes off and everyone in your house slams straight into the ceiling."
-- **Lange video:** "What If Everything On Earth Was Free For 24 Hours". Eerste zin: "At midnight, every price tag on Earth drops to zero."
+- **Lange video (proef 3-4 min, za 5 dec):** "What If You Got 1% Smarter Every Day". Eerste zin: "On day one you finally understand your phone bill. By day thirty, NASA is calling." Elke 30 s een stap hoger.
+- **Lange video (reserve):** "What If Everything On Earth Was Free For 24 Hours". Eerste zin: "At midnight, every price tag on Earth drops to zero."
+
+## 2026-11-28 nacht (tweede ronde, automatisch via Ask Studio)
+
+**Cijfers 7 dagen (22-28 nov) tegenover de 4 weken ervoor:** 11 uploads (8 shorts, 3 lang). Shorts 11.472 weergaven, lange video's 227, kijktijd 61,2 uur, +16 abonnees. Daarvoor bijna niets (8 weergaven). Shorts geven 97,6% van de weergaven en 93,8% van de nieuwe abonnees.
+
+**Wat werkte:**
+- Geld- en actuele scenario's: Black Friday (1.393 in 5 uur), GTA 6 (1.357), NVIDIA (1.250).
+- NVIDIA: de kernvraag meteen in de stem: na 15 s kijkt nog 88%, 82,8% bekeken. GTA: 64,8% bleef kijken.
+- CTR bij shorts op de startpagina: haai 3,42%, Black Friday 2,73%.
+
+**Wat niet werkte:**
+- **Cyborg-short:** begon midden in een scène, maar de hoofdvraag kwam pas op seconde 15: maar 53,8% na 15 s en 56% bleef kijken. Les: midden in de actie mag, maar het onderwerp moet in de eerste zin al duidelijk zijn.
+- **Lange video's:** $1M 9 weergaven in 5 uur, Swapped Lives 0. CTR ~2,1%. Bij $1M haakt bijna de helft af in 20 s, na 1 min kijkt nog 28%, gemiddeld 1:24 (16,3%). Een short 1-op-1 uitrekken naar 8,5 min werkt niet.
+- **Reacties:** 4 op ±11.600 weergaven.
+- **28 nov:** 3 shorts + 1 lange video op één dag; die verdringen elkaar.
+
+**5 verbeteringen (op volgorde van impact):**
+1. Het onderwerp in de eerste 3 s duidelijk maken (vraag of kern in de eerste zin, niet pas later).
+2. Lange video's korter: **3-4 min**, elke 30 s een nieuwe wending.
+3. CTR lange video's: één groot contrast op de thumbnail, titel niet herhalen, geen "(It Goes Wrong Fast)".
+4. Aan het eind een stelling/keuzevraag in beeld én stem, en dezelfde vraag als vastgezette reactie (eigenaar pint in Studio).
+5. Maximaal 1 upload per dag, vast ritme (1 short per dag + 1 lange video per week, late middag).
+
+**Trending (eigen kanaal + 200 uitschieters in de niche):**
+- Geld en "wat als"-geldvragen ("What If You Got $1 Every Time Someone Lied to You?" 1,3 mln).
+- Sociale geheimen zichtbaar ("What If Everyone Could See How Many Kids You'll Have?" 590K; "...Who Secretly Loves You?" 16x).
+- Steeds erger ("What If You Walked 1% Faster Every Day?" 13x; "...Kept Getting Luckier and Couldn't Stop?" 21,6x).
+- Games en AI in het echt (GTA 6 NPC-shorts 1,1 mln).
+
+**Tijden en frequentie:**
+- Beste tijd 16:00-19:00 NL (Nederland én oostkust VS wakker). Beste dagen do-zo.
+- Shorts 5-7 per week, max 1 per dag. Lange video 1 per week (Studio noemt vrijdag 17:00 zonder short die dag; wij houden za 17:00 aan, de eerste ronde zei za/zo).
+
+**Thumbnails en titels (nieuwste lange video GTA):**
+- 6-luik is op mobiel een druk stripverhaal: max 2 panelen of één grote scène.
+- Titel niet op de thumbnail; toon de gevolgen (DAY 1 rustig tegenover 5 STARS chaos), groene/rode schuine banners.
+- Grote visuele ankers uit het script (gele pijl boven het huis, groene gezondheidsbalk).
+- Titels onder 55 tekens, geen vast achtervoegsel. Voorbeelden: "What If GTA 6 Was Real Life? (5 Stars Instantly)", "What If You Woke Up With a GTA Health Bar?", "Living 30 Days in Real Life GTA 6".
+- Studio maakte twee nieuwe thumbnail-ontwerpen (alleen voorstel, niets aangepast).
+
 
 ## 2026-11-28 avond (eerste ronde, met de hand door Claude)
 

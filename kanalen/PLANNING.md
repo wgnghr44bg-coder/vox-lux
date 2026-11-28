@@ -15,6 +15,8 @@ De website wordt elk half uur bijgewerkt door `tools/dashboard_bijwerken.py`, da
 
 Alteraqon (@alteraqon) is gestopt.
 
+**Ask Studio 28 nov nacht:** de tijden blijven (Market Doodle short 17:30 + za lang 17:00; BlackswanVault lang 17:00, Short 18:30, nooit na 20:00; Sleep za 21:00). Market Doodle: lange video voortaan proef 3-4 min. Max 1 upload per dag per kanaal (behalve za bij Market Doodle). Studio-advies per kanaal: `kanalen/marketdoodle/STUDIO-ADVIES.md`, `kanalen/blackswanvault/STUDIO-ADVIES.md`, `stories/STUDIO-ADVIES.md`.
+
 ## Waar de planning staat
 
 - **Sleep Archives**: in `stories/<map>/planning.txt`, op de regel `datum`.

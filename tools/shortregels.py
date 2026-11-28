@@ -11,6 +11,8 @@ De drie regels uit de Studio-analyse (Shorts bleven steken op ± 1.200 views: 40
   4. VRAAG    (28 nov, Studio: bijna geen reacties) in de laatste 3 s staat een keuze-/debatvraag in beeld (tekst met "?",
               of liever een stelling: "... IS THE WORST PART. PROVE ME WRONG" - tweede Studio-analyse: neutrale vraag = 0 reacties),
               bv. "WHICH POWER WOULD YOU PICK? 👇". Geef de schermteksten van het eind mee als teksten_eind.
+  5. KERN     (Ask Studio 28 nov nacht: Cyborg bracht de hoofdvraag pas op 15 s -> 53,8%; NVIDIA meteen -> 88%)
+              geef titel= mee: de eerste zin moet een kernwoord uit de titel bevatten, zodat het onderwerp in 3 s duidelijk is.
 Gebruik in een Short-renderer (na het tekenen van frame(0.3)):
     from shortregels import controleer
     fouten = controleer(Z, EIND, voorwerpen_bij_start=[naam for naam, box in WACHT.dit_frame], teksten_eind=[...])
@@ -22,7 +24,7 @@ STOP = {"what", "if", "you", "your", "the", "a", "an", "was", "were", "is", "are
         "to", "in", "on", "it", "every", "single", "day", "never", "ended", "built", "real", "life"}
 VERVOLG = ("never ends", "way worse", "day thirty", "and it never", "that's why", "only day one", "again")
 
-def controleer(Z, eind, voorwerpen_bij_start=(), woorden=None, teksten_eind=None):
+def controleer(Z, eind, voorwerpen_bij_start=(), woorden=None, teksten_eind=None, titel=None):
     """woorden = [[zin, woord, t0, t1], ...] (scriptwoorden met tijden) -> precieze tijd van het vraagteken."""
     fout = []
     z0 = Z[0][2]
@@ -37,4 +39,9 @@ def controleer(Z, eind, voorwerpen_bij_start=(), woorden=None, teksten_eind=None
     DEBAT = ("PROVE ME WRONG", "CHANGE MY MIND", "FIGHT ME")      # 28 nov (Studio): een stelling lokt meer reacties uit dan een neutrale vraag
     if not any("?" in (t or "") or any(d_ in (t or "").upper() for d_ in DEBAT) for t in (teksten_eind or [])):
         fout.append("VRAAG: aan het eind staat geen keuzevraag/stelling in beeld (bv. ... IS THE WORST. PROVE ME WRONG)")
+    if titel:
+        tk = {w for w in re.findall(r"[a-z0-9']+", titel.lower()) if w not in STOP and len(w) > 2}
+        stam = lambda w: w[:5]
+        if tk and not ({stam(w) for w in tk} & {stam(w) for w in re.findall(r"[a-z0-9']+", z0.lower())}):
+            fout.append(f'KERN: eerste zin noemt het onderwerp niet (geen woord uit "{titel[:50]}"); maak de kern in 3 s duidelijk')
     return fout

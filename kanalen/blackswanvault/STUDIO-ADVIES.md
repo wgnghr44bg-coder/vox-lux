@@ -3,6 +3,37 @@
 De automaat (`blackswan-automaat`) vraagt dit elke maandag opnieuw via Chrome (Ask Studio) en zet het nieuwste bovenaan.
 Wat hieruit volgt staat als vaste regel in `README.md` onder "Studio-regels".
 
+## Volgende onderwerpen (Studio)
+De automaat kiest hier bovenaan als er geen groter nieuws is. Altijd eerst de feiten en bronnen nakijken (Studio kan fout zitten).
+1. **AI-geld onder druk: de Anthropic-beursgang en de verkoopgolf** (lang + Short). Short-opening: "Anthropic wanted $80 billion. Wall Street just pulled the plug." (alleen als de koersen dit echt laten zien).
+2. **Europa bouwt een eigen Starlink om niet van Musk af te hangen** (lang + Short). Short-opening: "Europe no longer trusts Elon Musk with its satellites. This is the plan."
+3. **Het stroomnet als rem op AI** (datacenters, water, stroom; Microsoft/Nvidia) (lang + Short). Short-opening met een harde vergelijking in beeld.
+
+## 2026-11-28 nacht (tweede ronde, automatisch via Ask Studio)
+
+**Afgelopen 7 dagen tegenover 4 weken ervoor:**
+- **CTR:** sterk bij een bekend gezicht met een raadsel: "The Man Who Built NVIDIA Just Walked Away" 4,8%, "Why Is Take-Two's Stock Falling After GTA 6?" 3,9%. Zwak: "Jensen Huang Is Back. How Trump Brought Him Back to Nvidia" 0,5% (te ingewikkelde politiek-zakelijke combinatie).
+- **Onderwerp:** game/cultuur + geld (Take-Two/GTA 6) en bekende techleiders werken; Black Friday-Short maar 22 weergaven. Beste Short: Jensen $1 Trillion (559).
+- **Kijkduur:** gemiddeld van 1:32 naar 1:53 (beter). Maar in de eerste 15 s haakt ~40% af (Take-Two 57,9% over na 14 s, Anthropic 58,3%).
+- **Shorts bleef kijken:** 45,3% (was 50,6%). GTA 6-Short 80%, Black Friday 28,6%: cijfers en tekstborden in de eerste 2 s = wegswipen; directe actie houdt vast.
+- **Reacties:** 1 in 7 dagen. Video's eindigen zonder vraag of stelling.
+- **Tijd:** sommige uploads laat (23:09). Piek publiek 19:00-22:00 NL, weekend rond 20:00.
+
+**5 verbeteringen (op volgorde van impact):**
+1. Eerste 15 s: meteen kernvraag of opvallend feit, binnen 5 s de reden om te blijven. Geen begroeting, geen logo.
+2. Thumbnails eenvoudiger: één gezicht of voorwerp, duidelijke emotie, max 3-4 woorden die de titel aanvullen. Geen Trump + Huang + grafiek tegelijk. Doel CTR 4%+.
+3. Shorts: begin midden in een zin of met een beeldschok, geen "Did you know..."; doel 60%+ bleef kijken.
+4. Onderwerp: drama rond techleiders en games (Nvidia, SpaceX, GTA 6), rivaliteiten; minder macro-overzichten.
+5. Eindig met een prikkelende stelling ("Is Take-Two overvalued, or is this a buying chance? Tell me below.").
+
+**Tijden en frequentie (advies):** lang 1-2 per week, do en/of zo 17:00-18:00; Shorts 3-4 per week, di/vr/za 13:00 of 18:00. Piek za/zo 19-20 u. (De regel van de eigenaar, "elke dag als er goed nieuws is", blijft staan; de tijden 17:00/18:30 passen al.)
+
+**Thumbnail en titel (nieuwste video "Elon Musk's SpaceX Just Fell Below Its IPO Price"):**
+- Een opstijgende raket spreekt het verhaal (koersval) tegen. Er moet een dalende lijn of een bezorgd gezicht in beeld.
+- De tekst "SPACEX -40% / BELOW IPO PRICE" herhaalt de titel; tekst zit te dicht tegen de linkerrand.
+- Beter: 2 regels "SPACEX" / "-40%" in wit-rood met een rode dalende lijn over de raket.
+- Titelvoorstellen: "Why Wall Street Is Dumping Elon Musk's SpaceX", "SpaceX Lost 40% in 5 Months. What Went Wrong?", "Elon Musk's Biggest IPO Just Lost 40%".
+
 ## 2026-11-28 (eerste ronde, met de hand door Claude)
 
 **Cijfers 28 dagen:** 12 uploads (6 lang, 6 Shorts), 3,9K weergaven, 45 uur kijktijd, 33 abonnees (+7).

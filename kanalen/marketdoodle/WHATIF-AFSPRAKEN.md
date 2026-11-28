@@ -235,3 +235,8 @@ Overzicht: `proef-pop-short/gebaren.jpg` (maken met `gebaren_demo.py`). Kies per
     - Thumbnail als split-screen met maximaal 2 panelen, zoals die van $1M, en geen 6-luik.
   - **Gerelateerde video:** koppel de short in Studio aan de lange video.
   - **Controle:** `tools/shortregels.py` controleert dit.
+- **ASK STUDIO 2e ronde (28 nov nacht, zie STUDIO-ADVIES.md; vult de regels hierboven aan):**
+  - **Eerste zin = de kern van het onderwerp, in actie.** Niet letterlijk de titel voorlezen, maar ook niet eerst een aanloop: de Cyborg-short bracht de hoofdvraag pas op 15 s en hield maar 53,8% vast; NVIDIA stelde de kern meteen en hield 88%. Er moet een kernwoord uit de titel in de eerste zin staan (`shortregels.py` controleert dit als je `titel=` meegeeft).
+  - **Lange video: proef 3-4 min** (± 550-700 woorden bij 180 w/min), elke 30 s een nieuwe wending. Vervangt "minimaal 8 minuten" tot de evaluatie van 22 dec (8,5 min hield maar 16% vast). Titel onder 55 tekens.
+  - **Thumbnail lange video:** max 2 panelen of één grote scène, de titel NIET op de thumbnail, wel de gevolgen (bv. DAY 1 tegenover 5 STARS) en grote herkenbare dingen uit het script.
+  - **Nooit meer dan 1 upload per dag**, behalve zaterdag (lange video 17:00 + short 17:30).

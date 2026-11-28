@@ -69,3 +69,10 @@ dit; `tools/routine_lokaal.py` draait die controle vóór elke video en begint n
 - **Let op vóór de eerste Altena-upload:** `tools/vervang_video.py` controleert dat een upload op "Sleep Archives"
   staat en verwijdert hem anders meteen. Die controle eerst kanaal-afhankelijk maken (naam uit `YT_KANAAL`).
 - Kanaalnaam en profielfoto kan alleen de eigenaar in Studio veranderen; Claude maakt de afbeeldingen.
+
+## Studio-regels (Ask Studio 28 nov 2026 nacht; zie STUDIO-ADVIES.md)
+- **Begin:** de eerste 15-30 s zonder harde muziekaccenten of plotselinge stem; meteen zacht en traag, en één kalme zin over wat de luisteraar vannacht hoort (45-55% vertrekt nu in de eerste minuut).
+- **Onderwerp:** voorkeur voor koud, afgezonderd, nachtelijk (poolreizen, vuurtorens, schepen, kloosters, sterrenwachten); de lijst staat in STUDIO-ADVIES.md onder "Volgende onderwerpen (Studio)".
+- **Thumbnail:** donker en dromerig, één warm lichtpunt, een mens bij vuur of in een warme schuilplaats in plaats van een stilleven; tekst = een sfeerzin ("THE FROZEN NIGHT"), het jaartal klein in een goudkleurig kader.
+- **Titel:** zet de luisteraar in de plek: "A Quiet Winter in Plymouth, 1621 | History for Sleep" in plaats van "The First Thanksgiving, Plymouth 1621".
+- **Tijd en ritme blijven:** 1 per week, za 21:00 NL (past in het venster 20:00-23:30 dat Studio aanraadt).
