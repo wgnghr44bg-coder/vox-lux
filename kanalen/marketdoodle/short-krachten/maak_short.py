@@ -151,7 +151,8 @@ def _handen(naam, x, y, s, geb):
     S = s * ps.C[naam].get("groot", 1.0); sch = y - 175 * S; uit = []
     for kant, h in ((-1, hk[0]), (1, hk[1])):
         if h is None: continue
-        uit.append((x + kant * 44 * S + math.sin(math.radians(h)) * 82 * S, sch + math.cos(math.radians(h)) * 82 * S, g_))
+        L_ = 82 * S * ps.ARMLANG.get(naam, 1.0)
+        uit.append((x + kant * 44 * S + math.sin(math.radians(h)) * L_, sch + math.cos(math.radians(h)) * L_, g_))
     return uit
 def teken(img, figs, t, nu, registreer=True):              # figs: (naam, x, y, s, gebaar, kijk, loop)
     koppen = {}
@@ -168,10 +169,11 @@ def teken(img, figs, t, nu, registreer=True):              # figs: (naam, x, y, 
         WACHT.persoon(naam, y, 306 * S)
         kx, ky = hoofd(naam, x, y, s); lijf = (x - 48 * S, y - 197 * S, x + 48 * S, y - 92 * S)
         FW_INFO[naam] = ((kx, ky, 60 * S), lijf, _handen(naam, x, y, s, GEB[naam]))
-        if registreer: FW.figuur(naam, laag, *FW_INFO[naam])
+        FW_EXTRA[naam] = dict(kleur=ps.C[naam]["shirt"], diepte=y)
+        if registreer: FW.figuur(naam, laag, *FW_INFO[naam], **FW_EXTRA[naam])
     return koppen
 from figuurwachter import Figuurwachter
-FW = Figuurwachter(); FW_INFO = {}
+FW = Figuurwachter(); FW_INFO = {}; FW_EXTRA = {}
 
 # ---------- tijden ----------
 def zi(tekst): return next(i for i, z in enumerate(Z) if z[2].startswith(tekst))
@@ -198,8 +200,8 @@ NAAM["mom"] = ("MOM", (200, 160, 255))
 
 # ---------- handen (zelfde maten als pop_short.poppetje: schouder x±44s, sch = y-175s, arm 82s, hoek 0 = omlaag) ----------
 def hand(naam, x, y, s, hoek, kant):
-    S = s * ps.C[naam].get("groot", 1.0); sch = y - 175 * S
-    return x + kant * 44 * S + math.sin(math.radians(hoek)) * 82 * S, sch + math.cos(math.radians(hoek)) * 82 * S
+    S = s * ps.C[naam].get("groot", 1.0); sch = y - 175 * S; L_ = 82 * S * ps.ARMLANG.get(naam, 1.0)
+    return x + kant * 44 * S + math.sin(math.radians(hoek)) * L_, sch + math.cos(math.radians(hoek)) * L_
 STAAT = set()                                              # wat er NU gebeurt (voor de momentwachter)
 T_SIT = kw(I_MAMA, "sit", -0.15)
 
@@ -213,7 +215,7 @@ def papa_armen(t, n):
     if t < T_OPEN + 0.25: u = (t - T_OPEN) / 0.25; return 13, -13 - 55 * u           # rechterhand naar het deksel
     if t < T_RIP - 0.35: return 13, -68 + 55 * min(1, (t - T_OPEN - 0.25) / 0.3)
     if t < T_RIP + 0.25: u = min(1, (t - (T_RIP - 0.35)) / 0.3); return 13 - 20 * u, -13 + 88 * u   # rechterhand naar de koelkastdeur
-    u = min(1, (t - T_RIP - 0.25) / 0.35); return -7 - 153 * u, 75 + 85 * u          # deur omhoog boven het hoofd
+    u = min(1, (t - T_RIP - 0.25) / 0.21); return -7 - 153 * u, 75 + 85 * u          # armen eerst helemaal omhoog, dan kantelt de deur
 def koelkast(img, t, n):
     open_ = n == "keuken" and t >= T_RIP + 0.05
     if not open_: WACHT.plaats("koelkast", KOEL, op="beeld"); return
@@ -243,6 +245,7 @@ def keuken_actie(img, t, n):
     if not pot_los and n == "keuken" and T_OPEN + 0.25 <= t < T_OPEN + 0.5: jx += math.sin(t * 90) * 4       # trillen bij het openen
     img.paste(pot_, (int(jx - pot_.width / 2), int(jy + s_.height / 2 - pot_.height)), pot_)
     WACHT.plaats("augurkenpot", (jx - s_.width / 2, jy - s_.height / 2, jx + s_.width / 2, jy + s_.height / 2), op="beeld")
+    if not pot_los: FW.vast("dad", "de augurkenpot", (jx - s_.width / 2, jy - s_.height / 2, jx + s_.width / 2, jy + s_.height / 2), [hl, hr])
     d = ImageDraw.Draw(img)
     if deksel_af:
         d.ellipse((jx - s_.width * 0.36, jy - s_.height / 2 + s_.height * 0.15, jx + s_.width * 0.36, jy - s_.height / 2 + s_.height * 0.24), fill=(70, 110, 60), outline=INK, width=3)
@@ -256,18 +259,27 @@ def keuken_actie(img, t, n):
                     a = k_ / 8 * 6.283; d.line((jx + math.cos(a) * 60, jy - s_.height / 2 + math.sin(a) * 40, jx + math.cos(a) * 110, jy - s_.height / 2 + math.sin(a) * 75), fill=(255, 255, 255), width=6)
     if n == "keuken" and t >= T_RIP + 0.05:                # deur los: eerst uit de koelkast getrokken, dan boven het hoofd
         u = min(1, (t - T_RIP - 0.05) / 0.2); v = min(1, max(0, (t - T_RIP - 0.25) / 0.35))
-        kx0 = (KOEL[0] + KOEL[2]) / 2 - 70 * u; ky0 = (KOEL[1] + KOEL[3]) / 2
+        kx0 = (KOEL[0] + KOEL[2]) / 2 + 60 * u; ky0 = (KOEL[1] + KOEL[3]) / 2 - 25 * u   # naar buiten getrokken, weg van zijn gezicht
         # 28 nov (figuurwachter: deur lag over papa's hoofd): deur BOVEN het hoofd (onderkant net boven de kruin), eerst omhoog
         # en dan pas opzij (zo schuift hij niet over zijn gezicht), en papa's armen reiken tot aan de deur
-        onder = y - 318 * S; bx, by = x, onder - (KOEL[2] - KOEL[0]) / 2
-        v1, v2 = min(1, 2 * v), max(0, 2 * v - 1)
-        dx_, dy_ = kx0 + (bx - kx0) * v2, ky0 + (by - ky0) * v1
-        if v >= 0.5:
-            for kant in (-1, 1):                           # lange armen van schouder tot de onderkant van de deur
-                sx, sy = x + kant * 44 * S, y - 175 * S; ex, ey = dx_ + kant * 95 * S, onder + 4
-                d.line((sx, sy, ex, ey), fill=INK, width=int(28 * S)); d.line((sx, sy, ex, ey), fill=(90, 180, 110), width=int(22 * S))
-                d.ellipse((ex - 13 * S, ey - 13 * S, ex + 13 * S, ey + 13 * S), fill=INK); d.ellipse((ex - 10 * S, ey - 10 * S, ex + 10 * S, ey + 10 * S), fill=ps.HUID)
-        deur(img, dx_, dy_, 90 * v + 8 * u * (1 - v)); STAAT.add("deur-los")
+        # 28 nov (eigenaar: deur zweefde los): de deur hangt aan papa's handen -> midden tussen de handen, met de onderkant op de
+        # hoogste hand; alleen het allereerste stukje (deur uit de koelkast trekken) gaat de rechterhand naar de deur toe
+        hl_, hr_ = hand("dad", x, y, s, L, -1), hand("dad", x, y, s, R, 1)
+        dw, dh = KOEL[2] - KOEL[0], KOEL[3] - KOEL[1]
+        if v < 0.6:                                        # deur rechtop NAAST hem, bovenhoek in zijn rechterhand (niet voor zijn gezicht)
+            hoek_ = 0.0; k_ = min(1, v / 0.15)
+            rand = x + 62 * S + dw / 2 + 6                 # nooit over zijn hoofd/gezicht
+            mx_, my_ = max(rand, hr_[0] + dw / 2 - 18), min(ky0, hr_[1] + dh / 2 - 30)
+            dx_, dy_ = kx0 + (mx_ - kx0) * k_, ky0 + (my_ - ky0) * k_
+        else:                                              # dan kantelt hij naar plat boven het hoofd, onderkant op de handen
+            w_ = ps.ease((v - 0.6) / 0.4); hoek_ = 90 * w_
+            ax_, ay_ = max(x + 62 * S + dw / 2 + 6, hr_[0] + dw / 2 - 18), min(ky0, hr_[1] + dh / 2 - 30)
+            bx_, by_ = (hl_[0] + hr_[0]) / 2, min(hl_[1], hr_[1]) - dw / 2 + 6
+            dx_, dy_ = ax_ + (bx_ - ax_) * w_, ay_ + (by_ - ay_) * w_
+        hoog = abs(dh * math.cos(math.radians(hoek_))) + abs(dw * math.sin(math.radians(hoek_)))
+        deur(img, dx_, dy_, hoek_ + 8 * u * (1 - v)); STAAT.add("deur-los")
+        bw_ = abs(dw * math.cos(math.radians(hoek_))) + abs(dh * math.sin(math.radians(hoek_)))
+        FW.vast("dad", "de koelkastdeur", (dx_ - bw_ / 2, dy_ - hoog / 2, dx_ + bw_ / 2, dy_ + hoog / 2), [hl_, hr_])
         if v >= 1: STAAT.add("deur-boven")
         if u < 1:                                          # krak
             for k_ in range(7):
@@ -283,19 +295,17 @@ def mama_x(t):
     if T_SPEED <= t < T_DINER + 0.3: return 520 + 310 * math.sin((t - T_SPEED) * 13)
     return 800                                             # ruimte rechts voor haar duim omhoog ("Done!")
 def jij_eet(t):
-    """x, y van jou in de eetkamer (loopt binnen, gaat zitten achter de tafel)"""
-    if t < T_DINER: return None
-    a = ps.ease(min(1, (t - T_DINER) / 0.9)); x = -80 + (330 + 80) * a
-    # gaat zitten = klimt op de stoel: zijn buik komt op tafelhoogte, borst en buik boven het tafelblad (eigenaar 28 nov:
-    # "zit nog steeds niet goed aan tafel" -> eerst zag je alleen zijn schouders, alsof hij achter de tafel stond)
-    y = 1105 - 105 * ps.ease(min(1, max(0, t - T_SIT) / 0.3))
-    return x, y, (t - T_DINER) * 2.2 if a < 1 else None
+    """x, y, loopfase van jou in de eetkamer. 28 nov: "Dinner is ready BEFORE you sit down" = je loopt nog naar je stoel als het
+    eten er al staat (eerst zat hij achter de tafel: door de grote hoofden zag je alleen zijn schouders, eigenaar: klopt niet)"""
+    if t < T_DINER - 0.2: return None
+    a = ps.ease(min(1, (t - T_DINER + 0.2) / 1.6)); x = -150 + (240 + 150) * a
+    return x, 1180, (t - T_DINER) * 2.2 if a < 1 else None
 def eten(img, t):
     if t >= T_DINER + 0.3:
-        s_ = sprite("diner", 360); img.paste(s_, (int(560 - s_.width / 2), int(TAFEL_Y + 25 - s_.height)), s_)
-        WACHT.plaats("diner", (560 - s_.width / 2, TAFEL_Y + 25 - s_.height, 560 + s_.width / 2, TAFEL_Y + 25), op="beeld")
+        s_ = sprite("diner", 340); img.paste(s_, (int(650 - s_.width / 2), int(TAFEL_Y + 25 - s_.height)), s_)
+        WACHT.plaats("diner", (650 - s_.width / 2, TAFEL_Y + 25 - s_.height, 650 + s_.width / 2, TAFEL_Y + 25), op="beeld")
     if t >= T_HUISWERK + 0.2:
-        d = ImageDraw.Draw(img); x0, y0 = 240, TAFEL_Y - 14                  # plat op het tafelblad, vóór je (niet voor je gezicht)
+        d = ImageDraw.Draw(img); x0, y0 = 395, TAFEL_Y - 14                  # plat op het tafelblad (naast jou, niet achter je)
         d.polygon(((x0 + 20, y0), (x0 + 230, y0), (x0 + 250, y0 + 62), (x0, y0 + 62)), fill=(252, 250, 240), outline=INK)
         for k_ in range(4): d.line((x0 + 30, y0 + 10 + k_ * 13, x0 + 170, y0 + 10 + k_ * 13), fill=(150, 160, 190), width=4)
         if t >= T_FOUT:
@@ -348,9 +358,9 @@ ZIE = {"super strength": ["tekst:SUPER STRENGTH"], "jar of pickles": ["augurkenp
 TW = Tekstwachter(Z, ZIE, lijf=LIJF)
 from momentwachter import Momentwachter
 MW = Momentwachter(SW, {"opens a jar": ["deksel-los"], "rips the fridge door off": ["deur-los"], "who makes these fridge doors so weak": ["deur-boven"],
-                        "super speed": ["zoef"], "dinner is ready": ["diner"], "sit down": ["zitten"], "your homework": ["huiswerk"], "all wrong": ["fout"],
+                        "super speed": ["zoef"], "dinner is ready": ["diner"], "your homework": ["huiswerk"], "all wrong": ["fout"],
                         "done": ["mom:juich"], "read minds": ["gloed"], "especially yours": ["gedachte"], "you ate the last cookie": ["sis:wijs"],
-                        "you are invisible": ["doorzichtig"], "nobody even notices": ["!sis:wijs"], "you are gone": ["doorzichtig"], "sit down": ["zitten", "stoel"], "hello anybody": ["you:zwaai"]})
+                        "you are invisible": ["doorzichtig"], "nobody even notices": ["!sis:wijs"], "you are gone": ["doorzichtig"], "before you sit down": ["you:rennen", "!zitten"], "hello anybody": ["you:zwaai"]})
 EIND_VRAAG = "WHICH POWER WOULD YOU PICK? 👇"
 EINDTEKSTEN = set()
 
@@ -362,27 +372,15 @@ def frame(t):
     if n in ("keuken", "slot"):
         koelkast(img, t_b, n)
         L, R = papa_armen(t_b, n)
+        # papa's armen groeien mee tot aan de onderkant van de deur boven zijn hoofd (eigenaar 28 nov: "vier armen" -> nooit
+        # extra armen eroverheen tekenen; schouder -> hoek deur = 1,85 x de gewone armlengte bij juich-hoek 160)
+        vd = min(1, max(0, (t_b - T_RIP - 0.25) / 0.21)) if n == "keuken" else 0.0
+        ps.ARMLANG = {"dad": 1.0 + 0.85 * vd}
         koppen.update(teken(img, [("dad", PAPA[0], PAPA[1], papa_s(), ("hoek", L, R), 0.9 if t_b >= T_RIP - 0.5 and n == "keuken" else 0.0, None)], t_b, nu))
-        keuken_actie(img, t_b, n)
+        keuken_actie(img, t_b, n); ps.ARMLANG = {}
     if n == "eetkamer":
         jj = jij_eet(t_b)
-        if jj:
-            # 28 nov (eigenaar: "achter de tafel poppetje is helemaal weg"): niet meer een stuk achtergrond over je heen plakken
-            # (dat wiste je lijf uit), maar alleen je onderlijf wegknippen achter het tafelblad: je zit aan tafel, bovenlijf zichtbaar
-            if t_b >= T_SIT:                               # stoel achter je (rugleuning steekt boven je schouders uit): je zit echt
-                d_ = ImageDraw.Draw(img); sx_ = jj[0]; Sj = schaal("eetkamer", "you", 1105); ry0 = jj[1] - 197 * Sj - 45   # rugleuning breder en hoger dan je schouders
-                d_.rounded_rectangle((sx_ - 165, ry0, sx_ + 165, TAFEL_TOP + 5), 20, fill=(150, 95, 55), outline=INK, width=6)
-                d_.rounded_rectangle((sx_ - 135, ry0 + 22, sx_ + 135, ry0 + 70), 12, fill=(178, 118, 72), outline=INK, width=4)
-                WACHT.plaats("stoel", (sx_ - 165, ry0, sx_ + 165, TAFEL_TOP + 5), op="beeld"); STAAT.add("stoel")
-            laag = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-            koppen.update(teken(laag, [("you", jj[0], jj[1], schaal("eetkamer", "you", 1105), None, 0.6, jj[2])], t_b, nu, registreer=False))
-            heel = laag.copy()
-            a_ = laag.getchannel("A"); ImageDraw.Draw(a_).rectangle((0, TAFEL_TOP, TAFEL[2], H), fill=0); laag.putalpha(a_)
-            img.paste(laag, (0, 0), laag); FW.figuur("you", laag, *FW_INFO["you"])          # de geknipte laag is wat zichtbaar hoort te zijn
-            # zitcontrole (eigenaar 28 nov: "zit nog steeds niet goed aan tafel"): de BOVENSTE HELFT van je lijf (borst) moet
-            # boven het tafelblad te zien zijn, anders lijkt het een los hoofd achter de tafel
-            (kc, lj, hd) = FW_INFO["you"]; FW.figuur("you (zittend: borst boven tafel)", heel, kc, (lj[0], lj[1], lj[2], lj[1] + (lj[3] - lj[1]) * 0.5), hd)
-            if t_b >= T_SIT + 0.15: STAAT.add("zitten")
+        if jj: koppen.update(teken(img, [("you", jj[0], jj[1], schaal("eetkamer", "you", jj[1]), None, 0.8, jj[2])], t_b, nu))
         eten(img, t_b)
         mx = mama_x(t_b); ms = schaal("eetkamer", "mom", 1230)
         if T_SPEED <= t_b < T_DINER + 0.3:                 # wazige kopieën van mama (supersnelheid)
@@ -404,7 +402,7 @@ def frame(t):
         if "sis" in GEZ and T_LEZEN <= t_b < T_ONZ: gloed(img, GEZ["sis"][0], GEZ["sis"][1], t_b)
         if "you" in GEZ and T_JOUW <= t_b < T_ONZ: gedachte(img, GEZ["you"][0] + 40, GEZ["you"][1] - 330 * GEZ["you"][2], t_b)
     voor_camera = img
-    img = camera(img, t); FW.einde(voor_camera, CROP[0])
+    img = camera(img, t); FW.einde(voor_camera, CROP[0], bg(bgn))
     LABELS.clear(); cx0, cy0, cx1, cy1 = CROP[0]; zm_ = W / (cx1 - cx0)
     GEZICHTEN[:] = [(k_, ((v[0] - cx0) * zm_, (v[1] + 60 * v[2] - cy0) * zm_, 66 * v[2] * zm_)) for k_, v in GEZ.items()]
     if TEKST_AAN:
@@ -447,7 +445,7 @@ def geluid():
     plof = _fade(_laad("plof")); klap = _fade(_laad("deur-dicht")); ting = _fade(_laad("ting")); papier = _fade(_laad("papier")); hap = _fade(_laad("hap"))
     zet_(T_OPEN + 0.3, "plop", plof, 0.7, "augurkenpot")
     zet_(T_RIP + 0.1, "krak", klap, 1.0, "koelkastdeur")
-    zet_(T_SPEED + 0.1, "suis", suis, 0.6, "mom"); zet_(T_SIT + 0.15, "stoel", plof, 0.3, "you"); zet_(T_DINER + 0.3, "ting", ting, 0.6, "diner"); zet_(T_HUISWERK + 0.2, "papier", papier, 0.6, "huiswerk")
+    zet_(T_SPEED + 0.1, "suis", suis, 0.6, "mom"); zet_(T_DINER + 0.3, "stap", plof, 0.2, "you"); zet_(T_DINER + 0.3, "ting", ting, 0.6, "diner"); zet_(T_HUISWERK + 0.2, "papier", papier, 0.6, "huiswerk")
     zet_(T_LEZEN + 0.1, "woeoe", ting_, 0.5, "sis"); zet_(T_ONZ + 0.1, "woeoe", ting_, 0.5, "you")
     uit /= max(1, np.abs(uit).max() / 0.9); sf.write(HIER / "sfx.wav", uit, GSR)
 def geluidcheck():

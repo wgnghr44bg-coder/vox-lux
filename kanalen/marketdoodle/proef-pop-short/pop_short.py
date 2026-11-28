@@ -68,6 +68,7 @@ def _veer(sleutel, t, links, rechts):
             h = dt / 4; acc = k * (doel - pos) - c * v; v += acc * h; pos += v * h
         uit.append((pos, v))
     _VEER[sleutel] = (t, uit[0][0], uit[1][0], uit[0][1], uit[1][1]); return uit[0][0], uit[1][0]
+ARMLANG = {}                                                               # 28 nov: armlengte per poppetje (1 = normaal), bv. papa die een koelkastdeur boven zijn hoofd tilt -> NOOIT extra armen erover tekenen
 LIPSYNC = None                                                             # 27 nov (eigenaar: "zet dit er maar vast in"): renderer zet ps.LIPSYNC = Lipsync(woorden)
 def poppetje(d, naam, x, y, s, t, loop=None, kijk=0.0, mond=0.0, knipper=False, verbaasd=False, gebaar=None, boos=False, viseem=None, sleutel=None, bewegen=None):
     kl = C[naam]; s *= kl.get("groot", 1.0)
@@ -149,7 +150,7 @@ def poppetje(d, naam, x, y, s, t, loop=None, kijk=0.0, mond=0.0, knipper=False, 
             d.ellipse([P(ex - 11 * s, ey - 11 * s), P(ex + 11 * s, ey + 11 * s)], fill=(95, 105, 120), outline=LIJN, width=int(3 * s * SS))
             d.ellipse([P(ex - 5 * s, ey - 5 * s), P(ex + 5 * s, ey + 5 * s)], fill=(80, 200, 255))
             continue
-        ledemaat(d, x + kant * 44 * s, sch, h, 82 * s, 22 * s, kl["shirt"], (12 * s, HUID))
+        ledemaat(d, x + kant * 44 * s, sch, h, 82 * s * ARMLANG.get(naam, 1.0), 22 * s, kl["shirt"], (12 * s, HUID))
     hx, hy = x, top - hoofd * 0.82
     if beweeg:
         if mond > 0.1 and gebaar not in ("knik", "nee"):                   # wie praat, knikt en beweegt het hoofd een beetje mee
