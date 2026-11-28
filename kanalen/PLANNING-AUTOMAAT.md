@@ -26,6 +26,7 @@ het beste met de hype mee te gaan ... alles automatisch zonder bericht, ik vertr
 
 | Kanaal | Ma | Di | Wo | Do | Vr | Za | Zo |
 |---|---|---|---|---|---|---|---|
+| 2026-11-28 | BlackswanVault | lang + short | Bitcoin (al ingepland) | lang 17:00, short 19:00 | stond al klaar | online: lang _dJmQs0VNt0, short gtqCj_lhfm4 (automaat 23:30: run te laat, niets extra) |
 | Market Doodle | short 17:30 | short 17:30 | short 17:30 | short 17:30 | short 17:30 | **lang 17:00** + short 17:30 | short 17:30 |
 | BlackswanVault | bij hype: lang 17:00 + short 18:30, anders short 18:30 of niets | idem | idem | idem | idem | idem | idem |
 | Sleep Archives | | | | | | **slaapvideo 21:00** | |
