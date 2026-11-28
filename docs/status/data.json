@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-28 23:33",
+ "bijgewerkt": "2026-11-29 00:03",
  "kanalen": {
   "weken": [
    {
@@ -339,7 +339,7 @@
    }
   ],
   "regels": {
-   "Sleep Archives": "Vaste dag (eigenaar 23 nov avond): alleen zaterdag 21:00 NL.",
+   "Sleep Archives": "Vaste dagen (eigenaar 28 nov): woensdag en zaterdag 21:00 NL (2x per week).",
    "NOIRTRACES": "IS NU GELDVERHAAL (Nederlands, geld/bedrijven/beleggen). Puur op hype via tools/nl_wacht.py, hooguit 1-2 dagen vooruit. Plan: kanalen/blackswan-nl/PLAN.md.",
    "BlackswanVault": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za. Lange video 15:00, Short 17:00 NL. Short = EIGEN apart hype-onderwerp (niet geknipt uit de lange video). Alleen echte hype; geen goed onderwerp = dag overslaan.",
    "Market Doodle": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za lange What If-video 17:00 NL. ELKE DAG een Short 19:00 NL met een EIGEN nieuw What If-onderwerp, liefst in de lijn van de lange video (eigenaar 24 nov: 3 lang per week + elke dag Short; rond 22 dec evalueren). Simpele 2D, gezinnetje, Engels."
@@ -1990,57 +1990,25 @@
    {
     "wat": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
     "map": "pearl-harbor-1941",
-    "detail": "Beelden maken · 99%",
+    "detail": "Beelden maken · 92%",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "zo 29-11 09:00 (routine staat UIT)",
-    "wat": "Christmas in the Trenches, 1914 | History for Sleep",
-    "map": "kerst-loopgraven-1914",
-    "detail": "routine maakt de video voor za 12-12 21:00"
-   },
-   {
-    "wanneer": "di 1-12 09:00 (routine staat UIT)",
-    "wat": "Life in Bethlehem, the First Christmas | History for Sleep",
-    "map": "bethlehem",
-    "detail": "routine maakt de video voor za 19-12 21:00"
-   },
-   {
-    "wanneer": "do 3-12 09:00 (routine staat UIT)",
-    "wat": "Life in Victorian London at Christmas, 1843 | History for Sleep",
-    "map": "londen-kerst-1843",
-    "detail": "routine maakt de video voor za 26-12 21:00"
-   },
-   {
-    "wanneer": "zo 6-12 09:00 (routine staat UIT)",
-    "wat": "Life in Rome When Caesar Ruled, 44 BC | History for Sleep",
-    "map": "rome-44-vc",
-    "detail": "routine maakt de video voor za 2-1 21:00"
-   },
-   {
-    "wanneer": "di 8-12 09:00 (routine staat UIT)",
+    "wanneer": "na Pearl",
     "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
     "map": "scott-antarctica-1912",
-    "detail": "routine maakt de video voor za 9-1 21:00"
+    "detail": "keten maakt de video voor wo 9-12 21:00"
    },
    {
-    "wanneer": "do 10-12 09:00 (routine staat UIT)",
-    "wat": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
-    "map": "dansplaag-1518",
-    "detail": "routine maakt de video voor za 30-1 21:00"
+    "wanneer": "na Scott",
+    "wat": "Life in Victorian London at Christmas, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "detail": "keten maakt de video voor za 12-12 21:00"
    }
   ],
   "publicaties": [
-   {
-    "datum": "2026-11-28",
-    "dag": "za",
-    "titel": "How People Survived the Ice Age | History for Sleep",
-    "map": "ijstijd-20000-vc",
-    "stand": "online",
-    "kleur": "goed"
-   },
    {
     "datum": "2026-12-05",
     "dag": "za",
@@ -2050,18 +2018,34 @@
     "kleur": "nu"
    },
    {
+    "datum": "2026-12-09",
+    "dag": "wo",
+    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "map": "scott-antarctica-1912",
+    "stand": "script klaar, video volgt",
+    "kleur": "zacht"
+   },
+   {
     "datum": "2026-12-12",
     "dag": "za",
-    "titel": "Christmas in the Trenches, 1914 | History for Sleep",
-    "map": "kerst-loopgraven-1914",
+    "titel": "Life in Victorian London at Christmas, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "stand": "script klaar, video volgt",
+    "kleur": "zacht"
+   },
+   {
+    "datum": "2026-12-16",
+    "dag": "wo",
+    "titel": "The Fall of Troy, 1200 BC | History for Sleep",
+    "map": "troje",
     "stand": "script klaar, video volgt",
     "kleur": "zacht"
    },
    {
     "datum": "2026-12-19",
     "dag": "za",
-    "titel": "Life in Bethlehem, the First Christmas | History for Sleep",
-    "map": "bethlehem",
+    "titel": "Christmas in the Trenches, 1914 | History for Sleep",
+    "map": "kerst-loopgraven-1914",
     "stand": "script klaar, video volgt",
     "kleur": "zacht"
    }
@@ -2069,21 +2053,8 @@
   "routine_aan": false
  },
  "scripts": {
-  "klaar_tot": "2027-01-30",
+  "klaar_tot": "2027-01-02",
   "rij": [
-   {
-    "datum": "2026-11-28",
-    "titel": "How People Survived the Ice Age | History for Sleep",
-    "map": "ijstijd-20000-vc",
-    "klaar": true,
-    "stand": "video staat klaar",
-    "controle": "GOED",
-    "flesch": 66,
-    "niveau": 7.5,
-    "leesbaar": "GOED",
-    "toon": "TOON GOED",
-    "afspraken": null
-   },
    {
     "datum": "2026-12-05",
     "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
@@ -2098,7 +2069,46 @@
     "afspraken": []
    },
    {
+    "datum": "2026-12-09",
+    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "map": "scott-antarctica-1912",
+    "klaar": true,
+    "stand": "script klaar en 's nachts goedgekeurd",
+    "controle": "GOED",
+    "flesch": 71,
+    "niveau": 6.7,
+    "leesbaar": "MAKKELIJK",
+    "toon": "TOON GOED",
+    "afspraken": []
+   },
+   {
     "datum": "2026-12-12",
+    "titel": "Life in Victorian London at Christmas, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "klaar": true,
+    "stand": "script klaar en 's nachts goedgekeurd",
+    "controle": "GOED",
+    "flesch": 69,
+    "niveau": 7.1,
+    "leesbaar": "GOED",
+    "toon": "TOON GOED",
+    "afspraken": []
+   },
+   {
+    "datum": "2026-12-16",
+    "titel": "The Fall of Troy, 1200 BC | History for Sleep",
+    "map": "troje",
+    "klaar": true,
+    "stand": "script klaar en 's nachts goedgekeurd",
+    "controle": "GOED",
+    "flesch": 82,
+    "niveau": 4.4,
+    "leesbaar": "MAKKELIJK",
+    "toon": "TOON GOED",
+    "afspraken": []
+   },
+   {
+    "datum": "2026-12-19",
     "titel": "Christmas in the Trenches, 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
     "klaar": true,
@@ -2111,7 +2121,7 @@
     "afspraken": []
    },
    {
-    "datum": "2026-12-19",
+    "datum": "2026-12-23",
     "titel": "Life in Bethlehem, the First Christmas | History for Sleep",
     "map": "bethlehem",
     "klaar": true,
@@ -2125,14 +2135,14 @@
    },
    {
     "datum": "2026-12-26",
-    "titel": "Life in Victorian London at Christmas, 1843 | History for Sleep",
-    "map": "londen-kerst-1843",
+    "titel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
+    "map": "dansplaag-1518",
     "klaar": true,
     "stand": "script klaar en 's nachts goedgekeurd",
     "controle": "GOED",
-    "flesch": 69,
-    "niveau": 7.1,
-    "leesbaar": "GOED",
+    "flesch": 70,
+    "niveau": 6.8,
+    "leesbaar": "MAKKELIJK",
     "toon": "TOON GOED",
     "afspraken": []
    },
@@ -2146,32 +2156,6 @@
     "flesch": 65,
     "niveau": 7.7,
     "leesbaar": "GOED",
-    "toon": "TOON GOED",
-    "afspraken": []
-   },
-   {
-    "datum": "2027-01-09",
-    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "map": "scott-antarctica-1912",
-    "klaar": true,
-    "stand": "script klaar en 's nachts goedgekeurd",
-    "controle": "GOED",
-    "flesch": 71,
-    "niveau": 6.7,
-    "leesbaar": "MAKKELIJK",
-    "toon": "TOON GOED",
-    "afspraken": []
-   },
-   {
-    "datum": "2027-01-30",
-    "titel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
-    "map": "dansplaag-1518",
-    "klaar": true,
-    "stand": "script klaar en 's nachts goedgekeurd",
-    "controle": "GOED",
-    "flesch": 70,
-    "niveau": 6.8,
-    "leesbaar": "MAKKELIJK",
     "toon": "TOON GOED",
     "afspraken": []
    },
@@ -2218,32 +2202,27 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "112 GB vrij"
+   "tekst": "111 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
-   "ok": true,
-   "tekst": "laatste keer goed (2026-11-10 09:00)"
+   "ok": false,
+   "tekst": "niet gevonden"
   },
   {
    "naam": "Taak 'scriptgenerator'",
-   "ok": true,
-   "tekst": "laatste keer goed (2026-11-09 06:00)"
+   "ok": false,
+   "tekst": "niet gevonden"
   },
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-28 23:33)"
+   "tekst": "draait nu (2026-11-29 00:03)"
   },
   {
    "naam": "Git",
    "ok": true,
    "tekst": "alles gepusht"
-  },
-  {
-   "naam": "Video 2026-11-28 (ijstijd-20000-vc)",
-   "ok": true,
-   "tekst": "staat op YouTube ingepland"
   },
   {
    "naam": "Stem en muziek (B1 + W3)",
@@ -2253,7 +2232,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:18: alles klopt"
+   "tekst": "laatste ronde 23:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2270,8 +2249,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-28 23:33",
-   "volgende": "2026-11-29 00:03"
+   "laatst": "2026-11-29 00:03",
+   "volgende": "2026-11-29 00:33"
   },
   "hype": {
    "aan": true,
@@ -2279,14 +2258,14 @@
    "volgende": "2026-11-29 08:30"
   },
   "bewaker": {
-   "aan": false,
+   "aan": true,
    "laatst": "2026-11-24 13:10",
    "volgende": "2026-11-29 00:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-28 23:18",
-   "volgende": "2026-11-28 23:48"
+   "laatst": "2026-11-28 23:48",
+   "volgende": "2026-11-29 00:18"
   },
   "titels": {
    "aan": true,
@@ -2300,14 +2279,14 @@
   "views_totaal": 4040,
   "video_aantal": 19,
   "week": {
-   "views": 712,
-   "uren": 140,
+   "views": 631,
+   "uren": 117,
    "abonnees": 3
   },
   "vorige_week": {
-   "views": 566,
-   "uren": 116,
-   "abonnees": 3
+   "views": 584,
+   "uren": 113,
+   "abonnees": 4
   },
   "recent": [
    {
@@ -2402,11 +2381,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-10-31",
-    "views": 33,
-    "abonnees": 0
-   },
    {
     "dag": "2026-11-01",
     "views": 65,
@@ -2539,13 +2513,13 @@
    }
   ],
   "maand": {
-   "views": 2308,
-   "uren": 441,
+   "views": 2275,
+   "uren": 434,
    "abonnees": 11
   },
   "vorige_maand": {
-   "views": 1451,
-   "uren": 404,
+   "views": 1493,
+   "uren": 408,
    "abonnees": 6
   },
   "jaar": {
@@ -2558,22 +2532,22 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1235,
+    "views": 1233,
     "uren": 276
    },
    {
     "id": "qFRyJ6twOzY",
     "titel": "Life on the Oregon Trail, 1846 | History for Sleep",
     "duur": "1:47:15",
-    "views": 350,
-    "uren": 27
+    "views": 344,
+    "uren": 24
    },
    {
     "id": "_4LgG7iUoy0",
     "titel": "Life Aboard the Titanic, April 1912 | History for Sleep",
     "duur": "2:27:47",
-    "views": 183,
-    "uren": 21
+    "views": 159,
+    "uren": 16
    }
   ],
   "partner": {
@@ -2583,10 +2557,10 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 15.5,
+   "tempo_uren_per_dag": 15.1,
    "tempo_abonnees_per_dag": 0.39,
-   "datum_uren": "2027-06-19",
-   "datum_abonnees": "2033-09-14"
+   "datum_uren": "2027-06-25",
+   "datum_abonnees": "2033-09-15"
   }
  },
  "kpi": {
@@ -2596,10 +2570,10 @@
    "totaal": 10,
    "procent": 30
   },
-  "fouten": 0,
+  "fouten": 2,
   "zelfcontrole": {
-   "goed": 12,
-   "totaal": 12
+   "goed": 9,
+   "totaal": 11
   }
  },
  "stappen": [
@@ -2619,12 +2593,13 @@
   "thumb": "thumbs/pearl-harbor-1941.jpg",
   "stap": 2,
   "stapnaam": "Beelden maken",
-  "voortgang": 99,
-  "detail": "88 van 88 beelden",
+  "voortgang": 92,
+  "detail": "81 van 88 beelden",
   "taken": [
    "routine zonder Claude",
    "beeldcontrole (Qwen2.5-VL + CLIP)",
-   "stem inspreken (OmniVoice)"
+   "stem inspreken (OmniVoice)",
+   "beelden maken (ComfyUI)"
   ],
   "eind": null
  },
@@ -2640,11 +2615,15 @@
   {
    "naam": "stem inspreken (OmniVoice)",
    "stap": -1
+  },
+  {
+   "naam": "beelden maken (ComfyUI)",
+   "stap": 2
   }
  ],
  "videokaart": {
-  "bezig_procent": 22,
-  "geheugen_mb": 993,
+  "bezig_procent": 98,
+  "geheugen_mb": 7009,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2687,12 +2666,6 @@
  "gpu_slot": false,
  "week": [
   {
-   "datum": "2026-11-28",
-   "plek": true,
-   "video": "How People Survived the Ice Age | History for Sleep",
-   "soort": "online"
-  },
-  {
    "datum": "2026-11-29",
    "plek": false,
    "video": "",
@@ -2727,6 +2700,12 @@
    "plek": false,
    "video": "",
    "soort": ""
+  },
+  {
+   "datum": "2026-12-05",
+   "plek": true,
+   "video": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
+   "soort": "bezig"
   }
  ],
  "logboek": [
@@ -2815,7 +2794,18 @@
    "klaar": false
   }
  ],
- "fouten": [],
+ "fouten": [
+  {
+   "tijd": "2026-11-29 00:03",
+   "tekst": "Zelfcontrole: Taak 'routine': niet gevonden",
+   "fout": true
+  },
+  {
+   "tijd": "2026-11-29 00:03",
+   "tekst": "Zelfcontrole: Taak 'scriptgenerator': niet gevonden",
+   "fout": true
+  }
+ ],
  "opgelost": [
   {
    "tijd": "2026-11-28 22:52",
@@ -2989,7 +2979,7 @@
   },
   {
    "map": "bethlehem",
-   "datum": "2026-12-19",
+   "datum": "2026-12-23",
    "reserve": false,
    "titel": "Life in Bethlehem, the First Christmas | History for Sleep",
    "status": "script-klaar (nieuwe opbouw, opbouw Sleepy 15 nov, 2026-11-15, Claude; opnieuw geschreven)",
@@ -3282,7 +3272,7 @@
   },
   {
    "map": "dansplaag-1518",
-   "datum": "2027-01-30",
+   "datum": "2026-12-26",
    "reserve": false,
    "titel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
    "status": "script-klaar (nieuwe opbouw, opbouw Sleepy 15 nov, 2026-11-15, Claude; NIEUW geschreven)",
@@ -3486,16 +3476,7 @@
    "soort": "online",
    "id": "z1E4tQDqMG0",
    "afspeellijst": "oudheid",
-   "opening": "scène",
-   "stappen": [
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "gereed": 100,
-   "thumb": "thumbs/ijstijd-20000-vc.jpg"
+   "opening": "scène"
   },
   {
    "map": "india-boeddha",
@@ -3621,7 +3602,7 @@
   },
   {
    "map": "kerst-loopgraven-1914",
-   "datum": "2026-12-12",
+   "datum": "2026-12-19",
    "reserve": false,
    "titel": "Christmas in the Trenches, 1914 | History for Sleep",
    "status": "script-klaar (nieuwe opbouw, opbouw Sleepy 12 nov, 2026-11-12, Claude)",
@@ -3723,7 +3704,7 @@
   },
   {
    "map": "londen-kerst-1843",
-   "datum": "2026-12-26",
+   "datum": "2026-12-12",
    "reserve": false,
    "titel": "Life in Victorian London at Christmas, 1843 | History for Sleep",
    "status": "script-klaar (nieuwe opbouw, opbouw Sleepy 15 nov, 2026-11-15, Claude; opnieuw geschreven)",
@@ -3969,11 +3950,11 @@
    "stappen": [
     true,
     true,
-    true,
+    false,
     true,
     false
    ],
-   "gereed": 80,
+   "gereed": 60,
    "thumb": "thumbs/pearl-harbor-1941.jpg"
   },
   {
@@ -4151,7 +4132,7 @@
   },
   {
    "map": "scott-antarctica-1912",
-   "datum": "2027-01-09",
+   "datum": "2026-12-09",
    "reserve": false,
    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
    "status": "script-klaar (nieuwe opbouw, opbouw Sleepy 15 nov, 2026-11-15, Claude)",
@@ -4357,7 +4338,7 @@
   },
   {
    "map": "troje",
-   "datum": "2027-02-13",
+   "datum": "2026-12-16",
    "reserve": false,
    "titel": "The Fall of Troy, 1200 BC | History for Sleep",
    "status": "script-klaar (nieuwe opbouw, opbouw Sleepy 18 nov, 2026-11-18, Claude; opnieuw geschreven; hype Griekse mythen/Odyssee)",
@@ -4914,14 +4895,14 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-11-28 23:34",
+  "bijgewerkt": "2026-11-29 00:09",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6656872,
-    "week": 160388622,
+    "5uur": 8318926,
+    "week": 162050675,
     "per_dag": {
-     "Sat 28-11": 30023493,
+     "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
@@ -4930,17 +4911,16 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 40463,
+    "stap_kost": 39607,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 103580827,
+    "week": 101630720,
     "per_dag": {
-     "Sat 21-11": 1548356,
-     "Sun 22-11": 47155278,
+     "Sun 22-11": 46753527,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
     },
@@ -4952,7 +4932,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 78,
+    "week_pct": 77,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
