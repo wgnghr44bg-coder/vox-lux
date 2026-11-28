@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-28 19:33",
+ "bijgewerkt": "2026-11-28 20:03",
  "kanalen": {
   "weken": [
    {
@@ -347,7 +347,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-11-28 15:45",
+  "bijgewerkt": "2026-11-28 20:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -435,7 +435,7 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": -1.1,
+    "pct": -0.7,
     "groot": false,
     "grens": 10
    },
@@ -488,28 +488,10 @@
      }
     ],
     "groot": false
-   },
-   {
-    "onderwerp": "Nvidia",
-    "punten": 3,
-    "bronnen": [
-     "MarketWatch"
-    ],
-    "wat": [
-     "record"
-    ],
-    "koppen": [
-     {
-      "titel": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories"
-     }
-    ],
-    "groot": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 61
+  "aantal_koppen": 56
  },
  "yt_swan": {
   "bijgewerkt": "2026-11-28 15:55",
@@ -2236,7 +2218,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "113 GB vrij"
+   "tekst": "112 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2251,7 +2233,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-28 19:33)"
+   "tekst": "draait nu (2026-11-28 20:03)"
   },
   {
    "naam": "Git",
@@ -2271,7 +2253,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 19:18: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 19:48: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2288,8 +2270,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-28 19:33",
-   "volgende": "2026-11-28 20:03"
+   "laatst": "2026-11-28 20:03",
+   "volgende": "2026-11-28 20:33"
   },
   "hype": {
    "aan": true,
@@ -2303,8 +2285,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-28 19:18",
-   "volgende": "2026-11-28 19:48"
+   "laatst": "2026-11-28 19:48",
+   "volgende": "2026-11-28 20:18"
   },
   "titels": {
    "aan": true,
@@ -2315,7 +2297,7 @@
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 25,
-  "views_totaal": 3959,
+  "views_totaal": 4040,
   "video_aantal": 18,
   "week": {
    "views": 563,
@@ -2415,7 +2397,7 @@
     "duur": "2:03:36",
     "privacy": "public",
     "publiceer": "2026-10-28T00:27:13Z",
-    "views": 1467,
+    "views": 1471,
     "verwerkt": "processed"
    }
   ],
@@ -2603,7 +2585,7 @@
   }
  },
  "kpi": {
-  "geplande": 2,
+  "geplande": 1,
   "runs": {
    "goed": 3,
    "totaal": 12,
@@ -2820,8 +2802,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-11-28 19:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:18: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-28 20:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:48: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4916,33 +4898,32 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-28 19:34",
+  "bijgewerkt": "2026-11-28 20:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 5578904,
-    "week": 153989847,
+    "5uur": 2497461,
+    "week": 153935086,
     "per_dag": {
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Sat 28-11": 23569958,
-     "Sat 21-11": 54761,
      "Sun 22-11": 4647735
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 48528,
+    "stap_kost": 46126,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 112399116,
+    "week": 111076418,
     "per_dag": {
-     "Sat 21-11": 10366644,
+     "Sat 21-11": 9043947,
      "Sun 22-11": 47155278,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
@@ -4955,7 +4936,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 85,
+    "week_pct": 84,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
