@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-28 19:03",
+ "bijgewerkt": "2026-11-28 19:33",
  "kanalen": {
   "weken": [
    {
@@ -2251,7 +2251,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-28 19:03)"
+   "tekst": "draait nu (2026-11-28 19:33)"
   },
   {
    "naam": "Git",
@@ -2271,7 +2271,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 18:48: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 19:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2288,8 +2288,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-28 19:03",
-   "volgende": "2026-11-28 19:33"
+   "laatst": "2026-11-28 19:33",
+   "volgende": "2026-11-28 20:03"
   },
   "hype": {
    "aan": true,
@@ -2299,17 +2299,17 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-11-24 13:10",
-   "volgende": "2026-11-28 19:10"
+   "volgende": "2026-11-28 20:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-28 18:48",
-   "volgende": "2026-11-28 19:18"
+   "laatst": "2026-11-28 19:18",
+   "volgende": "2026-11-28 19:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-11-28 17:25",
-   "volgende": "2026-11-28 19:25"
+   "laatst": "2026-11-28 19:25",
+   "volgende": "2026-11-28 21:25"
   }
  },
  "kanaal": {
@@ -2318,7 +2318,7 @@
   "views_totaal": 3959,
   "video_aantal": 18,
   "week": {
-   "views": 568,
+   "views": 563,
    "uren": 123,
    "abonnees": 3
   },
@@ -2542,7 +2542,7 @@
    },
    {
     "dag": "2026-11-24",
-    "views": 152,
+    "views": 147,
     "abonnees": 0
    },
    {
@@ -2552,7 +2552,7 @@
    }
   ],
   "maand": {
-   "views": 2164,
+   "views": 2159,
    "uren": 424,
    "abonnees": 11
   },
@@ -2562,7 +2562,7 @@
    "abonnees": 6
   },
   "jaar": {
-   "views": 4457,
+   "views": 4452,
    "uren": 850,
    "abonnees": 23
   },
@@ -2820,8 +2820,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-11-28 19:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 18:48: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-28 19:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4755,7 +4755,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-11-28 17:25",
+  "bijgewerkt": "2026-11-28 19:25",
   "titels": [
    {
     "map": "egypte-toetanchamon",
@@ -4916,33 +4916,33 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-28 19:04",
+  "bijgewerkt": "2026-11-28 19:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 5375567,
-    "week": 154371343,
+    "5uur": 5578904,
+    "week": 153989847,
     "per_dag": {
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Sat 28-11": 23366621,
-     "Sat 21-11": 639594,
+     "Sat 28-11": 23569958,
+     "Sat 21-11": 54761,
      "Sun 22-11": 4647735
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 50885,
+    "stap_kost": 48528,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 112843784,
+    "week": 112399116,
     "per_dag": {
-     "Sat 21-11": 10811313,
+     "Sat 21-11": 10366644,
      "Sun 22-11": 47155278,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
