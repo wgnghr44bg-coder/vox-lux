@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-28 18:03",
+ "bijgewerkt": "2026-11-28 18:33",
  "kanalen": {
   "weken": [
    {
@@ -215,6 +215,14 @@
         "youtube": "fqN3ZBbJ_tM"
        },
        {
+        "kanaal": "Market Doodle",
+        "datum": "2026-11-28",
+        "tijd": "18:15",
+        "titel": "What If GTA 6 Was Real Life? 🎮 #Shorts",
+        "stand": "online",
+        "youtube": "e9bXZ2wQiS0"
+       },
+       {
         "kanaal": "BlackswanVault",
         "datum": "2026-11-28",
         "tijd": "19:00",
@@ -228,14 +236,6 @@
         "tijd": "19:00",
         "titel": "Short: What If (nieuw onderwerp)",
         "stand": "onderwerp kiezen"
-       },
-       {
-        "kanaal": "Market Doodle",
-        "datum": "2026-11-28",
-        "tijd": "19:00",
-        "titel": "What If GTA 6 Was Real Life? #Shorts",
-        "stand": "gepland",
-        "youtube": "AA_YjRHlkQw"
        },
        {
         "kanaal": "Sleep Archives",
@@ -344,9 +344,7 @@
    "BlackswanVault": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za. Lange video 15:00, Short 17:00 NL. Short = EIGEN apart hype-onderwerp (niet geknipt uit de lange video). Alleen echte hype; geen goed onderwerp = dag overslaan.",
    "Market Doodle": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za lange What If-video 17:00 NL. ELKE DAG een Short 19:00 NL met een EIGEN nieuw What If-onderwerp, liefst in de lijn van de lange video (eigenaar 24 nov: 3 lang per week + elke dag Short; rond 22 dec evalueren). Simpele 2D, gezinnetje, Engels."
   },
-  "fouten": [
-   "NOIRTRACES: YouTube niet te lezen (HTTPSConnectionPool(host='oauth2.googleapis.com', port=443):)"
-  ]
+  "fouten": []
  },
  "nieuws": {
   "bijgewerkt": "2026-11-28 15:45",
@@ -2253,7 +2251,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-28 18:03)"
+   "tekst": "draait nu (2026-11-28 18:33)"
   },
   {
    "naam": "Git",
@@ -2273,7 +2271,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 17:48: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 18:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2290,8 +2288,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-28 18:03",
-   "volgende": "2026-11-28 18:33"
+   "laatst": "2026-11-28 18:33",
+   "volgende": "2026-11-28 19:03"
   },
   "hype": {
    "aan": true,
@@ -2301,12 +2299,12 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-11-24 13:10",
-   "volgende": "2026-11-28 18:10"
+   "volgende": "2026-11-28 19:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-28 17:48",
-   "volgende": "2026-11-28 18:18"
+   "laatst": "2026-11-28 18:18",
+   "volgende": "2026-11-28 18:48"
   },
   "titels": {
    "aan": true,
@@ -2317,7 +2315,7 @@
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 25,
-  "views_totaal": 3959,
+  "views_totaal": 4040,
   "video_aantal": 18,
   "week": {
    "views": 568,
@@ -2649,7 +2647,7 @@
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 1486,
+  "geheugen_mb": 1688,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2822,8 +2820,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-11-28 18:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 17:48: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-28 18:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 18:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4918,33 +4916,33 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-28 18:04",
+  "bijgewerkt": "2026-11-28 18:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6731577,
-    "week": 153859873,
+    "5uur": 5797534,
+    "week": 154371343,
     "per_dag": {
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Sat 28-11": 22774861,
-     "Sat 21-11": 719884,
+     "Sat 28-11": 23366621,
+     "Sat 21-11": 639594,
      "Sun 22-11": 4647735
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 53659,
+    "stap_kost": 51756,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 112918298,
+    "week": 112843784,
     "per_dag": {
-     "Sat 21-11": 10885827,
+     "Sat 21-11": 10811313,
      "Sun 22-11": 47155278,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
@@ -4957,7 +4955,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 86,
+    "week_pct": 85,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
