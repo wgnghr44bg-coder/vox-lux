@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-28 23:03",
+ "bijgewerkt": "2026-11-28 23:33",
  "kanalen": {
   "weken": [
    {
@@ -2233,7 +2233,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-28 23:03)"
+   "tekst": "draait nu (2026-11-28 23:33)"
   },
   {
    "naam": "Git",
@@ -2252,8 +2252,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": false,
-   "tekst": "laatste ronde 22:48: 1 ding(en) klopt niet, zie meldingen"
+   "ok": true,
+   "tekst": "laatste ronde 23:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2270,8 +2270,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-28 23:03",
-   "volgende": "2026-11-28 23:33"
+   "laatst": "2026-11-28 23:33",
+   "volgende": "2026-11-29 00:03"
   },
   "hype": {
    "aan": true,
@@ -2281,17 +2281,17 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-11-24 13:10",
-   "volgende": "2026-11-28 23:10"
+   "volgende": "2026-11-29 00:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-28 22:48",
-   "volgende": "2026-11-28 23:18"
+   "laatst": "2026-11-28 23:18",
+   "volgende": "2026-11-28 23:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-11-28 21:25",
-   "volgende": "2026-11-28 23:25"
+   "laatst": "2026-11-28 23:25",
+   "volgende": "2026-11-29 01:25"
   }
  },
  "kanaal": {
@@ -2558,7 +2558,7 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1236,
+    "views": 1235,
     "uren": 276
    },
    {
@@ -2596,9 +2596,9 @@
    "totaal": 10,
    "procent": 30
   },
-  "fouten": 1,
+  "fouten": 0,
   "zelfcontrole": {
-   "goed": 11,
+   "goed": 12,
    "totaal": 12
   }
  },
@@ -2643,8 +2643,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 758,
+  "bezig_procent": 22,
+  "geheugen_mb": 993,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2731,12 +2731,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-11-25 15:45",
-   "tekst": "nieuwswacht: GROOT S&P 500 (2026-11-25): -3.1% op één dag -> BlackswanVault-video? (eigenaar beslist)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-11-26 04:43",
    "tekst": "ntfy-seintje verstuurd: Grote hype: BlackswanVault - Short",
    "fout": false,
@@ -2813,15 +2807,15 @@
    "tekst": "eigenaar: Sleep Archives op pauze (keten bevroren, bewaker uit).",
    "fout": false,
    "klaar": false
-  }
- ],
- "fouten": [
+  },
   {
-   "tijd": "2026-11-28 23:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 22:48: 1 ding(en) klopt niet, zie meldingen",
-   "fout": true
+   "tijd": "2026-11-28 23:18",
+   "tekst": "sitecontrole: opgelost: de keten maakt nog pearl-harbor-1941, maar dat staat niet bij 'daarna' op de site",
+   "fout": false,
+   "klaar": false
   }
  ],
+ "fouten": [],
  "opgelost": [
   {
    "tijd": "2026-11-28 22:52",
@@ -4759,7 +4753,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-11-28 21:25",
+  "bijgewerkt": "2026-11-28 23:25",
   "titels": [
    {
     "map": "egypte-toetanchamon",
@@ -4917,35 +4911,35 @@
     "bekeken": "2026-11-28"
    }
   ],
-  "model": "niet nodig"
+  "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-11-28 23:04",
+  "bijgewerkt": "2026-11-28 23:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3997973,
-    "week": 157137962,
+    "5uur": 6656872,
+    "week": 160388622,
     "per_dag": {
+     "Sat 28-11": 30023493,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Sat 28-11": 26772833,
      "Sun 22-11": 4647735
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 44326,
+    "stap_kost": 40463,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 105214371,
+    "week": 103580827,
     "per_dag": {
-     "Sat 21-11": 3181900,
+     "Sat 21-11": 1548356,
      "Sun 22-11": 47155278,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
@@ -4958,7 +4952,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 80,
+    "week_pct": 78,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
