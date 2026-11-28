@@ -79,3 +79,12 @@ Eigenaar opent dagelijks Claude voor onderwerp en akkoord; zonder Claude maakt d
 - Uploaden op **ma, wo, za**: lange video 15:00 NL, Short 17:00 NL.
 - De Short krijgt een **eigen, apart hype-onderwerp** (niet geknipt uit de lange video van die dag), zodat er twee nieuwsonderwerpen per dag zijn.
 - Geen goed onderwerp = dag overslaan (geen slechte video's).
+
+## Studio-regels (28 nov 2026, uit Ask Studio; zie STUDIO-ADVIES.md, elke maandag bijgewerkt door de automaat)
+- **Volledig automatisch (eigenaar 28 nov: "wel helemaal automatisch"):** taak `blackswan-automaat` kiest bij hype zelf onderwerp, maakt video/Short, uploadt privé met publishAt en stuurt een ntfy-seintje (`tools/doodle_seintje.py aankondig <id> <mp4> "<titel>" swan`, met Nee-knop). Geen reactie = vanzelf online. Geen OK meer nodig. Log: `AUTOMAAT-LOG.md`.
+- **Tijd:** lange video 17:00 NL, Short 18:30 NL (venster 17-19 NL werkt het best). Niet 's avonds laat of 's ochtends.
+- **Onderwerp:** verhalen over techbedrijven en hun leiders (Nvidia/Jensen, AI-bubbel, datacenters, "smart money" dat uitstapt) boven breed macronieuws (Black Friday, inflatie).
+- **Lange video, eerste 10 s:** meteen de kernvraag + bewijs of citaat in beeld. Geen logo, geen aanloop.
+- **Short, seconde 0:** scherpe stelling + beweging + ondertiteling vanaf frame 1; doel ≥ 65% bleef kijken. Liefst een hard contrast ("$100B spent. $3B earned.").
+- **Thumbnail v3** (vervangt v2 voor nieuwe video's): donkerblauw/antraciet verloop met vignet i.p.v. vlak zwart; één accentkleur alleen voor het signaalwoord; 2-3 woorden die de titel aanvullen (niet herhalen), iets ruimer lettertype; gezicht close-up met oogcontact of duidelijke emotie en randlicht; GEEN logo linksboven; onderwerp reikt over het midden, tekst er strak naast. Bouw op `video6/thumb_v2.py` → `thumb_v3.py`.
+- **Titel:** kort (± 40 tekens), spanning of vraag, menselijk verhaal ("The Man Who Built NVIDIA Just Walked Away" had 8,4% CTR).

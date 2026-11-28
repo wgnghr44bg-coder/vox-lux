@@ -5,7 +5,7 @@ Alles gaat automatisch: de video wordt gemaakt, door de poort gehaald en PRIVÉ 
 "Bekijk" en "Nee, niet plaatsen". Zegt hij niets, dan zet YouTube hem zelf op de geplande tijd openbaar.
 Drukt hij op Nee, dan haalt `wacht` (Taakplanner, elke 5 min) de geplande tijd weg: de video blijft privé.
 
-  python tools/doodle_seintje.py aankondig <videoId> <video-720.mp4> "Titel"   # na upload met --publish-at
+  python tools/doodle_seintje.py aankondig <videoId> <video-720.mp4> "Titel" [doodle|swan]   # na upload met --publish-at
   python tools/doodle_seintje.py wacht                                          # kijkt of er Nee is gedrukt
   python tools/doodle_seintje.py test                                           # proefbericht met knoppen
 
@@ -18,6 +18,8 @@ import requests
 
 NL = ZoneInfo("Europe/Amsterdam")
 STAAT = Path.home() / ".doodle-wacht.json"          # welke video's wachten op hun geplande tijd
+KANALEN = {"doodle": ("Market Doodle", "YT_REFRESH_TOKEN_ALTERAQON", "Short"),
+           "swan": ("BlackswanVault", "YT_WHATIF_REFRESH_TOKEN", "Video")}   # 28 nov: BlackswanVault ook automatisch
 KANAAL = "Market Doodle"
 API = "https://www.googleapis.com/youtube/v3/videos"
 LOG = Path(__file__).resolve().parent.parent / "kanalen" / "marketdoodle" / "AUTOMAAT-LOG.md"
@@ -41,10 +43,10 @@ def bewaar(s):
     STAAT.write_text(json.dumps(s, indent=1))
 
 
-def yt_token():
+def yt_token(k="doodle"):
     r = requests.post("https://oauth2.googleapis.com/token", data={
         "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
-        "refresh_token": os.environ["YT_REFRESH_TOKEN_ALTERAQON"], "grant_type": "refresh_token"}, timeout=60)
+        "refresh_token": os.environ[KANALEN[k][1]], "grant_type": "refresh_token"}, timeout=60)
     r.raise_for_status(); return r.json()["access_token"]
 
 
@@ -74,8 +76,9 @@ def knoppen(vid):
             f"http, Nee niet plaatsen, https://ntfy.sh/{topic()}-nee, method=POST, body=nee {vid}, clear=true")
 
 
-def aankondig(vid, mp4, titel):
-    tok = yt_token(); v = video(tok, vid)
+def aankondig(vid, mp4, titel, k="doodle"):
+    KANAAL, _, soort = KANALEN[k]
+    tok = yt_token(k); v = video(tok, vid)
     if not v: sys.exit(f"video {vid} niet gevonden")
     kan, st = v["snippet"]["channelTitle"], v["status"]
     if kan != KANAAL: sys.exit(f"FOUT: video staat op '{kan}', niet op {KANAAL}")
@@ -86,8 +89,8 @@ def aankondig(vid, mp4, titel):
     tekst = (f"{titel}\nGaat om {tijd:%H:%M} vanzelf online op {KANAAL} (YouTube).\n"
              f"Niet goed? Druk op 'Nee niet plaatsen', dan blijft hij privé.\n"
              f"TikTok: de video zit hierbij, die kun je zelf plaatsen.")
-    code = stuur(f"Short klaar: om {tijd:%H:%M} online", tekst, knoppen(vid), mp4)
-    s = staat(); s["wacht"][vid] = {"titel": titel, "publishAt": st["publishAt"]}; bewaar(s)
+    code = stuur(f"{KANAAL}: {soort} klaar, om {tijd:%H:%M} online", tekst, knoppen(vid), mp4)
+    s = staat(); s["wacht"][vid] = {"titel": titel, "publishAt": st["publishAt"], "kanaal": k}; bewaar(s)
     log(f"aangekondigd {vid} '{titel}' voor {tijd:%d-%m %H:%M} (ntfy {code})")
     print("ntfy", code)
 
@@ -105,11 +108,10 @@ def wacht():
             if len(delen) == 2 and delen[0].lower() == "nee": nee.add(delen[1])
             s["gezien"].append(m["id"])
     s["gezien"] = s["gezien"][-200:]
-    tok = None
     for vid in list(s["wacht"]):
-        info = s["wacht"][vid]
+        info = s["wacht"][vid]; k = info.get("kanaal", "doodle"); KANAAL = KANALEN[k][0]
         if vid in nee:
-            tok = tok or yt_token(); v = video(tok, vid)
+            tok = yt_token(k); v = video(tok, vid)
             if v and v["snippet"]["channelTitle"] == KANAAL:
                 st = v["status"]
                 nieuw = {"privacyStatus": "private", "embeddable": st.get("embeddable", True),
@@ -132,7 +134,7 @@ def wacht():
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    if a[:1] == ["aankondig"]: aankondig(a[1], a[2], a[3])
+    if a[:1] == ["aankondig"]: aankondig(a[1], a[2], a[3], a[4] if len(a) > 4 else "doodle")
     elif a[:1] == ["wacht"]: wacht()
     elif a[:1] == ["test"]:
         print(stuur("Proef: zo ziet het seintje eruit",
