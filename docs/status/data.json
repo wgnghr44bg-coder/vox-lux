@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 04:33",
+ "bijgewerkt": "2026-11-29 05:03",
  "kanalen": {
   "weken": [
    {
@@ -2464,7 +2464,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 04:33)"
+   "tekst": "draait nu (2026-11-29 05:03)"
   },
   {
    "naam": "Git",
@@ -2479,7 +2479,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:18: alles klopt"
+   "tekst": "laatste ronde 04:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2496,8 +2496,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 04:33",
-   "volgende": "2026-11-29 05:03"
+   "laatst": "2026-11-29 05:03",
+   "volgende": "2026-11-29 05:33"
   },
   "hype": {
    "aan": true,
@@ -2511,8 +2511,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 04:18",
-   "volgende": "2026-11-29 04:48"
+   "laatst": "2026-11-29 04:48",
+   "volgende": "2026-11-29 05:18"
   },
   "titels": {
    "aan": true,
@@ -2870,7 +2870,7 @@
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 605,
+  "geheugen_mb": 608,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -5141,19 +5141,19 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 04:33",
+  "bijgewerkt": "2026-11-29 05:03",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2647760,
-    "week": 158634094,
+    "5uur": 985706,
+    "week": 158567946,
     "per_dag": {
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Sun 22-11": 245448,
+     "Sun 22-11": 179301,
      "Sun 29-11": 985706
     },
     "script_kost": 0,
@@ -5165,9 +5165,9 @@
    {
     "account": "account2",
     "5uur": 0,
-    "week": 86899397,
+    "week": 82938574,
     "per_dag": {
-     "Sun 22-11": 32022204,
+     "Sun 22-11": 28061381,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
     },
@@ -5179,7 +5179,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 66,
+    "week_pct": 63,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
