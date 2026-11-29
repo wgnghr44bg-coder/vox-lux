@@ -6,8 +6,8 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 ## Vaste lessen
 (bijgehouden door de Studio-ronde; de automaat past ze bij elke run toe)
 1. **Geen kerst- of feestdagverhalen als hoofdonderwerp.** Shorts-scan 29 nov: kerstverhalen halen maar ±2k weergaven per dag, er zijn geen kleine winnaars, en onze kerst-short bleef op 2 views.
-2. **Kies "In this world/town, everyone ..." met één gekke, zichtbare regel.** Scan: ±170k per dag, kleine kanalen winnen. Voorbeelden: "Everyone Lives On An Airplane", "We Jump Every Nine Seconds", "Everybody Lives Inside a KEYBOARD", "Everyone's Forehead Shows Who They Love".
-3. **Game-cultuur trekt het hardst.** GTA 6-verhalen halen ±344k per dag, met 21 kleine winnaars, bv. "GTA 6 comes out but you have school tomorrow" (44M). Een game-hype in onze eigen blokwereld mag, maar zonder logo's of figuren uit de game.
+2. **Altijd "In this town, ..." (eigenaar 29 nov: "ik wil in this town").** Kies één gekke regel die je ziet, net zo absurd als de best bekeken "everyone ..."-video's (scan ±170k per dag), maar altijd in de vorm "In this town, everyone ... (except me)". Voorbeelden: "In this town, everyone lives on an airplane", "In this town, everyone jumps every nine seconds".
+3. **Game-cultuur trekt het hardst, ook in de vorm "In this town, ...".** GTA 6-verhalen halen ±344k per dag, met 21 kleine winnaars, bv. "GTA 6 comes out but you have school tomorrow" (44M). Een game-hype in onze eigen blokwereld mag, maar zonder logo's of figuren uit de game.
 4. **Vermijd zwakke thema's:** "every time you lie", superkrachten en school-drama (2-15k per dag).
 
 ## Shorts-niche-scan 2026-11-29 (YouTube, laatste 14 dagen, VS/Engels)
