@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 16:33",
+ "bijgewerkt": "2026-11-29 17:03",
  "kanalen": {
   "weken": [
    {
@@ -2143,7 +2143,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 16:33)"
+   "tekst": "draait nu (2026-11-29 17:03)"
   },
   {
    "naam": "Git",
@@ -2158,7 +2158,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 16:18: alles klopt"
+   "tekst": "laatste ronde 16:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2175,8 +2175,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 16:33",
-   "volgende": "2026-11-29 17:03"
+   "laatst": "2026-11-29 17:03",
+   "volgende": "2026-11-29 17:33"
   },
   "hype": {
    "aan": true,
@@ -2190,8 +2190,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 16:18",
-   "volgende": "2026-11-29 16:48"
+   "laatst": "2026-11-29 16:48",
+   "volgende": "2026-11-29 17:18"
   },
   "titels": {
    "aan": true,
@@ -2524,7 +2524,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beelden en geluid samenvoegen",
+   "beweging en hoofdstuktitels",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2539,7 +2539,7 @@
    "stap": 4
   },
   {
-   "naam": "beelden en geluid samenvoegen",
+   "naam": "beweging en hoofdstuktitels",
    "stap": 4
   },
   {
@@ -2549,7 +2549,7 @@
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 763,
+  "geheugen_mb": 822,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -4826,14 +4826,14 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 16:34",
+  "bijgewerkt": "2026-11-29 17:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 20299451,
-    "week": 188777216,
+    "5uur": 20829079,
+    "week": 191489527,
     "per_dag": {
-     "Sun 29-11": 31374276,
+     "Sun 29-11": 34086587,
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
@@ -4842,16 +4842,16 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 32726,
+    "stap_kost": 33731,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 69641286,
+    "week": 68851384,
     "per_dag": {
-     "Sun 22-11": 14764093,
+     "Sun 22-11": 13974191,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
     },
@@ -4863,7 +4863,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 53,
+    "week_pct": 52,
     "week_scripts_over": null,
     "week_stappen_over": null
    }

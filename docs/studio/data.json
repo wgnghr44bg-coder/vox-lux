@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29T16:53:17+01:00",
+ "bijgewerkt": "2026-11-29T17:04:05+01:00",
  "kanalen": [
   {
    "id": "doodle",
@@ -131,7 +131,7 @@
    ],
    "stap": "video",
    "tekst": "Slaapvideo wordt gemaakt",
-   "sinds": "2026-11-29T16:53:17"
+   "sinds": "2026-11-29T17:04:05"
   },
   {
    "id": "towns",
@@ -142,14 +142,16 @@
    "maakt": "elke dag 13:00",
    "abonnees": 0,
    "weergaven": 1,
-   "videos": 0,
-   "laatste": [],
-   "volgende": [
+   "videos": 1,
+   "laatste": [
     {
      "titel": "In this town, Santa checks the naughty list every single night",
-     "tijd": "2026-11-29T16:00:00Z"
+     "tijd": "2026-11-29T16:00:00Z",
+     "id": "6zCv4d0bcdM",
+     "views": 0
     }
    ],
+   "volgende": [],
    "stap": "wacht",
    "tekst": "Rust. Maakt elke dag 13:00",
    "sinds": null
