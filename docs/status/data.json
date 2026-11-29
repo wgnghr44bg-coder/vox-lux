@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 19:33",
+ "bijgewerkt": "2026-11-29 20:03",
  "kanalen": {
   "weken": [
    {
@@ -355,7 +355,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-11-29 15:45",
+  "bijgewerkt": "2026-11-29 20:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -443,7 +443,7 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": 1.1,
+    "pct": 2.1,
     "groot": false,
     "grens": 10
    },
@@ -481,7 +481,7 @@
    }
   ],
   "groot": [],
-  "aantal_koppen": 39
+  "aantal_koppen": 38
  },
  "yt_swan": {
   "bijgewerkt": "2026-11-29 15:56",
@@ -2093,7 +2093,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "112 GB vrij"
+   "tekst": "109 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2108,7 +2108,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 19:33)"
+   "tekst": "draait nu (2026-11-29 20:03)"
   },
   {
    "naam": "Git",
@@ -2123,7 +2123,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 19:18: alles klopt"
+   "tekst": "laatste ronde 19:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2140,8 +2140,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 19:33",
-   "volgende": "2026-11-29 20:03"
+   "laatst": "2026-11-29 20:03",
+   "volgende": "2026-11-29 20:33"
   },
   "hype": {
    "aan": true,
@@ -2155,8 +2155,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 19:18",
-   "volgende": "2026-11-29 19:48"
+   "laatst": "2026-11-29 19:48",
+   "volgende": "2026-11-29 20:18"
   },
   "titels": {
    "aan": true,
@@ -2258,7 +2258,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 172,
+    "views": 178,
     "verwerkt": "processed"
    },
    {
@@ -2489,7 +2489,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beweging en hoofdstuktitels",
+   "16mm-look",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2504,7 +2504,7 @@
    "stap": 4
   },
   {
-   "naam": "beweging en hoofdstuktitels",
+   "naam": "16mm-look",
    "stap": 4
   },
   {
@@ -4021,10 +4021,10 @@
     true,
     true,
     true,
-    false,
+    true,
     false
    ],
-   "gereed": 60,
+   "gereed": 80,
    "thumb": "thumbs/scott-antarctica-1912.jpg"
   },
   {
@@ -4770,14 +4770,14 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 19:33",
+  "bijgewerkt": "2026-11-29 20:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 12141669,
-    "week": 194155463,
+    "5uur": 8978625,
+    "week": 195917802,
     "per_dag": {
-     "Sun 29-11": 36752523,
+     "Sun 29-11": 38514862,
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
@@ -4786,18 +4786,18 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 34329,
+    "stap_kost": 34799,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 59756638,
+    "week": 58077822,
     "per_dag": {
-     "Sun 22-11": 4879445,
      "Mon 23-11": 39741706,
-     "Tue 24-11": 15135487
+     "Tue 24-11": 15135487,
+     "Sun 22-11": 3200629
     },
     "script_kost": 0,
     "metingen": 0,
@@ -4807,7 +4807,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 45,
+    "week_pct": 44,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
