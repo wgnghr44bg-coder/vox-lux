@@ -509,3 +509,9 @@ ValueError: empty separator)
 - 2026-11-29 23:59 routine-lokaal: londen-kerst-1843: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën
 - 2026-11-30 00:07 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
 - 2026-11-30 00:16 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
+- 2026-11-30 00:16 bewaker: keten gestart voor londen-kerst-1843
+- 2026-11-30 00:16 routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)
+- 2026-11-30 00:28 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)
+- 2026-11-30 00:28 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
+- 2026-11-30 00:37 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
+- 2026-11-30 00:39 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
