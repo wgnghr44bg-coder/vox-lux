@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 17:03",
+ "bijgewerkt": "2026-11-29 17:33",
  "kanalen": {
   "weken": [
    {
@@ -262,7 +262,7 @@
         "datum": "2026-11-29",
         "tijd": "17:30",
         "titel": "What If You Earned $1 Every Second? 💸",
-        "stand": "gepland",
+        "stand": "online",
         "youtube": "aAyN2icMqqk"
        },
        {
@@ -2143,7 +2143,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 17:03)"
+   "tekst": "draait nu (2026-11-29 17:33)"
   },
   {
    "naam": "Git",
@@ -2158,7 +2158,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 16:48: alles klopt"
+   "tekst": "laatste ronde 17:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2175,8 +2175,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 17:03",
-   "volgende": "2026-11-29 17:33"
+   "laatst": "2026-11-29 17:33",
+   "volgende": "2026-11-29 18:03"
   },
   "hype": {
    "aan": true,
@@ -2185,18 +2185,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-29 16:10",
-   "volgende": "2026-11-29 17:10"
+   "laatst": "2026-11-29 17:10",
+   "volgende": "2026-11-29 18:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 16:48",
-   "volgende": "2026-11-29 17:18"
+   "laatst": "2026-11-29 17:18",
+   "volgende": "2026-11-29 17:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-11-29 15:25",
-   "volgende": "2026-11-29 17:25"
+   "laatst": "2026-11-29 17:25",
+   "volgende": "2026-11-29 19:25"
   }
  },
  "kanaal": {
@@ -4655,7 +4655,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-11-29 15:25",
+  "bijgewerkt": "2026-11-29 17:25",
   "titels": [
    {
     "map": "crisis-1933",
@@ -4826,14 +4826,14 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 17:04",
+  "bijgewerkt": "2026-11-29 17:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 20829079,
-    "week": 191489527,
+    "5uur": 17889166,
+    "week": 191851613,
     "per_dag": {
-     "Sun 29-11": 34086587,
+     "Sun 29-11": 34448673,
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
@@ -4842,16 +4842,16 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 33731,
+    "stap_kost": 34007,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 68851384,
+    "week": 67833462,
     "per_dag": {
-     "Sun 22-11": 13974191,
+     "Sun 22-11": 12956269,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
     },
@@ -4863,7 +4863,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 52,
+    "week_pct": 51,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
