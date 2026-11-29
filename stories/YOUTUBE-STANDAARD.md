@@ -156,27 +156,20 @@ the Coldest Nights", "What Did Medieval Peasants Do All Day".
 - Een video die eenmaal openbaar is: titel/thumbnail aanpassen in Studio, **niet**
   verwijderen en opnieuw uploaden (dan begint hij weer bij nul).
 
-## Beschrijving (Engels, rustige toon)
+## Beschrijving (Engels, rustige toon) – KORT (eigenaar 29 nov 2026, `kanalen/TEKST-REGELS.md`)
 ```
-Drift off to the story of <onderwerp in één zin: wat, waar, wanneer>.
-(Eerste regel = wat je in de zoekresultaten ziet: laat "history for sleep" of
-"sleep documentary" er liefst in terugkomen.)
-<2 zinnen over wat de kijker meemaakt in het verhaal.>
-
-A calm, slow-paced history documentary for sleep and relaxation. No loud
-sounds, no jump scares, just a gentle voice, soft 432 Hz background music
-with smooth, gentle rain sounds and softly changing images.
+Drift off to the story of <onderwerp in één zin: wat, waar, wanneer>. A calm history for sleep.
 
 Chapters
 0:00:00 <eerste hoofdstuk>
 <tijd> <hoofdstuk>   ← uit tijdlijn-pauzes.tsv (de tijden mét extra pauzes!), 10–15 stuks
 
-#sleepdocumentary #<onderwerp> #historyforsleep #sleepstory #rainsounds #432hz #boringhistory #bedtimestory #fallasleep #relaxinghistory #sleepsounds #sleepmusic #<3 onderwerp-hashtags, samen precies 15>
+#sleepdocumentary #historyforsleep #sleepstory #<onderwerp> #432hz
 ```
+- Hooguit 300 tekens lopende tekst (hoofdstukken tellen niet mee); geen lange vaste alinea meer.
 - Eerste hoofdstuk altijd op 0:00:00, minstens 3 hoofdstukken, elk ≥ 10 s.
-- **Geen bronnenzin** ("The story is based on historical sources ...") meer (eigenaar, 31 okt 2026).
-- **Precies 15 hashtags** (eigenaar 31 okt 2026: "zet er wat meer virale # bij"): bij meer dan 15 negeert
-  YouTube ze allemaal. Altijd #rainsounds en #432hz erin (de achtergrond is 432 Hz + regen).
+- **3-5 hashtags** (vervangt de oude regel "precies 15", eigenaar 29 nov 2026). Geen bronnenzin.
+- `tools/youtube_upload.py` kort een te lange beschrijving vanzelf in.
 
 ## Tags
 Altijd: `history for sleep, boring history for sleep, sleep documentary, bedtime story,

@@ -136,11 +136,20 @@ def main() -> None:
                         help="JPG/PNG up to 2 MB, set after upload (channel must be verified)")
     args = parser.parse_args()
 
+    # tekstregels voor alle kanalen (eigenaar 29 nov 2026): geen # in de titel, beschrijving kort + 3-5 hashtags
+    sys.path.insert(0, str(Path(__file__).parent))
+    import tekstregels
+    beschr = args.description_file.read_text(encoding="utf-8") if args.description_file else ""
+    if any(f.startswith("TITEL") for f in tekstregels.controleer(args.title, beschr)):
+        sys.exit(f"GEWEIGERD: geen # in de titel ({args.title!r}); hashtags horen onderaan de beschrijving")
+    if tekstregels.controleer(args.title, beschr):
+        beschr = tekstregels.kort(beschr)
+        print("beschrijving ingekort volgens tekstregels.py:", tekstregels.controleer(args.title, beschr) or "nu goed")
+
     metadata = {
         "snippet": {
             "title": args.title[:100],
-            "description": args.description_file.read_text(encoding="utf-8")
-            if args.description_file else "",
+            "description": beschr,
             "tags": [t.strip() for t in args.tags.split(",") if t.strip()],
             "categoryId": args.category,
             "defaultLanguage": args.language,

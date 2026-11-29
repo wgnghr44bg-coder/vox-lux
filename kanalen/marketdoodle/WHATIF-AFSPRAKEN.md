@@ -244,3 +244,5 @@ Overzicht: `proef-pop-short/gebaren.jpg` (maken met `gebaren_demo.py`). Kies per
 
 ## Titels (eigenaar 29 nov 2026)
 - Geen #Shorts (of een andere #) in de titel van een Short. Hashtags alleen onderaan de beschrijving. `tools/shortregels.py` keurt een titel met # af.
+
+- **Tekstregels alle kanalen (eigenaar 29 nov):** titel zonder #, beschrijving en TikTok-tekst kort (max 300 tekens) met 3-5 hashtags. Zie `kanalen/TEKST-REGELS.md`; `tools/youtube_upload.py` bewaakt het.

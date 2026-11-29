@@ -71,11 +71,11 @@ GELUID = ("A calm, slow-paced history documentary for sleep and relaxation. No l
           "softly changing images in the glow of the fire and gently drifting embers. Let the story carry you gently into sleep.")
 bf = m / "youtube-beschrijving.txt"
 bt = bf.read_text(encoding="utf-8")
-oud_alinea = re.search(r"A calm, slow-paced history documentary.*?(?=\n\s*\n|\Z)", bt, re.S)
-if oud_alinea:
-    bt = bt.replace(oud_alinea.group(0), GELUID)
-elif GELUID not in bt:
-    bt = bt.replace("\nChapters", "\n" + GELUID + "\n\nChapters", 1) if "\nChapters" in bt else bt.rstrip() + "\n\n" + GELUID + "\n"
+# eigenaar 29 nov 2026: beschrijving kort (kanalen/TEKST-REGELS.md): de lange vaste alinea gaat eruit, tekstregels.kort maakt de rest kort
+sys.path.insert(0, str(HIER))
+import tekstregels
+bt = re.sub(r"\n?A calm, slow-paced history documentary.*?(?=\n\s*\n|\Z)", "", bt, flags=re.S)
+bt = tekstregels.kort(bt) if tekstregels.controleer("", bt) else bt
 bf.write_text(bt, encoding="utf-8")
 uit = subprocess.run([sys.executable, str(HIER / "youtube_upload.py"), str(a.video), "--title", titel,
                       "--description-file", str(m / "youtube-beschrijving.txt"), "--tags", TAGS + (", " + a.tags if a.tags else ""),

@@ -76,3 +76,5 @@ dit; `tools/routine_lokaal.py` draait die controle vóór elke video en begint n
 - **Thumbnail:** donker en dromerig, één warm lichtpunt, een mens bij vuur of in een warme schuilplaats in plaats van een stilleven; tekst = een sfeerzin ("THE FROZEN NIGHT"), het jaartal klein in een goudkleurig kader.
 - **Titel:** zet de luisteraar in de plek: "A Quiet Winter in Plymouth, 1621 | History for Sleep" in plaats van "The First Thanksgiving, Plymouth 1621".
 - **Tijd en ritme blijven:** 1 per week, za 21:00 NL (past in het venster 20:00-23:30 dat Studio aanraadt).
+
+- **Tekstregels alle kanalen (eigenaar 29 nov):** titel zonder #, beschrijving en TikTok-tekst kort (max 300 tekens) met 3-5 hashtags. Zie `kanalen/TEKST-REGELS.md`; `tools/youtube_upload.py` bewaakt het.
