@@ -104,7 +104,7 @@ function teken(){
   let x,y,hoog=-40;
   if(act){const[sx,sy]=ST[k.stap];x=sx+OFF[k.id][0];y=sy+OFF[k.id][1];document.getElementById("st-"+k.stap)?.classList.add("on");
    const n=bezet[k.stap]=(bezet[k.stap]||0)+1;hoog=-40-(n-1)*19;}           // tweede robot op dezelfde plek: ballon hoger
-  else{x=hx+(hx<200?30:-30);y=hy+(hy<200?48:-42)}
+  else{x=hx+(hx<200?44:-44);y=hy+(hy<200?50:-62)}
   const tekst=act?(k.tekst||NL[k.stap]):"";
   const bw=Math.min(150,8+tekst.length*5.1);
   bt+=`<g class="bot ${act?"loopt":"rust"}" data-id="${k.id}" data-x="${x}" data-y="${y}" style="transform:translate(${eerste?hx:x}px,${eerste?hy:y}px)">
