@@ -502,3 +502,10 @@ ValueError: empty separator)
 - 2026-11-29 13:48 sitecontrole: NIET GOED: de stand van het partnerprogramma (kijkuren/abonnees) staat niet op de site
 - 2026-11-29 14:18 sitecontrole: opgelost: de stand van het partnerprogramma (kijkuren/abonnees) staat niet op de site
 - 2026-11-29 21:08 routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
+- 2026-11-29 23:56 routine-lokaal: londen-kerst-1843: 1 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 082
+- 2026-11-29 23:56 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)
+- 2026-11-29 23:56 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
+- 2026-11-29 23:56 routine-lokaal: londen-kerst-1843: beelden-wachter: 1 beelden lijken op een ander beeld (084), nieuwe maken
+- 2026-11-29 23:59 routine-lokaal: londen-kerst-1843: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën
+- 2026-11-30 00:07 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
+- 2026-11-30 00:16 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
