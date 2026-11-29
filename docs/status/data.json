@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 14:03",
+ "bijgewerkt": "2026-11-29 14:33",
  "kanalen": {
   "weken": [
    {
@@ -2303,8 +2303,8 @@
   },
   {
    "naam": "ComfyUI (beelden)",
-   "ok": false,
-   "tekst": "staat uit (de routine start hem zelf)"
+   "ok": true,
+   "tekst": "draait"
   },
   {
    "naam": "ffmpeg",
@@ -2319,7 +2319,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "121 GB vrij"
+   "tekst": "119 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2334,7 +2334,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 14:03)"
+   "tekst": "draait nu (2026-11-29 14:33)"
   },
   {
    "naam": "Git",
@@ -2348,8 +2348,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": false,
-   "tekst": "laatste ronde 13:48: 1 ding(en) klopt niet, zie meldingen"
+   "ok": true,
+   "tekst": "laatste ronde 14:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2366,8 +2366,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 14:03",
-   "volgende": "2026-11-29 14:33"
+   "laatst": "2026-11-29 14:33",
+   "volgende": "2026-11-29 15:03"
   },
   "hype": {
    "aan": true,
@@ -2376,13 +2376,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-29 13:10",
-   "volgende": "2026-11-29 14:10"
+   "laatst": "2026-11-29 14:10",
+   "volgende": "2026-11-29 15:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 13:48",
-   "volgende": "2026-11-29 14:18"
+   "laatst": "2026-11-29 14:18",
+   "volgende": "2026-11-29 14:48"
   },
   "titels": {
    "aan": true,
@@ -2687,9 +2687,9 @@
    "totaal": 12,
    "procent": 33
   },
-  "fouten": 3,
+  "fouten": 0,
   "zelfcontrole": {
-   "goed": 9,
+   "goed": 11,
    "totaal": 11
   }
  },
@@ -2739,7 +2739,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 24,
+  "bezig_procent": 33,
   "geheugen_mb": 500,
   "totaal_mb": 8192
  },
@@ -2828,12 +2828,6 @@
  "logboek": [
   {
    "tijd": "2026-11-28 22:53",
-   "tekst": "routine-lokaal: pearl-harbor-1941: opnieuw maken voor 2026-12-05 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-28 22:53",
    "tekst": "eigenaar: Sleep Archives op pauze (keten bevroren, bewaker uit).",
    "fout": false,
    "klaar": false
@@ -2909,30 +2903,25 @@
    "tekst": "sitecontrole: NIET GOED: de stand van het partnerprogramma (kijkuren/abonnees) staat niet op de site",
    "fout": true,
    "klaar": false
-  }
- ],
- "fouten": [
+  },
   {
-   "tijd": "2026-11-29 13:48",
-   "tekst": "sitecontrole: NIET GOED: de stand van het partnerprogramma (kijkuren/abonnees) staat niet op de site",
-   "fout": true,
+   "tijd": "2026-11-29 14:18",
+   "tekst": "sitecontrole: opgelost: de stand van het partnerprogramma (kijkuren/abonnees) staat niet op de site",
+   "fout": false,
    "klaar": false
-  },
-  {
-   "tijd": "2026-11-29 14:03",
-   "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
-   "fout": true
-  },
-  {
-   "tijd": "2026-11-29 14:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 13:48: 1 ding(en) klopt niet, zie meldingen",
-   "fout": true
   }
  ],
+ "fouten": [],
  "opgelost": [
   {
    "tijd": "2026-11-28 22:52",
    "tekst": "routine-lokaal: pearl-harbor-1941: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-29 13:48",
+   "tekst": "sitecontrole: NIET GOED: de stand van het partnerprogramma (kijkuren/abonnees) staat niet op de site",
    "fout": true,
    "klaar": false
   }
@@ -5028,14 +5017,14 @@
   "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 14:06",
+  "bijgewerkt": "2026-11-29 14:36",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 20155923,
-    "week": 181803252,
+    "5uur": 18862480,
+    "week": 182553796,
     "per_dag": {
-     "Sun 29-11": 24400312,
+     "Sun 29-11": 25150856,
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
@@ -5044,16 +5033,16 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 32588,
+    "stap_kost": 32809,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 71157461,
+    "week": 70851699,
     "per_dag": {
-     "Sun 22-11": 16280269,
+     "Sun 22-11": 15974506,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
     },
