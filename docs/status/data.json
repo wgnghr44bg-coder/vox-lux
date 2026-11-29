@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 01:33",
+ "bijgewerkt": "2026-11-29 02:03",
  "kanalen": {
   "weken": [
    {
@@ -2433,8 +2433,8 @@
   },
   {
    "naam": "ComfyUI (beelden)",
-   "ok": false,
-   "tekst": "staat uit (de routine start hem zelf)"
+   "ok": true,
+   "tekst": "draait"
   },
   {
    "naam": "ffmpeg",
@@ -2464,7 +2464,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 01:33)"
+   "tekst": "draait nu (2026-11-29 02:03)"
   },
   {
    "naam": "Git",
@@ -2479,7 +2479,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 01:18: alles klopt"
+   "tekst": "laatste ronde 01:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2496,8 +2496,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 01:33",
-   "volgende": "2026-11-29 02:03"
+   "laatst": "2026-11-29 02:03",
+   "volgende": "2026-11-29 02:33"
   },
   "hype": {
    "aan": true,
@@ -2511,8 +2511,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 01:18",
-   "volgende": "2026-11-29 01:48"
+   "laatst": "2026-11-29 01:48",
+   "volgende": "2026-11-29 02:18"
   },
   "titels": {
    "aan": true,
@@ -2605,7 +2605,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 152,
+    "views": 153,
     "verwerkt": "processed"
    },
    {
@@ -2623,7 +2623,7 @@
     "duur": "2:03:36",
     "privacy": "public",
     "publiceer": "2026-10-28T00:27:13Z",
-    "views": 1475,
+    "views": 1476,
     "verwerkt": "processed"
    }
   ],
@@ -2817,9 +2817,9 @@
    "totaal": 10,
    "procent": 30
   },
-  "fouten": 1,
+  "fouten": 0,
   "zelfcontrole": {
-   "goed": 10,
+   "goed": 11,
    "totaal": 11
   }
  },
@@ -2869,8 +2869,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 23,
-  "geheugen_mb": 6834,
+  "bezig_procent": 24,
+  "geheugen_mb": 605,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -3041,13 +3041,7 @@
    "klaar": false
   }
  ],
- "fouten": [
-  {
-   "tijd": "2026-11-29 01:33",
-   "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
-   "fout": true
-  }
- ],
+ "fouten": [],
  "opgelost": [
   {
    "tijd": "2026-11-28 22:52",
@@ -4976,34 +4970,8 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-11-19 17:25",
+  "bijgewerkt": "2026-11-29 01:38",
   "titels": [
-   {
-    "map": "babylon-600-vc",
-    "datum": "2026-11-12",
-    "titel": "Life in Ancient Babylon, 600 BC | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [],
-    "bekeken": ""
-   },
-   {
-    "map": "egypte-toetanchamon",
-    "datum": "2026-11-14",
-    "titel": "What Did People Actually Do When Tutankhamun Was King? | History for Sleep",
-    "fouten": [
-     "is een vraag"
-    ],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "op YouTube staat 'Life in Egypt When Tutankhamun Was King, 1330 BC | History for Sleep'",
-    "concurrent": [],
-    "bekeken": ""
-   },
    {
     "map": "crisis-1933",
     "datum": "2026-11-17",
@@ -5017,44 +4985,8 @@
     "bekeken": ""
    },
    {
-    "map": "gettysburg-1863",
-    "datum": "2026-11-18",
-    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [],
-    "bekeken": ""
-   },
-   {
-    "map": "dallas-1963",
-    "datum": "2026-11-21",
-    "titel": "Life in Dallas Before Kennedy Came, November 1963 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [],
-    "bekeken": ""
-   },
-   {
-    "map": "ijstijd-20000-vc",
-    "datum": "2026-11-23",
-    "titel": "How People Survived the Ice Age | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [],
-    "bekeken": ""
-   },
-   {
     "map": "thanksgiving-1621",
-    "datum": "2026-11-25",
+    "datum": "2026-11-21",
     "titel": "The First Thanksgiving, Plymouth 1621 | History for Sleep",
     "fouten": [],
     "let_op": [],
@@ -5065,121 +4997,32 @@
     "bekeken": ""
    },
    {
-    "map": "boeren-winter-1300",
+    "map": "ijstijd-20000-vc",
     "datum": "2026-11-28",
-    "titel": "How Medieval Peasants Survived the Winter | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [
-     {
-      "titel": "Why Medieval Peasants Were Impossible To Brainwash | Boring History For Sleep",
-      "kanaal": "Sleepless Historian",
-      "per_dag": 5899
-     }
-    ],
-    "bekeken": "2026-11-15"
-   },
-   {
-    "map": "blackbeard-1718",
-    "datum": "2026-11-30",
-    "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+    "titel": "How People Survived the Ice Age | History for Sleep",
     "fouten": [],
     "let_op": [],
     "voorstel": "",
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-11-15"
-   },
-   {
-    "map": "alchemie-steen-der-wijzen",
-    "datum": "2026-12-02",
-    "titel": "Alchemists and the Philosopher's Stone, 1600 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [
-     {
-      "titel": "Who ACTUALLY Searched for the Philosopher's Stone",
-      "kanaal": "History Camp",
-      "per_dag": 19985
-     }
-    ],
-    "bekeken": "2026-11-15"
-   },
-   {
-    "map": "kerst-loopgraven-1914",
-    "datum": "2026-12-05",
-    "titel": "Christmas in the Trenches, 1914 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [],
-    "bekeken": "2026-11-15"
+    "bekeken": ""
    },
    {
     "map": "pearl-harbor-1941",
-    "datum": "2026-12-07",
+    "datum": "2026-12-06",
     "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
     "fouten": [],
     "let_op": [],
-    "voorstel": "",
-    "waarom": "",
+    "voorstel": "Life at Pearl Harbor, December 1941 | History for Sleep",
+    "waarom": "gebruikt bekende locatie en datum, belooft inhoud direct",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
-   },
-   {
-    "map": "rome-44-vc",
-    "datum": "2026-12-09",
-    "titel": "Life in Rome When Caesar Ruled, 44 BC | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [
-     {
-      "titel": "The Strange and Fascinating Bathing Rituals of Ancient Rome | History for Sleep",
-      "kanaal": "Sleepy History Channel",
-      "per_dag": 1115
-     }
-    ],
-    "bekeken": ""
-   },
-   {
-    "map": "zwarte-dood-1348",
-    "datum": "2026-12-12",
-    "titel": "Life in Florence Before the Black Death, 1347 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [
-     {
-      "titel": "How People Rebuilt Their Lives After the Black Death in England | History for Sleep",
-      "kanaal": "Sleepy Quiet Historian",
-      "per_dag": 791
-     },
-     {
-      "titel": "What Happened Inside Medieval Homes During the Black Death | History for Sleep",
-      "kanaal": "Sleepy Quiet Historian",
-      "per_dag": 538
-     }
-    ],
-    "bekeken": ""
+    "bekeken": "2026-11-29"
    },
    {
     "map": "scott-antarctica-1912",
-    "datum": "2026-12-14",
+    "datum": "2026-12-10",
     "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
     "fouten": [],
     "let_op": [],
@@ -5198,29 +5041,11 @@
       "per_dag": 1180
      }
     ],
-    "bekeken": ""
-   },
-   {
-    "map": "man-ijzeren-masker-1703",
-    "datum": "2026-12-16",
-    "titel": "The Man in the Iron Mask, France 1703 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [
-     {
-      "titel": "What Life Was Like in Iron Age Britain, 300 BC | History for Sleep",
-      "kanaal": "Sleepy Quiet Historian",
-      "per_dag": 440
-     }
-    ],
-    "bekeken": ""
+    "bekeken": "2026-11-29"
    },
    {
     "map": "londen-kerst-1843",
-    "datum": "2026-12-19",
+    "datum": "2026-12-13",
     "titel": "Life in Victorian London at Christmas, 1843 | History for Sleep",
     "fouten": [],
     "let_op": [],
@@ -5244,29 +5069,35 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": ""
+    "bekeken": "2026-11-29"
    },
    {
-    "map": "mary-celeste-1872",
-    "datum": "2026-12-21",
-    "titel": "The Mary Celeste Ghost Ship, 1872 | History for Sleep",
+    "map": "troje",
+    "datum": "2026-12-17",
+    "titel": "The Fall of Troy, 1200 BC | History for Sleep",
     "fouten": [],
     "let_op": [],
     "voorstel": "",
     "waarom": "",
     "youtube": "",
-    "concurrent": [
-     {
-      "titel": "Ghost Stories of the American South | Stories NOT for Sleep",
-      "kanaal": "Bedtime & Historian ",
-      "per_dag": 1180
-     }
-    ],
-    "bekeken": ""
+    "concurrent": [],
+    "bekeken": "2026-11-29"
+   },
+   {
+    "map": "kerst-loopgraven-1914",
+    "datum": "2026-12-20",
+    "titel": "Christmas in the Trenches, 1914 | History for Sleep",
+    "fouten": [],
+    "let_op": [],
+    "voorstel": "",
+    "waarom": "",
+    "youtube": "",
+    "concurrent": [],
+    "bekeken": "2026-11-29"
    },
    {
     "map": "bethlehem",
-    "datum": "2026-12-23",
+    "datum": "2026-12-24",
     "titel": "Life in Bethlehem, the First Christmas | History for Sleep",
     "fouten": [],
     "let_op": [],
@@ -5274,29 +5105,11 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
-   },
-   {
-    "map": "japan-1600",
-    "datum": "2026-12-26",
-    "titel": "Life in Japan in the Age of the Samurai, 1600 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [
-     {
-      "titel": "History of Ninjas and Feudal Japan - ASMR Sleep Story",
-      "kanaal": "The French Whisperer ASMR",
-      "per_dag": 6414
-     }
-    ],
-    "bekeken": ""
+    "bekeken": "2026-11-29"
    },
    {
     "map": "dansplaag-1518",
-    "datum": "2026-12-28",
+    "datum": "2026-12-27",
     "titel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
     "fouten": [],
     "let_op": [],
@@ -5304,12 +5117,12 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-11-29"
    },
    {
-    "map": "tower-of-london-1536",
-    "datum": "2026-12-30",
-    "titel": "Life in the Tower of London, 1536 | History for Sleep",
+    "map": "rome-44-vc",
+    "datum": "2027-01-02",
+    "titel": "Life in Rome When Caesar Ruled, 44 BC | History for Sleep",
     "fouten": [],
     "let_op": [],
     "voorstel": "",
@@ -5317,23 +5130,18 @@
     "youtube": "",
     "concurrent": [
      {
-      "titel": "How People Slept Inside a Medieval Tower in Winter | History for Sleep",
-      "kanaal": "Sleepy Quiet Historian",
-      "per_dag": 1549
-     },
-     {
-      "titel": "What Life Was REALLY Like in London During the Little Ice Age | History for Sleep",
-      "kanaal": "Sleepy Quiet Historian",
-      "per_dag": 526
+      "titel": "The Strange and Fascinating Bathing Rituals of Ancient Rome | History for Sleep",
+      "kanaal": "Sleepy History Channel",
+      "per_dag": 1115
      }
     ],
-    "bekeken": ""
+    "bekeken": "2026-11-29"
    }
   ],
-  "model": "overgeslagen: kaart bezet"
+  "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 01:39",
+  "bijgewerkt": "2026-11-29 02:04",
   "accounts": [
    {
     "account": "hoofd",
@@ -5357,9 +5165,9 @@
    {
     "account": "account2",
     "5uur": 0,
-    "week": 94725496,
+    "week": 92003802,
     "per_dag": {
-     "Sun 22-11": 39848303,
+     "Sun 22-11": 37126610,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
     },
@@ -5371,7 +5179,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 72,
+    "week_pct": 70,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
