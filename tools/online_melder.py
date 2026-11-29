@@ -13,7 +13,8 @@ from pathlib import Path
 import requests
 
 KANALEN = [("Market Doodle", "YT_REFRESH_TOKEN_ALTERAQON"), ("BlackswanVault", "YT_WHATIF_REFRESH_TOKEN"),
-           ("Sleep Archives", "YT_REFRESH_TOKEN")]
+           ("Sleep Archives", "YT_REFRESH_TOKEN"),
+           ("Odd Little Towns", "file:.yt-oddtowns.json")]   # 4e kanaal (eigenaar 29 nov), token staat in een bestand
 STAAT = Path.home() / ".online-melder.json"
 API = "https://www.googleapis.com/youtube/v3"
 
@@ -21,7 +22,8 @@ API = "https://www.googleapis.com/youtube/v3"
 def token(env):
     r = requests.post("https://oauth2.googleapis.com/token", data={
         "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
-        "refresh_token": os.environ[env], "grant_type": "refresh_token"}, timeout=60)
+        "refresh_token": (json.loads((Path.home() / env[5:]).read_text())["refresh_token"] if env.startswith("file:")
+                          else os.environ[env]), "grant_type": "refresh_token"}, timeout=60)
     r.raise_for_status(); return r.json()["access_token"]
 
 

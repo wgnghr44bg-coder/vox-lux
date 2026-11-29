@@ -16,10 +16,11 @@ het beste met de hype mee te gaan ... alles automatisch zonder bericht, ik vertr
 | 12:15 dagelijks | `blackswan-automaat` (Claude) | Ask Studio-ritme: 1-2 lang/week (do/zo 17:00), 3-4 shorts/week (di/vr/za 18:00), nooit na 20:00. |
 | 22:00-08:00 | `Sleep Archives bewaker` (pc) | Sleep-video's, 2x per week: **do en zo 21:00** (Ask Studio, eigenaar 29 nov). Weer aan sinds 28 nov ± 23:50. |
 | elke 15 min | `Online-melder` (pc) | Het ENIGE ntfy-bericht: "<kanaal>: Video/Short staat online" met titel en link, voor alle drie de kanalen (`tools/online_melder.py`). |
-| ma 07:00 | `youtube-studio-ronde` (Claude) | Uitgebreide Ask Studio-ronde voor alle drie: analyse, trending, tijden en frequentie, thumbnails. Past de regels en deze planning aan. |
+| ma/wo/vr 14:00 | `odd-little-towns-automaat` (Claude) | Odd Little Towns-short in de vaste blokstijl (hype-verhaal, eigen stem, beat), alle controles, YouTube + TikTok om **19:00**. |
+| ma 07:00 | `youtube-studio-ronde` (Claude) | Uitgebreide Ask Studio-ronde voor alle vier: analyse, trending, tijden en frequentie, thumbnails. Past de regels en deze planning aan. |
 | — | `Market Doodle nee-wachter` (pc) | Uitgezet: er gaan geen berichten met een Nee-knop meer uit. |
 
-**Volgorde bij botsing:** BlackswanVault-hype gaat voor, dan Market Doodle, dan Sleep.
+**Volgorde bij botsing:** BlackswanVault-hype gaat voor, dan Market Doodle, dan Odd Little Towns, dan Sleep.
 - Overdag pauzeren de automaten de Sleep-keten met `tools/keten_pauze.py` (bevriezen, nooit stoppen).
 - Heeft de eigenaar Sleep op pauze gezet (`~/.sleep-stil`), dan blijft Sleep stil.
 
@@ -30,6 +31,7 @@ het beste met de hype mee te gaan ... alles automatisch zonder bericht, ik vertr
 | Market Doodle | short 17:30 | short 17:30 | short 17:30 | short 17:30 | short 17:30 | **lang 17:00** + short 17:30 | short 17:30 |
 | BlackswanVault | — | short 18:00 | — | **lang 17:00** (+ short) | short 18:00 | short 18:00 | **lang 17:00** (+ short) |
 | Sleep Archives | | | | **slaapvideo 21:00** | | | **slaapvideo 21:00** |
+| Odd Little Towns | short 19:00 | | short 19:00 | | short 19:00 | | |
 
 Studio of de regisseur passen dit aan als de cijfers iets anders zeggen, en schrijven dan hieronder waarom.
 
@@ -45,6 +47,7 @@ De regisseur vult dit elke ochtend in, met de nieuwste dag bovenaan. De automate
 | 2026-11-28 | BlackswanVault | lang + short | Bitcoin (al ingepland) | lang 17:00, short 19:00 | stond al klaar | online: lang _dJmQs0VNt0, short gtqCj_lhfm4 (automaat 23:30: run te laat, niets extra) |
 
 ## Wijzigingen in de planning
+- 2026-11-29 (eigenaar: "video is goed ... we kunnen dit nu automatisch maken met hype en alle controles"): 4e kanaal **Odd Little Towns** erbij. Short ma/wo/vr 19:00 (gemaakt om 14:00, na BlackswanVault 12:15 en voor de Doodle-upload). Eerste video: de kerstvideo op ma 30 nov 19:00. Zit in de regisseur, de Studio-ronde (authuser=4), de Online-melder en het groeibericht.
 - 2026-11-29 07:55 (regisseur): Market Doodle-short vandaag gewisseld naar "$1 Every Second" (Ask Studio). BlackswanVault ma 30 nov en ma 7 dec blijven op maandag (Ask Studio: maandagavond 17-22 u hoog, AI-reeks versterkt elkaar). Sleep: Pearl Harbor stond op YouTube op za 5 dec, gezet op zo 6 dec 21:00 zoals de planning. Studio-regels toegepast op Londen (13 dec), Troje (17 dec) en loopgraven (20 dec): nieuwe titel, donkere thumbnail met één warm lichtpunt, kalme "Tonight, we will..."-zin in het begin. Geen tijdwijziging.
 - 2026-11-29: eigenaar "doe gewoon wat studio zegt". BlackswanVault 1-2 lang (do/zo 17:00) + 3-4 shorts (di/vr/za 18:00). Market Doodle blijft 1 short/dag 17:30 + 1 lang za 17:00 (proef 3-4 min). Sleep do+zo 21:00: zo 6 dec Pearl Harbor, do 10 Scott, zo 13 Londen 1843, do 17 Troje, zo 20 kerstbestand, do 24 Bethlehem, zo 27 dansplaag.
 - 2026-11-28 23:30 (regisseur): statusregel BlackswanVault 28 nov stond per ongeluk in de tabel "Vaste plekken per week"; verplaatst naar het Dagplan. Verder niets veranderd.

@@ -7,3 +7,4 @@ Stand bij de start van de volledige automaat. De Studio-ronde (maandag) vergelij
 | Market Doodle | 16 | 8708 | 11 |
 | BlackswanVault | 33 | 1484 | 12 |
 | Sleep Archives | 25 | 4040 | 19 |
+| Odd Little Towns (29 nov, net begonnen) | 0 | 0 | 0 |
