@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 14:33",
+ "bijgewerkt": "2026-11-29 15:03",
  "kanalen": {
   "weken": [
    {
@@ -2319,7 +2319,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "119 GB vrij"
+   "tekst": "117 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2334,7 +2334,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 14:33)"
+   "tekst": "draait nu (2026-11-29 15:03)"
   },
   {
    "naam": "Git",
@@ -2349,7 +2349,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 14:18: alles klopt"
+   "tekst": "laatste ronde 14:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2366,8 +2366,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 14:33",
-   "volgende": "2026-11-29 15:03"
+   "laatst": "2026-11-29 15:03",
+   "volgende": "2026-11-29 15:33"
   },
   "hype": {
    "aan": true,
@@ -2381,8 +2381,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 14:18",
-   "volgende": "2026-11-29 14:48"
+   "laatst": "2026-11-29 14:48",
+   "volgende": "2026-11-29 15:18"
   },
   "titels": {
    "aan": true,
@@ -2739,8 +2739,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 33,
-  "geheugen_mb": 500,
+  "bezig_procent": 25,
+  "geheugen_mb": 761,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -5017,14 +5017,14 @@
   "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 14:36",
+  "bijgewerkt": "2026-11-29 15:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 18862480,
-    "week": 182553796,
+    "5uur": 22039377,
+    "week": 186939177,
     "per_dag": {
-     "Sun 29-11": 25150856,
+     "Sun 29-11": 29536237,
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
@@ -5033,16 +5033,16 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 32809,
+    "stap_kost": 32197,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 70851699,
+    "week": 70663640,
     "per_dag": {
-     "Sun 22-11": 15974506,
+     "Sun 22-11": 15786447,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
     },
