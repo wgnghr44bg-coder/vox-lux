@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 20:03",
+ "bijgewerkt": "2026-11-29 20:33",
  "kanalen": {
   "weken": [
    {
@@ -2093,7 +2093,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "109 GB vrij"
+   "tekst": "103 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2108,7 +2108,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 20:03)"
+   "tekst": "draait nu (2026-11-29 20:33)"
   },
   {
    "naam": "Git",
@@ -2123,7 +2123,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 19:48: alles klopt"
+   "tekst": "laatste ronde 20:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2140,8 +2140,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 20:03",
-   "volgende": "2026-11-29 20:33"
+   "laatst": "2026-11-29 20:33",
+   "volgende": "2026-11-29 21:03"
   },
   "hype": {
    "aan": true,
@@ -2150,13 +2150,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-29 19:10",
-   "volgende": "2026-11-29 20:10"
+   "laatst": "2026-11-29 20:10",
+   "volgende": "2026-11-29 21:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 19:48",
-   "volgende": "2026-11-29 20:18"
+   "laatst": "2026-11-29 20:18",
+   "volgende": "2026-11-29 20:48"
   },
   "titels": {
    "aan": true,
@@ -2167,11 +2167,11 @@
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 25,
-  "views_totaal": 4060,
+  "views_totaal": 4166,
   "video_aantal": 19,
   "week": {
-   "views": 631,
-   "uren": 117,
+   "views": 628,
+   "uren": 116,
    "abonnees": 3
   },
   "vorige_week": {
@@ -2394,7 +2394,7 @@
    },
    {
     "dag": "2026-11-25",
-    "views": 128,
+    "views": 125,
     "abonnees": 0
    },
    {
@@ -2404,8 +2404,8 @@
    }
   ],
   "maand": {
-   "views": 2275,
-   "uren": 434,
+   "views": 2272,
+   "uren": 433,
    "abonnees": 11
   },
   "vorige_maand": {
@@ -2414,7 +2414,7 @@
    "abonnees": 6
   },
   "jaar": {
-   "views": 4601,
+   "views": 4598,
    "uren": 866,
    "abonnees": 23
   },
@@ -2442,7 +2442,7 @@
    }
   ],
   "partner": {
-   "uren": 866,
+   "uren": 865,
    "uren_doel": 4000,
    "abonnees": 25,
    "abonnees_doel": 1000,
@@ -2513,8 +2513,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 853,
+  "bezig_procent": 32,
+  "geheugen_mb": 1089,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -4770,14 +4770,14 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 20:06",
+  "bijgewerkt": "2026-11-29 20:37",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 8978625,
-    "week": 195917802,
+    "5uur": 10320484,
+    "week": 197627772,
     "per_dag": {
-     "Sun 29-11": 38514862,
+     "Sun 29-11": 40224832,
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
@@ -4786,18 +4786,18 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 34799,
+    "stap_kost": 34727,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 58077822,
+    "week": 57404278,
     "per_dag": {
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487,
-     "Sun 22-11": 3200629
+     "Sun 22-11": 2527086
     },
     "script_kost": 0,
     "metingen": 0,
@@ -4807,7 +4807,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 44,
+    "week_pct": 43,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
