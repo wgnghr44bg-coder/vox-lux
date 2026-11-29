@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 03:03",
+ "bijgewerkt": "2026-11-29 03:33",
  "kanalen": {
   "weken": [
    {
@@ -2449,7 +2449,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "113 GB vrij"
+   "tekst": "112 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2464,7 +2464,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 03:03)"
+   "tekst": "draait nu (2026-11-29 03:33)"
   },
   {
    "naam": "Git",
@@ -2479,7 +2479,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 02:48: alles klopt"
+   "tekst": "laatste ronde 03:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2496,8 +2496,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 03:03",
-   "volgende": "2026-11-29 03:33"
+   "laatst": "2026-11-29 03:33",
+   "volgende": "2026-11-29 04:03"
   },
   "hype": {
    "aan": true,
@@ -2506,18 +2506,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-29 02:10",
-   "volgende": "2026-11-29 03:10"
+   "laatst": "2026-11-29 03:10",
+   "volgende": "2026-11-29 04:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 02:48",
-   "volgende": "2026-11-29 03:18"
+   "laatst": "2026-11-29 03:18",
+   "volgende": "2026-11-29 03:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-11-29 01:25",
-   "volgende": "2026-11-29 03:25"
+   "laatst": "2026-11-29 03:25",
+   "volgende": "2026-11-29 05:25"
   }
  },
  "kanaal": {
@@ -4970,7 +4970,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-11-29 01:38",
+  "bijgewerkt": "2026-11-29 03:25",
   "titels": [
    {
     "map": "crisis-1933",
@@ -5138,27 +5138,27 @@
     "bekeken": "2026-11-29"
    }
   ],
-  "model": "gebruikt"
+  "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 03:04",
+  "bijgewerkt": "2026-11-29 03:33",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 9101295,
-    "week": 160420319,
+    "5uur": 8431105,
+    "week": 160069669,
     "per_dag": {
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Sun 22-11": 2031673,
+     "Sun 22-11": 1681024,
      "Sun 29-11": 985706
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 39817,
+    "stap_kost": 41425,
     "naam": "hoofd",
     "week_reset": ""
    },
