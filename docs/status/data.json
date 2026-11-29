@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 07:03",
+ "bijgewerkt": "2026-11-29 07:33",
  "kanalen": {
   "weken": [
    {
@@ -330,8 +330,8 @@
         "datum": "2026-12-06",
         "tijd": "21:00",
         "titel": "Life in Hawaii Before Pearl Harbor, 1941",
-        "stand": "wordt gemaakt",
-        "youtube": ""
+        "stand": "gepland",
+        "youtube": "7v6ibNyBaRw"
        }
       ]
      }
@@ -2205,25 +2205,13 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "Video bouwen",
+    "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "map": "scott-antarctica-1912",
+    "detail": "Beelden maken · 2%",
     "soort": "nu"
    }
   ],
   "daarna": [
-   {
-    "wanneer": "na Blackbeard",
-    "wat": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
-    "map": "pearl-harbor-1941",
-    "detail": "keten maakt de video voor zo 6-12 21:00"
-   },
-   {
-    "wanneer": "na Pearl",
-    "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "map": "scott-antarctica-1912",
-    "detail": "keten maakt de video voor do 10-12 21:00"
-   },
    {
     "wanneer": "na Scott",
     "wat": "Life in Victorian London at Christmas, 1843 | History for Sleep",
@@ -2245,16 +2233,16 @@
     "dag": "zo",
     "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
     "map": "pearl-harbor-1941",
-    "stand": "wordt nu gemaakt",
-    "kleur": "nu"
+    "stand": "staat klaar op YouTube",
+    "kleur": "goed"
    },
    {
     "datum": "2026-12-10",
     "dag": "do",
     "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
     "map": "scott-antarctica-1912",
-    "stand": "script klaar, video volgt",
-    "kleur": "zacht"
+    "stand": "wordt nu gemaakt",
+    "kleur": "nu"
    },
    {
     "datum": "2026-12-12",
@@ -2307,20 +2295,20 @@
     "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
     "map": "pearl-harbor-1941",
     "klaar": true,
-    "stand": "video wordt gemaakt",
+    "stand": "video staat klaar",
     "controle": "GOED",
     "flesch": 62,
     "niveau": 8.0,
     "leesbaar": "GOED",
     "toon": "TOON GOED",
-    "afspraken": []
+    "afspraken": null
    },
    {
     "datum": "2026-12-10",
     "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
     "map": "scott-antarctica-1912",
     "klaar": true,
-    "stand": "script klaar en 's nachts goedgekeurd",
+    "stand": "video wordt gemaakt",
     "controle": "GOED",
     "flesch": 71,
     "niveau": 6.7,
@@ -2449,7 +2437,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "110 GB vrij"
+   "tekst": "131 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2464,7 +2452,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 07:03)"
+   "tekst": "draait nu (2026-11-29 07:33)"
   },
   {
    "naam": "Git",
@@ -2479,7 +2467,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 06:48: alles klopt"
+   "tekst": "laatste ronde 07:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2496,8 +2484,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 07:03",
-   "volgende": "2026-11-29 07:33"
+   "laatst": "2026-11-29 07:33",
+   "volgende": "2026-11-29 08:03"
   },
   "hype": {
    "aan": true,
@@ -2506,18 +2494,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-29 06:10",
-   "volgende": "2026-11-29 07:10"
+   "laatst": "2026-11-29 07:10",
+   "volgende": "2026-11-29 08:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 06:48",
-   "volgende": "2026-11-29 07:18"
+   "laatst": "2026-11-29 07:18",
+   "volgende": "2026-11-29 07:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-11-29 05:25",
-   "volgende": "2026-11-29 07:25"
+   "laatst": "2026-11-29 07:25",
+   "volgende": "2026-11-29 09:25"
   }
  },
  "kanaal": {
@@ -2542,6 +2530,15 @@
     "duur": "2:17:38",
     "privacy": "private",
     "publiceer": "2027-07-03T19:00:00Z",
+    "views": 0,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "7v6ibNyBaRw",
+    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
+    "duur": "2:07:05",
+    "privacy": "private",
+    "publiceer": "2026-12-05T20:00:00Z",
     "views": 0,
     "verwerkt": "processed"
    },
@@ -2615,15 +2612,6 @@
     "privacy": "public",
     "publiceer": "2026-10-31T20:18:28Z",
     "views": 351,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "_duWLxwIEss",
-    "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
-    "duur": "2:03:36",
-    "privacy": "public",
-    "publiceer": "2026-10-28T00:27:13Z",
-    "views": 1482,
     "verwerkt": "processed"
    }
   ],
@@ -2811,11 +2799,11 @@
   }
  },
  "kpi": {
-  "geplande": 1,
+  "geplande": 2,
   "runs": {
-   "goed": 3,
-   "totaal": 10,
-   "procent": 30
+   "goed": 4,
+   "totaal": 11,
+   "procent": 36
   },
   "fouten": 0,
   "zelfcontrole": {
@@ -2832,21 +2820,19 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": 2,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
-  "voortgang": null,
-  "detail": "bezig",
+  "map": "scott-antarctica-1912",
+  "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+  "datum": "2026-12-10",
+  "thumb": "",
+  "stap": 2,
+  "stapnaam": "Beelden maken",
+  "voortgang": 2,
+  "detail": "2 van 91 beelden",
   "taken": [
    "routine zonder Claude",
-   "video bouwen",
-   "16mm-look",
-   "video samenvoegen (ffmpeg)"
+   "beelden maken (ComfyUI)"
   ],
   "eind": null
  },
@@ -2856,21 +2842,13 @@
    "stap": 0
   },
   {
-   "naam": "video bouwen",
-   "stap": 4
-  },
-  {
-   "naam": "16mm-look",
-   "stap": 4
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
-   "stap": -1
+   "naam": "beelden maken (ComfyUI)",
+   "stap": 2
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 626,
+  "bezig_procent": 99,
+  "geheugen_mb": 7027,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2957,54 +2935,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-11-26 04:55",
-   "tekst": "BlackswanVault: Jensen-video (j_fHa-ZcDxI) thumbnail in kanaalstijl ($1 TRILLION / HE'S BACK., huang-f), eigenaar akkoord 26 nov; oude eigen thumbnail blijft als video10/thumbnail-definitief.jpg",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-27 00:00",
-   "tekst": "eigenaar: Pearl Harbor-montage weer gestart (00:00).",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-27 08:00",
-   "tekst": "nieuwswacht: GROOT Goud (2026-11-27) LANG: +4.0% op één dag -> BlackswanVault: Short + lange video? (eigenaar beslist)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-27 08:00",
-   "tekst": "ntfy-seintje verstuurd: Grote hype: BlackswanVault - Short + lange video",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-27 08:40",
-   "tekst": "ntfy-seintje verstuurd: Grote hype: Market Doodle",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-28 22:52",
-   "tekst": "routine-lokaal: pearl-harbor-1941: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-28 22:53",
-   "tekst": "bewaker: keten gestart voor pearl-harbor-1941",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-28 22:53",
-   "tekst": "eigenaar: Sleep Archives weer aan (\"Ja, zet aan\"); bewaker ingeschakeld, Pearl Harbor wordt vannacht opnieuw gemaakt. Alle drie de kanalen automatisch.",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-11-28 22:53",
    "tekst": "routine-lokaal: pearl-harbor-1941: opnieuw maken voor 2026-12-05 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
@@ -3037,6 +2967,54 @@
   {
    "tijd": "2026-11-29 01:26",
    "tekst": "hype-wachter: SEINTJE TITEL pearl-harbor-1941 (2026-12-06): 'Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep' -> voorstel 'Life at Pearl Harbor, December 1941 | History for Sleep' (gebrui",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-29 07:26",
+   "tekst": "pearl-harbor-1941: geüpload https://youtu.be/7v6ibNyBaRw (privé, publiek 2026-12-05T20:00:00Z), kanaal Sleep Archives gecontroleerd",
+   "fout": false,
+   "klaar": true
+  },
+  {
+   "tijd": "2026-11-29 07:31",
+   "tekst": "pearl-harbor-1941: KLAAR",
+   "fout": false,
+   "klaar": true
+  },
+  {
+   "tijd": "2026-11-29 07:31",
+   "tekst": "routine-lokaal: pearl-harbor-1941: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-05 21:00",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-29 07:31",
+   "tekst": "beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-29 07:31",
+   "tekst": "beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-29 07:31",
+   "tekst": "beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-29 07:31",
+   "tekst": "bewaker: keten gestart voor scott-antarctica-1912",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-29 07:31",
+   "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken voor 2026-12-10 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
   }
@@ -4178,9 +4156,9 @@
    "datum": "2026-12-06",
    "reserve": false,
    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
-   "status": "bezig (2026-11-28, routine-lokaal)",
-   "soort": "bezig",
-   "id": "",
+   "status": "klaar",
+   "soort": "gepland",
+   "id": "7v6ibNyBaRw",
    "afspeellijst": "oorlog",
    "opening": "onderwerp",
    "stappen": [
@@ -4188,9 +4166,9 @@
     true,
     true,
     true,
-    false
+    true
    ],
-   "gereed": 80,
+   "gereed": 100,
    "thumb": "thumbs/pearl-harbor-1941.jpg"
   },
   {
@@ -4371,8 +4349,8 @@
    "datum": "2026-12-10",
    "reserve": false,
    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-   "status": "script-klaar (nieuwe opbouw, opbouw Sleepy 15 nov, 2026-11-15, Claude)",
-   "soort": "script nieuw",
+   "status": "bezig (2026-11-29, routine-lokaal)",
+   "soort": "bezig",
    "id": "",
    "afspeellijst": "reis",
    "opening": "scène",
@@ -4970,7 +4948,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-11-29 05:25",
+  "bijgewerkt": "2026-11-29 07:25",
   "titels": [
    {
     "map": "crisis-1933",
@@ -5141,23 +5119,23 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 07:06",
+  "bijgewerkt": "2026-11-29 07:37",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 0,
-    "week": 158388646,
+    "5uur": 342533,
+    "week": 158731178,
     "per_dag": {
+     "Sun 29-11": 1328238,
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
-     "Fri 27-11": 45725070,
-     "Sun 29-11": 985706
+     "Fri 27-11": 45725070
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 41425,
+    "stap_kost": 41064,
     "naam": "hoofd",
     "week_reset": ""
    },
