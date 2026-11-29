@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30 00:03",
+ "bijgewerkt": "2026-11-30 00:33",
  "kanalen": {
   "weken": [
    {
@@ -2197,7 +2197,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "94 GB vrij"
+   "tekst": "92 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2212,12 +2212,12 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-30 00:03)"
+   "tekst": "draait nu (2026-11-30 00:33)"
   },
   {
    "naam": "Git",
    "ok": true,
-   "tekst": "vastgelopen rebase gevonden en veilig opgelost (wijzigingen bewaard als stash)"
+   "tekst": "alles gepusht"
   },
   {
    "naam": "Stem en muziek (B1 + W3)",
@@ -2227,7 +2227,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:48: alles klopt"
+   "tekst": "laatste ronde 00:19: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2244,8 +2244,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-30 00:03",
-   "volgende": "2026-11-30 00:33"
+   "laatst": "2026-11-30 00:33",
+   "volgende": "2026-11-30 01:03"
   },
   "hype": {
    "aan": true,
@@ -2254,13 +2254,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-29 23:10",
-   "volgende": "2026-11-30 00:10"
+   "laatst": "2026-11-30 00:10",
+   "volgende": "2026-11-30 01:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 23:48",
-   "volgende": "2026-11-30 00:18"
+   "laatst": "2026-11-30 00:18",
+   "volgende": "2026-11-30 00:48"
   },
   "titels": {
    "aan": true,
@@ -2308,7 +2308,7 @@
     "duur": "1:57:49",
     "privacy": "public",
     "publiceer": "2026-11-28T20:00:31Z",
-    "views": 36,
+    "views": 33,
     "verwerkt": "processed"
    },
    {
@@ -2362,7 +2362,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 180,
+    "views": 178,
     "verwerkt": "processed"
    },
    {
@@ -2562,8 +2562,8 @@
   "geplande": 2,
   "runs": {
    "goed": 4,
-   "totaal": 11,
-   "procent": 36
+   "totaal": 12,
+   "procent": 33
   },
   "fouten": 1,
   "zelfcontrole": {
@@ -2612,8 +2612,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 100,
-  "geheugen_mb": 7859,
+  "bezig_procent": 42,
+  "geheugen_mb": 7425,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2700,42 +2700,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-11-29 07:31",
-   "tekst": "pearl-harbor-1941: KLAAR",
-   "fout": false,
-   "klaar": true
-  },
-  {
-   "tijd": "2026-11-29 07:31",
-   "tekst": "routine-lokaal: pearl-harbor-1941: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-05 21:00",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-29 10:57",
-   "tekst": "routine-lokaal: scott-antarctica-1912: 12 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 024, 046, 049, 054",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-29 10:57",
-   "tekst": "routine-lokaal: scott-antarctica-1912: beelden-wachter: 2 beelden lijken op een ander beeld (019, 091), nieuwe maken",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-29 11:05",
-   "tekst": "routine-lokaal: scott-antarctica-1912: 2 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 091",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-29 11:13",
-   "tekst": "routine-lokaal: scott-antarctica-1912: thumbnail v3 gemaakt (CAPTAIN SCOTT'S EXPEDITION 1911-1912)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-11-29 13:48",
    "tekst": "sitecontrole: NIET GOED: de stand van het partnerprogramma (kijkuren/abonnees) staat niet op de site",
    "fout": true,
@@ -2782,11 +2746,47 @@
    "tekst": "routine-lokaal: londen-kerst-1843: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-11-30 00:07",
+   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-30 00:16",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-30 00:16",
+   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-30 00:16",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-30 00:28",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-30 00:28",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-11-30 00:03",
+   "tijd": "2026-11-30 00:33",
    "tekst": "Zelfcontrole: Taak 'routine': niet gevonden",
    "fout": true
   }
@@ -2807,6 +2807,12 @@
   {
    "tijd": "2026-11-29 21:08",
    "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-30 00:16",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -3695,7 +3701,7 @@
    "datum": "2026-12-13",
    "reserve": false,
    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-   "status": "bezig (2026-11-29, routine-lokaal)",
+   "status": "bezig (2026-11-30, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "reis",
@@ -5079,12 +5085,12 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-11-30 00:08",
+  "bijgewerkt": "2026-11-30 00:38",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 17450721,
-    "week": 211606184,
+    "5uur": 21495061,
+    "week": 215841784,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Sat 28-11": 31685547,
@@ -5092,11 +5098,11 @@
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Mon 30-11": 2291655
+     "Mon 30-11": 6527255
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 39478,
+    "stap_kost": 40805,
     "naam": "hoofd",
     "week_reset": ""
    },
