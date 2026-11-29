@@ -240,3 +240,7 @@ Overzicht: `proef-pop-short/gebaren.jpg` (maken met `gebaren_demo.py`). Kies per
   - **Lange video: proef 3-4 min** (± 550-700 woorden bij 180 w/min), elke 30 s een nieuwe wending. Vervangt "minimaal 8 minuten" tot de evaluatie van 22 dec (8,5 min hield maar 16% vast). Titel onder 55 tekens.
   - **Thumbnail lange video:** max 2 panelen of één grote scène, de titel NIET op de thumbnail, wel de gevolgen (bv. DAY 1 tegenover 5 STARS) en grote herkenbare dingen uit het script.
   - **Nooit meer dan 1 upload per dag**, behalve zaterdag (lange video 17:00 + short 17:30).
+
+
+## Titels (eigenaar 29 nov 2026)
+- Geen #Shorts (of een andere #) in de titel van een Short. Hashtags alleen onderaan de beschrijving. `tools/shortregels.py` keurt een titel met # af.

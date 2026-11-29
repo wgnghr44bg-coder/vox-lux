@@ -39,6 +39,8 @@ def controleer(Z, eind, voorwerpen_bij_start=(), woorden=None, teksten_eind=None
     DEBAT = ("PROVE ME WRONG", "CHANGE MY MIND", "FIGHT ME")      # 28 nov (Studio): een stelling lokt meer reacties uit dan een neutrale vraag
     if not any("?" in (t or "") or any(d_ in (t or "").upper() for d_ in DEBAT) for t in (teksten_eind or [])):
         fout.append("VRAAG: aan het eind staat geen keuzevraag/stelling in beeld (bv. ... IS THE WORST. PROVE ME WRONG)")
+    if titel and "#" in titel:
+        fout.append(f'TITEL: geen # (zoals #Shorts) in de titel (eigenaar 29 nov); hashtags alleen onderaan de beschrijving ("{titel[:50]}")')
     if titel:
         tk = {w for w in re.findall(r"[a-z0-9']+", titel.lower()) if w not in STOP and len(w) > 2}
         stam = lambda w: w[:5]
