@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 09:33",
+ "bijgewerkt": "2026-11-29 10:03",
  "kanalen": {
   "weken": [
    {
@@ -1912,7 +1912,7 @@
    {
     "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
     "map": "scott-antarctica-1912",
-    "detail": "Beelden maken · 74%",
+    "detail": "Beelden maken · 85%",
     "soort": "nu"
    }
   ],
@@ -2142,7 +2142,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "130 GB vrij"
+   "tekst": "127 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2157,7 +2157,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 09:33)"
+   "tekst": "draait nu (2026-11-29 10:03)"
   },
   {
    "naam": "Git",
@@ -2172,7 +2172,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 09:18: alles klopt"
+   "tekst": "laatste ronde 09:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2189,8 +2189,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 09:33",
-   "volgende": "2026-11-29 10:03"
+   "laatst": "2026-11-29 10:03",
+   "volgende": "2026-11-29 10:33"
   },
   "hype": {
    "aan": true,
@@ -2204,8 +2204,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 09:18",
-   "volgende": "2026-11-29 09:48"
+   "laatst": "2026-11-29 09:48",
+   "volgende": "2026-11-29 10:18"
   },
   "titels": {
    "aan": true,
@@ -2533,13 +2533,15 @@
   "thumb": "",
   "stap": 2,
   "stapnaam": "Beelden maken",
-  "voortgang": 74,
-  "detail": "67 van 91 beelden",
+  "voortgang": 85,
+  "detail": "77 van 91 beelden",
   "taken": [
    "routine zonder Claude",
    "beeldcontrole (Qwen2.5-VL + CLIP)",
    "stem inspreken (OmniVoice)",
-   "beelden maken (ComfyUI)"
+   "beelden maken (ComfyUI)",
+   "video renderen (Remotion)",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2559,11 +2561,19 @@
   {
    "naam": "beelden maken (ComfyUI)",
    "stap": 2
+  },
+  {
+   "naam": "video renderen (Remotion)",
+   "stap": -1
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 98,
-  "geheugen_mb": 7110,
+  "bezig_procent": 41,
+  "geheugen_mb": 5768,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -4834,14 +4844,14 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 09:39",
+  "bijgewerkt": "2026-11-29 10:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 5365322,
-    "week": 163753967,
+    "5uur": 6550172,
+    "week": 164938818,
     "per_dag": {
-     "Sun 29-11": 6351027,
+     "Sun 29-11": 7535878,
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
@@ -4850,7 +4860,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 38810,
+    "stap_kost": 38468,
     "naam": "hoofd",
     "week_reset": ""
    },
