@@ -493,3 +493,5 @@ ValueError: empty separator)
 - 2026-11-29 00:37 routine-lokaal: pearl-harbor-1941: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën
 - 2026-11-29 01:26 hype-wachter: SEINTJE TITEL pearl-harbor-1941 (2026-12-06): 'Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep' -> voorstel 'Life at Pearl Harbor, December 1941 | History for Sleep' (gebruikt bekende locatie en datum, belooft inhoud direct)
 - 2026-11-29 07:26 pearl-harbor-1941: geüpload https://youtu.be/7v6ibNyBaRw (privé, publiek 2026-12-05T20:00:00Z), kanaal Sleep Archives gecontroleerd
+- 2026-11-29 07:31 pearl-harbor-1941: KLAAR
+- 2026-11-29 07:31 routine-lokaal: pearl-harbor-1941: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-05 21:00
