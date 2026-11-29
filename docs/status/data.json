@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 00:33",
+ "bijgewerkt": "2026-11-29 01:03",
  "kanalen": {
   "weken": [
    {
@@ -2205,13 +2205,19 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
-    "map": "pearl-harbor-1941",
-    "detail": "Beelden maken · 99%",
+    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+    "map": "blackbeard-1718",
+    "detail": "Video bouwen",
     "soort": "nu"
    }
   ],
   "daarna": [
+   {
+    "wanneer": "na Blackbeard",
+    "wat": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
+    "map": "pearl-harbor-1941",
+    "detail": "keten maakt de video voor zo 6-12 21:00"
+   },
    {
     "wanneer": "na Pearl",
     "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
@@ -2443,7 +2449,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "111 GB vrij"
+   "tekst": "113 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2458,12 +2464,12 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 00:33)"
+   "tekst": "draait nu (2026-11-29 01:03)"
   },
   {
    "naam": "Git",
    "ok": true,
-   "tekst": "vastgelopen rebase gevonden en veilig opgelost (wijzigingen bewaard als stash)"
+   "tekst": "alles gepusht"
   },
   {
    "naam": "Stem en muziek (B1 + W3)",
@@ -2473,7 +2479,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 00:18: alles klopt"
+   "tekst": "laatste ronde 00:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2490,8 +2496,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 00:33",
-   "volgende": "2026-11-29 01:03"
+   "laatst": "2026-11-29 01:03",
+   "volgende": "2026-11-29 01:33"
   },
   "hype": {
    "aan": true,
@@ -2505,8 +2511,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 00:18",
-   "volgende": "2026-11-29 00:48"
+   "laatst": "2026-11-29 00:48",
+   "volgende": "2026-11-29 01:18"
   },
   "titels": {
    "aan": true,
@@ -2826,19 +2832,21 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 2,
+ "stap": 4,
  "huidig": {
-  "map": "pearl-harbor-1941",
-  "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
-  "datum": "2026-12-06",
-  "thumb": "thumbs/pearl-harbor-1941.jpg",
-  "stap": 2,
-  "stapnaam": "Beelden maken",
-  "voortgang": 99,
-  "detail": "87 van 88 beelden",
+  "map": "blackbeard-1718",
+  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+  "datum": "2027-08-14",
+  "thumb": "thumbs/blackbeard-1718.jpg",
+  "stap": 4,
+  "stapnaam": "Video bouwen",
+  "voortgang": null,
+  "detail": "bezig",
   "taken": [
    "routine zonder Claude",
-   "beelden maken (ComfyUI)"
+   "video bouwen",
+   "beelden en geluid samenvoegen",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2848,13 +2856,21 @@
    "stap": 0
   },
   {
-   "naam": "beelden maken (ComfyUI)",
-   "stap": 2
+   "naam": "video bouwen",
+   "stap": 4
+  },
+  {
+   "naam": "beelden en geluid samenvoegen",
+   "stap": 4
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 3,
-  "geheugen_mb": 599,
+  "bezig_procent": 24,
+  "geheugen_mb": 605,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2941,12 +2957,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-11-26 04:48",
-   "tekst": "BlackswanVault: Anthropic-video (5C2MIFhR314) nieuwe thumbnail met Dario Amodei (CTR was 1,8% met logo), eigenaar akkoord 26 nov",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-11-26 04:49",
    "tekst": "eigenaar: Pearl Harbor-montage gepauzeerd (pc overdag vrij); gaat om 00:00 vanzelf verder.",
    "fout": false,
@@ -3021,6 +3031,12 @@
   {
    "tijd": "2026-11-29 00:32",
    "tekst": "routine-lokaal: pearl-harbor-1941: beelden-wachter: 1 beelden lijken op een ander beeld (064), nieuwe maken",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-29 00:37",
+   "tekst": "routine-lokaal: pearl-harbor-1941: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën",
    "fout": false,
    "klaar": false
   }
@@ -4170,8 +4186,8 @@
    "stappen": [
     true,
     true,
-    false,
     true,
+    false,
     false
    ],
    "gereed": 60,
@@ -5311,7 +5327,7 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 00:36",
+  "bijgewerkt": "2026-11-29 01:04",
   "accounts": [
    {
     "account": "hoofd",
@@ -5335,9 +5351,9 @@
    {
     "account": "account2",
     "5uur": 0,
-    "week": 98783082,
+    "week": 97719341,
     "per_dag": {
-     "Sun 22-11": 43905889,
+     "Sun 22-11": 42842148,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
     },
@@ -5349,7 +5365,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 75,
+    "week_pct": 74,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
