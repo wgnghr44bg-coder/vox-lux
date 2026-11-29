@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 22:33",
+ "bijgewerkt": "2026-11-29 23:33",
  "kanalen": {
   "weken": [
    {
@@ -1892,7 +1892,7 @@
    {
     "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
     "map": "londen-kerst-1843",
-    "detail": "Beelden maken · 38%",
+    "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
@@ -2086,7 +2086,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "100 GB vrij"
+   "tekst": "95 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2101,7 +2101,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 22:33)"
+   "tekst": "draait nu (2026-11-29 23:33)"
   },
   {
    "naam": "Git",
@@ -2116,7 +2116,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 22:18: alles klopt"
+   "tekst": "laatste ronde 23:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2133,8 +2133,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 22:33",
-   "volgende": "2026-11-29 23:03"
+   "laatst": "2026-11-29 23:33",
+   "volgende": "2026-11-30 00:03"
   },
   "hype": {
    "aan": true,
@@ -2143,23 +2143,23 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-29 22:10",
-   "volgende": "2026-11-29 23:10"
+   "laatst": "2026-11-29 23:10",
+   "volgende": "2026-11-30 00:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 22:18",
-   "volgende": "2026-11-29 22:48"
+   "laatst": "2026-11-29 23:18",
+   "volgende": "2026-11-29 23:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-11-29 21:25",
-   "volgende": "2026-11-29 23:25"
+   "laatst": "2026-11-29 23:25",
+   "volgende": "2026-11-30 01:25"
   }
  },
  "kanaal": {
   "naam": "Sleep Archives",
-  "abonnees": 25,
+  "abonnees": 26,
   "views_totaal": 4166,
   "video_aantal": 19,
   "week": {
@@ -2197,7 +2197,7 @@
     "duur": "1:57:49",
     "privacy": "public",
     "publiceer": "2026-11-28T20:00:31Z",
-    "views": 33,
+    "views": 36,
     "verwerkt": "processed"
    },
    {
@@ -2206,7 +2206,7 @@
     "duur": "2:06:10",
     "privacy": "public",
     "publiceer": "2026-11-21T20:00:12Z",
-    "views": 125,
+    "views": 129,
     "verwerkt": "processed"
    },
    {
@@ -2251,7 +2251,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 178,
+    "views": 180,
     "verwerkt": "processed"
    },
    {
@@ -2442,14 +2442,14 @@
   "partner": {
    "uren": 890,
    "uren_doel": 4000,
-   "abonnees": 25,
+   "abonnees": 26,
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
    "tempo_uren_per_dag": 16.0,
    "tempo_abonnees_per_dag": 0.46,
    "datum_uren": "2027-06-12",
-   "datum_abonnees": "2032-08-30"
+   "datum_abonnees": "2032-08-27"
   }
  },
  "kpi": {
@@ -2482,11 +2482,12 @@
   "thumb": "",
   "stap": 2,
   "stapnaam": "Beelden maken",
-  "voortgang": 38,
-  "detail": "33 van 86 beelden",
+  "voortgang": 99,
+  "detail": "86 van 86 beelden",
   "taken": [
    "routine zonder Claude",
-   "beelden maken (ComfyUI)"
+   "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2496,13 +2497,17 @@
    "stap": 0
   },
   {
-   "naam": "beelden maken (ComfyUI)",
+   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
    "stap": 2
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 27,
-  "geheugen_mb": 4481,
+  "bezig_procent": 100,
+  "geheugen_mb": 7865,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -3586,11 +3591,11 @@
    "stappen": [
     true,
     false,
-    false,
+    true,
     false,
     false
    ],
-   "gereed": 20,
+   "gereed": 40,
    "thumb": ""
   },
   {
@@ -4605,7 +4610,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-11-29 21:25",
+  "bijgewerkt": "2026-11-29 23:25",
   "titels": [
    {
     "map": "crisis-1933",
@@ -4761,17 +4766,17 @@
     "bekeken": "2026-11-29"
    }
   ],
-  "model": "niet nodig"
+  "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 22:39",
+  "bijgewerkt": "2026-11-29 23:36",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 11655537,
-    "week": 203695343,
+    "5uur": 11738111,
+    "week": 205609650,
     "per_dag": {
-     "Sun 29-11": 46292403,
+     "Sun 29-11": 48206710,
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
@@ -4780,7 +4785,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 35112,
+    "stap_kost": 37484,
     "naam": "hoofd",
     "week_reset": ""
    },
