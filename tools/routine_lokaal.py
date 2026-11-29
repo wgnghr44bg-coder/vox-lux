@@ -99,7 +99,7 @@ def kies(alleen_kijken=False):
     bezet = {planning(m)[1] for m in STORIES.iterdir() if m.is_dir() and planning(m)[1]}
     dag = datetime.date.today() + datetime.timedelta(days=2)
     for _ in range(60):
-        if dag.weekday() in (3, 6):                         # do + zo (Ask Studio; eigenaar 29 nov: "doe gewoon wat studio zegt")
+        if dag.weekday() == 6:                              # alleen zondag 21:00 (eigenaar 29 nov: "weekelijks")
             d = dag.isoformat()
             klaar = [m for m in STORIES.iterdir() if m.is_dir() and planning(m)[1] == d and planning(m)[2].startswith("script-klaar")]
             if klaar:

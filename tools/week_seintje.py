@@ -20,7 +20,7 @@ DAG = ["ma", "di", "wo", "do", "vr", "za", "zo"]
 VAST = {  # kanaal: (token-env of None voor ~/.yt-..., dagen, [(soort, tijd)])
     "BlackswanVault": ("YT_WHATIF_REFRESH_TOKEN", (0, 2, 5), [("lange video", "15:00"), ("Short", "17:00")]),
     "Market Doodle": ("YT_REFRESH_TOKEN_ALTERAQON", (0, 2, 5), [("lange video", "17:00"), ("Short", "19:00")]),
-    "Sleep Archives": ("YT_REFRESH_TOKEN", (3, 6), [("slaapvideo", "21:00")]),
+    "Sleep Archives": ("YT_REFRESH_TOKEN", (6,), [("slaapvideo", "21:00")]),
 }
 
 def dur_s(iso):                                             # PT1M8S -> 68
