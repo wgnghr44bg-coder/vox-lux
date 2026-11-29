@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 12:36",
+ "bijgewerkt": "2026-11-29 13:03",
  "kanalen": {
   "weken": [
    {
@@ -2083,7 +2083,7 @@
    {
     "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
     "map": "blackbeard-1718",
-    "detail": "Video bouwen",
+    "detail": "",
     "soort": "nu"
    }
   ],
@@ -2303,8 +2303,8 @@
   },
   {
    "naam": "ComfyUI (beelden)",
-   "ok": true,
-   "tekst": "draait"
+   "ok": false,
+   "tekst": "staat uit (de routine start hem zelf)"
   },
   {
    "naam": "ffmpeg",
@@ -2319,7 +2319,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "120 GB vrij"
+   "tekst": "123 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2334,7 +2334,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 12:33)"
+   "tekst": "draait nu (2026-11-29 13:03)"
   },
   {
    "naam": "Git",
@@ -2349,7 +2349,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 12:18: alles klopt"
+   "tekst": "laatste ronde 12:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2366,8 +2366,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 12:33",
-   "volgende": "2026-11-29 13:03"
+   "laatst": "2026-11-29 13:03",
+   "volgende": "2026-11-29 13:33"
   },
   "hype": {
    "aan": true,
@@ -2381,8 +2381,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 12:18",
-   "volgende": "2026-11-29 12:48"
+   "laatst": "2026-11-29 12:48",
+   "volgende": "2026-11-29 13:18"
   },
   "titels": {
    "aan": true,
@@ -2391,305 +2391,18 @@
   }
  },
  "kanaal": {
-  "naam": "Sleep Archives",
-  "abonnees": 25,
-  "views_totaal": 4060,
-  "video_aantal": 19,
-  "week": {
-   "views": 631,
-   "uren": 117,
-   "abonnees": 3
-  },
-  "vorige_week": {
-   "views": 584,
-   "uren": 113,
-   "abonnees": 4
-  },
-  "recent": [
-   {
-    "id": "4i-gOILazVQ",
-    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
-    "duur": "2:17:38",
-    "privacy": "private",
-    "publiceer": "2027-07-03T19:00:00Z",
-    "views": 0,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "7v6ibNyBaRw",
-    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
-    "duur": "2:07:05",
-    "privacy": "private",
-    "publiceer": "2026-12-06T20:00:00Z",
-    "views": 0,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "z1E4tQDqMG0",
-    "titel": "How People Survived the Ice Age | History for Sleep",
-    "duur": "1:57:49",
-    "privacy": "public",
-    "publiceer": "2026-11-28T20:00:31Z",
-    "views": 25,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "KU6eoe5vy-U",
-    "titel": "The First Thanksgiving, Plymouth 1621 | History for Sleep",
-    "duur": "2:06:10",
-    "privacy": "public",
-    "publiceer": "2026-11-21T20:00:12Z",
-    "views": 124,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "YZ4sZ_EivLc",
-    "titel": "A Year in the Great Depression, 1933 | History for Sleep",
-    "duur": "2:10:23",
-    "privacy": "public",
-    "publiceer": "2026-11-17T20:00:19Z",
-    "views": 84,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "Y46Rpy4703k",
-    "titel": "Life in Egypt When Tutankhamun Was King, 1330 BC | History for Sleep",
-    "duur": "2:04:50",
-    "privacy": "public",
-    "publiceer": "2026-11-14T20:00:16Z",
-    "views": 19,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "KwUvlP42M34",
-    "titel": "Life in Ancient Babylon, 600 BC | History for Sleep",
-    "duur": "1:57:36",
-    "privacy": "public",
-    "publiceer": "2026-11-12T22:23:52Z",
-    "views": 78,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "ZZ5JMtF9kuI",
-    "titel": "Quiet WW2 Facts to Fall Asleep To | History for Sleep",
-    "duur": "2:42:38",
-    "privacy": "public",
-    "publiceer": "2026-11-08T10:53:11Z",
-    "views": 18,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "OC0WGLbKD8M",
-    "titel": "Life Aboard the Hindenburg, May 1937 | History for Sleep",
-    "duur": "1:56:34",
-    "privacy": "public",
-    "publiceer": "2026-11-04T20:00:36Z",
-    "views": 166,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "qFRyJ6twOzY",
-    "titel": "Life on the Oregon Trail, 1846 | History for Sleep",
-    "duur": "1:47:15",
-    "privacy": "public",
-    "publiceer": "2026-10-31T20:18:28Z",
-    "views": 351,
-    "verwerkt": "processed"
-   }
-  ],
-  "dagen": [
-   {
-    "dag": "2026-11-01",
-    "views": 65,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-02",
-    "views": 192,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-03",
-    "views": 124,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-04",
-    "views": 24,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-05",
-    "views": 29,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-06",
-    "views": 48,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-07",
-    "views": 71,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-08",
-    "views": 88,
-    "abonnees": 1
-   },
-   {
-    "dag": "2026-11-09",
-    "views": 35,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-10",
-    "views": 77,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-11",
-    "views": 118,
-    "abonnees": 1
-   },
-   {
-    "dag": "2026-11-12",
-    "views": 142,
-    "abonnees": 2
-   },
-   {
-    "dag": "2026-11-13",
-    "views": 65,
-    "abonnees": 1
-   },
-   {
-    "dag": "2026-11-14",
-    "views": 88,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-15",
-    "views": 68,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-16",
-    "views": 80,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-17",
-    "views": 14,
-    "abonnees": 1
-   },
-   {
-    "dag": "2026-11-18",
-    "views": 82,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-19",
-    "views": 87,
-    "abonnees": 2
-   },
-   {
-    "dag": "2026-11-20",
-    "views": 66,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-21",
-    "views": 81,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-22",
-    "views": 106,
-    "abonnees": 1
-   },
-   {
-    "dag": "2026-11-23",
-    "views": 101,
-    "abonnees": 2
-   },
-   {
-    "dag": "2026-11-24",
-    "views": 147,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-25",
-    "views": 128,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-26",
-    "views": 149,
-    "abonnees": 0
-   }
-  ],
-  "maand": {
-   "views": 2275,
-   "uren": 434,
-   "abonnees": 11
-  },
-  "vorige_maand": {
-   "views": 1493,
-   "uren": 408,
-   "abonnees": 6
-  },
-  "jaar": {
-   "views": 4601,
-   "uren": 866,
-   "abonnees": 23
-  },
-  "top": [
-   {
-    "id": "_duWLxwIEss",
-    "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
-    "duur": "2:03:36",
-    "views": 1233,
-    "uren": 276
-   },
-   {
-    "id": "qFRyJ6twOzY",
-    "titel": "Life on the Oregon Trail, 1846 | History for Sleep",
-    "duur": "1:47:15",
-    "views": 344,
-    "uren": 24
-   },
-   {
-    "id": "_4LgG7iUoy0",
-    "titel": "Life Aboard the Titanic, April 1912 | History for Sleep",
-    "duur": "2:27:47",
-    "views": 159,
-    "uren": 16
-   }
-  ],
-  "partner": {
-   "uren": 866,
-   "uren_doel": 4000,
-   "abonnees": 25,
-   "abonnees_doel": 1000,
-   "eerste_uren": "2026-09-18",
-   "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 15.1,
-   "tempo_abonnees_per_dag": 0.39,
-   "datum_uren": "2027-06-25",
-   "datum_abonnees": "2033-09-15"
-  }
+  "fout": "HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by SSLError(S"
  },
  "kpi": {
-  "geplande": 2,
+  "geplande": 0,
   "runs": {
    "goed": 4,
    "totaal": 11,
    "procent": 36
   },
-  "fouten": 0,
+  "fouten": 1,
   "zelfcontrole": {
-   "goed": 11,
+   "goed": 10,
    "totaal": 11
   }
  },
@@ -2702,50 +2415,23 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": -1,
  "huidig": {
   "map": "blackbeard-1718",
   "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
   "datum": "2027-08-14",
   "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
+  "stap": -1,
+  "stapnaam": "",
   "voortgang": null,
-  "detail": "bezig",
-  "taken": [
-   "routine zonder Claude",
-   "video bouwen",
-   "muziek maken (Audio Engine W3)",
-   "stem inspreken (OmniVoice)",
-   "video samenvoegen (ffmpeg)"
-  ],
+  "detail": "",
+  "taken": [],
   "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "routine zonder Claude",
-   "stap": 0
-  },
-  {
-   "naam": "video bouwen",
-   "stap": 4
-  },
-  {
-   "naam": "muziek maken (Audio Engine W3)",
-   "stap": 4
-  },
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
-   "stap": -1
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 598,
+  "geheugen_mb": 606,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2782,7 +2468,7 @@
   {
    "naam": "YouTube",
    "wat": "API",
-   "ok": true
+   "ok": false
   }
  ],
  "gpu_slot": false,
@@ -2916,7 +2602,13 @@
    "klaar": false
   }
  ],
- "fouten": [],
+ "fouten": [
+  {
+   "tijd": "2026-11-29 13:03",
+   "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
+   "fout": true
+  }
+ ],
  "opgelost": [
   {
    "tijd": "2026-11-28 22:52",
@@ -5016,14 +4708,14 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 12:41",
+  "bijgewerkt": "2026-11-29 13:11",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 15352475,
-    "week": 174355948,
+    "5uur": 17333885,
+    "week": 176900057,
     "per_dag": {
-     "Sun 29-11": 16953008,
+     "Sun 29-11": 19497117,
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
@@ -5032,16 +4724,16 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 32408,
+    "stap_kost": 32032,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 76548421,
+    "week": 73600176,
     "per_dag": {
-     "Sun 22-11": 21671228,
+     "Sun 22-11": 18722983,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
     },
@@ -5053,7 +4745,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 58,
+    "week_pct": 56,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
