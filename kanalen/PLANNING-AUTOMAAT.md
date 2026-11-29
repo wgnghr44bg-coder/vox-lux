@@ -16,7 +16,7 @@ het beste met de hype mee te gaan ... alles automatisch zonder bericht, ik vertr
 | 12:15 dagelijks | `blackswan-automaat` (Claude) | Ask Studio-ritme: 1-2 lang/week (do/zo 17:00), 3-4 shorts/week (di/vr/za 18:00), nooit na 20:00. |
 | 22:00-08:00 | `Sleep Archives bewaker` (pc) | Sleep-video's, 2x per week: **do en zo 21:00** (Ask Studio, eigenaar 29 nov). Weer aan sinds 28 nov ± 23:50. |
 | elke 15 min | `Online-melder` (pc) | Het ENIGE ntfy-bericht: "<kanaal>: Video/Short staat online" met titel en link, voor alle drie de kanalen (`tools/online_melder.py`). |
-| 13:00 dagelijks | `odd-little-towns-automaat` (Claude) | Odd Little Towns-short in de vaste blokstijl (hype-verhaal, eigen stem, beat), alle controles, YouTube + TikTok om **20:00** (ma-vr) / **17:00** (za-zo); za ook een lange compilatie om 18:00. |
+| 13:00 dagelijks | `odd-little-towns-automaat` (Claude) | Odd Little Towns-short in de vaste blokstijl (hype-verhaal, eigen stem, beat), alle controles, YouTube + TikTok om **20:00** (ma-vr) / **17:00** (za-zo); za ook een lange video (eigen verzonnen verhaal, 4-6 min) om 18:00. |
 | ma 07:00 | `youtube-studio-ronde` (Claude) | Uitgebreide Ask Studio-ronde voor alle vier: analyse, trending, tijden en frequentie, thumbnails. Past de regels en deze planning aan. |
 | — | `Market Doodle nee-wachter` (pc) | Uitgezet: er gaan geen berichten met een Nee-knop meer uit. |
 
@@ -47,6 +47,7 @@ De regisseur vult dit elke ochtend in, met de nieuwste dag bovenaan. De automate
 | 2026-11-28 | BlackswanVault | lang + short | Bitcoin (al ingepland) | lang 17:00, short 19:00 | stond al klaar | online: lang _dJmQs0VNt0, short gtqCj_lhfm4 (automaat 23:30: run te laat, niets extra) |
 
 ## Wijzigingen in de planning
+- 2026-11-29 (eigenaar): de lange Odd Little Towns-video op zaterdag is een eigen verzonnen verhaal zoals de Shorts, maar 4-6 min (geen compilatie meer; compilatie alleen als noodoplossing). Vandaag (zo 29 nov) de kerstvideo om 17:00.
 - 2026-11-29 (eigenaar: "elke dag een short ... en een lange video, bepaal dit met YouTube AI"; Ask Studio): Odd Little Towns elke dag een Short, ma-vr 20:00 en za-zo 17:00; za 18:00 een lange compilatie van 4-8 Shorts (3-5 min). Automaat dagelijks 13:00. Uitzondering: de kerstvideo ma 30 nov 19:00 (al ingepland).
 - 2026-11-29 (eigenaar: "video is goed ... we kunnen dit nu automatisch maken met hype en alle controles"): 4e kanaal **Odd Little Towns** erbij. Short ma/wo/vr 19:00 (gemaakt om 14:00, na BlackswanVault 12:15 en voor de Doodle-upload). Eerste video: de kerstvideo op ma 30 nov 19:00. Zit in de regisseur, de Studio-ronde (authuser=4), de Online-melder en het groeibericht.
 - 2026-11-29 07:55 (regisseur): Market Doodle-short vandaag gewisseld naar "$1 Every Second" (Ask Studio). BlackswanVault ma 30 nov en ma 7 dec blijven op maandag (Ask Studio: maandagavond 17-22 u hoog, AI-reeks versterkt elkaar). Sleep: Pearl Harbor stond op YouTube op za 5 dec, gezet op zo 6 dec 21:00 zoals de planning. Studio-regels toegepast op Londen (13 dec), Troje (17 dec) en loopgraven (20 dec): nieuwe titel, donkere thumbnail met één warm lichtpunt, kalme "Tonight, we will..."-zin in het begin. Geen tijdwijziging.
