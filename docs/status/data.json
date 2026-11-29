@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 21:03",
+ "bijgewerkt": "2026-11-29 21:33",
  "kanalen": {
   "weken": [
    {
@@ -1890,15 +1890,15 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "map": "scott-antarctica-1912",
-    "detail": "Controles",
+    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+    "map": "blackbeard-1718",
+    "detail": "",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Scott",
+    "wanneer": "na Blackbeard",
     "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
     "map": "londen-kerst-1843",
     "detail": "keten maakt de video voor zo 13-12 21:00"
@@ -2108,7 +2108,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 21:03)"
+   "tekst": "draait nu (2026-11-29 21:33)"
   },
   {
    "naam": "Git",
@@ -2123,7 +2123,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 20:48: alles klopt"
+   "tekst": "laatste ronde 21:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2140,8 +2140,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 21:03",
-   "volgende": "2026-11-29 21:33"
+   "laatst": "2026-11-29 21:33",
+   "volgende": "2026-11-29 22:03"
   },
   "hype": {
    "aan": true,
@@ -2150,18 +2150,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-29 20:10",
-   "volgende": "2026-11-29 21:10"
+   "laatst": "2026-11-29 21:10",
+   "volgende": "2026-11-29 22:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 20:48",
-   "volgende": "2026-11-29 21:18"
+   "laatst": "2026-11-29 21:18",
+   "volgende": "2026-11-29 21:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-11-29 19:25",
-   "volgende": "2026-11-29 21:25"
+   "laatst": "2026-11-29 21:25",
+   "volgende": "2026-11-29 23:25"
   }
  },
  "kanaal": {
@@ -2213,7 +2213,7 @@
     "duur": "2:06:10",
     "privacy": "public",
     "publiceer": "2026-11-21T20:00:12Z",
-    "views": 125,
+    "views": 127,
     "verwerkt": "processed"
    },
    {
@@ -2463,10 +2463,10 @@
   "geplande": 2,
   "runs": {
    "goed": 4,
-   "totaal": 12,
-   "procent": 33
+   "totaal": 13,
+   "procent": 31
   },
-  "fouten": 0,
+  "fouten": 1,
   "zelfcontrole": {
    "goed": 11,
    "totaal": 11
@@ -2481,48 +2481,23 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 5,
+ "stap": -1,
  "huidig": {
-  "map": "scott-antarctica-1912",
-  "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-  "datum": "2026-12-27",
-  "thumb": "thumbs/scott-antarctica-1912.jpg",
-  "stap": 5,
-  "stapnaam": "Controles",
+  "map": "blackbeard-1718",
+  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+  "datum": "2027-08-14",
+  "thumb": "thumbs/blackbeard-1718.jpg",
+  "stap": -1,
+  "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [
-   "routine zonder Claude",
-   "video bouwen",
-   "kwaliteitscontrole",
-   "video samenvoegen (ffmpeg)"
-  ],
-  "eind": {
-   "klaar": "2026-11-29 21:09",
-   "youtube": "2026-11-29 21:29"
-  }
+  "taken": [],
+  "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "routine zonder Claude",
-   "stap": 0
-  },
-  {
-   "naam": "video bouwen",
-   "stap": 4
-  },
-  {
-   "naam": "kwaliteitscontrole",
-   "stap": 5
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
-   "stap": -1
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 37,
-  "geheugen_mb": 1534,
+  "bezig_procent": 38,
+  "geheugen_mb": 1596,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2609,12 +2584,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-11-28 22:53",
-   "tekst": "eigenaar: Sleep Archives op pauze (keten bevroren, bewaker uit).",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-11-29 00:32",
    "tekst": "routine-lokaal: pearl-harbor-1941: 6 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 041, 042, 055",
    "fout": false,
@@ -2691,9 +2660,22 @@
    "tekst": "sitecontrole: opgelost: de stand van het partnerprogramma (kijkuren/abonnees) staat niet op de site",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-11-29 21:08",
+   "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
   }
  ],
- "fouten": [],
+ "fouten": [
+  {
+   "tijd": "2026-11-29 21:08",
+   "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  }
+ ],
  "opgelost": [
   {
    "tijd": "2026-11-28 22:52",
@@ -4619,7 +4601,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-11-29 19:25",
+  "bijgewerkt": "2026-11-29 21:25",
   "titels": [
    {
     "map": "crisis-1933",
@@ -4778,14 +4760,14 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 21:05",
+  "bijgewerkt": "2026-11-29 21:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 11549779,
-    "week": 200281045,
+    "5uur": 11734027,
+    "week": 200511243,
     "per_dag": {
-     "Sun 29-11": 42878105,
+     "Sun 29-11": 43108303,
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
@@ -4794,18 +4776,18 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 34270,
+    "stap_kost": 34286,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 56316485,
+    "week": 55770560,
     "per_dag": {
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487,
-     "Sun 22-11": 1439293
+     "Sun 22-11": 893368
     },
     "script_kost": 0,
     "metingen": 0,
@@ -4815,7 +4797,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 43,
+    "week_pct": 42,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
