@@ -495,3 +495,10 @@ ValueError: empty separator)
 - 2026-11-29 07:26 pearl-harbor-1941: geüpload https://youtu.be/7v6ibNyBaRw (privé, publiek 2026-12-05T20:00:00Z), kanaal Sleep Archives gecontroleerd
 - 2026-11-29 07:31 pearl-harbor-1941: KLAAR
 - 2026-11-29 07:31 routine-lokaal: pearl-harbor-1941: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-05 21:00
+- 2026-11-29 10:57 routine-lokaal: scott-antarctica-1912: 12 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 024, 046, 049, 054
+- 2026-11-29 10:57 routine-lokaal: scott-antarctica-1912: beelden-wachter: 2 beelden lijken op een ander beeld (019, 091), nieuwe maken
+- 2026-11-29 11:05 routine-lokaal: scott-antarctica-1912: 2 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 091
+- 2026-11-29 11:13 routine-lokaal: scott-antarctica-1912: thumbnail v3 gemaakt (CAPTAIN SCOTT'S EXPEDITION 1911-1912)
+- 2026-11-29 13:48 sitecontrole: NIET GOED: de stand van het partnerprogramma (kijkuren/abonnees) staat niet op de site
+- 2026-11-29 14:18 sitecontrole: opgelost: de stand van het partnerprogramma (kijkuren/abonnees) staat niet op de site
+- 2026-11-29 21:08 routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
