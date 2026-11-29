@@ -3,6 +3,32 @@
 De taak `youtube-studio-ronde` vult dit elke maandag aan; de nieuwste ronde staat bovenaan. De automaat (`odd-little-towns-automaat`) leest het bij elke run.
 Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`. Vaste stijl en recept: `C:\Users\rane\Documents\My Videos\blokstad\RECEPT.md`.
 
+## Vaste lessen
+(bijgehouden door de Studio-ronde; de automaat past ze bij elke run toe)
+1. **Geen kerst- of feestdagverhalen als hoofdonderwerp.** Shorts-scan 29 nov: kerstverhalen halen maar ±2k weergaven per dag, er zijn geen kleine winnaars, en onze kerst-short bleef op 2 views.
+2. **Kies "In this world/town, everyone ..." met één gekke, zichtbare regel.** Scan: ±170k per dag, kleine kanalen winnen. Voorbeelden: "Everyone Lives On An Airplane", "We Jump Every Nine Seconds", "Everybody Lives Inside a KEYBOARD", "Everyone's Forehead Shows Who They Love".
+3. **Game-cultuur trekt het hardst.** GTA 6-verhalen halen ±344k per dag, met 21 kleine winnaars, bv. "GTA 6 comes out but you have school tomorrow" (44M). Een game-hype in onze eigen blokwereld mag, maar zonder logo's of figuren uit de game.
+4. **Vermijd zwakke thema's:** "every time you lie", superkrachten en school-drama (2-15k per dag).
+
+## Shorts-niche-scan 2026-11-29 (YouTube, laatste 14 dagen, VS/Engels)
+
+| Niche | Mediaan weergaven per dag (top 30) | Kleine kanalen >100k | Grote kanalen (>1M abonnees) |
+|---|---|---|---|
+| Roblox-verhalen (niet voor ons: Roblox-beeld) | 852k | 10 | 4 |
+| GTA 6-verhaal | 344k | 21 | 12 |
+| Minecraft-verhaal (niet voor ons) | 285k | 26 | 5 |
+| Wereld waar iedereen ... | 170k | 9 | 11 |
+| In this town, everyone ... except me | 87k | 18 | 4 |
+| What if (animatie) | 69k | 22 | 3 |
+| School-verhaal | 15k | 8 | 0 |
+| Rijk vs arm | 13k | 6 | 1 |
+| Superkracht-verhaal | 8k | 5 | 1 |
+| Elke keer als je liegt | 7k | 2 | 0 |
+| Brainrot-verhaal | 5k | 2 | 0 |
+| **Kerst-verhaal** | **2k** | 0 | 1 |
+
+Let op: er bestaat al een klein kanaal "The Block Towns" ("In This World, EVERYTHING Is SQUISHY", 338k). Blijf herkenbaar met onze eigen verteller Leo, de teller boven de hoofden en de verborgen hint.
+
 ## Volgende onderwerpen (Studio)
 (nog leeg; eerste ronde ma 30 nov)
 
