@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 22:03",
+ "bijgewerkt": "2026-11-29 22:33",
  "kanalen": {
   "weken": [
    {
@@ -1890,20 +1890,13 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "",
+    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "detail": "Beelden maken · 38%",
     "soort": "nu"
    }
   ],
-  "daarna": [
-   {
-    "wanneer": "na Blackbeard",
-    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-    "map": "londen-kerst-1843",
-    "detail": "keten maakt de video voor zo 13-12 21:00"
-   }
-  ],
+  "daarna": [],
   "publicaties": [
    {
     "datum": "2026-12-05",
@@ -1934,8 +1927,8 @@
     "dag": "zo",
     "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
     "map": "londen-kerst-1843",
-    "stand": "script klaar, video volgt",
-    "kleur": "zacht"
+    "stand": "wordt nu gemaakt",
+    "kleur": "nu"
    },
    {
     "datum": "2026-12-19",
@@ -1977,7 +1970,7 @@
     "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
     "map": "londen-kerst-1843",
     "klaar": true,
-    "stand": "script klaar, nachtcontrole volgt",
+    "stand": "video wordt gemaakt",
     "controle": "nog niet",
     "flesch": 69,
     "niveau": 7.1,
@@ -2108,7 +2101,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 22:03)"
+   "tekst": "draait nu (2026-11-29 22:33)"
   },
   {
    "naam": "Git",
@@ -2123,7 +2116,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 21:48: alles klopt"
+   "tekst": "laatste ronde 22:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2140,8 +2133,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 22:03",
-   "volgende": "2026-11-29 22:33"
+   "laatst": "2026-11-29 22:33",
+   "volgende": "2026-11-29 23:03"
   },
   "hype": {
    "aan": true,
@@ -2150,13 +2143,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-29 21:10",
-   "volgende": "2026-11-29 22:10"
+   "laatst": "2026-11-29 22:10",
+   "volgende": "2026-11-29 23:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 21:48",
-   "volgende": "2026-11-29 22:18"
+   "laatst": "2026-11-29 22:18",
+   "volgende": "2026-11-29 22:48"
   },
   "titels": {
    "aan": true,
@@ -2213,7 +2206,7 @@
     "duur": "2:06:10",
     "privacy": "public",
     "publiceer": "2026-11-21T20:00:12Z",
-    "views": 129,
+    "views": 125,
     "verwerkt": "processed"
    },
    {
@@ -2463,10 +2456,10 @@
   "geplande": 2,
   "runs": {
    "goed": 4,
-   "totaal": 13,
-   "procent": 31
+   "totaal": 11,
+   "procent": 36
   },
-  "fouten": 1,
+  "fouten": 0,
   "zelfcontrole": {
    "goed": 11,
    "totaal": 11
@@ -2481,23 +2474,35 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": -1,
+ "stap": 2,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": -1,
-  "stapnaam": "",
-  "voortgang": null,
-  "detail": "",
-  "taken": [],
+  "map": "londen-kerst-1843",
+  "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+  "datum": "2026-12-13",
+  "thumb": "",
+  "stap": 2,
+  "stapnaam": "Beelden maken",
+  "voortgang": 38,
+  "detail": "33 van 86 beelden",
+  "taken": [
+   "routine zonder Claude",
+   "beelden maken (ComfyUI)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "routine zonder Claude",
+   "stap": 0
+  },
+  {
+   "naam": "beelden maken (ComfyUI)",
+   "stap": 2
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 28,
-  "geheugen_mb": 1382,
+  "bezig_procent": 27,
+  "geheugen_mb": 4481,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2584,30 +2589,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-11-29 00:32",
-   "tekst": "routine-lokaal: pearl-harbor-1941: 6 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 041, 042, 055",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-29 00:32",
-   "tekst": "routine-lokaal: pearl-harbor-1941: beelden-wachter: 1 beelden lijken op een ander beeld (064), nieuwe maken",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-29 00:37",
-   "tekst": "routine-lokaal: pearl-harbor-1941: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-29 01:26",
-   "tekst": "hype-wachter: SEINTJE TITEL pearl-harbor-1941 (2026-12-06): 'Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep' -> voorstel 'Life at Pearl Harbor, December 1941 | History for Sleep' (gebrui",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-11-29 07:26",
    "tekst": "pearl-harbor-1941: geüpload https://youtu.be/7v6ibNyBaRw (privé, publiek 2026-12-05T20:00:00Z), kanaal Sleep Archives gecontroleerd",
    "fout": false,
@@ -2666,16 +2647,33 @@
    "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
-  }
- ],
- "fouten": [
+  },
   {
-   "tijd": "2026-11-29 21:08",
-   "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
+   "tijd": "2026-11-29 22:10",
+   "tekst": "beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-29 22:10",
+   "tekst": "beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-29 22:10",
+   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-29 22:10",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
    "klaar": false
   }
  ],
+ "fouten": [],
  "opgelost": [
   {
    "tijd": "2026-11-28 22:52",
@@ -2686,6 +2684,12 @@
   {
    "tijd": "2026-11-29 13:48",
    "tekst": "sitecontrole: NIET GOED: de stand van het partnerprogramma (kijkuren/abonnees) staat niet op de site",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-29 21:08",
+   "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -3574,8 +3578,8 @@
    "datum": "2026-12-13",
    "reserve": false,
    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-   "status": "script-klaar (nieuwe opbouw, opbouw Sleepy 15 nov, 2026-11-15, Claude; opnieuw geschreven)",
-   "soort": "script nieuw",
+   "status": "bezig (2026-11-29, routine-lokaal)",
+   "soort": "bezig",
    "id": "",
    "afspeellijst": "reis",
    "opening": "scène",
@@ -4760,14 +4764,14 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 22:04",
+  "bijgewerkt": "2026-11-29 22:39",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 10710091,
-    "week": 202199618,
+    "5uur": 11655537,
+    "week": 203695343,
     "per_dag": {
-     "Sun 29-11": 44796678,
+     "Sun 29-11": 46292403,
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
@@ -4776,18 +4780,17 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 34493,
+    "stap_kost": 35112,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 55069342,
+    "week": 54877193,
     "per_dag": {
      "Mon 23-11": 39741706,
-     "Tue 24-11": 15135487,
-     "Sun 22-11": 192149
+     "Tue 24-11": 15135487
     },
     "script_kost": 0,
     "metingen": 0,
