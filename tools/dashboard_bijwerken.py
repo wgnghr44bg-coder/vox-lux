@@ -701,6 +701,12 @@ data = {
 DOCS.mkdir(parents=True, exist_ok=True)
 UIT.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
 print("dashboard bijgewerkt:", data["bijgewerkt"], "| stap:", stap, actief, proc, "| nu:", ", ".join(d["naam"] for d in draait) or "niets")
+STUDIO = REPO / "docs" / "studio"                                        # AI Studio-pagina met de robotjes (eigenaar 29 nov)
+try:
+    import studio_status
+    studio_status.maak()
+except Exception as e:
+    print("studio-pagina niet bijgewerkt:", e)
 if ONLINE and "--niet-pushen" not in sys.argv:                          # via de wachtrij (tools/gitveilig.py), geen botsingen
     from gitveilig import bewaar
-    bewaar([DOCS], f"dashboard {data['bijgewerkt']}")
+    bewaar([DOCS, STUDIO], f"dashboard {data['bijgewerkt']}")
