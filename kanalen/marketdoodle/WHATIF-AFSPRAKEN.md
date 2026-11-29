@@ -102,6 +102,8 @@ als begin (voor een Short: staand 1080x1920, ± 45-50 s, zelfde poppetjes, zelfd
 
 **Uploaden** pas na "ja" van de eigenaar: privé, `snippet.channelTitle` = Market Doodle, AI-label aan, titel stijl
 "What If ...? (It Goes Wrong Fast)", thumbnail alleen bij lange video's.
+**Geen #Shorts (of andere #) in de titel van een Short** (eigenaar 29 nov: "Shorts titel hoeft niet #shorts te staan"); hashtags alleen
+onderaan de beschrijving. `tools/shortregels.py` keurt een titel met # af.
 
 ## VASTE WERKWIJZE LANGE VIDEO (eigenaar 24 nov 2026: "zet dit zo vast voor andere nieuwe video's")
 Voorbeeld en sjabloon: `video-miljoen/` (What If Everyone on Earth Got $1 Million Tonight?). Eigenaar vond de proef "perfect".
