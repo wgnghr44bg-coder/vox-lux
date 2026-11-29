@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 06:03",
+ "bijgewerkt": "2026-11-29 06:33",
  "kanalen": {
   "weken": [
    {
@@ -2449,7 +2449,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "111 GB vrij"
+   "tekst": "114 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2464,7 +2464,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 06:03)"
+   "tekst": "draait nu (2026-11-29 06:33)"
   },
   {
    "naam": "Git",
@@ -2479,7 +2479,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 05:48: alles klopt"
+   "tekst": "laatste ronde 06:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2496,8 +2496,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 06:03",
-   "volgende": "2026-11-29 06:33"
+   "laatst": "2026-11-29 06:33",
+   "volgende": "2026-11-29 07:03"
   },
   "hype": {
    "aan": true,
@@ -2506,13 +2506,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-29 05:10",
-   "volgende": "2026-11-29 06:10"
+   "laatst": "2026-11-29 06:10",
+   "volgende": "2026-11-29 07:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 05:48",
-   "volgende": "2026-11-29 06:18"
+   "laatst": "2026-11-29 06:18",
+   "volgende": "2026-11-29 06:48"
   },
   "titels": {
    "aan": true,
@@ -2845,8 +2845,8 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "tekstcontrole (Whisper)",
-   "stem inspreken (OmniVoice)"
+   "16mm-look",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2860,17 +2860,17 @@
    "stap": 4
   },
   {
-   "naam": "tekstcontrole (Whisper)",
-   "stap": 3
+   "naam": "16mm-look",
+   "stap": 4
   },
   {
-   "naam": "stem inspreken (OmniVoice)",
+   "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 47,
-  "geheugen_mb": 2523,
+  "bezig_procent": 26,
+  "geheugen_mb": 626,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -4187,10 +4187,10 @@
     true,
     true,
     true,
-    false,
+    true,
     false
    ],
-   "gereed": 60,
+   "gereed": 80,
    "thumb": "thumbs/pearl-harbor-1941.jpg"
   },
   {
@@ -5141,7 +5141,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 06:04",
+  "bijgewerkt": "2026-11-29 06:36",
   "accounts": [
    {
     "account": "hoofd",
