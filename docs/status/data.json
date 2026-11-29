@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 18:33",
+ "bijgewerkt": "2026-11-29 19:03",
  "kanalen": {
   "weken": [
    {
@@ -2108,7 +2108,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 18:33)"
+   "tekst": "draait nu (2026-11-29 19:03)"
   },
   {
    "naam": "Git",
@@ -2123,7 +2123,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 18:18: alles klopt"
+   "tekst": "laatste ronde 18:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2140,8 +2140,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 18:33",
-   "volgende": "2026-11-29 19:03"
+   "laatst": "2026-11-29 19:03",
+   "volgende": "2026-11-29 19:33"
   },
   "hype": {
    "aan": true,
@@ -2155,8 +2155,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 18:18",
-   "volgende": "2026-11-29 18:48"
+   "laatst": "2026-11-29 18:48",
+   "volgende": "2026-11-29 19:18"
   },
   "titels": {
    "aan": true,
@@ -4782,14 +4782,14 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 18:34",
+  "bijgewerkt": "2026-11-29 19:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 13258540,
-    "week": 193871539,
+    "5uur": 12352211,
+    "week": 194155463,
     "per_dag": {
-     "Sun 29-11": 36468599,
+     "Sun 29-11": 36752523,
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
@@ -4798,16 +4798,16 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 34163,
+    "stap_kost": 34249,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 63981169,
+    "week": 62724490,
     "per_dag": {
-     "Sun 22-11": 9103976,
+     "Sun 22-11": 7847297,
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487
     },
