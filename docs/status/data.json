@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29 20:33",
+ "bijgewerkt": "2026-11-29 21:03",
  "kanalen": {
   "weken": [
    {
@@ -1890,15 +1890,15 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "Video bouwen",
+    "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "map": "scott-antarctica-1912",
+    "detail": "Controles",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Blackbeard",
+    "wanneer": "na Scott",
     "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
     "map": "londen-kerst-1843",
     "detail": "keten maakt de video voor zo 13-12 21:00"
@@ -2093,7 +2093,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "103 GB vrij"
+   "tekst": "101 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2108,7 +2108,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-29 20:33)"
+   "tekst": "draait nu (2026-11-29 21:03)"
   },
   {
    "naam": "Git",
@@ -2123,7 +2123,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 20:18: alles klopt"
+   "tekst": "laatste ronde 20:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2140,8 +2140,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-29 20:33",
-   "volgende": "2026-11-29 21:03"
+   "laatst": "2026-11-29 21:03",
+   "volgende": "2026-11-29 21:33"
   },
   "hype": {
    "aan": true,
@@ -2155,8 +2155,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-29 20:18",
-   "volgende": "2026-11-29 20:48"
+   "laatst": "2026-11-29 20:48",
+   "volgende": "2026-11-29 21:18"
   },
   "titels": {
    "aan": true,
@@ -2170,9 +2170,9 @@
   "views_totaal": 4166,
   "video_aantal": 19,
   "week": {
-   "views": 628,
-   "uren": 116,
-   "abonnees": 3
+   "views": 743,
+   "uren": 142,
+   "abonnees": 5
   },
   "vorige_week": {
    "views": 584,
@@ -2401,12 +2401,17 @@
     "dag": "2026-11-26",
     "views": 149,
     "abonnees": 0
+   },
+   {
+    "dag": "2026-11-27",
+    "views": 115,
+    "abonnees": 2
    }
   ],
   "maand": {
-   "views": 2272,
-   "uren": 433,
-   "abonnees": 11
+   "views": 2387,
+   "uren": 459,
+   "abonnees": 13
   },
   "vorige_maand": {
    "views": 1493,
@@ -2414,17 +2419,17 @@
    "abonnees": 6
   },
   "jaar": {
-   "views": 4598,
-   "uren": 866,
-   "abonnees": 23
+   "views": 4713,
+   "uren": 891,
+   "abonnees": 25
   },
   "top": [
    {
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1233,
-    "uren": 276
+    "views": 1330,
+    "uren": 296
    },
    {
     "id": "qFRyJ6twOzY",
@@ -2442,16 +2447,16 @@
    }
   ],
   "partner": {
-   "uren": 865,
+   "uren": 890,
    "uren_doel": 4000,
    "abonnees": 25,
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 15.1,
-   "tempo_abonnees_per_dag": 0.39,
-   "datum_uren": "2027-06-25",
-   "datum_abonnees": "2033-09-15"
+   "tempo_uren_per_dag": 16.0,
+   "tempo_abonnees_per_dag": 0.46,
+   "datum_uren": "2027-06-12",
+   "datum_abonnees": "2032-08-30"
   }
  },
  "kpi": {
@@ -2476,23 +2481,26 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": 5,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
+  "map": "scott-antarctica-1912",
+  "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+  "datum": "2026-12-27",
+  "thumb": "thumbs/scott-antarctica-1912.jpg",
+  "stap": 5,
+  "stapnaam": "Controles",
   "voortgang": null,
-  "detail": "bezig",
+  "detail": "",
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "16mm-look",
+   "kwaliteitscontrole",
    "video samenvoegen (ffmpeg)"
   ],
-  "eind": null
+  "eind": {
+   "klaar": "2026-11-29 21:09",
+   "youtube": "2026-11-29 21:29"
+  }
  },
  "nu_bezig": [
   {
@@ -2504,8 +2512,8 @@
    "stap": 4
   },
   {
-   "naam": "16mm-look",
-   "stap": 4
+   "naam": "kwaliteitscontrole",
+   "stap": 5
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
@@ -2513,8 +2521,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 32,
-  "geheugen_mb": 1089,
+  "bezig_procent": 37,
+  "geheugen_mb": 1534,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -4770,14 +4778,14 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-29 20:37",
+  "bijgewerkt": "2026-11-29 21:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 10320484,
-    "week": 197627772,
+    "5uur": 11549779,
+    "week": 200281045,
     "per_dag": {
-     "Sun 29-11": 40224832,
+     "Sun 29-11": 42878105,
      "Sat 28-11": 31685547,
      "Tue 24-11": 29948208,
      "Wed 25-11": 20919861,
@@ -4786,18 +4794,18 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 34727,
+    "stap_kost": 34270,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 57404278,
+    "week": 56316485,
     "per_dag": {
      "Mon 23-11": 39741706,
      "Tue 24-11": 15135487,
-     "Sun 22-11": 2527086
+     "Sun 22-11": 1439293
     },
     "script_kost": 0,
     "metingen": 0,
