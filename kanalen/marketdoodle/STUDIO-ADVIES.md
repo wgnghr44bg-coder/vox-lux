@@ -5,6 +5,8 @@ In Chrome: `https://studio.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw?authuser
 
 ## Volgende onderwerpen (Studio)
 De automaat kiest hier bovenaan en streept af wat gemaakt is. De eerste zin leest nooit letterlijk de titel voor, maar laat wél meteen de kern van het onderwerp zien (ronde 28 nov nacht).
+Regisseur 29 nov 07:50 (Ask Studio): **What If You Earned $1 Every Second** gekozen voor 29 nov (dagplan). Niche-uitschieters 7 dagen: "What If Your Card Could Never Be Declined?" 13,8x, "What If You Were Born With Infinite Aura?" 11,2x (Infinite-format). Infinite IQ blijft reserve.
+
 Nieuw uit de ronde van 28 nov nacht (bovenaan = eerst):
 1. **What If Everyone Could See Your Bank Account** (sociale geheimen = grote trend in de niche)
    - Eerste zin: "Your date grabs the bill, and a glowing bank balance pops up over your head: twelve dollars and forty cents."
