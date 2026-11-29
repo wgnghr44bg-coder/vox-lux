@@ -88,7 +88,7 @@ def processen():
 def maak():
     stand, nu = lees_stand(), dt.datetime.now()
     bezig = processen()
-    uit = {"bijgewerkt": nu.isoformat(timespec="seconds"), "kanalen": []}
+    uit = {"bijgewerkt": nu.astimezone().isoformat(timespec="seconds"), "kanalen": []}
     for k, info in KANALEN.items():
         rij = {"id": k, **{x: info[x] for x in ("naam", "soort", "kleur", "url", "maakt")}}
         try:
