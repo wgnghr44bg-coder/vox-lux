@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30 22:03",
+ "bijgewerkt": "2026-11-30 23:03",
  "kanalen": {
   "weken": [
    {
@@ -1745,20 +1745,13 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "",
+    "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "map": "scott-antarctica-1912",
+    "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
-  "daarna": [
-   {
-    "wanneer": "na Blackbeard",
-    "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "map": "scott-antarctica-1912",
-    "detail": "keten maakt de video voor do 10-12 21:00"
-   }
-  ],
+  "daarna": [],
   "publicaties": [
    {
     "datum": "2026-12-05",
@@ -1990,7 +1983,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "64 GB vrij"
+   "tekst": "81 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2005,7 +1998,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-30 22:03)"
+   "tekst": "draait nu (2026-11-30 23:03)"
   },
   {
    "naam": "Git",
@@ -2029,8 +2022,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": false,
-   "tekst": "laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen"
+   "ok": true,
+   "tekst": "laatste ronde 22:57: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2047,8 +2040,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-30 22:03",
-   "volgende": "2026-11-30 22:33"
+   "laatst": "2026-11-30 23:03",
+   "volgende": "2026-11-30 23:33"
   },
   "hype": {
    "aan": true,
@@ -2057,13 +2050,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-30 21:10",
-   "volgende": "2026-11-30 22:10"
+   "laatst": "2026-11-30 22:10",
+   "volgende": "2026-11-30 23:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-30 21:48",
-   "volgende": "2026-11-30 22:18"
+   "laatst": "2026-11-30 22:48",
+   "volgende": "2026-11-30 23:18"
   },
   "titels": {
    "aan": true,
@@ -2373,9 +2366,9 @@
    "totaal": 17,
    "procent": 24
   },
-  "fouten": 4,
+  "fouten": 2,
   "zelfcontrole": {
-   "goed": 10,
+   "goed": 11,
    "totaal": 13
   }
  },
@@ -2388,30 +2381,45 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": -1,
+ "stap": 2,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": -1,
-  "stapnaam": "",
-  "voortgang": null,
-  "detail": "",
+  "map": "scott-antarctica-1912",
+  "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+  "datum": "2026-12-10",
+  "thumb": "thumbs/scott-antarctica-1912.jpg",
+  "stap": 2,
+  "stapnaam": "Beelden maken",
+  "voortgang": 99,
+  "detail": "90 van 91 beelden",
   "taken": [
-   "stem inspreken (OmniVoice)"
+   "routine zonder Claude",
+   "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stem inspreken (OmniVoice)",
+   "beelden maken (ComfyUI)"
   ],
   "eind": null
  },
  "nu_bezig": [
   {
+   "naam": "routine zonder Claude",
+   "stap": 0
+  },
+  {
+   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stap": 2
+  },
+  {
    "naam": "stem inspreken (OmniVoice)",
    "stap": -1
+  },
+  {
+   "naam": "beelden maken (ComfyUI)",
+   "stap": 2
   }
  ],
  "videokaart": {
-  "bezig_procent": 100,
-  "geheugen_mb": 7916,
+  "bezig_procent": 92,
+  "geheugen_mb": 7081,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2498,36 +2506,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-11-30 00:07",
-   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-30 00:16",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-30 00:16",
-   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-30 00:16",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-30 00:28",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-11-30 00:28",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
    "fout": false,
@@ -2580,38 +2558,51 @@
    "tekst": "hype-wachter: SEINTJE TITEL YouTube ijstijd-20000-vc: op YouTube staat 'A Winter Night in the Ice Age, 20,000 BC | History for Sleep' (aanpassen in Studio kost geen views)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-11-30 22:11",
+   "tekst": "beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-30 22:11",
+   "tekst": "bewaker: keten gestart voor scott-antarctica-1912",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-30 22:11",
+   "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken voor 2026-12-10 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-30 22:18",
+   "tekst": "sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-30 22:18",
+   "tekst": "sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives be",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-11-30 01:03",
-   "tekst": "zelfcontrole: troje: SCRIPT FOUT, terug naar ombouwen (zie scriptcheck.json)",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-30 22:03",
+   "tijd": "2026-11-30 23:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 22:03",
+   "tijd": "2026-11-30 23:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
-   "fout": true
-  },
-  {
-   "tijd": "2026-11-30 22:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-11-28 22:52",
-   "tekst": "routine-lokaal: pearl-harbor-1941: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-11-29 13:48",
    "tekst": "sitecontrole: NIET GOED: de stand van het partnerprogramma (kijkuren/abonnees) staat niet op de site",
@@ -2639,6 +2630,12 @@
   {
    "tijd": "2026-11-30 01:03",
    "tekst": "zelfcontrole: kerst-loopgraven-1914: SCRIPT FOUT, terug naar ombouwen (zie scriptcheck.json)",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-30 01:03",
+   "tekst": "zelfcontrole: troje: SCRIPT FOUT, terug naar ombouwen (zie scriptcheck.json)",
    "fout": true,
    "klaar": false
   },
@@ -3976,7 +3973,7 @@
    "datum": "2026-12-10",
    "reserve": false,
    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-   "status": "bezig (2026-11-29, routine-lokaal)",
+   "status": "bezig (2026-11-30, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "reis",
@@ -3984,11 +3981,11 @@
    "stappen": [
     true,
     true,
-    true,
+    false,
     true,
     false
    ],
-   "gereed": 80,
+   "gereed": 60,
    "thumb": "thumbs/scott-antarctica-1912.jpg"
   },
   {
@@ -4774,12 +4771,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-30 22:05",
+  "bijgewerkt": "2026-11-30 23:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 18401705,
-    "week": 264629660,
+    "5uur": 17875887,
+    "week": 271663032,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Sat 28-11": 31685547,
@@ -4787,20 +4784,20 @@
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Mon 30-11": 55315131
+     "Mon 30-11": 62348503
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 55791,
+    "stap_kost": 59913,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 21435117,
+    "week": 18384626,
     "per_dag": {
-     "Mon 23-11": 6299631,
+     "Mon 23-11": 3249140,
      "Tue 24-11": 15135487
     },
     "script_kost": 0,
@@ -4811,7 +4808,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 16,
+    "week_pct": 14,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
