@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30 01:03",
+ "bijgewerkt": "2026-11-30 01:33",
  "kanalen": {
   "weken": [
    {
@@ -2054,14 +2054,14 @@
     "dag": "zo",
     "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
-    "stand": "script klaar, video volgt",
-    "kleur": "zacht"
+    "stand": "script moet nog (opnieuw) gemaakt worden",
+    "kleur": "fout"
    }
   ],
   "routine_aan": false
  },
  "scripts": {
-  "klaar_tot": "2027-01-10",
+  "klaar_tot": "2026-12-13",
   "rij": [
    {
     "datum": "2026-12-06",
@@ -2093,13 +2093,13 @@
     "datum": "2026-12-20",
     "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
-    "klaar": true,
-    "stand": "script klaar, nachtcontrole vond iets",
+    "klaar": false,
+    "stand": "script afgekeurd, moet opnieuw",
     "controle": "FOUT",
-    "flesch": 67,
-    "niveau": 7.2,
-    "leesbaar": "GOED",
-    "toon": "TOON GOED",
+    "flesch": null,
+    "niveau": null,
+    "leesbaar": null,
+    "toon": null,
     "afspraken": []
    },
    {
@@ -2132,13 +2132,13 @@
     "datum": "2027-01-03",
     "titel": "The Last Quiet Night in Troy, 1200 BC | History for Sleep",
     "map": "troje",
-    "klaar": true,
-    "stand": "script klaar, nachtcontrole vond iets",
+    "klaar": false,
+    "stand": "script afgekeurd, moet opnieuw",
     "controle": "FOUT",
-    "flesch": 82,
-    "niveau": 4.4,
-    "leesbaar": "MAKKELIJK",
-    "toon": "TOON GOED",
+    "flesch": null,
+    "niveau": null,
+    "leesbaar": null,
+    "toon": null,
     "afspraken": []
    },
    {
@@ -2212,7 +2212,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-30 01:03)"
+   "tekst": "draait nu (2026-11-30 01:33)"
   },
   {
    "naam": "Git",
@@ -2222,22 +2222,22 @@
   {
    "naam": "Stem en muziek (B1 + W3)",
    "ok": true,
-   "tekst": "B1 GOED: stem en muziek zijn hetzelfde als het vaste voorbeeld"
+   "tekst": "B1 GOED: stem en muziek zijn hetzelfde als het vaste voorbeeld (nacht 2026-11-30)"
   },
   {
    "naam": "Script kerst-loopgraven-1914",
    "ok": false,
-   "tekst": "  -"
+   "tekst": "  - (nacht 2026-11-30)"
   },
   {
    "naam": "Script troje",
    "ok": false,
-   "tekst": "SCRIPT FOUT (1 punten)"
+   "tekst": "SCRIPT FOUT (1 punten) (nacht 2026-11-30)"
   },
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 00:48: alles klopt"
+   "tekst": "laatste ronde 01:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2254,8 +2254,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-30 01:03",
-   "volgende": "2026-11-30 01:33"
+   "laatst": "2026-11-30 01:33",
+   "volgende": "2026-11-30 02:03"
   },
   "hype": {
    "aan": true,
@@ -2264,18 +2264,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-30 00:10",
-   "volgende": "2026-11-30 01:10"
+   "laatst": "2026-11-30 01:10",
+   "volgende": "2026-11-30 02:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-30 00:48",
-   "volgende": "2026-11-30 01:18"
+   "laatst": "2026-11-30 01:18",
+   "volgende": "2026-11-30 01:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-11-29 23:25",
-   "volgende": "2026-11-30 01:25"
+   "laatst": "2026-11-30 01:25",
+   "volgende": "2026-11-30 03:25"
   }
  },
  "kanaal": {
@@ -2572,10 +2572,10 @@
   "geplande": 2,
   "runs": {
    "goed": 4,
-   "totaal": 13,
-   "procent": 31
+   "totaal": 15,
+   "procent": 27
   },
-  "fouten": 3,
+  "fouten": 4,
   "zelfcontrole": {
    "goed": 11,
    "totaal": 13
@@ -2605,8 +2605,8 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 26,
-  "geheugen_mb": 998,
+  "bezig_procent": 25,
+  "geheugen_mb": 1003,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2694,18 +2694,6 @@
  "logboek": [
   {
    "tijd": "2026-11-29 23:56",
-   "tekst": "routine-lokaal: londen-kerst-1843: 1 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 082",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-29 23:56",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-29 23:56",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
    "fout": false,
    "klaar": false
@@ -2775,23 +2763,41 @@
    "tekst": "bewaker: SEINTJE londen-kerst-1843 (2026-12-13) is vandaag 2x gestopt, morgen opnieuw",
    "fout": false,
    "klaar": false
-  }
- ],
- "fouten": [
+  },
   {
-   "tijd": "2026-11-30 00:39",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "tijd": "2026-11-30 01:03",
+   "tekst": "zelfcontrole: kerst-loopgraven-1914: SCRIPT FOUT, terug naar ombouwen (zie scriptcheck.json)",
    "fout": true,
    "klaar": false
   },
   {
    "tijd": "2026-11-30 01:03",
-   "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   -",
-   "fout": true
+   "tekst": "zelfcontrole: troje: SCRIPT FOUT, terug naar ombouwen (zie scriptcheck.json)",
+   "fout": true,
+   "klaar": false
+  }
+ ],
+ "fouten": [
+  {
+   "tijd": "2026-11-30 01:03",
+   "tekst": "zelfcontrole: kerst-loopgraven-1914: SCRIPT FOUT, terug naar ombouwen (zie scriptcheck.json)",
+   "fout": true,
+   "klaar": false
   },
   {
    "tijd": "2026-11-30 01:03",
-   "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten)",
+   "tekst": "zelfcontrole: troje: SCRIPT FOUT, terug naar ombouwen (zie scriptcheck.json)",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-30 01:33",
+   "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
+   "fout": true
+  },
+  {
+   "tijd": "2026-11-30 01:33",
+   "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
  ],
@@ -2816,6 +2822,12 @@
   },
   {
    "tijd": "2026-11-30 00:16",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-11-30 00:39",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
    "fout": true,
    "klaar": false
@@ -3603,8 +3615,8 @@
    "datum": "2026-12-20",
    "reserve": false,
    "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
-   "status": "script-klaar (nieuwe opbouw, opbouw Sleepy 12 nov, 2026-11-12, Claude)",
-   "soort": "script nieuw",
+   "status": "script-klaar (oude opbouw; scriptcheck FOUT 2026-11-30: opnieuw ombouwen, zie scriptcheck.json)",
+   "soort": "script oud",
    "id": "",
    "afspeellijst": "oorlog",
    "opening": "scène",
@@ -4339,8 +4351,8 @@
    "datum": "2027-01-03",
    "reserve": false,
    "titel": "The Last Quiet Night in Troy, 1200 BC | History for Sleep",
-   "status": "script-klaar (nieuwe opbouw, opbouw Sleepy 18 nov, 2026-11-18, Claude; opnieuw geschreven; hype Griekse mythen/Odyssee)",
-   "soort": "script nieuw",
+   "status": "script-klaar (oude opbouw; scriptcheck FOUT 2026-11-30: opnieuw ombouwen, zie scriptcheck.json)",
+   "soort": "script oud",
    "id": "",
    "afspeellijst": "oudheid",
    "opening": "mythe",
@@ -4732,34 +4744,8 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-11-19 17:25",
+  "bijgewerkt": "2026-11-30 01:33",
   "titels": [
-   {
-    "map": "babylon-600-vc",
-    "datum": "2026-11-12",
-    "titel": "Life in Ancient Babylon, 600 BC | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [],
-    "bekeken": ""
-   },
-   {
-    "map": "egypte-toetanchamon",
-    "datum": "2026-11-14",
-    "titel": "What Did People Actually Do When Tutankhamun Was King? | History for Sleep",
-    "fouten": [
-     "is een vraag"
-    ],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "op YouTube staat 'Life in Egypt When Tutankhamun Was King, 1330 BC | History for Sleep'",
-    "concurrent": [],
-    "bekeken": ""
-   },
    {
     "map": "crisis-1933",
     "datum": "2026-11-17",
@@ -4773,44 +4759,8 @@
     "bekeken": ""
    },
    {
-    "map": "gettysburg-1863",
-    "datum": "2026-11-18",
-    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [],
-    "bekeken": ""
-   },
-   {
-    "map": "dallas-1963",
-    "datum": "2026-11-21",
-    "titel": "Life in Dallas Before Kennedy Came, November 1963 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [],
-    "bekeken": ""
-   },
-   {
-    "map": "ijstijd-20000-vc",
-    "datum": "2026-11-23",
-    "titel": "How People Survived the Ice Age | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [],
-    "bekeken": ""
-   },
-   {
     "map": "thanksgiving-1621",
-    "datum": "2026-11-25",
+    "datum": "2026-11-21",
     "titel": "The First Thanksgiving, Plymouth 1621 | History for Sleep",
     "fouten": [],
     "let_op": [],
@@ -4821,68 +4771,20 @@
     "bekeken": ""
    },
    {
-    "map": "boeren-winter-1300",
+    "map": "ijstijd-20000-vc",
     "datum": "2026-11-28",
-    "titel": "How Medieval Peasants Survived the Winter | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [
-     {
-      "titel": "Why Medieval Peasants Were Impossible To Brainwash | Boring History For Sleep",
-      "kanaal": "Sleepless Historian",
-      "per_dag": 5899
-     }
-    ],
-    "bekeken": "2026-11-15"
-   },
-   {
-    "map": "blackbeard-1718",
-    "datum": "2026-11-30",
-    "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+    "titel": "How People Survived the Ice Age | History for Sleep",
     "fouten": [],
     "let_op": [],
     "voorstel": "",
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-11-15"
-   },
-   {
-    "map": "alchemie-steen-der-wijzen",
-    "datum": "2026-12-02",
-    "titel": "Alchemists and the Philosopher's Stone, 1600 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [
-     {
-      "titel": "Who ACTUALLY Searched for the Philosopher's Stone",
-      "kanaal": "History Camp",
-      "per_dag": 19985
-     }
-    ],
-    "bekeken": "2026-11-15"
-   },
-   {
-    "map": "kerst-loopgraven-1914",
-    "datum": "2026-12-05",
-    "titel": "Christmas in the Trenches, 1914 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [],
-    "bekeken": "2026-11-15"
+    "bekeken": ""
    },
    {
     "map": "pearl-harbor-1941",
-    "datum": "2026-12-07",
+    "datum": "2026-12-06",
     "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
     "fouten": [],
     "let_op": [],
@@ -4893,91 +4795,9 @@
     "bekeken": ""
    },
    {
-    "map": "rome-44-vc",
-    "datum": "2026-12-09",
-    "titel": "Life in Rome When Caesar Ruled, 44 BC | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [
-     {
-      "titel": "The Strange and Fascinating Bathing Rituals of Ancient Rome | History for Sleep",
-      "kanaal": "Sleepy History Channel",
-      "per_dag": 1115
-     }
-    ],
-    "bekeken": ""
-   },
-   {
-    "map": "zwarte-dood-1348",
-    "datum": "2026-12-12",
-    "titel": "Life in Florence Before the Black Death, 1347 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [
-     {
-      "titel": "How People Rebuilt Their Lives After the Black Death in England | History for Sleep",
-      "kanaal": "Sleepy Quiet Historian",
-      "per_dag": 791
-     },
-     {
-      "titel": "What Happened Inside Medieval Homes During the Black Death | History for Sleep",
-      "kanaal": "Sleepy Quiet Historian",
-      "per_dag": 538
-     }
-    ],
-    "bekeken": ""
-   },
-   {
-    "map": "scott-antarctica-1912",
-    "datum": "2026-12-14",
-    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [
-     {
-      "titel": "Something Incredible Was Hidden Beneath Antarctica (Sleep Special)",
-      "kanaal": "Kaushik Bhattacharjee Extra",
-      "per_dag": 8792
-     },
-     {
-      "titel": "Ghost Stories of the American South | Stories NOT for Sleep",
-      "kanaal": "Bedtime & Historian ",
-      "per_dag": 1180
-     }
-    ],
-    "bekeken": ""
-   },
-   {
-    "map": "man-ijzeren-masker-1703",
-    "datum": "2026-12-16",
-    "titel": "The Man in the Iron Mask, France 1703 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [
-     {
-      "titel": "What Life Was Like in Iron Age Britain, 300 BC | History for Sleep",
-      "kanaal": "Sleepy Quiet Historian",
-      "per_dag": 440
-     }
-    ],
-    "bekeken": ""
-   },
-   {
     "map": "londen-kerst-1843",
-    "datum": "2026-12-19",
-    "titel": "Life in Victorian London at Christmas, 1843 | History for Sleep",
+    "datum": "2026-12-13",
+    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
     "fouten": [],
     "let_op": [],
     "voorstel": "",
@@ -5000,42 +4820,24 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": ""
+    "bekeken": "2026-11-30"
    },
    {
-    "map": "mary-celeste-1872",
-    "datum": "2026-12-21",
-    "titel": "The Mary Celeste Ghost Ship, 1872 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [
-     {
-      "titel": "Ghost Stories of the American South | Stories NOT for Sleep",
-      "kanaal": "Bedtime & Historian ",
-      "per_dag": 1180
-     }
-    ],
-    "bekeken": ""
-   },
-   {
-    "map": "bethlehem",
-    "datum": "2026-12-23",
-    "titel": "Life in Bethlehem, the First Christmas | History for Sleep",
+    "map": "kerst-loopgraven-1914",
+    "datum": "2026-12-20",
+    "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "fouten": [],
     "let_op": [],
     "voorstel": "",
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-11-30"
    },
    {
-    "map": "japan-1600",
-    "datum": "2026-12-26",
-    "titel": "Life in Japan in the Age of the Samurai, 1600 | History for Sleep",
+    "map": "scott-antarctica-1912",
+    "datum": "2026-12-27",
+    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
     "fouten": [],
     "let_op": [],
     "voorstel": "",
@@ -5043,16 +4845,51 @@
     "youtube": "",
     "concurrent": [
      {
-      "titel": "History of Ninjas and Feudal Japan - ASMR Sleep Story",
-      "kanaal": "The French Whisperer ASMR",
-      "per_dag": 6414
+      "titel": "Something Incredible Was Hidden Beneath Antarctica (Sleep Special)",
+      "kanaal": "Kaushik Bhattacharjee Extra",
+      "per_dag": 8792
+     },
+     {
+      "titel": "Ghost Stories of the American South | Stories NOT for Sleep",
+      "kanaal": "Bedtime & Historian ",
+      "per_dag": 1180
      }
     ],
-    "bekeken": ""
+    "bekeken": "2026-11-30"
+   },
+   {
+    "map": "rome-44-vc",
+    "datum": "2027-01-02",
+    "titel": "Life in Rome When Caesar Ruled, 44 BC | History for Sleep",
+    "fouten": [],
+    "let_op": [],
+    "voorstel": "",
+    "waarom": "",
+    "youtube": "",
+    "concurrent": [
+     {
+      "titel": "The Strange and Fascinating Bathing Rituals of Ancient Rome | History for Sleep",
+      "kanaal": "Sleepy History Channel",
+      "per_dag": 1115
+     }
+    ],
+    "bekeken": "2026-11-30"
+   },
+   {
+    "map": "troje",
+    "datum": "2027-01-03",
+    "titel": "The Last Quiet Night in Troy, 1200 BC | History for Sleep",
+    "fouten": [],
+    "let_op": [],
+    "voorstel": "",
+    "waarom": "",
+    "youtube": "",
+    "concurrent": [],
+    "bekeken": "2026-11-30"
    },
    {
     "map": "dansplaag-1518",
-    "datum": "2026-12-28",
+    "datum": "2027-01-10",
     "titel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
     "fouten": [],
     "let_op": [],
@@ -5060,40 +4897,17 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
-   },
-   {
-    "map": "tower-of-london-1536",
-    "datum": "2026-12-30",
-    "titel": "Life in the Tower of London, 1536 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [
-     {
-      "titel": "How People Slept Inside a Medieval Tower in Winter | History for Sleep",
-      "kanaal": "Sleepy Quiet Historian",
-      "per_dag": 1549
-     },
-     {
-      "titel": "What Life Was REALLY Like in London During the Little Ice Age | History for Sleep",
-      "kanaal": "Sleepy Quiet Historian",
-      "per_dag": 526
-     }
-    ],
-    "bekeken": ""
+    "bekeken": "2026-11-30"
    }
   ],
-  "model": "overgeslagen: kaart bezet"
+  "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-11-30 01:08",
+  "bijgewerkt": "2026-11-30 01:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 20996649,
+    "5uur": 19740524,
     "week": 216974478,
     "per_dag": {
      "Sun 29-11": 51911589,
