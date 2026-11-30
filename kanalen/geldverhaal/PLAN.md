@@ -40,7 +40,7 @@ Zodra de eerste 3 proeven goed zijn: eigen automaat zoals de andere kanalen (ond
 YouTube + eventueel TikTok), in de regisseur, de Studio-ronde, de online-melder en het groeibericht.
 
 ## Omgezet (1 dec 2026, OK eigenaar)
-- Naam **How Is That Possible?**: NOG NIET GELUKT – YouTube: 'je moet 1 dag wachten'. Opnieuw proberen vanaf 2 dec (Studio authuser=0 > Aanpassen > Naam). Handle @howisthatpossibleshorts (@howisthatpossible was bezet).
+- Naam **How Is That Possible?**: NOG NIET GELUKT – YouTube: 'je moet 1 dag wachten'. Opnieuw proberen vanaf 2 dec (Studio authuser=0 > Aanpassen > Naam). Handle @howisthatpossibleshorts (@howisthatpossible was bezet). 2 dec: handle naar @howisthatpossibletv (eigenaar akkoord), samen met de naam.
 - Logo + banner: branding/logo.png, branding/banner.png (gloeilamp met vraagteken: algemeen, past bij elk onderwerp; banner 'Everyday mysteries, simply explained', geschikt voor Shorts én lange video's).
 - Beschrijving in dezelfde vorm als de andere 4 kanalen: één zin + emoji + vraag aan kijkers 👇 + 4 hashtags; taal en.
 - 2 oude NL-video's (VWRYOyA7Ao4, YgXL2OZszm8) op privé.
