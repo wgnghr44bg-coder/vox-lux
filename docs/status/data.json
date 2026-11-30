@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30 20:33",
+ "bijgewerkt": "2026-11-30 21:03",
  "kanalen": {
   "weken": [
    {
@@ -1990,7 +1990,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "77 GB vrij"
+   "tekst": "64 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2005,7 +2005,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-30 20:33)"
+   "tekst": "draait nu (2026-11-30 21:03)"
   },
   {
    "naam": "Git",
@@ -2030,7 +2030,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2047,8 +2047,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-30 20:33",
-   "volgende": "2026-11-30 21:03"
+   "laatst": "2026-11-30 21:03",
+   "volgende": "2026-11-30 21:33"
   },
   "hype": {
    "aan": true,
@@ -2062,8 +2062,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-30 20:18",
-   "volgende": "2026-11-30 20:48"
+   "laatst": "2026-11-30 20:48",
+   "volgende": "2026-11-30 21:18"
   },
   "titels": {
    "aan": true,
@@ -2077,8 +2077,8 @@
   "views_totaal": 4321,
   "video_aantal": 19,
   "week": {
-   "views": 635,
-   "uren": 125,
+   "views": 764,
+   "uren": 155,
    "abonnees": 4
   },
   "vorige_week": {
@@ -2308,11 +2308,16 @@
     "dag": "2026-11-27",
     "views": 115,
     "abonnees": 2
+   },
+   {
+    "dag": "2026-11-28",
+    "views": 129,
+    "abonnees": 0
    }
   ],
   "maand": {
-   "views": 2320,
-   "uren": 448,
+   "views": 2449,
+   "uren": 479,
    "abonnees": 13
   },
   "vorige_maand": {
@@ -2321,8 +2326,8 @@
    "abonnees": 6
   },
   "jaar": {
-   "views": 4711,
-   "uren": 891,
+   "views": 4840,
+   "uren": 921,
    "abonnees": 25
   },
   "top": [
@@ -2330,34 +2335,34 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1324,
-    "uren": 292
+    "views": 1404,
+    "uren": 305
    },
    {
     "id": "qFRyJ6twOzY",
     "titel": "Life on the Oregon Trail, 1846 | History for Sleep",
     "duur": "1:47:15",
-    "views": 304,
+    "views": 305,
     "uren": 22
    },
    {
     "id": "OC0WGLbKD8M",
     "titel": "Life Aboard the Hindenburg, May 1937 | History for Sleep",
     "duur": "1:56:34",
-    "views": 152,
-    "uren": 23
+    "views": 164,
+    "uren": 30
    }
   ],
   "partner": {
-   "uren": 891,
+   "uren": 921,
    "uren_doel": 4000,
    "abonnees": 26,
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 15.6,
+   "tempo_uren_per_dag": 16.7,
    "tempo_abonnees_per_dag": 0.46,
-   "datum_uren": "2027-06-17",
+   "datum_uren": "2027-06-03",
    "datum_abonnees": "2032-08-28"
   }
  },
@@ -2393,13 +2398,20 @@
   "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [],
+  "taken": [
+   "stem inspreken (OmniVoice)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 26,
-  "geheugen_mb": 201,
+  "bezig_procent": 100,
+  "geheugen_mb": 7963,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2578,18 +2590,18 @@
    "klaar": false
   },
   {
-   "tijd": "2026-11-30 20:33",
+   "tijd": "2026-11-30 21:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 20:33",
+   "tijd": "2026-11-30 21:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 20:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-30 21:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4762,12 +4774,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-30 20:34",
+  "bijgewerkt": "2026-11-30 21:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 22072060,
-    "week": 264029136,
+    "5uur": 19326820,
+    "week": 264629660,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Sat 28-11": 31685547,
@@ -4775,20 +4787,20 @@
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Mon 30-11": 54714607
+     "Mon 30-11": 55315131
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 52705,
+    "stap_kost": 55236,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 26516900,
+    "week": 24988222,
     "per_dag": {
-     "Mon 23-11": 11381413,
+     "Mon 23-11": 9852736,
      "Tue 24-11": 15135487
     },
     "script_kost": 0,
@@ -4799,7 +4811,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 20,
+    "week_pct": 19,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
