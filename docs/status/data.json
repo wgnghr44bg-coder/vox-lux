@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30 19:03",
+ "bijgewerkt": "2026-11-30 19:33",
  "kanalen": {
   "weken": [
    {
@@ -2023,7 +2023,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-30 19:03)"
+   "tekst": "draait nu (2026-11-30 19:33)"
   },
   {
    "naam": "Git",
@@ -2048,7 +2048,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 18:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2065,8 +2065,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-30 19:03",
-   "volgende": "2026-11-30 19:33"
+   "laatst": "2026-11-30 19:33",
+   "volgende": "2026-11-30 20:03"
   },
   "hype": {
    "aan": true,
@@ -2075,18 +2075,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-30 18:10",
-   "volgende": "2026-11-30 19:10"
+   "laatst": "2026-11-30 19:10",
+   "volgende": "2026-11-30 20:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-30 18:48",
-   "volgende": "2026-11-30 19:18"
+   "laatst": "2026-11-30 19:18",
+   "volgende": "2026-11-30 19:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-11-30 17:25",
-   "volgende": "2026-11-30 19:25"
+   "laatst": "2026-11-30 19:25",
+   "volgende": "2026-11-30 21:25"
   }
  },
  "kanaal": {
@@ -2095,7 +2095,7 @@
   "views_totaal": 4321,
   "video_aantal": 19,
   "week": {
-   "views": 637,
+   "views": 635,
    "uren": 125,
    "abonnees": 4
   },
@@ -2319,7 +2319,7 @@
    },
    {
     "dag": "2026-11-26",
-    "views": 149,
+    "views": 147,
     "abonnees": 0
    },
    {
@@ -2329,7 +2329,7 @@
    }
   ],
   "maand": {
-   "views": 2322,
+   "views": 2320,
    "uren": 448,
    "abonnees": 13
   },
@@ -2339,7 +2339,7 @@
    "abonnees": 6
   },
   "jaar": {
-   "views": 4713,
+   "views": 4711,
    "uren": 891,
    "abonnees": 25
   },
@@ -2367,7 +2367,7 @@
    }
   ],
   "partner": {
-   "uren": 890,
+   "uren": 891,
    "uren_doel": 4000,
    "abonnees": 26,
    "abonnees_doel": 1000,
@@ -2411,19 +2411,12 @@
   "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [
-   "video samenvoegen (ffmpeg)"
-  ],
+  "taken": [],
   "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "video samenvoegen (ffmpeg)",
-   "stap": -1
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 35,
+  "bezig_procent": 26,
   "geheugen_mb": 4210,
   "totaal_mb": 8192
  },
@@ -2603,18 +2596,18 @@
    "klaar": false
   },
   {
-   "tijd": "2026-11-30 19:03",
+   "tijd": "2026-11-30 19:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 19:03",
+   "tijd": "2026-11-30 19:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 19:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 18:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-30 19:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4588,7 +4581,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-11-30 17:34",
+  "bijgewerkt": "2026-11-30 19:25",
   "titels": [
    {
     "map": "crisis-1933",
@@ -4784,14 +4777,14 @@
     "bekeken": "2026-11-30"
    }
   ],
-  "model": "gebruikt"
+  "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-30 19:06",
+  "bijgewerkt": "2026-11-30 19:33",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 25821274,
+    "5uur": 23178446,
     "week": 261067377,
     "per_dag": {
      "Sun 29-11": 51911589,
