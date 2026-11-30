@@ -48,7 +48,7 @@ footer{text-align:center;color:var(--dim);font-size:11.5px;padding:0 16px 22px}
 </style>
 </head>
 <body>
-<header><h1><i></i>AI Studio</h1><div class="sub">4 kanalen op één plein · <span id="upd">laden…</span></div></header>
+<header><h1><i></i>AI Studio</h1><div class="sub">5 kanalen op één plein · <span id="upd">laden…</span></div></header>
 <div class="plein"><svg id="p" viewBox="0 0 400 520" role="img" aria-label="Plein met de robots van de vier kanalen"></svg></div>
 <div class="lijst" id="lijst"></div>
 <footer>Alle tijden in Nederlandse tijd · ververst elke minuut · gegevens elk half uur van de pc</footer>
@@ -57,10 +57,10 @@ const TZ="Europe/Amsterdam";
 // werkplekken op het plein (midden), gebouwen in de hoeken
 const ST={research:[200,128,"🔎","Hype zoeken"],script:[306,196,"📝","Script"],stem:[306,316,"🎙️","Stem"],
  video:[200,388,"🎬","Video"],thumbnail:[94,316,"🖼️","Thumbnail"],upload:[94,196,"📤","Upload"]};
-const HUIS={doodle:[62,62],swan:[338,62],sleep:[62,458],towns:[338,458]};
-const KORT={doodle:"Doodle",swan:"Blackswan",sleep:"Sleep",towns:"Odd Towns"};
+const HUIS={doodle:[62,62],swan:[338,62],sleep:[62,458],towns:[338,458],uitleg:[200,258]};
+const KORT={doodle:"Doodle",swan:"Blackswan",sleep:"Sleep",towns:"Odd Towns",uitleg:"How?"};
 const NL={research:"zoekt hype",script:"schrijft het script",stem:"spreekt in",video:"maakt de video",thumbnail:"maakt de thumbnail",upload:"plant in",wacht:"rust"};
-const OFF={doodle:[-17,-6],swan:[17,-6],sleep:[-17,10],towns:[17,10]};
+const OFF={doodle:[-17,-6],swan:[17,-6],sleep:[-17,10],towns:[17,10],uitleg:[0,16]};
 const fmt=n=>n>=1e6?(n/1e6).toFixed(1)+"M":n>=1e3?(n/1e3).toFixed(1)+"K":String(n??"–");
 const tijd=(iso,o)=>new Date(iso).toLocaleString("nl-NL",{timeZone:TZ,...o});
 function wanneer(iso){const s=(new Date(iso)-Date.now())/1e3,t=tijd(iso,{weekday:"short",hour:"2-digit",minute:"2-digit"});

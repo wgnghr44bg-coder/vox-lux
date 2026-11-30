@@ -4,7 +4,7 @@ de kanalen bij elkaar"). Pagina: https://wgnghr44bg-coder.github.io/vox-lux/stud
   python tools/studio_status.py zet <kanaal> <stap> "<tekst>"   # een automaat meldt wat hij nu doet
   python tools/studio_status.py maak                              # docs/studio/data.json bijwerken (doet dashboard_bijwerken.py elk half uur)
 
-kanaal: doodle | swan | sleep | towns      stap: research | script | stem | video | thumbnail | upload | klaar | wacht
+kanaal: doodle | swan | sleep | towns | uitleg      stap: research | script | stem | video | thumbnail | upload | klaar | wacht
 De live-stand staat in ~/.studio-status.json (buiten git). In data.json komen alleen openbare dingen: kanaalcijfers, titels,
 tijden en de stap. Geen sleutels, tokens, namen of e-mailadressen.
 """
@@ -28,10 +28,12 @@ KANALEN = {
               "url": "https://www.youtube.com/channel/UCpZH0qpHIzdjZTJLeO47mvA", "maakt": "'s nachts 22:00-08:00"},
     "towns": {"naam": "Odd Little Towns", "soort": "Blokverhalen", "kleur": "#ffb74d", "token": "file:.yt-oddtowns.json",
               "url": "https://www.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ", "maakt": "elke dag 13:00"},
+    "uitleg": {"naam": "How Is That Possible?", "soort": "Uitleg-shorts", "kleur": "#81c784", "token": "file:.yt-altena.json",
+               "url": "https://www.youtube.com/channel/UC_6p9gp5aBf-eHY5VmJEw4w", "maakt": "di/do/za 10:00"},
 }
 # processen die laten zien welk kanaal bezig is als een automaat zelf niets meldde
 HERKEN = [("routine_lokaal", "sleep", "video", "Slaapvideo wordt gemaakt"), ("make_voice_local", "sleep", "stem", "Stem wordt ingesproken"),
-          ("blokstad", "towns", "video", "Blokwereld wordt gerenderd"), ("chatterbox", "towns", "stem", "Stem wordt nagemaakt"),
+          ("src-uitleg", "uitleg", "video", "Uitleg wordt getekend"), ("blokstad", "towns", "video", "Blokwereld wordt gerenderd"), ("chatterbox", "towns", "stem", "Stem wordt nagemaakt"),
           ("marketdoodle", "doodle", "video", "Short wordt getekend"), ("blackswanvault", "swan", "video", "Video wordt gemonteerd")]
 
 

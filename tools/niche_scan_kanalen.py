@@ -39,6 +39,11 @@ KANALEN = {
         (S, "In this town game-hype", "in this town gta 6"), (S, "In this town gekke regel", "in this town you have to"),
         (S, "In this town geld", "in this town money"),
         (L, "In this town (lang)", "in this town story animation"), (L, "Blokverhaal lang", "animated story compilation town")]),
+    "How Is That Possible?": ("kanalen/geldverhaal/STUDIO-ADVIES.md", [
+        (S, "Why are ... (uitleg)", "why are explained animation"), (S, "How does ... work", "how does it work animation"),
+        (S, "Vliegtuig-weetjes", "airplane facts explained"), (S, "Alledaagse mysteries", "everyday things explained"),
+        (S, "Wetenschap kort", "science explained shorts"),
+        (L, "Uitleg lang", "things you never noticed explained"), (L, "How it works lang", "how it works documentary animation")]),
 }
 
 

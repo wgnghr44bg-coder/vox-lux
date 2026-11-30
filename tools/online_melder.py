@@ -14,7 +14,8 @@ import requests
 
 KANALEN = [("Market Doodle", "YT_REFRESH_TOKEN_ALTERAQON"), ("BlackswanVault", "YT_WHATIF_REFRESH_TOKEN"),
            ("Sleep Archives", "YT_REFRESH_TOKEN"),
-           ("Odd Little Towns", "file:.yt-oddtowns.json")]   # 4e kanaal (eigenaar 29 nov), token staat in een bestand
+           ("Odd Little Towns", "file:.yt-oddtowns.json"),   # 4e kanaal (eigenaar 29 nov), token staat in een bestand
+           ("How Is That Possible?", "file:.yt-altena.json")]   # 5e kanaal (eigenaar 1 dec), was Geldverhaal
 STAAT = Path.home() / ".online-melder.json"
 API = "https://www.googleapis.com/youtube/v3"
 
