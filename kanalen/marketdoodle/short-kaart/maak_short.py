@@ -374,8 +374,9 @@ def frame(t):
     for naam, x, y, s, *_ in figs:
         S = s * ps.C[naam].get("groot", 1.0); g = GEB[naam]
         if naam == "you" and g == "telefoon": telefoon(img, "you", *rhand("you", x, y, s, g), S, t_b)
-        elif naam == "you" and g not in (None, "hoofdhanden"): kaart(img, "you", *rhand("you", x, y, s, g), S)
+        elif naam == "you" and g not in (None, "hoofdhanden") and not isinstance(dad_geb(n, t_b), tuple): kaart(img, "you", *rhand("you", x, y, s, g), S)   # papa heeft de pas
         elif naam == "dad" and isinstance(g, tuple): kaart(img, "dad", *rhand("dad", x, y, s, g), S)
+    if sum(1 for x in WACHT.dit_frame if x[0] == "kaart") > 1: LAYOUT.add(f"{t_b:.1f} s: twee bankpassen tegelijk in beeld (er is maar één pas)")   # 30 nov: nieuwe controle
     voor_camera = img
     img = camera(img, t); FW.einde(voor_camera, CROP[0], bg(bgn))
     LABELS.clear(); cx0, cy0, cx1, cy1 = CROP[0]; zm_ = W / (cx1 - cx0)
@@ -427,6 +428,19 @@ def geluidcheck():
         if zie not in gezien: fout.append(f"{t:.1f} s: geluid '{n}' maar '{zie}' is niet in beeld")
     return fout
 
+def luidheid(mp4):
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mp4), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True, errors="replace").stderr
+    I = re.findall(r"I:\s+(-?[\d.]+) LUFS", r); P = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r)
+    return float(I[-1]), float(P[-1])
+def luidheid_herstel(mp4):
+    """30 nov 2026 (poort DICHT: true peak -0,2 dB na loudnorm in één stap): piek begrenzen met een limiter na loudnorm,
+    zodat de poort (-15,5..-12,5 LUFS, piek <= -0,9 dB) altijd haalbaar is. Beeld wordt alleen gekopieerd."""
+    li, pk = luidheid(mp4); print(f"LUIDHEID voor: {li:.1f} LUFS, piek {pk:.1f} dB")
+    if -15.5 <= li <= -12.5 and pk <= -0.9: return
+    tmp = mp4.with_name(mp4.stem + "-tmp.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-2:LRA=11,alimiter=limit=0.75:level=false",
+                    "-ar", "48000", "-c:a", "aac", "-b:a", "160k", str(tmp)], check=True)
+    os.replace(tmp, mp4); li, pk = luidheid(mp4); print(f"LUIDHEID na: {li:.1f} LUFS, piek {pk:.1f} dB")
 def momenten(mp4):
     """momenten.jpg: één beeld per gecontroleerd zinsdeel, precies op het spreekmoment (zelf nakijken)"""
     rs = sorted((r for r in MW.ramen if r["a"] is not None and not all(e.startswith("!") for e in r["eisen"])), key=lambda r: r["a"])
@@ -453,6 +467,8 @@ if __name__ == "__main__":
         pl = Image.new("RGB", (270 * 5, 480 * 2)); [pl.paste(im, (270 * (i % 5), 480 * (i // 5))) for i, im in enumerate(ims)]
         pl.save(HIER / "plaat.jpg", quality=85); print("plaat.jpg"); print("LAYOUT:", sorted(LAYOUT) or "alles past")
         print("SCENEWACHTER:", WACHT.schrijf(HIER / "SCENEWACHTER.md"), "fouten"); sys.exit()
+    if "--luid" in sys.argv:
+        luidheid_herstel(HIER / f"{NAAM_MP4}.mp4"); sys.exit()
     if "--momenten" in sys.argv:
         momenten(HIER / f"{NAAM_MP4}.mp4"); sys.exit()
     from shortregels import controleer
@@ -472,6 +488,7 @@ if __name__ == "__main__":
     print("FIGUURWACHTER:", FW.schrijf(HIER / "FIGUURWACHTER.md"), "fouten (zie FIGUURWACHTER.md)")
     blad(HIER / f"{NAAM_MP4}.mp4", Z, HIER / "TEKSTCONTROLE.jpg"); print("TEKSTCONTROLE.jpg: per zin begin/midden/eind (zelf nakijken)")
     momenten(HIER / f"{NAAM_MP4}.mp4")
+    luidheid_herstel(HIER / f"{NAAM_MP4}.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(HIER / f"{NAAM_MP4}.mp4"), "-vf", "scale=720:1280", "-c:v", "libx264", "-b:v", "1100k",
                     "-c:a", "aac", "-b:a", "128k", str(HIER / f"{NAAM_MP4}-720.mp4")])
     print("KLAAR", f"{NAAM_MP4}.mp4", round(EIND, 1), "s")
