@@ -3,6 +3,20 @@
 De automaat (`blackswan-automaat`) vraagt dit elke maandag opnieuw via Chrome (Ask Studio) en zet het nieuwste bovenaan.
 Wat hieruit volgt staat als vaste regel in `README.md` onder "Studio-regels".
 
+
+## Niche-scan (automatisch)
+### Scan 2026-11-30 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
+
+| Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
+|---|---|---|---|---|---|
+| short | Nvidia | 40k | 8 | 23 | Nvidia's Real Secret Is Not the Chip (687k) |
+| short | Beursnieuws | 56k | 5 | 27 | [QUÁ NÓNG] Nga sắp phóng vệ tinh mang đầu đạn "HẠT NHÃN". NA (221k) |
+| short | Elon Musk geld | 22k | 4 | 5 | elon asks if you need money without letting you say yes #mem (1529k) |
+| short | Bitcoin | 9k | 1 | 6 | Stocks Down, Gold Down, Silver Down: The Dollar Clue  #tradi (241k) |
+| short | AI-bubbel | 8k | 0 | 11 | Why India Should Be Scared of the $2 Trillion AI Bubble ? /  (307k) |
+
+**Beste nu:** Nvidia (short), daarna Beursnieuws (short). **Zwakst:** AI-bubbel. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
+
 ## Vaste lessen
 (bijgehouden door de Studio-ronde op maandag; de automaat past ze bij ELKE run toe en schrijft in het log welke les hij gebruikte)
 1. **Nvidia/Jensen en AI-techleiders boven macro en retail.** Jensen-Short 532 weergaven, 129,7% bekeken; Black Friday-Short 25% bleef kijken, Bitcoin-Short 35,2% (Studio 30 nov).

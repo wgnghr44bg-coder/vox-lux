@@ -3,6 +3,22 @@
 De taak `youtube-studio-ronde` vult dit elke maandag aan; de nieuwste ronde staat bovenaan. De automaat (`odd-little-towns-automaat`) leest het bij elke run.
 Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`. Vaste stijl en recept: `C:\Users\rane\Documents\My Videos\blokstad\RECEPT.md`.
 
+
+## Niche-scan (automatisch)
+### Scan 2026-11-30 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
+
+| Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
+|---|---|---|---|---|---|
+| short | In this town gekke regel | 152k | 19 | 1 | In this town you HAVE to send funny videos to your bro (1081k) |
+| short | In this town game-hype | 459k | 14 | 15 | Get STRONGER FAST in GTA 6! (Secret Workout) (15240k) |
+| short | In this town, everyone | 233k | 16 | 6 | Di Kota Ini Semua Orang Jadi BATU😱 (4735k) |
+| short | In this town ... except me | 111k | 19 | 4 | PART 2! In this town, every kid looks like their dad… except (4038k) |
+| lang | In this town (lang) | 18k | 20 | 9 | BILIN NI LOLA (Full Episode) / Siyam na Gabi, Siyam na Bilin (388k) |
+| short | In this town geld | 16k | 5 | 4 | How to make "In this Town/World" Videos [No AI] (1740k) |
+| lang | Blokverhaal lang | 1k | 5 | 5 | How to Make Viral “In This Town” Roblox Animations With Clau (92k) |
+
+**Beste nu:** In this town gekke regel (short), daarna In this town game-hype (short). **Zwakst:** Blokverhaal lang. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
+
 ## Vaste lessen
 (bijgehouden door de Studio-ronde; de automaat past ze bij elke run toe)
 1. **Geen kerst- of feestdagverhalen als hoofdonderwerp.** Shorts-scan 29 nov: kerstverhalen halen maar ±2k weergaven per dag, er zijn geen kleine winnaars, en onze kerst-short bleef op 2 views.

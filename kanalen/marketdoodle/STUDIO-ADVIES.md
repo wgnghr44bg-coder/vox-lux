@@ -3,6 +3,23 @@
 Elke maandag vult de taak `youtube-studio-ronde` dit bestand aan, met de nieuwste ronde bovenaan. De automaat leest het bij elke run.
 In Chrome: `https://studio.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw?authuser=2`.
 
+
+## Niche-scan (automatisch)
+### Scan 2026-11-30 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
+
+| Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
+|---|---|---|---|---|---|
+| short | What if (animatie) | 80k | 27 | 5 | What If You Built A Horse With Eight Legs!? 😳🐎 (1251k) |
+| short | What if de wereld | 57k | 14 | 7 | What If You Dig a Hole to the Center of Earth? #whatif #3dan (2087k) |
+| lang | What if scenario lang | 10k | 12 | 5 | What Happens After You Beat GTA 6? Post-Game Explained: Chea (411k) |
+| short | What if game in het echt | 804 | 2 | 1 | What If Yuji Never Ate the Finger? (540k) |
+| short | What if met geld | 764 | 1 | 0 | Kalau Tidur Dibayar 8 Juta Setiap Hari 😴 (756k) |
+| short | What if superkracht | 892 | 0 | 0 | What Would You Do If You Had This Superpower? #edit #movie # (362k) |
+| short | What if dieren | 460 | 0 | 0 | What if you could run as fast as these animals? (29k) |
+| lang | What if (lang) | 5 | 0 | 0 | What If You Were Born as Ghost? / Call of Duty (5744k) |
+
+**Beste nu:** What if (animatie) (short), daarna What if de wereld (short). **Zwakst:** What if (lang). Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
+
 ## Vaste lessen
 (bijgehouden door de Studio-ronde op maandag; de automaat past ze bij ELKE run toe en schrijft in het log welke les hij gebruikte)
 1. **Onderwerp in de eerste zin/3 s.** NVIDIA (kernvraag meteen) 82,6% bekeken; cyborg (vraag pas op 15 s) 53,8% na 15 s (Studio 28 + 30 nov).

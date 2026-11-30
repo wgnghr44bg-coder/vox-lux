@@ -3,6 +3,21 @@
 De taak `youtube-studio-ronde` vult dit bestand aan, met de nieuwste ronde bovenaan. De regels die eruit volgen staan in `AFSPRAKEN.md` onder "Studio-regels".
 In Chrome: `https://studio.youtube.com/channel/UCpZH0qpHIzdjZTJLeO47mvA` (28 nov: authuser=3).
 
+
+## Niche-scan (automatisch)
+### Scan 2026-11-30 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
+
+| Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
+|---|---|---|---|---|---|
+| lang | History for sleep | 6k | 8 | 4 | 19,000-Year-Old Discovery in Pennsylvania Rewrites American  (544k) |
+| lang | Slaapverhalen geschiedenis | 760 | 2 | 1 | How an Ordinary Family Survived the Great Blizzard of 1888 / (81k) |
+| lang | Boring history | 687 | 1 | 0 | How an Ordinary Family Survived the Great Blizzard of 1888 / (81k) |
+| lang | Oudheid voor het slapen | 602 | 1 | 0 | The 476,000 Year Old Structure Nobody Can Explain (42k) |
+| lang | Kerst-geschiedenis | 228 | 1 | 1 | How an Ordinary Family Survived the Great Blizzard of 1888 / (81k) |
+| lang | Middeleeuwen voor het slapen | 120 | 0 | 0 | Where Could You Sleep If You Were Stranded at Night in Medie (23k) |
+
+**Beste nu:** History for sleep (lang), daarna Slaapverhalen geschiedenis (lang). **Zwakst:** Middeleeuwen voor het slapen. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
+
 ## Vaste lessen
 (bijgehouden door de Studio-ronde op maandag; de keten past ze toe bij onderwerp, titel, thumbnail en begin)
 1. **Titel: "Life in/A Year in [plaats], [jaartal] | History for Sleep".** Great Depression 1933 CTR 3,81%, Hindenburg 1937 3,19%; "Quiet WW2 Facts to Fall Asleep To" 0,50% (Studio 30 nov).
