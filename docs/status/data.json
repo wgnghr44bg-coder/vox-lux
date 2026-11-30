@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30 06:03",
+ "bijgewerkt": "2026-11-30 06:33",
  "kanalen": {
   "weken": [
    {
@@ -2212,7 +2212,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-30 06:03)"
+   "tekst": "draait nu (2026-11-30 06:33)"
   },
   {
    "naam": "Git",
@@ -2237,7 +2237,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 05:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 06:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2254,8 +2254,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-30 06:03",
-   "volgende": "2026-11-30 06:33"
+   "laatst": "2026-11-30 06:33",
+   "volgende": "2026-11-30 07:03"
   },
   "hype": {
    "aan": true,
@@ -2264,13 +2264,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-30 05:10",
-   "volgende": "2026-11-30 06:10"
+   "laatst": "2026-11-30 06:10",
+   "volgende": "2026-11-30 07:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-30 05:48",
-   "volgende": "2026-11-30 06:18"
+   "laatst": "2026-11-30 06:18",
+   "volgende": "2026-11-30 06:48"
   },
   "titels": {
    "aan": true,
@@ -2372,7 +2372,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 185,
+    "views": 194,
     "verwerkt": "processed"
    },
    {
@@ -2381,7 +2381,7 @@
     "duur": "1:47:15",
     "privacy": "public",
     "publiceer": "2026-10-31T20:18:28Z",
-    "views": 351,
+    "views": 352,
     "verwerkt": "processed"
    }
   ],
@@ -2791,18 +2791,18 @@
    "klaar": false
   },
   {
-   "tijd": "2026-11-30 06:03",
+   "tijd": "2026-11-30 06:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 06:03",
+   "tijd": "2026-11-30 06:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 06:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 05:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-30 06:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 06:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4920,7 +4920,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-30 06:04",
+  "bijgewerkt": "2026-11-30 06:34",
   "accounts": [
    {
     "account": "hoofd",
