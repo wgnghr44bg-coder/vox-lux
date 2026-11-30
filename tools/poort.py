@@ -89,7 +89,33 @@ def opbouw(script, video=None):
     if len(sprekers) < 2: fout.append(f"OPBOUW: maar {len(sprekers)} pratend personage naast de verteller (minstens 2: Dad, Sis, You, ...)")
     return fout
 
+def poort_uitleg(map_, video):
+    """How Is That Possible? (2D-uitleg, 1 dec 2026): geen poppetjes/scènes van Doodle, dus: elke zin in SCRIPTCHECK.md OK,
+    momenten.jpg (zelf nakijken), luidheid en beweging."""
+    m = Path(map_); fout = []
+    if not (m / "momenten.jpg").exists(): fout.append("momenten.jpg ontbreekt")
+    sc, st = m / "SCRIPTCHECK.md", m / "script.txt"
+    if not sc.exists() or not st.exists(): fout.append("SCRIPTCHECK.md of script.txt ontbreekt")
+    else:
+        tekst = sc.read_text(encoding="utf-8")
+        for r in st.read_text(encoding="utf-8").splitlines():
+            if not r.strip() or r.startswith("#"): continue
+            zin = r.split("|", 2)[2].strip(); rij = next((l for l in tekst.splitlines() if l.startswith("| " + zin + " |")), None)
+            if rij is None: fout.append(f"SCRIPTCHECK.md: zin ontbreekt: {zin[:60]}")
+            elif not rij.rstrip().endswith("| OK |"): fout.append(f"SCRIPTCHECK.md: zin niet OK: {zin[:60]}")
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(video), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True, errors="replace").stderr
+    I = re.findall(r"I:\s+(-?[\d.]+) LUFS", r); P = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r)
+    if not I: fout.append("luidheid niet te meten")
+    else:
+        li, pk = float(I[-1]), float(P[-1]) if P else 0.0
+        if not (-15.5 <= li <= -12.5 and pk <= -0.9): fout.append(f"luidheid {li:.1f} LUFS / piek {pk:.1f} dB")
+    return fout + beweging(video)
+
+
 if __name__ == "__main__":
+    if sys.argv[1] == "--uitleg":                       # How Is That Possible?: python tools/poort.py --uitleg <map> <mp4>
+        f = poort_uitleg(sys.argv[2], sys.argv[3])
+        print("POORT: OPEN" if not f else "POORT: DICHT\n" + "\n".join("- " + x for x in f)); sys.exit(1 if f else 0)
     if sys.argv[1] == "--beweging":                     # los te gebruiken, bv. voor Odd Little Towns: python tools/poort.py --beweging <mp4>
         f = beweging(sys.argv[2])
         print("BEWEGING: GOED" if not f else "BEWEGING: TE SAAI\n" + "\n".join("- " + x for x in f)); sys.exit(1 if f else 0)
