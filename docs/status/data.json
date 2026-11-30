@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30 11:33",
+ "bijgewerkt": "2026-11-30 12:03",
  "kanalen": {
   "weken": [
    {
@@ -152,7 +152,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-11-30 08:00",
+  "bijgewerkt": "2026-11-30 12:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -240,13 +240,13 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": 1.2,
+    "pct": -0.6,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 1.6,
+    "pct": 0.9,
     "groot": false,
     "grens": 7
    },
@@ -278,7 +278,7 @@
    }
   ],
   "groot": [],
-  "aantal_koppen": 43
+  "aantal_koppen": 53
  },
  "yt_swan": {
   "bijgewerkt": "2026-11-30 08:10",
@@ -1885,7 +1885,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-30 11:33)"
+   "tekst": "draait nu (2026-11-30 12:03)"
   },
   {
    "naam": "Git",
@@ -1910,7 +1910,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 11:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 11:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1927,8 +1927,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-30 11:33",
-   "volgende": "2026-11-30 12:03"
+   "laatst": "2026-11-30 12:03",
+   "volgende": "2026-11-30 12:33"
   },
   "hype": {
    "aan": true,
@@ -1942,8 +1942,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-30 11:18",
-   "volgende": "2026-11-30 11:48"
+   "laatst": "2026-11-30 11:48",
+   "volgende": "2026-11-30 12:18"
   },
   "titels": {
    "aan": true,
@@ -2458,18 +2458,18 @@
    "klaar": false
   },
   {
-   "tijd": "2026-11-30 11:33",
+   "tijd": "2026-11-30 12:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 11:33",
+   "tijd": "2026-11-30 12:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 11:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 11:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-30 12:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 11:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4609,12 +4609,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-30 11:37",
+  "bijgewerkt": "2026-11-30 12:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 10636990,
-    "week": 228155954,
+    "5uur": 10859504,
+    "week": 228378468,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Sat 28-11": 31685547,
@@ -4622,20 +4622,20 @@
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Mon 30-11": 18841425
+     "Mon 30-11": 19063939
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 41271,
+    "stap_kost": 41885,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 38712546,
+    "week": 37618534,
     "per_dag": {
-     "Mon 23-11": 23577060,
+     "Mon 23-11": 22483047,
      "Tue 24-11": 15135487
     },
     "script_kost": 0,
@@ -4646,7 +4646,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 29,
+    "week_pct": 28,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
