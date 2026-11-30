@@ -1,4 +1,4 @@
-# Kanaalplan: Geldverhaal wordt een "Waarom / hoe werkt dit?"-kanaal (voorstel 30 nov 2026)
+# Kanaalplan: How Is That Possible? (was Geldverhaal) – een "Waarom / hoe werkt dit?"-kanaal (voorstel 30 nov 2026)
 
 Aanleiding: trending-scan van alle YouTube-categorieën (US + GB, ±1.000 video's, 30 nov). "Waarom / hoe werkt dit?"-uitleg-Shorts staan
 veel in de trending, en kleine kanalen breken er echt mee door ("Why Some Garbage Trucks Have Two Steering Wheels" 7,2M bij 91.600 abonnees,
@@ -38,3 +38,10 @@ Het botst niet met de andere kanalen (geen What If = Doodle, geen beurs = Blacks
 ## Automatisering (later)
 Zodra de eerste 3 proeven goed zijn: eigen automaat zoals de andere kanalen (onderwerp op hype + niche-scan, alle controles,
 YouTube + eventueel TikTok), in de regisseur, de Studio-ronde, de online-melder en het groeibericht.
+
+## Omgezet (1 dec 2026, OK eigenaar)
+- Naam **How Is That Possible?**: NOG NIET GELUKT – YouTube: 'je moet 1 dag wachten'. Opnieuw proberen vanaf 2 dec (Studio authuser=0 > Aanpassen > Naam). Handle @howisthatpossibleshorts (@howisthatpossible was bezet).
+- Logo + banner: branding/logo.png, branding/banner.png (rond vliegtuigraam met vraagteken).
+- Engelse korte beschrijving + 4 hashtags; taal en.
+- 2 oude NL-video's (VWRYOyA7Ao4, YgXL2OZszm8) op privé.
+- Stijl: 2D Remotion-uitleganimatie (blokstad/src-uitleg/Proef4.tsx), Kokoro am_puck, muziek -21 dB. Eerste proef 'plane windows' goedgekeurd.
