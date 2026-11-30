@@ -90,5 +90,8 @@ def opbouw(script, video=None):
     return fout
 
 if __name__ == "__main__":
+    if sys.argv[1] == "--beweging":                     # los te gebruiken, bv. voor Odd Little Towns: python tools/poort.py --beweging <mp4>
+        f = beweging(sys.argv[2])
+        print("BEWEGING: GOED" if not f else "BEWEGING: TE SAAI\n" + "\n".join("- " + x for x in f)); sys.exit(1 if f else 0)
     f = poort(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
     print("POORT: OPEN" if not f else "POORT: DICHT\n" + "\n".join("- " + x for x in f)); sys.exit(1 if f else 0)
