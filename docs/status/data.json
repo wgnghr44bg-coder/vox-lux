@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30 07:33",
+ "bijgewerkt": "2026-11-30 08:03",
  "kanalen": {
   "weken": [
    {
@@ -20,14 +20,6 @@
         "youtube": "T8SutKp3Ao8"
        },
        {
-        "kanaal": "BlackswanVault",
-        "datum": "2026-11-30",
-        "tijd": "19:00",
-        "titel": "Short: Big Tech Is Spending $700 Billion on AI. For What?",
-        "stand": "gepland",
-        "youtube": "_Te7gcc9RAs"
-       },
-       {
         "kanaal": "Market Doodle",
         "datum": "2026-11-30",
         "tijd": "19:00",
@@ -38,7 +30,16 @@
      },
      {
       "datum": "2026-12-01",
-      "items": []
+      "items": [
+       {
+        "kanaal": "BlackswanVault",
+        "datum": "2026-12-01",
+        "tijd": "18:00",
+        "titel": "Short: Big Tech Is Spending $700 Billion on AI. For What?",
+        "stand": "gepland",
+        "youtube": "_Te7gcc9RAs"
+       }
+      ]
      },
      {
       "datum": "2026-12-02",
@@ -125,7 +126,7 @@
         "kanaal": "Sleep Archives",
         "datum": "2026-12-13",
         "tijd": "21:00",
-        "titel": "A Quiet Christmas Eve in Victorian London, 1843",
+        "titel": "Captain Scott's Expedition to the South Pole, 1911",
         "stand": "wordt gemaakt",
         "youtube": ""
        }
@@ -143,176 +144,112 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-11-19 17:59",
+  "bijgewerkt": "2026-11-30 08:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": -0.9,
+    "pct": 1.6,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": -0.7,
+    "pct": 2.3,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": -1.5,
+    "pct": 1.2,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": -0.3,
+    "pct": 0.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -1.2,
+    "pct": 0.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": 0.1,
+    "pct": 0.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": 0.9,
+    "pct": 0.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": -0.5,
+    "pct": 4.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": -0.8,
+    "pct": 3.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": -1.9,
+    "pct": 5.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": -0.0,
+    "pct": 3.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": -1.1,
+    "pct": 0.3,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -1.3,
+    "pct": 2.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -1.5,
+    "pct": 0.9,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": -0.5,
+    "pct": 1.2,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 0.4,
+    "pct": 1.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": -1.4,
+    "pct": 1.3,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
-   {
-    "onderwerp": "Anthropic",
-    "punten": 10,
-    "bronnen": [
-     "BBC",
-     "CNBC",
-     "MarketWatch",
-     "NYT"
-    ],
-    "wat": [
-     "beursgang",
-     "cijfers",
-     "record"
-    ],
-    "koppen": [
-     {
-      "titel": "Anthropic IPO: Investors who flip the stock may face brokerage penalty",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/11/19/anthropic-ipo-flipping-rules.html"
-     },
-     {
-      "titel": "Anthropic IPO, AI wealth spawn a new, leaner kind of family office",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ai-wealth-spawn-a-new-leaner-kind-of-family-office.html"
-     },
-     {
-      "titel": "Anthropic’s IPO poses this big risk to an already shaky stock market",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/anthropics-ipo-poses-this-big-risk-to-an-already-shaky-stock-market-83ce7794?mod=mw_rss_topstories"
-     },
-     {
-      "titel": "Can Anthropic’s IPO do for the stock market what Nvidia’s earnings couldn’t?",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/can-anthropics-ipo-do-for-the-stock-market-what-nvidias-earnings-couldnt-be67a434?mod=mw_rss_topstories"
-     }
-    ],
-    "groot": true
-   },
-   {
-    "onderwerp": "Nvidia",
-    "punten": 6,
-    "bronnen": [
-     "CNBC",
-     "MarketWatch"
-    ],
-    "wat": [
-     "beursgang",
-     "cijfers",
-     "rechtszaak"
-    ],
-    "koppen": [
-     {
-      "titel": "Cantor Fitzgerald's Nvidia business interests targeted in Democrats' Lutnick probe",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/11/18/nvidia-lutnick-china-ai-megaspeed-cantor-fitzgerald.html"
-     },
-     {
-      "titel": "Can Anthropic’s IPO do for the stock market what Nvidia’s earnings couldn’t?",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/can-anthropics-ipo-do-for-the-stock-market-what-nvidias-earnings-couldnt-be67a434?mod=mw_rss_topstories"
-     }
-    ],
-    "groot": false
-   },
    {
     "onderwerp": "Inflatie",
     "punten": 4,
@@ -324,65 +261,16 @@
     ],
     "koppen": [
      {
-      "titel": "Fed officials expect more rate hikes, worry about AI impact on inflation, minutes show",
+      "titel": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
       "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/11/18/fed-minutes-october-2026.html"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Beurs",
-    "punten": 4,
-    "bronnen": [
-     "MarketWatch"
-    ],
-    "wat": [
-     "beursgang",
-     "cijfers"
-    ],
-    "koppen": [
-     {
-      "titel": "Anthropic’s IPO poses this big risk to an already shaky stock market",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/anthropics-ipo-poses-this-big-risk-to-an-already-shaky-stock-market-83ce7794?mod=mw_rss_topstories"
-     },
-     {
-      "titel": "Can Anthropic’s IPO do for the stock market what Nvidia’s earnings couldn’t?",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/can-anthropics-ipo-do-for-the-stock-market-what-nvidias-earnings-couldnt-be67a434?mod=mw_rss_topstories"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Walmart",
-    "punten": 3,
-    "bronnen": [
-     "CNBC"
-    ],
-    "wat": [
-     "record"
-    ],
-    "koppen": [
-     {
-      "titel": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/11/19/walmart-wmt-q3-2026-earnings.html"
-     },
-     {
-      "titel": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
-      "bron": "CNBC business",
-      "link": "https://www.cnbc.com/2026/11/19/walmart-wmt-q3-2026-earnings.html"
+      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
      }
     ],
     "groot": false
    }
   ],
-  "groot": [
-   "Anthropic"
-  ],
-  "aantal_koppen": 104
+  "groot": [],
+  "aantal_koppen": 43
  },
  "yt_swan": {
   "bijgewerkt": "2026-11-21 04:25",
@@ -2007,7 +1895,14 @@
     "soort": "nu"
    }
   ],
-  "daarna": [],
+  "daarna": [
+   {
+    "wanneer": "na Blackbeard",
+    "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "map": "scott-antarctica-1912",
+    "detail": "keten maakt de video voor zo 13-12 21:00"
+   }
+  ],
   "publicaties": [
    {
     "datum": "2026-12-05",
@@ -2036,8 +1931,8 @@
    {
     "datum": "2026-12-13",
     "dag": "zo",
-    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-    "map": "londen-kerst-1843",
+    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "map": "scott-antarctica-1912",
     "stand": "wordt nu gemaakt",
     "kleur": "nu"
    },
@@ -2052,16 +1947,16 @@
    {
     "datum": "2026-12-20",
     "dag": "zo",
-    "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
-    "map": "kerst-loopgraven-1914",
-    "stand": "script moet nog (opnieuw) gemaakt worden",
-    "kleur": "fout"
+    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "stand": "wordt nu gemaakt",
+    "kleur": "nu"
    }
   ],
   "routine_aan": false
  },
  "scripts": {
-  "klaar_tot": "2026-12-13",
+  "klaar_tot": "2027-01-02",
   "rij": [
    {
     "datum": "2026-12-06",
@@ -2078,6 +1973,19 @@
    },
    {
     "datum": "2026-12-13",
+    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "map": "scott-antarctica-1912",
+    "klaar": true,
+    "stand": "video wordt gemaakt",
+    "controle": "GOED",
+    "flesch": 71,
+    "niveau": 6.7,
+    "leesbaar": "MAKKELIJK",
+    "toon": "TOON GOED",
+    "afspraken": []
+   },
+   {
+    "datum": "2026-12-20",
     "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
     "map": "londen-kerst-1843",
     "klaar": true,
@@ -2090,28 +1998,15 @@
     "afspraken": []
    },
    {
-    "datum": "2026-12-20",
-    "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
-    "map": "kerst-loopgraven-1914",
-    "klaar": false,
-    "stand": "script afgekeurd, moet opnieuw",
-    "controle": "FOUT",
-    "flesch": null,
-    "niveau": null,
-    "leesbaar": null,
-    "toon": null,
-    "afspraken": []
-   },
-   {
     "datum": "2026-12-27",
-    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "map": "scott-antarctica-1912",
+    "titel": "A Winter in a Medieval Village, 1300 | History for Sleep",
+    "map": "boeren-winter-1300",
     "klaar": true,
     "stand": "video wordt gemaakt",
     "controle": "GOED",
-    "flesch": 71,
-    "niveau": 6.7,
-    "leesbaar": "MAKKELIJK",
+    "flesch": 67,
+    "niveau": 7.2,
+    "leesbaar": "GOED",
     "toon": "TOON GOED",
     "afspraken": []
    },
@@ -2212,7 +2107,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-30 07:33)"
+   "tekst": "draait nu (2026-11-30 08:03)"
   },
   {
    "naam": "Git",
@@ -2237,7 +2132,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 07:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 07:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2254,8 +2149,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-30 07:33",
-   "volgende": "2026-11-30 08:03"
+   "laatst": "2026-11-30 08:03",
+   "volgende": "2026-11-30 08:33"
   },
   "hype": {
    "aan": true,
@@ -2269,8 +2164,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-30 07:18",
-   "volgende": "2026-11-30 07:48"
+   "laatst": "2026-11-30 07:48",
+   "volgende": "2026-11-30 08:18"
   },
   "titels": {
    "aan": true,
@@ -2314,11 +2209,11 @@
    },
    {
     "id": "z1E4tQDqMG0",
-    "titel": "How People Survived the Ice Age | History for Sleep",
+    "titel": "A Winter Night in the Ice Age, 20,000 BC | History for Sleep",
     "duur": "1:57:49",
     "privacy": "public",
     "publiceer": "2026-11-28T20:00:31Z",
-    "views": 45,
+    "views": 48,
     "verwerkt": "processed"
    },
    {
@@ -2606,7 +2501,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 23,
-  "geheugen_mb": 1292,
+  "geheugen_mb": 1320,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2791,18 +2686,18 @@
    "klaar": false
   },
   {
-   "tijd": "2026-11-30 07:33",
+   "tijd": "2026-11-30 08:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 07:33",
+   "tijd": "2026-11-30 08:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 07:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 07:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-30 08:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 07:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -3066,9 +2961,9 @@
   },
   {
    "map": "boeren-winter-1300",
-   "datum": "2027-07-31",
+   "datum": "2026-12-27",
    "reserve": false,
-   "titel": "How Medieval Peasants Survived the Winter | History for Sleep",
+   "titel": "A Winter in a Medieval Village, 1300 | History for Sleep",
    "status": "bezig (2026-11-19, routine-lokaal)",
    "soort": "bezig",
    "id": "",
@@ -3082,7 +2977,7 @@
     false
    ],
    "gereed": 40,
-   "thumb": ""
+   "thumb": "thumbs/boeren-winter-1300.jpg"
   },
   {
    "map": "bronstijd",
@@ -3629,7 +3524,7 @@
   },
   {
    "map": "kerst-loopgraven-1914",
-   "datum": "2026-12-20",
+   "datum": "2027-12-19",
    "reserve": false,
    "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
    "status": "script-klaar (oude opbouw; scriptcheck FOUT 2026-11-30: opnieuw ombouwen, zie scriptcheck.json)",
@@ -3731,7 +3626,7 @@
   },
   {
    "map": "londen-kerst-1843",
-   "datum": "2026-12-13",
+   "datum": "2026-12-20",
    "reserve": false,
    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
    "status": "bezig (2026-11-30, routine-lokaal)",
@@ -4159,7 +4054,7 @@
   },
   {
    "map": "scott-antarctica-1912",
-   "datum": "2026-12-27",
+   "datum": "2026-12-13",
    "reserve": false,
    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
    "status": "bezig (2026-11-29, routine-lokaal)",
@@ -4920,12 +4815,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-30 07:34",
+  "bijgewerkt": "2026-11-30 08:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1022228,
-    "week": 218541192,
+    "5uur": 3132373,
+    "week": 220651337,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Sat 28-11": 31685547,
@@ -4933,11 +4828,11 @@
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Mon 30-11": 9226663
+     "Mon 30-11": 11336808
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 40480,
+    "stap_kost": 40427,
     "naam": "hoofd",
     "week_reset": ""
    },
