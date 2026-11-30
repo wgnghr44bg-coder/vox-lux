@@ -3,11 +3,40 @@
 De automaat (`blackswan-automaat`) vraagt dit elke maandag opnieuw via Chrome (Ask Studio) en zet het nieuwste bovenaan.
 Wat hieruit volgt staat als vaste regel in `README.md` onder "Studio-regels".
 
+## Vaste lessen
+(bijgehouden door de Studio-ronde op maandag; de automaat past ze bij ELKE run toe en schrijft in het log welke les hij gebruikte)
+1. **Nvidia/Jensen en AI-techleiders boven macro en retail.** Jensen-Short 532 weergaven, 129,7% bekeken; Black Friday-Short 25% bleef kijken, Bitcoin-Short 35,2% (Studio 30 nov).
+2. **Lange video: kernbelofte in de eerste 5-15 s, nooit beginnen met een datum** ("On Thursday November 19th..."). Anthropic en Take-Two: 58% na 15 s (Studio 30 nov).
+3. **Short seconde 0: bewegend bewijs + scherpe zin, geen titelscherm of cijferbord.** GTA 6-stock-Short 75% bleef kijken; Black Friday met cijfers 25-28,6% (Studio 28 + 30 nov).
+4. **Titel en thumbnail van de lange video anders dan van de Short**, met een analyse- of mysterie-insteek. Jensen/Trump lang 0,53% CTR (Studio 30 nov).
+5. **Thumbnail: gezicht van de sleutelfiguur met emotie; tekst = de schok, niet de titel herhalen** (BROKEN, PANIC?). Geen losse raket of generieke AI-chip. "The Man Who Built NVIDIA Just Walked Away" 4,66-8,4% CTR (Studio 28 + 30 nov).
+6. **Titel onder 50 tekens** (57-58 tekens werd afgekapt; Studio 30 nov).
+7. **Eindig met een dilemma in stem en beeld** ("Is Nvidia overvalued, or is Jensen untouchable?"). 1 reactie in een week (Studio 28 + 30 nov).
+8. **Short over hetzelfde onderwerp pas ±24 uur na de lange video**, niet op hetzelfde uur (Studio 30 nov).
+9. **Nooit na 20:00 NL publiceren** (Studio 28 nov).
+
 ## Volgende onderwerpen (Studio)
 De automaat kiest hier bovenaan als er geen groter nieuws is. Altijd eerst de feiten en bronnen nakijken (Studio kan fout zitten).
+**Nieuw uit de ronde van 30 nov (bovenaan = eerst):**
+1. **Anthropic na de beursgang tegenover Nvidia** ("Why Anthropic Fell After Going Public While Nvidia Rallied"; alleen als de koersen dat echt laten zien). Lang 6-8 min: open met de cijfers van de beursdag. Short: één harde statistiek (hoeveel van het AI-geld terug naar Nvidia gaat; eerst nakijken).
+2. **Did Nvidia Win the AI War, or Just Sell the Shovels?** Lang: blijft Big Tech GPU's kopen als AI-software weinig oplevert? Short: vergelijking met de goudkoorts van 1849 (pikhouwelen verkopen).
+3. **De echte bedreiging voor het monopolie van ASML** (chipmachines, TSMC, geopolitiek). Short: "There is only one company that can build the machine that prints the chips in your phone."
+
 1. **AI-geld onder druk: de Anthropic-beursgang en de verkoopgolf** (lang + Short). Short-opening: "Anthropic wanted $80 billion. Wall Street just pulled the plug." (alleen als de koersen dit echt laten zien).
 2. **Europa bouwt een eigen Starlink om niet van Musk af te hangen** (lang + Short). Short-opening: "Europe no longer trusts Elon Musk with its satellites. This is the plan."
 3. **Het stroomnet als rem op AI** (datacenters, water, stroom; Microsoft/Nvidia) (lang + Short). Short-opening met een harde vergelijking in beeld.
+
+## 2026-11-30 (wekelijkse ronde, automatisch via Ask Studio)
+
+**Cijfers 23-29 nov tegenover 19-22 nov:** uitschieter "Jensen Huang Is Back. Nvidia Added $1 Trillion in One Day" (Short, 532 weergaven, 129,7% bekeken: mensen keken hem opnieuw). "The Man Who Built NVIDIA Just Walked Away" 123 weergaven, 6 uur kijktijd, CTR 4,66%. GTA 6-stock-Short 75% bleef kijken.
+
+**Wat niet werkte:** "Jensen Huang Is Back. How Trump Brought Him Back" (lang) 0,53% CTR; Black Friday- en Bitcoin-lange video's bijna geen vertoningen. Lange titels/thumbnails te veel gelijk aan de Shorts. Anthropic en Take-Two: 58% na 15 s door een intro met datums. Black Friday-Short 25% bleef kijken, Bitcoin-Short 35,2%. 1 reactie.
+
+**5 verbeteringen:** 1) eerste 5-15 s van lange video's = kernspanning, geen datum; 2) eerste seconde van Shorts: bewegend bewijs, doel >60% bleef kijken; 3) lange video eigen titel/thumbnail met analyse-insteek; 4) focus op techtitanen en marktreacties (Nvidia, AI), minder retail/koopkracht; 5) dilemma aan het eind + eigen reactie vastzetten.
+
+**Tijden (Studio 30 nov):** piek za/zo 19-21 u, doordeweeks 14-16 en 17-22 u; 's ochtends rustig. Upload 1-2 uur vóór de piek. Lang 1-2 per week (di/do/zo 16-17 u), Shorts 3-4 per week; Short over hetzelfde onderwerp 24 uur na de lange video. Niet dagelijks uploaden: twee sterke lange video's per week groeien meer.
+
+**Thumbnails en titels (Studio 30 nov):** SpaceX-thumbnail ("SPACEX -40% / BELOW IPO PRICE" + raket) herhaalt de titel en heeft geen gezicht: beter Musk met serieuze blik + "$135 / BROKEN". Harvard-AI-thumbnail (brandende chip met geld) oogt als stockbeeld: beter een bekend AI-gezicht met dalende lijn + "$700 BILLION / WASTED". Titels onder 50 tekens; lang = het mysterie of het grotere risico, bv. "Why Wall Street Is Dumping SpaceX", "Harvard Checked 655 Companies. AI Is Failing."
 
 ## 2026-11-28 nacht (tweede ronde, automatisch via Ask Studio)
 

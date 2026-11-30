@@ -3,12 +3,42 @@
 De taak `youtube-studio-ronde` vult dit bestand aan, met de nieuwste ronde bovenaan. De regels die eruit volgen staan in `AFSPRAKEN.md` onder "Studio-regels".
 In Chrome: `https://studio.youtube.com/channel/UCpZH0qpHIzdjZTJLeO47mvA` (28 nov: authuser=3).
 
+## Vaste lessen
+(bijgehouden door de Studio-ronde op maandag; de keten past ze toe bij onderwerp, titel, thumbnail en begin)
+1. **Titel: "Life in/A Year in [plaats], [jaartal] | History for Sleep".** Great Depression 1933 CTR 3,81%, Hindenburg 1937 3,19%; "Quiet WW2 Facts to Fall Asleep To" 0,50% (Studio 30 nov).
+2. **Geen uitleg-titels als "How People Survived ..." of "... Facts".** Ice Age 1,11% CTR (Studio 30 nov).
+3. **Thumbnail: mensen in beeld, warm licht (vuur, lamp) in schemer of nacht, één brandpunt, max 2-3 woorden.** Ice Age (alleen een mammoet op een lichtblauwe vlakte) 1,11%; Great Depression (gezin bij truck) 3,81% (Studio 30 nov).
+4. **Eerste 60-90 s heel zacht: geen abrupte geluidswissels, geen lange inleiding.** 40-55% haakt af in de eerste minuut (Studio 30 nov).
+5. **Rustige, gelijkmatige vertelling houdt mensen de hele nacht vast.** Great Depression gem. 1:01:06 (46,9%) (Studio 30 nov).
+6. **Uitspraak en stem foutloos en gelijk;** kijkers letten op uitspraak van historische namen (Studio 30 nov).
+7. **Winter en kou, gewone mensen in de oudheid, eenzame grensgebieden** zijn nu sterk in de niche (Studio 28 + 30 nov).
+
 ## Volgende onderwerpen (Studio)
-De keten kiest hier bovenaan voor de volgende vrije woensdag of zaterdag (feestdagen en hype gaan voor).
+De keten kiest hier bovenaan voor de volgende vrije zondag 21:00 (feestdagen en hype gaan voor).
+**Nieuw uit de ronde van 30 nov (bovenaan = eerst):**
+1. **A Winter in a Medieval Castle, 1650 | History for Sleep** (Kleine IJstijd, haardvuur, wandkleden tegen de tocht)
+2. **Life Along the Appian Way, 150 AD | History for Sleep** (gewone Romeinen, herbergen, avondroutine)
+3. **A Winter in the Klondike, 1897 | History for Sleep** (goudzoekers, stilte, sneeuw; vervolg op Oregon Trail)
+- Shorts (alleen als de eigenaar Sleep-Shorts wil; de keten maakt ze nu niet): 30-45 s teaser uit een goede lange video, bv. "How people slept in a medieval castle" of de Dust Bowl-keuken uit 1933, met gerelateerde video naar de volledige video.
+
+Oudere lijst (ronde 28 nov nacht):
 1. **Surviving a Winter Night Trapped in the Arctic, 1895 | History for Sleep** (kou en afzondering = langste kijktijd)
 2. **Life Inside an 18th Century Scottish Lighthouse | History for Sleep** (zee en afzondering, zoals de Mayflower)
 3. **A Quiet Evening in a Roman Villa, 150 AD | History for Sleep** (rustige oudheid, geen veldslagen)
 - Ook goed: poolreizen, schepen vast in het ijs, kloosterbibliotheken, oude sterrenwachten.
+
+## 2026-11-30 (wekelijkse ronde, automatisch via Ask Studio)
+
+**Cijfers 23-29 nov tegenover daarvoor:** weergaven +20,6% (920 tegen 763), vertoningen +9,8% (6.431), CTR 3,64% → 3,93%. Gemiddelde kijkduur omlaag van 33:22 naar 27:23. Geen Shorts. 67% van de kijkers komt uit de VS.
+
+**Wat werkte:** "A Year in the Great Depression, 1933" (CTR 3,81%, gem. 1:01:06 = 46,9%), "Life Aboard the Hindenburg, May 1937" (3,19%). Concreet jaartal + plaats.
+**Wat niet:** "How People Survived the Ice Age" (CTR 1,11%, gem. 20:38), "Quiet WW2 Facts to Fall Asleep To" (0,50%). 40-55% weg in de eerste minuut. Bijna geen reacties.
+
+**5 verbeteringen:** 1) eerste 60-90 s zacht en warm; 2) thumbnail met één brandpunt en warm licht, mensen in beeld; 3) vaste titelformule "Life in [plaats], [jaartal]"; 4) Shorts als teaser proberen; 5) uitspraak en stem foutloos.
+
+**Tijden (Studio 30 nov):** lange video do of zo 20:00-22:00 NL (zondagavond is in de slaapniche het sterkst); Shorts di/vr/za 17-19 u. 1-2 lange video's per week. De keten blijft 1x per week op **zondag 21:00** (eigenaar 29 nov "weekelijks"; past precies bij dit advies).
+
+**Thumbnails en titels (Studio 30 nov):** Ice Age-thumbnail toont alleen een mammoet op een lichte ijsvlakte: beter mensen in pels rond een vuur in een besneeuwde grot, donkerder met warm licht. Tekst links (ICE AGE / 20,000 BC) mag blijven, max 2-3 woorden. Nieuwe titel voor de Ice Age-video (voorstel, niet uitgevoerd): "Life in the Ice Age, 20,000 BC | History for Sleep".
 
 ## 2026-11-28 nacht (eerste ronde, automatisch via Ask Studio)
 

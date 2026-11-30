@@ -246,3 +246,10 @@ Overzicht: `proef-pop-short/gebaren.jpg` (maken met `gebaren_demo.py`). Kies per
 - Geen #Shorts (of een andere #) in de titel van een Short. Hashtags alleen onderaan de beschrijving. `tools/shortregels.py` keurt een titel met # af.
 
 - **Tekstregels alle kanalen (eigenaar 29 nov):** titel zonder #, beschrijving en TikTok-tekst kort (max 300 tekens) met 3-5 hashtags. Zie `kanalen/TEKST-REGELS.md`; `tools/youtube_upload.py` bewaakt het.
+
+## Ask Studio 30 nov 2026 (wekelijkse ronde; volledige tekst en Vaste lessen in STUDIO-ADVIES.md)
+- **Tijd:** shorts ma-vr 16:30 NL, zo 14:00; za lange video 17:00 + short 17:30. Nooit 's nachts, max 1 upload per dag (behalve za).
+- **Lange video:** eerste 15 s = het gekste gevolg uit het midden, daarna pas hoe het begon. Geen ochtend-intro ($1M: bijna 50% weg na 15 s).
+- **Titels:** lange video krijgt een andere titel dan de short, onder 50 tekens, met een concreet gevolg; nooit "(It Goes Wrong Fast)".
+- **Thumbnail:** één grote scène, geen raster van 6 vakjes, titel niet herhalen, max 1-3 woorden; bij split-screen rechts het absurde gevolg.
+- **Einde:** één simpele keuzevraag in stem en beeld (5 reacties op 12.595 weergaven).

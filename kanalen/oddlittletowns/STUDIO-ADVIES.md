@@ -9,6 +9,9 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 2. **Altijd "In this town, ..." (eigenaar 29 nov: "ik wil in this town").** Kies één gekke regel die je ziet, net zo absurd als de best bekeken "everyone ..."-video's (scan ±170k per dag), maar altijd in de vorm "In this town, everyone ... (except me)". Voorbeelden: "In this town, everyone lives on an airplane", "In this town, everyone jumps every nine seconds".
 3. **Game-cultuur trekt het hardst, ook in de vorm "In this town, ...".** GTA 6-verhalen halen ±344k per dag, met 21 kleine winnaars, bv. "GTA 6 comes out but you have school tomorrow" (44M). Een game-hype in onze eigen blokwereld mag, maar zonder logo's of figuren uit de game.
 4. **Vermijd zwakke thema's:** "every time you lie", superkrachten en school-drama (2-15k per dag).
+5. **De gekke regel + het gevolg in de eerste 3 s, niet eerst rustig uitleggen.** Eerste Short (Santa-camera's): 0% bleef kijken, 1,46% bekeken; begon met uitleg over camera's (Studio 30 nov). Bv. "In this town, bad kids don't get coal. They disappear."
+6. **Thumbnail/eerste beeld: geen los ondertitelwoord ("eye") in beeld, onderwerp groot op de voorgrond, donker met één fel accent** (Studio 30 nov).
+7. **Eindvraag = een concreet dilemma, geen ja/nee** ("Would you survive ...?" leverde 0 reacties; Studio 30 nov).
 
 ## Shorts-niche-scan 2026-11-29 (YouTube, laatste 14 dagen, VS/Engels)
 
@@ -30,7 +33,23 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 Let op: er bestaat al een klein kanaal "The Block Towns" ("In This World, EVERYTHING Is SQUISHY", 338k). Blijf herkenbaar met onze eigen verteller Leo, de teller boven de hoofden en de verborgen hint.
 
 ## Volgende onderwerpen (Studio)
-(nog leeg; eerste ronde ma 30 nov)
+**Ronde 30 nov (bovenaan = eerst; altijd in de vorm "In this town, ...", zie Vaste lessen 1-4):**
+1. **In this town, every streetlamp whispers your name after curfew** (strenge stadsregel + dreiging). Eerste zin: "In this town, if a streetlamp whispers your name, you do not look up."
+2. **In this town, nobody is allowed to look at the sea** (vissersdorp, nieuwsgierigheidskloof).
+3. **In this town, the snow never melts until it takes someone** (winter, maar GEEN kerst: les 1).
+- Lange video (later): een nieuwkomer die het dorp binnenkomt en ontdekt waarom iedereen zich aan de regels houdt (6-10 min), of eerst een bundel van 4-8 Shorts.
+
+## 2026-11-30 (wekelijkse ronde, automatisch via Ask Studio)
+
+**Cijfers:** 1 Short online ("In this town, Santa checks the naughty list every single night", zo 29 nov 17:00 NL), 4 weergaven, 99 vertoningen, 0% bleef kijken, 1,46% bekeken, 0 reacties, 0 abonnees. Te weinig data voor vaste conclusies.
+
+**Studio zegt:** de opening is te rustig (uitleg over camera's): begin met de hardste regel/het gevolg ("you don't just get coal, you disappear") en een beeldschok. 56 s is lang voor een nieuw kanaal: 25-35 s haalt meestal betere kijkduur (stijl en lengte staan in RECEPT.md; niet zelf veranderen, eigenaar beslist). Grote bewegende ondertitels en geluidsaccenten (tikken, plotse stilte). Eindvraag als dilemma. Later lange verhalen 6-10 min.
+
+**Trend (Studio):** strenge/griezelige stadsregels, winterfolklore, afgelegen dorpen met één verboden ding.
+
+**Tijden (Studio 30 nov, algemeen; nog geen kijkersdata):** Shorts 3-4 per week (di/do 17:00, za 15:00, zo 16:00); lang 1 per 1-2 weken do-za. De automaat blijft op het huidige ritme tot er 3-4 weken data is; dan opnieuw vragen.
+
+**Thumbnail en titel (Studio 30 nov):** het losse woord "eye" weghalen; oog in het kastje groter met fel rood lampje; donkerder nacht met scherpe schaduwen op de sneeuw. Of: de achtergelaten laarzen van Tim in de sneeuw onder een rood gloeiende schoorsteen. Titels in eigen stijl: "In this town, Santa never stops watching", "In this town, one mistake makes you disappear".
 
 ## 2026-11-29 (eerste vraag, met de hand door Claude)
 - **Tijd:** publiek vooral VS. Doordeweeks 19:00-22:00 NL, weekend 16:00-19:00 NL. Elke dag hetzelfde venster is genoeg, niet op de minuut.

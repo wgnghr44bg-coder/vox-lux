@@ -3,8 +3,30 @@
 Elke maandag vult de taak `youtube-studio-ronde` dit bestand aan, met de nieuwste ronde bovenaan. De automaat leest het bij elke run.
 In Chrome: `https://studio.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw?authuser=2`.
 
+## Vaste lessen
+(bijgehouden door de Studio-ronde op maandag; de automaat past ze bij ELKE run toe en schrijft in het log welke les hij gebruikte)
+1. **Onderwerp in de eerste zin/3 s.** NVIDIA (kernvraag meteen) 82,6% bekeken; cyborg (vraag pas op 15 s) 53,8% na 15 s (Studio 28 + 30 nov).
+2. **Geld, game-regels in het echt en sociale geheimen winnen.** Black Friday 1.531 / 62,7% bleef kijken, GTA 1.417 / 65,4%, NVIDIA 1.261 / 62% (Studio 30 nov, 13 uur na publicatie).
+3. **Lange video: begin met het gekste gevolg, nooit met "It's 7 a.m., you wake up".** $1M: bijna 50% weg na 15 s, gem. 1:23 van 8:40 (Studio 30 nov).
+4. **Titel lange video ≠ titel short, en nooit "(It Goes Wrong Fast)".** Lange video's CTR 2,28%, Swapped Lives 0,45%; kijkers denken dat het dezelfde video is (Studio 30 nov). Noem een concreet gevolg: "Why Giving Everyone $1,000,000 Breaks the World".
+5. **Titel onder 50 tekens** (52-53 tekens wordt op mobiel afgekapt; Studio 30 nov).
+6. **Thumbnail: één grote scène, geen 6-vakjes-raster, titeltekst niet herhalen, max 1-3 woorden.** Bij split-screen rechts het absurde gevolg tonen (brood van $99,999), niet alleen een verdrietig gezicht (Studio 30 nov).
+7. **Eindig met één simpele keuzevraag in stem én beeld.** 5 reacties op 12.595 weergaven (Studio 30 nov).
+8. **Max 1 upload per dag, vaste tijd.** 28 nov 4 uploads op één dag; uploads om 03:00-04:00 's nachts (Studio 28 + 30 nov).
+9. **Short over hetzelfde onderwerp als de lange video = brug met cliffhanger** naar de lange video (gerelateerde video zet de eigenaar in Studio).
+
 ## Volgende onderwerpen (Studio)
 De automaat kiest hier bovenaan en streept af wat gemaakt is. De eerste zin leest nooit letterlijk de titel voor, maar laat wél meteen de kern van het onderwerp zien (ronde 28 nov nacht).
+**Nieuw uit de ronde van 30 nov (bovenaan = eerst; feiten en cijfers altijd eerst nakijken):**
+1. **What If Your Bank Card Never Declined for 24 Hours** (geld + consument, zoals Black Friday/NVIDIA; niche-uitschieter 13,8x)
+   - Eerste zin: "Your card gets declined for a coffee, you tap it again, and suddenly every machine on Earth says APPROVED."
+2. **What If You Had a Real Life Video Game HUD** (game-regels in het echt, blauwdruk GTA-short)
+   - Eerste zin: "You open your eyes and there's a health bar, a mini-map and a quest marker floating over your boring Monday."
+3. **What If Everyone Had a Visible Lie Detector Over Their Head** (sociale geheimen, zoals "see how much everyone earns")
+   - Eerste zin: "Mom says she loves your new haircut, and a bright red bar pops up over her head."
+4. **What If You Earned $1 Every Time Someone Lied** (staat ook in de vorige lijst als nr. 4; maak er één van)
+- **Lange video (za 5 dec, Studio 30 nov):** "What If All Electricity Disappeared Tomorrow" als overlevingsverhaal: begin op dag 3 in het donker en ga dan terug naar het moment dat de stroom uitviel. Titel bv. "Day 3 Without Electricity" (onder 50 tekens). Of de eerder geplande "1% Smarter Every Day"; kies wat het dagplan zegt.
+
 Regisseur 29 nov 07:50 (Ask Studio): ~~**What If You Earned $1 Every Second**~~ gemaakt 29 nov (short-dollar, aAyN2icMqqk). Niche-uitschieters 7 dagen: "What If Your Card Could Never Be Declined?" 13,8x, "What If You Were Born With Infinite Aura?" 11,2x (Infinite-format). Infinite IQ blijft reserve.
 
 Nieuw uit de ronde van 28 nov nacht (bovenaan = eerst):
@@ -35,6 +57,25 @@ Oudere lijst (ronde 28 nov avond):
    - Eerste zin: "Every single hour, a loud siren goes off and everyone in your house slams straight into the ceiling."
 - **Lange video (proef 3-4 min, za 5 dec):** "What If You Got 1% Smarter Every Day". Eerste zin: "On day one you finally understand your phone bill. By day thirty, NASA is calling." Elke 30 s een stap hoger.
 - **Lange video (reserve):** "What If Everything On Earth Was Free For 24 Hours". Eerste zin: "At midnight, every price tag on Earth drops to zero."
+
+## 2026-11-30 (wekelijkse ronde, automatisch via Ask Studio)
+
+**Cijfers 7 dagen (23-29 nov) tegenover de 4 weken ervoor:** 12 uploads (9 shorts, 3 lang). 12.595 weergaven (shorts 12.375, lang 220), 6.471 volledige weergaven, 64,9 uur kijktijd, +16 abonnees (daarvoor 55 weergaven). Let op: sinds 16 nov telt YouTube shorts-weergaven ruimer (elke start/herhaling). Shorts = 98% van de weergaven.
+
+**Wat werkte:** geld-, game- en actuele scenario's; snel beeld in de eerste 3 s (gezondheidsbalk bij GTA, geldvraag bij NVIDIA). Gemiddeld 59,8% bleef kijken. Shorts halen stabiel 1.160-1.530 weergaven in de eerste 13 uur.
+
+**Wat niet werkte:** lange video's (CTR 2,28%; $1M bijna 50% weg na 15 s; Swapped Lives CTR 0,45% en een derde weg tussen s 3 en 14). Lange video's beginnen telkens met een rustig ochtendritueel. Alle titels hetzelfde patroon, lang ≈ short-titel. 5 reacties in een week. Uploads verspreid van 03:00 tot 21:18, 4 op 28 nov.
+
+**5 verbeteringen (op volgorde van impact):**
+1. Eerste 15 s van lange video's: meteen het gekste gevolg uit het midden, daarna pas kort hoe het begon.
+2. Titels/thumbnails lange video's: concreet gevolg in plaats van "(It Goes Wrong Fast)"; één groot contrast, geen kleine tekst.
+3. Goede short als brug naar de lange video (cliffhanger + gerelateerde video).
+4. Elke video eindigen met één simpele keuzevraag ("Would you turn this on, yes or no?").
+5. Vast ritme, niet 4 op één dag.
+
+**Tijden (Studio 30 nov):** shorts ma-vr 16:30 NL, weekend 14:00; lange video vr of za 17:00 (geen short op die dag, of de short pas daarna als brug). ±1 lang + 5-6 shorts per week. Niet 's nachts.
+
+**Thumbnails en titels (Studio 30 nov):** GTA-thumbnail (6 vakjes + titeltekst) heeft geen focuspunt: één grote scène (figuur met 5 sterren en politie vlak achter hem). $1M en Swapped Lives: rechterkant te leeg; toon daar het gevolg (prijskaartje $99,999 op brood). Tekstbalken bovenin weg. Titels: lang anders dan short, onder 50 tekens. Voorbeelden: "Why Giving Everyone $1,000,000 Breaks the World", "Surviving 24 Hours With a 5-Star GTA Wanted Level", "I Lived My Dad's Life for a Week (Bad Idea)".
 
 ## 2026-11-28 nacht (tweede ronde, automatisch via Ask Studio)
 

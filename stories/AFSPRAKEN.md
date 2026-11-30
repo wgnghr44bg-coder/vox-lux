@@ -75,6 +75,11 @@ dit; `tools/routine_lokaal.py` draait die controle vóór elke video en begint n
 - **Onderwerp:** voorkeur voor koud, afgezonderd, nachtelijk (poolreizen, vuurtorens, schepen, kloosters, sterrenwachten); de lijst staat in STUDIO-ADVIES.md onder "Volgende onderwerpen (Studio)".
 - **Thumbnail:** donker en dromerig, één warm lichtpunt, een mens bij vuur of in een warme schuilplaats in plaats van een stilleven; tekst = een sfeerzin ("THE FROZEN NIGHT"), het jaartal klein in een goudkleurig kader.
 - **Titel:** zet de luisteraar in de plek: "A Quiet Winter in Plymouth, 1621 | History for Sleep" in plaats van "The First Thanksgiving, Plymouth 1621".
-- **Tijd en ritme blijven:** 1 per week, za 21:00 NL (past in het venster 20:00-23:30 dat Studio aanraadt).
+- **Tijd en ritme:** 1 per week, **zo 21:00 NL** (eigenaar 29 nov "weekelijks"; `tools/routine_lokaal.py` plant al alleen zondag). Ask Studio 30 nov: zondagavond is in de slaapniche het sterkst, lange video's 20:00-22:00.
+- **Ask Studio 30 nov (aanvulling):**
+  - **Titel:** vaste formule "Life in / A Year in [plaats], [jaartal] | History for Sleep". Geen "How People Survived ..." (Ice Age 1,11% CTR) en geen "... Facts to Fall Asleep To" (0,50%). Great Depression 1933: 3,81%.
+  - **Thumbnail:** altijd mensen in beeld (gezin, mensen rond een vuur), schemer of nacht met warm licht als brandpunt; geen los dier/object op een lichte, koude vlakte. Max 2-3 woorden.
+  - **Eerste 60-90 s:** heel zacht, geen abrupte geluidswissel, geen lange inleiding.
+  - **Uitspraak:** historische namen en termen goed uitspreken (Whisper-controle op namen).
 
 - **Tekstregels alle kanalen (eigenaar 29 nov):** titel zonder #, beschrijving en TikTok-tekst kort (max 300 tekens) met 3-5 hashtags. Zie `kanalen/TEKST-REGELS.md`; `tools/youtube_upload.py` bewaakt het.

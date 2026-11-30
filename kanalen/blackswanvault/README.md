@@ -95,4 +95,11 @@ Eigenaar opent dagelijks Claude voor onderwerp en akkoord; zonder Claude maakt d
   - **Nooit na 20:00 NL publiceren** (er ging er een om 23:09 online).
 - **Ritme volgens Ask Studio (eigenaar 29 nov: "doe gewoon wat studio zegt"; vervangt "elke dag lang bij goed nieuws"):** 1-2 lange video's per week op do en/of zo 17:00, alleen het grootste nieuws. 3-4 Shorts per week op di/vr/za 18:00; hype van vandaag mag om 13:00. Nooit na 20:00.
 
+- **Ask Studio 30 nov (aanvulling):**
+  - **Lange video nooit met een datum beginnen** ("On Thursday November 19th..."): kernbelofte in de eerste 5-15 s (Anthropic/Take-Two: 58% na 15 s).
+  - **Lange video eigen titel en thumbnail**, anders dan de Short, met een analyse- of mysterie-insteek (Jensen/Trump lang: 0,53% CTR). Titel onder 50 tekens.
+  - **Thumbnailtekst = de schok, niet de titel** ("$135 / BROKEN" in plaats van "SPACEX -40% / BELOW IPO PRICE"); gezicht van de sleutelfiguur, geen generieke AI-chip of losse raket.
+  - **Short over hetzelfde onderwerp ±24 uur na de lange video**, niet op hetzelfde moment.
+  - **Focus:** Nvidia/Jensen, AI-bedrijven, chips (ASML/TSMC) boven retail en macro (Black Friday-Short 25% bleef kijken, Jensen-Short 129,7% bekeken).
+
 - **Tekstregels alle kanalen (eigenaar 29 nov):** titel zonder #, beschrijving en TikTok-tekst kort (max 300 tekens) met 3-5 hashtags. Zie `kanalen/TEKST-REGELS.md`; `tools/youtube_upload.py` bewaakt het.
