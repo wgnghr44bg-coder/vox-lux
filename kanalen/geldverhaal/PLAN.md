@@ -41,7 +41,7 @@ YouTube + eventueel TikTok), in de regisseur, de Studio-ronde, de online-melder 
 
 ## Omgezet (1 dec 2026, OK eigenaar)
 - Naam **How Is That Possible?**: NOG NIET GELUKT – YouTube: 'je moet 1 dag wachten'. Opnieuw proberen vanaf 2 dec (Studio authuser=0 > Aanpassen > Naam). Handle @howisthatpossibleshorts (@howisthatpossible was bezet).
-- Logo + banner: branding/logo.png, branding/banner.png (rond vliegtuigraam met vraagteken).
-- Engelse korte beschrijving + 4 hashtags; taal en.
+- Logo + banner: branding/logo.png, branding/banner.png (gloeilamp met vraagteken: algemeen, past bij elk onderwerp; banner 'Everyday mysteries, simply explained', geschikt voor Shorts én lange video's).
+- Beschrijving in dezelfde vorm als de andere 4 kanalen: één zin + emoji + vraag aan kijkers 👇 + 4 hashtags; taal en.
 - 2 oude NL-video's (VWRYOyA7Ao4, YgXL2OZszm8) op privé.
 - Stijl: 2D Remotion-uitleganimatie (blokstad/src-uitleg/Proef4.tsx), Kokoro am_puck, muziek -21 dB. Eerste proef 'plane windows' goedgekeurd.
