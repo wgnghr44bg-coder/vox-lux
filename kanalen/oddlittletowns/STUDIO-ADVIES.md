@@ -51,6 +51,7 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 Let op: er bestaat al een klein kanaal "The Block Towns" ("In This World, EVERYTHING Is SQUISHY", 338k). Blijf herkenbaar met onze eigen verteller Leo, de teller boven de hoofden en de verborgen hint.
 
 ## Volgende onderwerpen (Studio)
+- **EERST (di 1 dec 20:00, keuze eigenaar):** In this town, GTA 6 came out… except for me.
 **Ronde 30 nov (bovenaan = eerst; altijd in de vorm "In this town, ...", zie Vaste lessen 1-4):**
 1. **In this town, every streetlamp whispers your name after curfew** (strenge stadsregel + dreiging). Eerste zin: "In this town, if a streetlamp whispers your name, you do not look up."
 2. **In this town, nobody is allowed to look at the sea** (vissersdorp, nieuwsgierigheidskloof).
