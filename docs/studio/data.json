@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30T15:03:59+01:00",
+ "bijgewerkt": "2026-11-30T15:34:40+01:00",
  "kanalen": [
   {
    "id": "doodle",
@@ -85,8 +85,8 @@
      "tijd": "2026-12-07T16:00:00Z"
     }
    ],
-   "stap": "stem",
-   "tekst": "Eén zin opnieuw ingesproken",
+   "stap": "wacht",
+   "tekst": "Rust. Maakt elke dag 12:15",
    "sinds": "2026-11-30T12:29:03"
   },
   {
@@ -152,9 +152,9 @@
     }
    ],
    "volgende": [],
-   "stap": "wacht",
-   "tekst": "Rust. Maakt elke dag 13:00",
-   "sinds": "2026-11-30T07:51:34"
+   "stap": "stem",
+   "tekst": "Stem wordt nagemaakt",
+   "sinds": "2026-11-30T15:34:40"
   }
  ]
 }
