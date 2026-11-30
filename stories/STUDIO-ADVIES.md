@@ -12,6 +12,7 @@ In Chrome: `https://studio.youtube.com/channel/UCpZH0qpHIzdjZTJLeO47mvA` (28 nov
 5. **Rustige, gelijkmatige vertelling houdt mensen de hele nacht vast.** Great Depression gem. 1:01:06 (46,9%) (Studio 30 nov).
 6. **Uitspraak en stem foutloos en gelijk;** kijkers letten op uitspraak van historische namen (Studio 30 nov).
 7. **Winter en kou, gewone mensen in de oudheid, eenzame grensgebieden** zijn nu sterk in de niche (Studio 28 + 30 nov).
+8. **Geen vaktaal in de eerste 70 s** ("scientists call this the Last Glacial Maximum"): dat maakt wakker. Ice Age zakte naar 57,9% op 1:11 (Studio 30 nov, regisseur).
 
 ## Volgende onderwerpen (Studio)
 De keten kiest hier bovenaan voor de volgende vrije zondag 21:00 (feestdagen en hype gaan voor).

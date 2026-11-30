@@ -14,6 +14,7 @@ Wat hieruit volgt staat als vaste regel in `README.md` onder "Studio-regels".
 7. **Eindig met een dilemma in stem en beeld** ("Is Nvidia overvalued, or is Jensen untouchable?"). 1 reactie in een week (Studio 28 + 30 nov).
 8. **Short over hetzelfde onderwerp pas ±24 uur na de lange video**, niet op hetzelfde uur (Studio 30 nov).
 9. **Nooit na 20:00 NL publiceren** (Studio 28 nov).
+10. **Geen crypto-prijsvideo's: dat publiek is er niet.** Bitcoin lang kreeg 4 vertoningen in 2 dagen (0 weergaven), de Short 35% bleef kijken; Big Tech/Nvidia/AI-geld wel (Studio 30 nov, regisseur).
 
 ## Volgende onderwerpen (Studio)
 De automaat kiest hier bovenaan als er geen groter nieuws is. Altijd eerst de feiten en bronnen nakijken (Studio kan fout zitten).

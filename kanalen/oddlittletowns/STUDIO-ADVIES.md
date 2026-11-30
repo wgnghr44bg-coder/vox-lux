@@ -12,6 +12,7 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 5. **De gekke regel + het gevolg in de eerste 3 s, niet eerst rustig uitleggen.** Eerste Short (Santa-camera's): 0% bleef kijken, 1,46% bekeken; begon met uitleg over camera's (Studio 30 nov). Bv. "In this town, bad kids don't get coal. They disappear."
 6. **Thumbnail/eerste beeld: geen los ondertitelwoord ("eye") in beeld, onderwerp groot op de voorgrond, donker met één fel accent** (Studio 30 nov).
 7. **Eindvraag = een concreet dilemma, geen ja/nee** ("Would you survive ...?" leverde 0 reacties; Studio 30 nov).
+8. **Naam- en avondklok-regels zijn nu de sterkste niche-trend** ("Never Tell It Your Name" 5,4 mln in 48 u, "NEVER Answer Your Name After Midnight" 12x); 30-45 s, meteen midden in de zin beginnen (Studio 30 nov, regisseur).
 
 ## Shorts-niche-scan 2026-11-29 (YouTube, laatste 14 dagen, VS/Engels)
 
