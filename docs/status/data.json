@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30 16:03",
+ "bijgewerkt": "2026-11-30 16:33",
  "kanalen": {
   "weken": [
    {
@@ -16,7 +16,7 @@
         "datum": "2026-11-30",
         "tijd": "16:30",
         "titel": "What If Your Card Never Declined for 24 Hours? 💳",
-        "stand": "gepland",
+        "stand": "online",
         "youtube": "VUBnhKl4LPw"
        },
        {
@@ -1083,184 +1083,238 @@
   ]
  },
  "nl_hype": {
-  "bijgewerkt": "2026-11-30 08:20",
+  "bijgewerkt": "2026-11-30 16:05",
   "markt": [
    {
     "naam": "AEX",
-    "pct": 1.2,
+    "pct": 0.4,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "ASML",
-    "pct": 2.6,
+    "pct": 2.8,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Shell",
-    "pct": 0.9,
+    "pct": 1.2,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "ING",
-    "pct": 1.9,
+    "pct": 0.8,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Adyen",
-    "pct": 1.6,
+    "pct": -2.3,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Prosus",
-    "pct": 4.3,
+    "pct": -0.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Unilever",
-    "pct": -0.2,
+    "pct": -0.8,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "Ahold Delhaize",
-    "pct": 0.1,
+    "pct": -0.2,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "Heineken",
-    "pct": -0.4,
+    "pct": -0.3,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Philips",
-    "pct": 1.2,
+    "pct": -1.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "ABN AMRO",
-    "pct": 0.7,
+    "pct": 0.8,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "BESI",
-    "pct": 1.5,
+    "pct": 2.3,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Bitcoin",
-    "pct": 0.0,
+    "pct": -1.0,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "S&P 500",
-    "pct": 1.6,
+    "pct": 0.4,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": 2.3,
+    "pct": 0.7,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": 1.2,
+    "pct": 0.2,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": 0.8,
+    "pct": -1.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": 0.8,
+    "pct": -0.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": 0.6,
+    "pct": 0.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": 0.7,
+    "pct": 2.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": 4.0,
+    "pct": 1.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 3.1,
+    "pct": -0.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": 5.2,
+    "pct": 2.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 3.8,
+    "pct": 3.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 0.3,
+    "pct": -0.1,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": 2.0,
-    "groot": false,
-    "grens": 7
-   },
-   {
-    "naam": "Walmart",
     "pct": 0.9,
     "groot": false,
     "grens": 7
    },
    {
+    "naam": "Walmart",
+    "pct": -2.7,
+    "groot": false,
+    "grens": 7
+   },
+   {
     "naam": "Olie",
-    "pct": 1.5,
+    "pct": 0.9,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 1.3,
+    "pct": 0.7,
     "groot": false,
     "grens": 4
    }
   ],
   "nieuws": [
+   {
+    "onderwerp": "Energie",
+    "punten": 4,
+    "bronnen": [
+     "nu.nl"
+    ],
+    "wat": [
+     "overname/deal"
+    ],
+    "koppen": [
+     {
+      "titel": "Nederland investeert 18 miljard euro te weinig in energietransitie",
+      "bron": "nu.nl",
+      "link": "https://www.nu.nl/economie/6418297/nederland-investeert-18-miljard-euro-te-weinig-in-energietransitie.html"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Huizenmarkt",
+    "punten": 4,
+    "bronnen": [
+     "nu.nl"
+    ],
+    "wat": [
+     "rente/economie"
+    ],
+    "koppen": [
+     {
+      "titel": "Adviesketen waarschuwt huiseigenaren voor blindstaren op lage hypotheekrente",
+      "bron": "nu.nl",
+      "link": "https://www.nu.nl/economie/6418000/adviesketen-waarschuwt-huiseigenaren-voor-blindstaren-op-lage-hypotheekrente.html"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Rente",
+    "punten": 4,
+    "bronnen": [
+     "nu.nl"
+    ],
+    "wat": [
+     "rente/economie"
+    ],
+    "koppen": [
+     {
+      "titel": "Adviesketen waarschuwt huiseigenaren voor blindstaren op lage hypotheekrente",
+      "bron": "nu.nl",
+      "link": "https://www.nu.nl/economie/6418000/adviesketen-waarschuwt-huiseigenaren-voor-blindstaren-op-lage-hypotheekrente.html"
+     }
+    ],
+    "groot": false
+   },
    {
     "onderwerp": "Pensioenen",
     "punten": 3,
@@ -1275,6 +1329,24 @@
       "titel": "Overwaarde uitbetaald krijgen tijdens pensioen, AFM maakt zich zorgen",
       "bron": "FD",
       "link": "https://fd.nl/economie/1620908/overwaarde-uitbetaald-krijgen-tijdens-pensioen-afm-maakt-zich-zorgen"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "ASML",
+    "punten": 2,
+    "bronnen": [
+     "nu.nl"
+    ],
+    "wat": [
+     "cijfers"
+    ],
+    "koppen": [
+     {
+      "titel": "Omzet ASML mogelijk 10 procent lager door Match Act",
+      "bron": "nu.nl",
+      "link": "https://www.nu.nl/economie/6418312/omzet-asml-mogelijk-10-procent-lager-door-match-act.html"
      }
     ],
     "groot": false
@@ -1321,149 +1393,119 @@
     "id": "5HxpSHH7Zgc",
     "titel": "AANDELEN PORTFOLIO UPDATE NOVEMBER - PORTFOLIO INGESTORT?!",
     "kanaal": "Investeren doe je zo",
-    "views": 2680,
-    "uren_oud": 22,
-    "per_uur": 123,
-    "keer_gewoon": 24.6,
+    "views": 2931,
+    "uren_oud": 30,
+    "per_uur": 99,
+    "keer_gewoon": 19.8,
     "uitschieter": true
    },
    {
-    "id": "eYHXKMbCrnA",
-    "titel": "SENTIMENT IS DRAMA, BITCOIN IN PROBLEMEN?",
+    "id": "TvhAmRaMB9w",
+    "titel": "DECEMBER DE ALLESBEPALENDE MAAND VOOR AANDELEN?",
     "kanaal": "Focuss Op Financiën",
-    "views": 8695,
-    "uren_oud": 43,
-    "per_uur": 201,
-    "keer_gewoon": 10.1,
-    "uitschieter": true
-   },
-   {
-    "id": "fgYcX66Cix4",
-    "titel": "Wat als Rusland besluit kernwapens in te zetten",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 52113,
-    "uren_oud": 21,
-    "per_uur": 2443,
-    "keer_gewoon": 8.2,
+    "views": 794,
+    "uren_oud": 3,
+    "per_uur": 257,
+    "keer_gewoon": 7.1,
     "uitschieter": true
    },
    {
     "id": "86i4QLEujMA",
     "titel": "PORTFOLIO UPDATE - 5 VERSCHILLENDE AANDELEN GEKOCHT!",
     "kanaal": "Geld op Geld",
-    "views": 10650,
-    "uren_oud": 87,
-    "per_uur": 123,
-    "keer_gewoon": 5.6,
+    "views": 10880,
+    "uren_oud": 94,
+    "per_uur": 115,
+    "keer_gewoon": 5.5,
+    "uitschieter": true
+   },
+   {
+    "id": "eYHXKMbCrnA",
+    "titel": "SENTIMENT IS DRAMA, BITCOIN IN PROBLEMEN?",
+    "kanaal": "Focuss Op Financiën",
+    "views": 9509,
+    "uren_oud": 51,
+    "per_uur": 186,
+    "keer_gewoon": 5.2,
     "uitschieter": true
    },
    {
     "id": "F1Hi8qdClHY",
     "titel": "Dit gaat jou €1.753 EXTRA KOSTEN in 2027!",
     "kanaal": "DoopieCash",
-    "views": 14572,
-    "uren_oud": 21,
-    "per_uur": 683,
-    "keer_gewoon": 4.8,
-    "uitschieter": true
-   },
-   {
-    "id": "tmdwUqt5FhQ",
-    "titel": "CRASH OP DE BEURS: WAT MOETEN BELEGGERS NU DOEN?",
-    "kanaal": "Focuss Op Financiën",
-    "views": 14419,
-    "uren_oud": 163,
-    "per_uur": 88,
-    "keer_gewoon": 4.4,
+    "views": 17884,
+    "uren_oud": 29,
+    "per_uur": 615,
+    "keer_gewoon": 4.6,
     "uitschieter": true
    },
    {
     "id": "cS9SJhPqMwg",
     "titel": "AANDELEN DALEN HARD... DIT GA IK NU DOEN!",
     "kanaal": "Geld op Geld",
-    "views": 10114,
-    "uren_oud": 110,
-    "per_uur": 92,
-    "keer_gewoon": 4.2,
-    "uitschieter": true
-   },
-   {
-    "id": "b4dmKePBNd0",
-    "titel": "Opperbevelwisseling pakte voor Oekraïne heel goed uit",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 28435,
-    "uren_oud": 23,
-    "per_uur": 1213,
+    "views": 10147,
+    "uren_oud": 117,
+    "per_uur": 87,
     "keer_gewoon": 4.1,
-    "uitschieter": true
-   },
-   {
-    "id": "n9AO8-IqZto",
-    "titel": "BODEM NEERGEZET OF CRASHEN WE VERDER?",
-    "kanaal": "Focuss Op Financiën",
-    "views": 7292,
-    "uren_oud": 91,
-    "per_uur": 80,
-    "keer_gewoon": 4.0,
     "uitschieter": true
    },
    {
     "id": "lxRHYtOklZw",
     "titel": "HULP UIT ONVERWACHTE HOEK: HUIZENMARKT GERED?",
     "kanaal": "DoopieCash",
-    "views": 33981,
-    "uren_oud": 61,
-    "per_uur": 554,
-    "keer_gewoon": 3.9,
-    "uitschieter": true
-   },
-   {
-    "id": "Uf9_XVEUxfw",
-    "titel": "De strategische situatie rond de Krim en Zuid-Oekraïne",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 63792,
+    "views": 36869,
     "uren_oud": 69,
-    "per_uur": 919,
-    "keer_gewoon": 3.1,
+    "per_uur": 534,
+    "keer_gewoon": 4.0,
     "uitschieter": true
    },
    {
-    "id": "TovyJV3uTSo",
-    "titel": "De situatie in de oorlog tussen Rusland en Oekraïne",
+    "id": "fgYcX66Cix4",
+    "titel": "Wat als Rusland besluit kernwapens in te zetten",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 151662,
-    "uren_oud": 165,
-    "per_uur": 918,
-    "keer_gewoon": 3.1,
+    "views": 58405,
+    "uren_oud": 29,
+    "per_uur": 2008,
+    "keer_gewoon": 3.6,
     "uitschieter": true
    },
    {
     "id": "nSHBna5QoMg",
     "titel": "AMERIKAANSE ECONOMIE GROEIT HARDER DAN VERWACHT, MAAR VOOR HOELANG?",
     "kanaal": "DoopieCash",
-    "views": 14474,
-    "uren_oud": 44,
-    "per_uur": 328,
-    "keer_gewoon": 2.3,
+    "views": 15161,
+    "uren_oud": 52,
+    "per_uur": 292,
+    "keer_gewoon": 2.2,
+    "uitschieter": true
+   },
+   {
+    "id": "n9AO8-IqZto",
+    "titel": "BODEM NEERGEZET OF CRASHEN WE VERDER?",
+    "kanaal": "Focuss Op Financiën",
+    "views": 7341,
+    "uren_oud": 99,
+    "per_uur": 74,
+    "keer_gewoon": 2.1,
     "uitschieter": true
    },
    {
     "id": "Kw5dkLFF3VM",
     "titel": "DE BEURS EXPLODEERT! S&P 500 +5%, NASDAQ +6%",
     "kanaal": "Geld op Geld",
-    "views": 7227,
-    "uren_oud": 156,
-    "per_uur": 46,
+    "views": 7229,
+    "uren_oud": 164,
+    "per_uur": 44,
     "keer_gewoon": 2.1,
     "uitschieter": true
    },
    {
-    "id": "fa7os_1fLZ0",
-    "titel": "Rusland bluft, de vraag is, trapt de NAVO er dan in...",
+    "id": "uLnjj-iRkgM",
+    "titel": "Olieprijs, gasvoorraad, Rusland en uraniumaandelen",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 56573,
-    "uren_oud": 93,
-    "per_uur": 609,
+    "views": 5919,
+    "uren_oud": 5,
+    "per_uur": 1155,
     "keer_gewoon": 2.0,
     "uitschieter": true
    },
@@ -1471,29 +1513,39 @@
     "id": "XegtxkympXI",
     "titel": "DE CYCLE IS GEBROKEN?! Q4 HAD HET MOETEN DOEN...",
     "kanaal": "DoopieCash",
-    "views": 28326,
-    "uren_oud": 109,
-    "per_uur": 259,
+    "views": 28669,
+    "uren_oud": 117,
+    "per_uur": 245,
     "keer_gewoon": 1.8,
     "uitschieter": false
    },
    {
-    "id": "F7JLzeKrOAQ",
-    "titel": "Zo Gaan Wij Om Met Paniek Op De Beurs | De Aandeelhouder Podcast Afl. 308",
-    "kanaal": "DeAandeelHouder TV",
-    "views": 13466,
-    "uren_oud": 70,
-    "per_uur": 191,
-    "keer_gewoon": 1.4,
+    "id": "b4dmKePBNd0",
+    "titel": "Opperbevelwisseling pakte voor Oekraïne heel goed uit",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 31953,
+    "uren_oud": 31,
+    "per_uur": 1024,
+    "keer_gewoon": 1.8,
+    "uitschieter": false
+   },
+   {
+    "id": "Uf9_XVEUxfw",
+    "titel": "De strategische situatie rond de Krim en Zuid-Oekraïne",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 64166,
+    "uren_oud": 77,
+    "per_uur": 831,
+    "keer_gewoon": 1.5,
     "uitschieter": false
    },
    {
     "id": "XohjhMNUjhM",
     "titel": "US markten dicht! We maken ons op voor een BELANGRIJK EINDE!",
     "kanaal": "DoopieCash",
-    "views": 16038,
-    "uren_oud": 83,
-    "per_uur": 193,
+    "views": 16099,
+    "uren_oud": 91,
+    "per_uur": 177,
     "keer_gewoon": 1.3,
     "uitschieter": false
    },
@@ -1501,9 +1553,9 @@
     "id": "quRcu8XlNr0",
     "titel": "CEO Nvidia Terug! Markt Onderuit Na Korte Opleving....",
     "kanaal": "DoopieCash",
-    "views": 18738,
-    "uren_oud": 131,
-    "per_uur": 143,
+    "views": 18775,
+    "uren_oud": 139,
+    "per_uur": 135,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -1511,70 +1563,68 @@
     "id": "8-FzUJP8qsg",
     "titel": "NVIDIA -50%! IS DIT HET MOMENT OM TOE TE SLAAN?!",
     "kanaal": "DoopieCash",
-    "views": 22657,
-    "uren_oud": 157,
-    "per_uur": 144,
+    "views": 22754,
+    "uren_oud": 165,
+    "per_uur": 138,
+    "keer_gewoon": 1.0,
+    "uitschieter": false
+   },
+   {
+    "id": "F7JLzeKrOAQ",
+    "titel": "Zo Gaan Wij Om Met Paniek Op De Beurs | De Aandeelhouder Podcast Afl. 308",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 13919,
+    "uren_oud": 78,
+    "per_uur": 178,
+    "keer_gewoon": 1.0,
+    "uitschieter": false
+   },
+   {
+    "id": "fa7os_1fLZ0",
+    "titel": "Rusland bluft, de vraag is, trapt de NAVO er dan in...",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 56851,
+    "uren_oud": 101,
+    "per_uur": 565,
     "keer_gewoon": 1.0,
     "uitschieter": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 31,
+  "aantal_koppen": 44,
   "youtube": [
    {
     "onderwerp": "huizenmarkt",
-    "views_per_uur": 566,
+    "views_per_uur": 548,
     "kanalen": 3,
+    "in_nieuws": true,
+    "sterk": true,
+    "voorbeelden": [
+     "HULP UIT ONVERWACHTE HOEK: HUIZENMARKT GERED? (DoopieCash - Traden & Investeren, 36,869 views)",
+     "Gaan huizenprijzen dalen? Dit is wat er écht speelt op de huizenmarkt (Patrick, 537 views)",
+     "Overbieden op een huis? Zo voorkom je een dure fout #tips  #makelaars #podcast #huizenmarkt (Niet te Koop, Toch Verkocht!, 22 views)"
+    ]
+   },
+   {
+    "onderwerp": "december",
+    "views_per_uur": 474,
+    "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "HULP UIT ONVERWACHTE HOEK: HUIZENMARKT GERED? (DoopieCash - Traden & Investeren, 33,981 views)",
-     "Gaan huizenprijzen dalen? Dit is wat er écht speelt op de huizenmarkt (Patrick, 358 views)",
-     "Overbieden op een huis? Zo voorkom je een dure fout #tips  #makelaars #podcast #huizenmarkt (Niet te Koop, Toch Verkocht!, 3 views)"
+     "DECEMBER DE ALLESBEPALENDE MAAND VOOR AANDELEN? (Focuss Op Financiën, 794 views)",
+     "ALLES van box 3 gaat veranderen op 15 december.. (Jordi van de Pas, 6,516 views)"
     ]
    },
    {
     "onderwerp": "huis",
-    "views_per_uur": 27,
+    "views_per_uur": 24,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "Binnen vijf jaar een huis kopen? Sparen, niet beleggen (Financieel Verlangen Show, 535 views)",
-     "Overbieden op een huis? Zo voorkom je een dure fout #tips  #makelaars #podcast #huizenmarkt (Niet te Koop, Toch Verkocht!, 3 views)"
-    ]
-   },
-   {
-    "onderwerp": "sparen",
-    "views_per_uur": 25,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "voorbeelden": [
-     "Binnen vijf jaar een huis kopen? Sparen, niet beleggen (Financieel Verlangen Show, 535 views)",
-     "Wat doet 20 jaar sparen, beleggen en inflatie met je vermogen. (De Financiële Raadgevers, 57 views)"
-    ]
-   },
-   {
-    "onderwerp": "vermogen",
-    "views_per_uur": 6,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "voorbeelden": [
-     "Schulden, noodfonds, beleggen: in welke volgorde? #personalfinance #money #vermogen #geld (Cash & Kin, 84 views)",
-     "Wat doet 20 jaar sparen, beleggen en inflatie met je vermogen. (De Financiële Raadgevers, 57 views)"
-    ]
-   },
-   {
-    "onderwerp": "woningmarkt",
-    "views_per_uur": 2,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "voorbeelden": [
-     "De woningmarkt normaliseert! Laat je niet misleiden door de media!  #makelaars #podcast #tips (Niet te Koop, Toch Verkocht!, 79 views)",
-     "De Nederlandse woningmarkt staat op instorten – wie wordt het hardst getroffen? (Financiële Waarheid, 9 views)"
+     "Binnen vijf jaar een huis kopen? Sparen, niet beleggen (Financieel Verlangen Show, 625 views)",
+     "Overbieden op een huis? Zo voorkom je een dure fout #tips  #makelaars #podcast #huizenmarkt (Niet te Koop, Toch Verkocht!, 22 views)"
     ]
    }
   ],
@@ -1583,121 +1633,121 @@
     "id": "lxRHYtOklZw",
     "titel": "HULP UIT ONVERWACHTE HOEK: HUIZENMARKT GERED?",
     "kanaal": "DoopieCash - Traden & Investeren",
-    "views": 33981,
-    "per_uur": 554,
-    "uren_oud": 61
+    "views": 36869,
+    "per_uur": 534,
+    "uren_oud": 69
    },
    {
-    "id": "IdR27HekudM",
-    "titel": "‘Dit bedrag moet er volgend jaar geïnvesteerd worden in AI’",
-    "kanaal": "De Telegraaf",
-    "views": 6384,
-    "per_uur": 262,
-    "uren_oud": 24
-   },
-   {
-    "id": "F7JLzeKrOAQ",
-    "titel": "Zo Gaan Wij Om Met Paniek Op De Beurs | De Aandeelhouder Podcast Afl. 308",
-    "kanaal": "DeAandeelHouder TV",
-    "views": 13466,
-    "per_uur": 191,
-    "uren_oud": 70
-   },
-   {
-    "id": "7mpj8eT0AxI",
-    "titel": "7 Belgische aandelentips die beleggers niet mogen onderschatten | Expert Talk",
-    "kanaal": "DeAandeelHouder TV",
-    "views": 5918,
-    "per_uur": 137,
-    "uren_oud": 43
-   },
-   {
-    "id": "5HxpSHH7Zgc",
-    "titel": "AANDELEN PORTFOLIO UPDATE NOVEMBER - PORTFOLIO INGESTORT?!",
-    "kanaal": "Investeren doe je zo",
-    "views": 2680,
-    "per_uur": 123,
-    "uren_oud": 22
-   },
-   {
-    "id": "8A5hEfCSGzk",
-    "titel": "Laadpalen Fastned maar 16% in gebruik",
-    "kanaal": "DeAandeelHouder TV",
-    "views": 1971,
-    "per_uur": 89,
-    "uren_oud": 22
-   },
-   {
-    "id": "AfwWSrKJBfw",
-    "titel": "Deze Amerikaanse hedgefondsen bepalen of jouw aandeel stijgt of daalt",
-    "kanaal": "BNR Beurs",
-    "views": 4985,
-    "per_uur": 83,
-    "uren_oud": 60
-   },
-   {
-    "id": "u9ZWGSW0eeI",
-    "titel": "Wat levert 1 dag beleggen op ?",
-    "kanaal": "BeleggenmetMartijn",
-    "views": 1087,
-    "per_uur": 73,
-    "uren_oud": 15
-   },
-   {
-    "id": "vYzLKoMH7BA",
-    "titel": "Beleggen in megatrends: toekomst of een gok?",
-    "kanaal": "De Lange Termijn",
-    "views": 1691,
-    "per_uur": 71,
-    "uren_oud": 24
-   },
-   {
-    "id": "UQLsJIeo5VQ",
-    "titel": "Wie durft de beursdip te kopen?",
-    "kanaal": "IEX",
-    "views": 3435,
-    "per_uur": 53,
-    "uren_oud": 65
-   },
-   {
-    "id": "sT1ANt4NMio",
-    "titel": "Bodem bereikt of slechts een tussenstop? - LYNX Beleggerspodcast - Aflevering 50",
-    "kanaal": "LYNX Beleggen",
-    "views": 2455,
-    "per_uur": 36,
-    "uren_oud": 68
-   },
-   {
-    "id": "bCFDt3P4LME",
-    "titel": "Rheinmetall oder kein Metall? Of tenminste: een derde minder",
-    "kanaal": "BNR Beurs",
-    "views": 2048,
-    "per_uur": 33,
-    "uren_oud": 62
-   },
-   {
-    "id": "sMngi8VCXvQ",
-    "titel": "Binnen vijf jaar een huis kopen? Sparen, niet beleggen",
-    "kanaal": "Financieel Verlangen Show",
-    "views": 535,
-    "per_uur": 24,
-    "uren_oud": 22
+    "id": "w7Om94ln-ao",
+    "titel": "Deze Twee Aandelen zijn Kansrijk!",
+    "kanaal": "StockWatch",
+    "views": 1147,
+    "per_uur": 332,
+    "uren_oud": 3
    },
    {
     "id": "2a4QZsUtf2Y",
     "titel": "ETF's of vastgoed? Dit zegt een fiscalist over beleggen in België | Mind to Invest EP88",
     "kanaal": "Mind to Invest",
-    "views": 21,
-    "per_uur": 21,
-    "uren_oud": 1
+    "views": 2143,
+    "per_uur": 269,
+    "uren_oud": 8
    },
    {
-    "id": "H9K9RAJMQHM",
-    "titel": "Beginnen met beleggen? Begin klein",
-    "kanaal": "Kim De Graeve",
-    "views": 438,
-    "per_uur": 20,
-    "uren_oud": 22
+    "id": "TvhAmRaMB9w",
+    "titel": "DECEMBER DE ALLESBEPALENDE MAAND VOOR AANDELEN?",
+    "kanaal": "Focuss Op Financiën",
+    "views": 794,
+    "per_uur": 257,
+    "uren_oud": 3
+   },
+   {
+    "id": "IdR27HekudM",
+    "titel": "‘Dit bedrag moet er volgend jaar geïnvesteerd worden in AI’",
+    "kanaal": "De Telegraaf",
+    "views": 7348,
+    "per_uur": 229,
+    "uren_oud": 32
+   },
+   {
+    "id": "7cb7iYPJNAY",
+    "titel": "ALLES van box 3 gaat veranderen op 15 december..",
+    "kanaal": "Jordi van de Pas",
+    "views": 6516,
+    "per_uur": 217,
+    "uren_oud": 30
+   },
+   {
+    "id": "IZ_Vx89bZ7s",
+    "titel": "90 procent haalt geen rendement",
+    "kanaal": "Mees Wijnants",
+    "views": 337,
+    "per_uur": 172,
+    "uren_oud": 2
+   },
+   {
+    "id": "7mpj8eT0AxI",
+    "titel": "7 Belgische aandelentips die beleggers niet mogen onderschatten | Expert Talk",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 6475,
+    "per_uur": 127,
+    "uren_oud": 51
+   },
+   {
+    "id": "5HxpSHH7Zgc",
+    "titel": "AANDELEN PORTFOLIO UPDATE NOVEMBER - PORTFOLIO INGESTORT?!",
+    "kanaal": "Investeren doe je zo",
+    "views": 3053,
+    "per_uur": 103,
+    "uren_oud": 30
+   },
+   {
+    "id": "e33Ed-EMv-E",
+    "titel": "Uraniumaandeel analyse 27 nov 2026",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 2566,
+    "per_uur": 87,
+    "uren_oud": 30
+   },
+   {
+    "id": "AfwWSrKJBfw",
+    "titel": "Deze Amerikaanse hedgefondsen bepalen of jouw aandeel stijgt of daalt",
+    "kanaal": "BNR Beurs",
+    "views": 5217,
+    "per_uur": 77,
+    "uren_oud": 68
+   },
+   {
+    "id": "8A5hEfCSGzk",
+    "titel": "Laadpalen Fastned maar 16% in gebruik",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 2269,
+    "per_uur": 76,
+    "uren_oud": 30
+   },
+   {
+    "id": "vYzLKoMH7BA",
+    "titel": "Beleggen in megatrends: toekomst of een gok?",
+    "kanaal": "De Lange Termijn",
+    "views": 1820,
+    "per_uur": 58,
+    "uren_oud": 32
+   },
+   {
+    "id": "u9ZWGSW0eeI",
+    "titel": "Wat levert 1 dag beleggen op ?",
+    "kanaal": "BeleggenmetMartijn",
+    "views": 1161,
+    "per_uur": 51,
+    "uren_oud": 23
+   },
+   {
+    "id": "VZ6BasY6_Qc",
+    "titel": "Waar ik in Investeer",
+    "kanaal": "FIRE Community met Jonas Vermeulen",
+    "views": 1694,
+    "per_uur": 34,
+    "uren_oud": 50
    }
   ]
  },
@@ -1922,7 +1972,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-30 16:03)"
+   "tekst": "draait nu (2026-11-30 16:33)"
   },
   {
    "naam": "Git",
@@ -1947,7 +1997,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 16:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1964,8 +2014,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-30 16:03",
-   "volgende": "2026-11-30 16:33"
+   "laatst": "2026-11-30 16:33",
+   "volgende": "2026-11-30 17:03"
   },
   "hype": {
    "aan": true,
@@ -1974,13 +2024,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-30 15:10",
-   "volgende": "2026-11-30 16:10"
+   "laatst": "2026-11-30 16:10",
+   "volgende": "2026-11-30 17:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-30 15:48",
-   "volgende": "2026-11-30 16:18"
+   "laatst": "2026-11-30 16:18",
+   "volgende": "2026-11-30 16:48"
   },
   "titels": {
    "aan": true,
@@ -2316,7 +2366,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 26,
-  "geheugen_mb": 687,
+  "geheugen_mb": 688,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2495,23 +2545,23 @@
    "klaar": false
   },
   {
-   "tijd": "2026-11-30 16:03",
+   "tijd": "2026-11-30 16:33",
    "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 16:03",
+   "tijd": "2026-11-30 16:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 16:03",
+   "tijd": "2026-11-30 16:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 16:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-30 16:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4651,11 +4701,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-30 16:04",
+  "bijgewerkt": "2026-11-30 16:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 17182908,
+    "5uur": 17146886,
     "week": 245302841,
     "per_dag": {
      "Sun 29-11": 51911589,
@@ -4675,9 +4725,9 @@
    {
     "account": "account2",
     "5uur": 0,
-    "week": 32345173,
+    "week": 32073830,
     "per_dag": {
-     "Mon 23-11": 17209687,
+     "Mon 23-11": 16938343,
      "Tue 24-11": 15135487
     },
     "script_kost": 0,
@@ -4688,7 +4738,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 25,
+    "week_pct": 24,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
