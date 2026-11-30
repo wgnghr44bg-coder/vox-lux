@@ -517,3 +517,4 @@ ValueError: empty separator)
 - 2026-11-30 00:39 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
 - 2026-11-30 00:39 bewaker: SEINTJE londen-kerst-1843 (2026-12-13) is vandaag 2x gestopt, morgen opnieuw
 - 2026-11-30 01:03 zelfcontrole: kerst-loopgraven-1914: SCRIPT FOUT, terug naar ombouwen (zie scriptcheck.json)
+- 2026-11-30 01:03 zelfcontrole: troje: SCRIPT FOUT, terug naar ombouwen (zie scriptcheck.json)
