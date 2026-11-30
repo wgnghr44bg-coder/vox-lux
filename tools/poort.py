@@ -43,6 +43,50 @@ def poort(map_, video=None):
         else:
             li, pk = float(I[-1]), float(P[-1]) if P else 0.0
             if not (-15.5 <= li <= -12.5 and pk <= -0.9): fout.append(f"luidheid {li:.1f} LUFS / piek {pk:.1f} dB (moet -15,5..-12,5 en <= -0,9)")
+        fout += beweging(video)
+    if st.exists():
+        fout += opbouw(st, video)
+    return fout
+
+
+# Eigenaar 30 nov 2026: "maak als standaard hoe de opbouw is zoals Black Friday ... de 2 die nu online staan zijn echt saai en
+# gebeurt niks". Gemeten: Black Friday 12 scènewissels in 42 s, beweging 3,4, 15% stilstaand; $1/Card: 4 wissels, beweging 0,4-1,0,
+# Card 79% stilstaand. Zie kanalen/marketdoodle/WHATIF-AFSPRAKEN.md "Vaste opbouw = Black Friday".
+def _duur(video):
+    try:
+        return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)],
+                                    capture_output=True, text=True).stdout.strip())
+    except Exception:
+        return 0.0
+
+
+def beweging(video):
+    fout, d = [], _duur(video)
+    wissels = len(re.findall(r"showinfo", subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(video), "-vf",
+                  "select='gt(scene,0.30)',showinfo", "-f", "null", "-"], capture_output=True, text=True, errors="replace").stderr)) - 0
+    y = [float(v) for v in re.findall(r"YAVG=([\d.]+)", subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(video), "-vf",
+         "scale=180:320,tblend=all_mode=difference,signalstats,metadata=print:key=lavfi.signalstats.YAVG", "-f", "null", "-"],
+         capture_output=True, text=True, errors="replace").stderr)]
+    if d and d <= 90:                                   # Shorts
+        nodig = max(8, round(d / 5))                    # Black Friday: 12 in 42 s
+        if wissels < nodig: fout.append(f"BEWEGING: maar {wissels} scènewissels in {d:.0f} s (minstens {nodig}; Black Friday had 12 in 42 s)")
+    if y:
+        gem, stil = sum(y) / len(y), 100 * sum(1 for v in y if v < 0.3) / len(y)
+        if gem < 2.0: fout.append(f"BEWEGING: te weinig beweging in beeld (gemiddeld {gem:.1f}, minstens 2,0; Black Friday 3,4)")
+        if stil > 30: fout.append(f"BEWEGING: {stil:.0f}% van de beelden staat stil (max 30%; Black Friday 15%)")
+    return fout
+
+
+def opbouw(script, video=None):
+    if video and _duur(video) > 90: return []           # alleen voor Shorts
+    regels = [r.split("|") for r in Path(script).read_text(encoding="utf-8").splitlines()
+              if r.strip() and not r.startswith("#") and not r.startswith("STILTE") and r.count("|") >= 2]
+    fout = []
+    scenes = {r[1].strip() for r in regels if r[1].strip() != "slot"}
+    sprekers = {r[0].strip() for r in regels if r[0].strip() not in ("N", "")}
+    if len(regels) < 12: fout.append(f"OPBOUW: maar {len(regels)} zinnen (minstens 12, zoals Black Friday: 14)")
+    if len(scenes) < 5: fout.append(f"OPBOUW: maar {len(scenes)} verschillende plekken (minstens 5; Black Friday: winkel, dozen, tent, kerst, failliet, laatst)")
+    if len(sprekers) < 2: fout.append(f"OPBOUW: maar {len(sprekers)} pratend personage naast de verteller (minstens 2: Dad, Sis, You, ...)")
     return fout
 
 if __name__ == "__main__":

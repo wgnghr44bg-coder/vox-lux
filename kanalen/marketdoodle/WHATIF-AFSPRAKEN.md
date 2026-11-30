@@ -253,3 +253,20 @@ Overzicht: `proef-pop-short/gebaren.jpg` (maken met `gebaren_demo.py`). Kies per
 - **Titels:** lange video krijgt een andere titel dan de short, onder 50 tekens, met een concreet gevolg; nooit "(It Goes Wrong Fast)".
 - **Thumbnail:** één grote scène, geen raster van 6 vakjes, titel niet herhalen, max 1-3 woorden; bij split-screen rechts het absurde gevolg.
 - **Einde:** één simpele keuzevraag in stem en beeld (5 reacties op 12.595 weergaven).
+
+## Vaste opbouw = Black Friday (eigenaar 30 nov 2026)
+"Maak als standaard hoe de opbouw is zoals Black Friday voor doodle, de 2 die nu online staan zijn echt saai en gebeurt niks."
+Voorbeeld: `short-blackfriday/script.txt` (42 s, 14 zinnen, 6 plekken, 12 scènewissels). "$1 Every Second" en "Card Never Declined" waren saai: 9 zinnen, 2 plekken, 4 wissels, 79% stilstaand beeld.
+1. **Haak (0-3 s):** de What If + meteen een absurd beeld ("Everything ninety percent off. Every single day."), en een familielid reageert direct ("Nine-dollar TVs?! I'll take twenty!").
+2. **Ladder van 4-5 stappen** met een tijdsprong of een stap hoger ("Week two… Week three… Christmas… Month six…"). Elke stap heeft:
+   - een **nieuwe plek of scène**
+   - een **groter, zichtbaar, grappig gevolg** (het huis wordt een magazijn, Dad slaapt in een tent op de parkeerplaats, de elfde tv)
+   - een **reactie van een ander personage** (Dad, Sis, You, een kassière …)
+3. **Omslag (±70-80%):** de wereld slaat terug (alle winkels failliet, de laatste winkel met volle prijs).
+4. **Clou en loop:** één laatste grap die terugloopt naar het begin ("Relax, sir. Tomorrow is Cyber Monday." / "And it never ends."), met de eindvraag in beeld én stem (2-4 woorden).
+- **Getallen:** 12-14 zinnen, minstens 5 plekken, minstens 2 pratende personages naast de verteller, 36-42 s.
+- **Beeld:** elke 3-5 s een nieuwe scène, en er beweegt altijd iets (lopen, vallen, dozen die stapelen, mensen die rennen). Nooit een stilstaand beeld met alleen praten.
+- **Bewaking:** `tools/poort.py` controleert dit nu.
+  - OPBOUW: minstens 12 zinnen, 5 plekken en 2 sprekers.
+  - BEWEGING: minstens 1 scènewissel per 5 s (minimaal 8), gemiddelde beweging ≥ 2,0, en hooguit 30% stilstaand beeld.
+  - Komt hij er niet door, dan blijft de poort DICHT en gaat de short niet online.
