@@ -515,3 +515,5 @@ ValueError: empty separator)
 - 2026-11-30 00:28 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
 - 2026-11-30 00:37 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
 - 2026-11-30 00:39 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
+- 2026-11-30 00:39 bewaker: SEINTJE londen-kerst-1843 (2026-12-13) is vandaag 2x gestopt, morgen opnieuw
+- 2026-11-30 01:03 zelfcontrole: kerst-loopgraven-1914: SCRIPT FOUT, terug naar ombouwen (zie scriptcheck.json)
