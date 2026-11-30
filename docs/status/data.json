@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30 09:03",
+ "bijgewerkt": "2026-11-30 09:33",
  "kanalen": {
   "weken": [
    {
@@ -11,6 +11,14 @@
      {
       "datum": "2026-11-30",
       "items": [
+       {
+        "kanaal": "Market Doodle",
+        "datum": "2026-11-30",
+        "tijd": "16:30",
+        "titel": "What If Your Card Never Declined for 24 Hours? 💳",
+        "stand": "gepland",
+        "youtube": "VUBnhKl4LPw"
+       },
        {
         "kanaal": "BlackswanVault",
         "datum": "2026-11-30",
@@ -1862,7 +1870,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "95 GB vrij"
+   "tekst": "93 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1877,7 +1885,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-11-30 09:03)"
+   "tekst": "draait nu (2026-11-30 09:33)"
   },
   {
    "naam": "Git",
@@ -1902,7 +1910,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 08:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 09:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1919,8 +1927,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-11-30 09:03",
-   "volgende": "2026-11-30 09:33"
+   "laatst": "2026-11-30 09:33",
+   "volgende": "2026-11-30 10:03"
   },
   "hype": {
    "aan": true,
@@ -1929,18 +1937,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-11-30 08:10",
-   "volgende": "2026-11-30 09:10"
+   "laatst": "2026-11-30 09:10",
+   "volgende": "2026-11-30 10:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-11-30 08:48",
-   "volgende": "2026-11-30 09:18"
+   "laatst": "2026-11-30 09:18",
+   "volgende": "2026-11-30 09:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-11-30 07:25",
-   "volgende": "2026-11-30 09:25"
+   "laatst": "2026-11-30 09:25",
+   "volgende": "2026-11-30 11:25"
   }
  },
  "kanaal": {
@@ -1992,7 +2000,7 @@
     "duur": "2:06:10",
     "privacy": "public",
     "publiceer": "2026-11-21T20:00:12Z",
-    "views": 130,
+    "views": 132,
     "verwerkt": "processed"
    },
    {
@@ -2037,7 +2045,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 194,
+    "views": 196,
     "verwerkt": "processed"
    },
    {
@@ -2266,24 +2274,19 @@
   "voortgang": null,
   "detail": "",
   "taken": [
-   "stem inspreken (OmniVoice)",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
  "nu_bezig": [
   {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
-  },
-  {
    "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 16,
-  "geheugen_mb": 4109,
+  "bezig_procent": 30,
+  "geheugen_mb": 5637,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2462,18 +2465,18 @@
    "klaar": false
   },
   {
-   "tijd": "2026-11-30 09:03",
+   "tijd": "2026-11-30 09:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 09:03",
+   "tijd": "2026-11-30 09:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-11-30 09:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 08:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-11-30 09:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 09:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4438,7 +4441,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-11-30 08:31",
+  "bijgewerkt": "2026-11-30 09:25",
   "titels": [
    {
     "map": "crisis-1933",
@@ -4610,15 +4613,15 @@
     "bekeken": "2026-11-30"
    }
   ],
-  "model": "gebruikt"
+  "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-11-30 09:04",
+  "bijgewerkt": "2026-11-30 09:35",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6274289,
-    "week": 223793253,
+    "5uur": 8569723,
+    "week": 226088687,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Sat 28-11": 31685547,
@@ -4626,20 +4629,20 @@
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Mon 30-11": 14478724
+     "Mon 30-11": 16774158
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 39991,
+    "stap_kost": 40302,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 46041706,
+    "week": 44659918,
     "per_dag": {
-     "Mon 23-11": 30906219,
+     "Mon 23-11": 29524431,
      "Tue 24-11": 15135487
     },
     "script_kost": 0,
@@ -4650,7 +4653,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 35,
+    "week_pct": 34,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
