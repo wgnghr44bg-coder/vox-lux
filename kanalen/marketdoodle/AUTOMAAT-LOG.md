@@ -16,3 +16,13 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 - Stap 6: TikTok ja: ingepland 29 nov 17:30 (Amsterdam), AI-label aan, #whatif #funny #money #rich. Screenshots in Chrome bevroren na het AI-schakelaartje; daarom alles via de paginatekst gecontroleerd (tekst, tijd, datum, AI-schakelaar aan) vóór "Plannen". Daarna in de lijst gezien: "29 nov, 17:30 (GMT+1) Amsterdam".
 - Stap 8: uploads van gisteren (GTA 6 short e9bXZ2wQiS0 en lang fqN3ZBbJ_tM) zijn openbaar op Market Doodle.
 - Sleep-keten (Scott) gepauzeerd tijdens stem/render en daarna hervat.
+
+## 2026-11-30 (run 08:38)
+- Stap 1: API-check: niets ingepland voor vandaag; laatste short $1/seconde (aAyN2icMqqk, 29 nov). Maandag: geen vrijdag-taak.
+- Stap 2-4: onderwerp uit dagplan: What If Your Card Never Declined for 24 Hours (short-kaart). 2D pop_short, straat + oprit, gele sportwagen gemaakt met lokale ComfyUI (gratis), stem lokaal (omnivoice, zoals vorige shorts), 33,8 s, wending op 15,5 s (de bank belt: $1,2 miljoen), eindvraag "HOUSE OR SUPERCAR?" in beeld en stem, loop naar "the screen says approved".
+- Vaste lessen toegepast: 1 (kern "bank card ... approved" in de eerste zin, $0.00 vs $400,000 meteen in beeld), 2 (geld-onderwerp), 5 (titel 47 tekens), 7 + 10 (eindvraag in 2 woorden, stem én beeld), 8 (1 upload, vaste tijd 16:30).
+- Poort: eerst DICHT (geluidspiek -0,2 dB); opgelost met limiter na loudnorm (`luidheid_herstel` in maak_short.py) -> -15,3 LUFS / -1,9 dB. Eigen controle vond twee bankpassen tegelijk (jij + papa); hersteld en nieuwe LAYOUT-controle "twee bankpassen" toegevoegd. Daarna POORT: OPEN, momenten.jpg en TEKSTCONTROLE.jpg zelf nagekeken.
+- Stap 5: YouTube VUBnhKl4LPw, privé, publishAt 2026-11-30T15:30Z (16:30 NL), kanaal Market Doodle (API gecontroleerd); AI-label meegestuurd (API geeft het bij lezen niet terug).
+- Stap 6: TikTok ja: ingepland 30 nov 16:30 (Amsterdam), AI-label aan ("Door maker gelabeld als door AI gegenereerd"), #whatif #funny #money #supercar. Screenshot bevroor na de AI-schakelaar; gecontroleerd via paginatekst/JS en in de contentlijst.
+- Stap 8: upload van gisteren ($1/seconde, aAyN2icMqqk) is openbaar op Market Doodle.
+- Sleep-keten draaide niet (niets te pauzeren).

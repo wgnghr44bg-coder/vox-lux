@@ -19,7 +19,7 @@ In Chrome: `https://studio.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw?authuser
 ## Volgende onderwerpen (Studio)
 De automaat kiest hier bovenaan en streept af wat gemaakt is. De eerste zin leest nooit letterlijk de titel voor, maar laat wél meteen de kern van het onderwerp zien (ronde 28 nov nacht).
 **Nieuw uit de ronde van 30 nov (bovenaan = eerst; feiten en cijfers altijd eerst nakijken):**
-1. **What If Your Bank Card Never Declined for 24 Hours** (geld + consument, zoals Black Friday/NVIDIA; niche-uitschieter 13,8x)
+1. ~~**What If Your Bank Card Never Declined for 24 Hours**~~ gemaakt 30 nov (short-kaart, VUBnhKl4LPw) (geld + consument, zoals Black Friday/NVIDIA; niche-uitschieter 13,8x)
    - Eerste zin: "Your card gets declined for a coffee, you tap it again, and suddenly every machine on Earth says APPROVED."
 2. **What If You Had a Real Life Video Game HUD** (game-regels in het echt, blauwdruk GTA-short)
    - Eerste zin: "You open your eyes and there's a health bar, a mini-map and a quest marker floating over your boring Monday."
