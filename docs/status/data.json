@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 22:33",
+ "bijgewerkt": "2026-12-01 23:03",
  "kanalen": {
   "weken": [
    {
@@ -1965,13 +1965,19 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "map": "scott-antarctica-1912",
-    "detail": "Beelden maken · 99%",
+    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+    "map": "blackbeard-1718",
+    "detail": "Video bouwen",
     "soort": "nu"
    }
   ],
   "daarna": [
+   {
+    "wanneer": "na Blackbeard",
+    "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "map": "scott-antarctica-1912",
+    "detail": "keten maakt de video voor do 10-12 21:00"
+   },
    {
     "wanneer": "na Scott",
     "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
@@ -2238,7 +2244,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 22:33)"
+   "tekst": "draait nu (2026-12-01 23:03)"
   },
   {
    "naam": "Git",
@@ -2263,7 +2269,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 22:18: alles klopt"
+   "tekst": "laatste ronde 22:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2280,8 +2286,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 22:33",
-   "volgende": "2026-12-01 23:03"
+   "laatst": "2026-12-01 23:03",
+   "volgende": "2026-12-01 23:33"
   },
   "hype": {
    "aan": true,
@@ -2295,8 +2301,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 22:18",
-   "volgende": "2026-12-01 22:48"
+   "laatst": "2026-12-01 22:48",
+   "volgende": "2026-12-01 23:18"
   },
   "titels": {
    "aan": true,
@@ -2603,8 +2609,8 @@
   "geplande": 2,
   "runs": {
    "goed": 4,
-   "totaal": 19,
-   "procent": 21
+   "totaal": 18,
+   "procent": 22
   },
   "fouten": 2,
   "zelfcontrole": {
@@ -2621,20 +2627,21 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 2,
+ "stap": 4,
  "huidig": {
-  "map": "scott-antarctica-1912",
-  "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-  "datum": "2026-12-10",
-  "thumb": "thumbs/scott-antarctica-1912.jpg",
-  "stap": 2,
-  "stapnaam": "Beelden maken",
-  "voortgang": 99,
-  "detail": "91 van 91 beelden",
+  "map": "blackbeard-1718",
+  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+  "datum": "2027-08-14",
+  "thumb": "thumbs/blackbeard-1718.jpg",
+  "stap": 4,
+  "stapnaam": "Video bouwen",
+  "voortgang": null,
+  "detail": "bezig",
   "taken": [
    "routine zonder Claude",
-   "beeldcontrole (Qwen2.5-VL + CLIP)",
-   "stem inspreken (OmniVoice)"
+   "video bouwen",
+   "beelden en geluid samenvoegen",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2644,17 +2651,21 @@
    "stap": 0
   },
   {
-   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
-   "stap": 2
+   "naam": "video bouwen",
+   "stap": 4
   },
   {
-   "naam": "stem inspreken (OmniVoice)",
+   "naam": "beelden en geluid samenvoegen",
+   "stap": 4
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 11,
-  "geheugen_mb": 720,
+  "bezig_procent": 24,
+  "geheugen_mb": 737,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2741,24 +2752,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-01 06:25",
-   "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-01 06:25",
-   "tekst": "bewaker: keten gestart voor scott-antarctica-1912",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-01 06:25",
-   "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken voor 2026-12-10 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-01 06:26",
    "tekst": "routine-lokaal: scott-antarctica-1912: beeldcontrole brak af zonder uitslag, opnieuw ()",
    "fout": false,
@@ -2823,16 +2816,34 @@
    "tekst": "sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives be",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-01 22:34",
+   "tekst": "routine-lokaal: scott-antarctica-1912: 1 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 037",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-01 22:34",
+   "tekst": "routine-lokaal: scott-antarctica-1912: beelden-wachter: 1 beelden lijken op een ander beeld (091), nieuwe maken",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-01 22:36",
+   "tekst": "routine-lokaal: scott-antarctica-1912: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-01 22:33",
+   "tijd": "2026-12-01 23:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 22:33",
+   "tijd": "2026-12-01 23:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4216,11 +4227,11 @@
    "stappen": [
     true,
     true,
-    false,
+    true,
     false,
     false
    ],
-   "gereed": 40,
+   "gereed": 60,
    "thumb": "thumbs/scott-antarctica-1912.jpg"
   },
   {
@@ -5014,17 +5025,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 22:36",
+  "bijgewerkt": "2026-12-01 23:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 8198271,
-    "week": 302395588,
+    "5uur": 7809032,
+    "week": 298589032,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 45004736,
      "Sat 28-11": 31685547,
-     "Tue 24-11": 9350522,
+     "Tue 24-11": 5543967,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
@@ -5032,7 +5043,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 44328,
+    "stap_kost": 43098,
     "naam": "hoofd",
     "week_reset": ""
    }
