@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 12:33",
+ "bijgewerkt": "2026-12-01 13:03",
  "kanalen": {
   "weken": [
    {
@@ -2063,8 +2063,8 @@
   },
   {
    "naam": "ComfyUI (beelden)",
-   "ok": true,
-   "tekst": "draait"
+   "ok": false,
+   "tekst": "staat uit (de routine start hem zelf)"
   },
   {
    "naam": "ffmpeg",
@@ -2094,7 +2094,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 12:33)"
+   "tekst": "draait nu (2026-12-01 13:03)"
   },
   {
    "naam": "Git",
@@ -2119,7 +2119,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 12:18: alles klopt"
+   "tekst": "laatste ronde 12:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2136,8 +2136,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 12:33",
-   "volgende": "2026-12-01 13:03"
+   "laatst": "2026-12-01 13:03",
+   "volgende": "2026-12-01 13:33"
   },
   "hype": {
    "aan": true,
@@ -2151,8 +2151,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 12:18",
-   "volgende": "2026-12-01 12:48"
+   "laatst": "2026-12-01 12:48",
+   "volgende": "2026-12-01 13:18"
   },
   "titels": {
    "aan": true,
@@ -2254,7 +2254,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 204,
+    "views": 205,
     "verwerkt": "processed"
    },
    {
@@ -2457,9 +2457,9 @@
    "totaal": 17,
    "procent": 24
   },
-  "fouten": 2,
+  "fouten": 3,
   "zelfcontrole": {
-   "goed": 11,
+   "goed": 10,
    "totaal": 13
   }
  },
@@ -2509,8 +2509,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 6,
-  "geheugen_mb": 667,
+  "bezig_procent": 1,
+  "geheugen_mb": 616,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2522,7 +2522,7 @@
   {
    "naam": "Beelden",
    "wat": "ComfyUI Z-Image",
-   "ok": true
+   "ok": false
   },
   {
    "naam": "Beeldcontrole",
@@ -2683,12 +2683,17 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-01 12:33",
+   "tijd": "2026-12-01 13:03",
+   "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-01 13:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 12:33",
+   "tijd": "2026-12-01 13:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4870,17 +4875,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 12:34",
+  "bijgewerkt": "2026-12-01 13:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 8429811,
-    "week": 294561498,
+    "5uur": 6748156,
+    "week": 294788837,
     "per_dag": {
      "Sun 29-11": 51911589,
-     "Tue 01-12": 20724979,
+     "Tue 01-12": 21063832,
      "Sat 28-11": 31685547,
-     "Tue 24-11": 25796190,
+     "Tue 24-11": 25684676,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
@@ -4888,7 +4893,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 55678,
+    "stap_kost": 55762,
     "naam": "hoofd",
     "week_reset": ""
    }
