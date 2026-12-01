@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 07:33",
+ "bijgewerkt": "2026-12-01 08:03",
  "kanalen": {
   "weken": [
    {
@@ -169,7 +169,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-11-30 20:00",
+  "bijgewerkt": "2026-12-01 08:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -179,123 +179,141 @@
    },
    {
     "naam": "Nasdaq",
-    "pct": 1.2,
+    "pct": 1.4,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": 0.2,
+    "pct": 0.1,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": 0.0,
+    "pct": 1.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -1.0,
+    "pct": -1.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -1.0,
+    "pct": -1.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": 6.1,
+    "pct": 7.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": 1.3,
+    "pct": 1.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 0.3,
+    "pct": 0.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": 3.1,
+    "pct": 3.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 5.0,
+    "pct": 3.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": -0.7,
+    "pct": -1.1,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": 0.2,
+    "pct": -0.2,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -2.8,
+    "pct": -2.3,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": -2.9,
+    "pct": 0.9,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": -0.3,
+    "pct": 2.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.6,
+    "pct": 0.1,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Inflatie",
+    "onderwerp": "Netflix",
     "punten": 4,
     "bronnen": [
-     "CNBC"
+     "NYT"
     ],
     "wat": [
-     "rente/recessie"
+     "CEO/top weg"
     ],
     "koppen": [
      {
-      "titel": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+      "titel": "Fired Warner Bros. Film Chiefs Land at Netflix",
+      "bron": "NYT",
+      "link": "https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Nvidia",
+    "punten": 3,
+    "bronnen": [
+     "BBC"
+    ],
+    "wat": [
+     "record"
+    ],
+    "koppen": [
+     {
+      "titel": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "bron": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
      }
     ],
     "groot": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 67
+  "aantal_koppen": 74
  },
  "yt_swan": {
   "bijgewerkt": "2026-11-30 15:55",
@@ -1817,7 +1835,7 @@
    {
     "datum": "2026-12-17",
     "dag": "do",
-    "titel": "The Last Quiet Night in Troy, 1200 BC | History for Sleep",
+    "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
     "map": "troje",
     "stand": "script moet nog (opnieuw) gemaakt worden",
     "kleur": "fout"
@@ -1885,7 +1903,7 @@
    },
    {
     "datum": "2026-12-17",
-    "titel": "The Last Quiet Night in Troy, 1200 BC | History for Sleep",
+    "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
     "map": "troje",
     "klaar": false,
     "stand": "script afgekeurd, moet opnieuw",
@@ -1911,7 +1929,7 @@
    },
    {
     "datum": "2026-12-24",
-    "titel": "Life in Bethlehem, the First Christmas | History for Sleep",
+    "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
     "klaar": true,
     "stand": "script klaar en 's nachts goedgekeurd",
@@ -1924,6 +1942,19 @@
    },
    {
     "datum": "2026-12-27",
+    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "map": "dansplaag-1518",
+    "klaar": true,
+    "stand": "script klaar en 's nachts goedgekeurd",
+    "controle": "GOED",
+    "flesch": 70,
+    "niveau": 6.8,
+    "leesbaar": "MAKKELIJK",
+    "toon": "TOON GOED",
+    "afspraken": []
+   },
+   {
+    "datum": "2026-12-31",
     "titel": "A Winter in a Medieval Village, 1300 | History for Sleep",
     "map": "boeren-winter-1300",
     "klaar": true,
@@ -1932,19 +1963,6 @@
     "flesch": 67,
     "niveau": 7.2,
     "leesbaar": "GOED",
-    "toon": "TOON GOED",
-    "afspraken": []
-   },
-   {
-    "datum": "2026-12-27",
-    "titel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
-    "map": "dansplaag-1518",
-    "klaar": true,
-    "stand": "script klaar en 's nachts goedgekeurd",
-    "controle": "GOED",
-    "flesch": 70,
-    "niveau": 6.8,
-    "leesbaar": "MAKKELIJK",
     "toon": "TOON GOED",
     "afspraken": []
    },
@@ -1958,6 +1976,19 @@
     "flesch": 65,
     "niveau": 7.7,
     "leesbaar": "GOED",
+    "toon": "TOON GOED",
+    "afspraken": []
+   },
+   {
+    "datum": "2027-01-03",
+    "titel": "Life Aboard the Mary Celeste, November 1872 | History for Sleep",
+    "map": "mary-celeste-1872",
+    "klaar": true,
+    "stand": "script klaar en 's nachts goedgekeurd",
+    "controle": "GOED",
+    "flesch": 73,
+    "niveau": 6.5,
+    "leesbaar": "MAKKELIJK",
     "toon": "TOON GOED",
     "afspraken": []
    },
@@ -2019,7 +2050,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 07:33)"
+   "tekst": "draait nu (2026-12-01 08:03)"
   },
   {
    "naam": "Git",
@@ -2044,7 +2075,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 07:18: alles klopt"
+   "tekst": "laatste ronde 07:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2061,8 +2092,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 07:33",
-   "volgende": "2026-12-01 08:03"
+   "laatst": "2026-12-01 08:03",
+   "volgende": "2026-12-01 08:33"
   },
   "hype": {
    "aan": true,
@@ -2076,8 +2107,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 07:18",
-   "volgende": "2026-12-01 07:48"
+   "laatst": "2026-12-01 07:48",
+   "volgende": "2026-12-01 08:18"
   },
   "titels": {
    "aan": true,
@@ -2435,7 +2466,7 @@
  ],
  "videokaart": {
   "bezig_procent": 6,
-  "geheugen_mb": 757,
+  "geheugen_mb": 1012,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2608,12 +2639,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-01 07:33",
+   "tijd": "2026-12-01 08:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 07:33",
+   "tijd": "2026-12-01 08:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -2835,7 +2866,7 @@
    "map": "bethlehem",
    "datum": "2026-12-24",
    "reserve": false,
-   "titel": "Life in Bethlehem, the First Christmas | History for Sleep",
+   "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
    "status": "script-klaar (nieuwe opbouw, opbouw Sleepy 15 nov, 2026-11-15, Claude; opnieuw geschreven)",
    "soort": "script nieuw",
    "id": "",
@@ -2893,7 +2924,7 @@
   },
   {
    "map": "boeren-winter-1300",
-   "datum": "2026-12-27",
+   "datum": "2026-12-31",
    "reserve": false,
    "titel": "A Winter in a Medieval Village, 1300 | History for Sleep",
    "status": "bezig (2026-11-19, routine-lokaal)",
@@ -3128,7 +3159,7 @@
    "map": "dansplaag-1518",
    "datum": "2026-12-27",
    "reserve": false,
-   "titel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
+   "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
    "status": "script-klaar (nieuwe opbouw, opbouw Sleepy 15 nov, 2026-11-15, Claude; NIEUW geschreven)",
    "soort": "script nieuw",
    "id": "",
@@ -3618,9 +3649,9 @@
   },
   {
    "map": "mary-celeste-1872",
-   "datum": "2027-09-11",
+   "datum": "2027-01-03",
    "reserve": false,
-   "titel": "The Mary Celeste Ghost Ship, 1872 | History for Sleep",
+   "titel": "Life Aboard the Mary Celeste, November 1872 | History for Sleep",
    "status": "script-klaar (nieuwe opbouw, opbouw Sleepy 15 nov, 2026-11-15, Claude; NIEUW geschreven)",
    "soort": "script nieuw",
    "id": "",
@@ -4194,7 +4225,7 @@
    "map": "troje",
    "datum": "2026-12-17",
    "reserve": false,
-   "titel": "The Last Quiet Night in Troy, 1200 BC | History for Sleep",
+   "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
    "status": "script-klaar (oude opbouw; scriptcheck FOUT 2026-11-30: opnieuw ombouwen, zie scriptcheck.json)",
    "soort": "script oud",
    "id": "",
@@ -4787,12 +4818,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 07:35",
+  "bijgewerkt": "2026-12-01 08:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6075360,
-    "week": 287067737,
+    "5uur": 7930962,
+    "week": 289088245,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Sat 28-11": 31685547,
@@ -4801,11 +4832,11 @@
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Tue 01-12": 12295168
+     "Tue 01-12": 14315676
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 54433,
+    "stap_kost": 54200,
     "naam": "hoofd",
     "week_reset": ""
    },
