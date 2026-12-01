@@ -52,8 +52,9 @@ def main():
             regels.append(f"{naam}: niet te meten ({type(e).__name__})"); continue
         nu[naam] = [ab, w]
         n0 = nul.get(naam, (None, None)); v = vorig.get("stand", {}).get(naam, [None, None])
+        ws = f"{w:,}".replace(",", ".")
         regels.append(f"{naam}: {ab} abonnees ({verschil(ab, n0[0])} sinds start / {verschil(ab, v[0])} sinds vorige), "
-                      f"{w:,}".replace(",", ".") + f" weergaven ({verschil(w, n0[1])} / {verschil(w, v[1])})")
+                      f"{ws} weergaven ({verschil(w, n0[1])} / {verschil(w, v[1])})")
     tekst = "\n".join(regels) + (f"\n\nVorige meting: {vorig['datum']}" if vorig.get("datum") else "")
     print(tekst)
     if "--droog" in sys.argv: return
