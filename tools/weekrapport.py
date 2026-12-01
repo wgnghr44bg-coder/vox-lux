@@ -66,7 +66,7 @@ def data():
             m = (rap(H, w0, eind, metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,subscribersLost") or [{}])[0]
             p = (rap(H, v0, w0 - dt.timedelta(days=1), metrics="views,subscribersGained") or [{}])[0]
             dag = rap(H, s6, eind, dimensions="day", metrics="views,subscribersGained")
-            top = rap(H, w0, eind, dimensions="video", metrics="views,averageViewPercentage", sort="-views", maxResults="3")
+            top = rap(H, w0, eind, dimensions="video", metrics="views,averageViewPercentage", sort="-views", maxResults="5")
             if top:
                 ids = ",".join(t["video"] for t in top)
                 tit = {v["id"]: v["snippet"]["title"] for v in requests.get(f"{API}/videos", params={"part": "snippet", "id": ids}, headers=H, timeout=60).json().get("items", [])}
@@ -88,8 +88,8 @@ def data():
         tj = json.loads((REPO / "docs/studio/tiktok.json").read_text(encoding="utf-8"))
         for k, acc in TT.items():
             d = tj.get(k) or {}; vs = d.get("videos", [])
-            week = [v for v in vs if (v.get("tijd") or "")[:10] >= w0.isoformat()]
-            tt.append(dict(acc=acc, views=sum(v.get("views", 0) for v in vs), views_week=sum(v.get("views", 0) for v in week),
+            week = [v for v in vs if w0.isoformat() <= (v.get("tijd") or "")[:10] <= eind.isoformat()]
+            tt.append(dict(k=k, acc=acc, week_videos=week, views=sum(v.get("views", 0) for v in vs), views_week=sum(v.get("views", 0) for v in week),
                            likes=sum(v.get("likes", 0) for v in vs), n=len(vs), n_week=len(week), bij=(d.get("bijgewerkt") or "")[:10],
                            top=max(vs, key=lambda v: v.get("views", 0)) if vs else None))
     except Exception:
