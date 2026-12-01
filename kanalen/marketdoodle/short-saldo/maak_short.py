@@ -207,11 +207,13 @@ def gloed(img, cx, cy, r, kl=(255, 230, 90), sterk=0.55):
 def saldo(img, naam, hx, top, bedrag, t, t0, sch=1.0, rood=False):
     """het zwevende bankscherm boven iemands hoofd: BANK ACCOUNT + bedrag; springt op en deint zacht (beweegt altijd)"""
     p = ps.ease((t - t0) / 0.25) * ps.pop((t - t0 - 0.25) / 0.35)
-    if p <= 0.02: return
+    if p <= 0.2: return                                              # te klein om te tekenen (begin van het opspringen)
     d = ImageDraw.Draw(img); bob = math.sin((t - t0) * 3.2) * 10 * sch
     fb = font(FB, max(8, int(70 * sch * p))); fs = font(FB, max(8, int(28 * sch * p)))
     bw = max(d.textlength(bedrag, font=fb), d.textlength("BANK ACCOUNT", font=fs)) + 70 * sch * p; bh = 150 * sch * p
     cx, cy = min(max(hx, bw / 2 + 15), W - bw / 2 - 15), top - 150 * sch + bob   # ballon altijd heel in beeld
+    k0, k1, k2, k3 = crop_bij(NU_T[0])                     # 1 dec: ook binnen het camerabeeld (close-ups/inzoomen)
+    cx = min(max(cx, k0 + bw / 2 + 12), k2 - bw / 2 - 12); cy = max(cy, k1 + bh / 2 + 12)
     box = (cx - bw / 2, cy - bh / 2, cx + bw / 2, cy + bh / 2)
     WACHT.plaats("saldo-" + naam, box, op="beeld"); STAAT.add("saldo-" + naam); SCHERM.append(bedrag); SCHERM.append("BANK ACCOUNT")
     kl = (225, 60, 60) if rood else (60, 185, 95)
@@ -271,7 +273,7 @@ def figuren(n, t):
         kg = "wijs" if nu == I_KASSA else None
         f = [("kassa", 560, 1190, schaal("winkeltje", "kassa", 1190), kg, -0.7, None)]
         if n == "slot":
-            yg = "denk" if t < T_AGAIN else ("hoek", -16, 60)
+            yg = None if t < T_AGAIN else ("hoek", -16, 60)
             f = []
         return f + [("you", 290, 1540, schaal("winkeltje", "you", 1540), yg, 0.5 if n == "winkeltje" else 0.0, None)]
     if n == "oprit":
@@ -279,7 +281,7 @@ def figuren(n, t):
         return [("you", 200, 1720, schaal("oprit", "you", 1720), "wijs" if T_BUUR <= t < Z[I_BUUR][0] else None, 0.6, None),
                 ("buur", 780, 1660, schaal("oprit", "buur", 1660), bg_, -0.5 if nu == I_BUUR else 0.3, None)]
     if n == "eetkamer":
-        dg = "schouders" if nu == I_LIEFDE else None
+        dg = "schouders" if nu == I_LIEFDE and t <= Z[I_LIEFDE][1] else None
         sg = "heupen" if nu == I_SISRIJK else None
         return [("dad", 360, 1260, schaal("eetkamer", "dad", 1260), dg, 0.5, None),
                 ("sis", 880, 1290, schaal("eetkamer", "sis", 1290, 0.8), sg, -0.6, None)]
@@ -300,6 +302,8 @@ def shot(t):
     """(sleutel, cx, cy, zm) van het shot op tijd t"""
     sc = scene(t); n = sc["naam"]; nu = nu_i(t)
     if nu is not None and Z[nu][4] == "KASSA": return (n, nu), 420, 1000, 1.2   # jij + ballon blijven in beeld
+    if nu is not None and Z[nu][4] in LIJF and n == "eetkamer":                # beide + papa's ballon heel in beeld
+        naam = LIJF[Z[nu][4]]; return (n, nu), (440 if naam == "dad" else 610), 980, 1.14
     if nu is not None and Z[nu][4] in LIJF and n == "woonkamer": return (n, nu), 590, 1450, 1.24   # beide in beeld (ballon zusje)
     if nu is not None and Z[nu][4] in LIJF and n != "slot":
         naam = LIJF[Z[nu][4]]
@@ -316,9 +320,13 @@ def _maak_track():
         vorige = k; zm = zm + min(0.16, (t - t_shot) * 0.045)                       # langzaam inzoomen binnen elk shot
         CAMTRACK.append((cx + math.sin(t * 0.7) * 12, cy, zm))
 _maak_track()
+NU_T = [0.0]
+def crop_bij(t):
+    cx, cy, zm = CAMTRACK[min(len(CAMTRACK) - 1, int(t * FPS))]; bw, bh = W / zm, H / zm
+    x0 = min(max(0, cx - bw / 2), W - bw); y0 = min(max(0, cy - bh / 2), H - bh); return (x0, y0, x0 + bw, y0 + bh)
 def camera(img, t):
     cx, cy, zm = CAMTRACK[min(len(CAMTRACK) - 1, int(t * FPS))]; bw, bh = W / zm, H / zm
-    x0 = min(max(0, cx - bw / 2), W - bw); y0 = min(max(0, cy - bh / 2), H - bh); CROP[0] = (x0, y0, x0 + bw, y0 + bh)
+    CROP[0] = crop_bij(t); x0, y0 = CROP[0][:2]
     return img.crop((int(x0), int(y0), int(x0 + bw), int(y0 + bh))).resize((W, H), Image.LANCZOS)
 
 ZIE = {"coffee": ["koffie"], "bank account": ["tekst:BANK ACCOUNT"], "three dollars": ["tekst:$3"], "supercar": ["supercar"],
@@ -359,7 +367,7 @@ def saldo_tijd(n, naam, t):
     return None
 
 def frame(t):
-    t_b = min(t, Z[-1][1] + 1.2)
+    t_b = min(t, Z[-1][1] + 1.2); NU_T[0] = t
     sc = scene(t_b); n = sc["naam"]; nu = nu_i(t_b); bgn = BGN[n]
     img = bg(bgn).copy(); WACHT.begin("v-" + bgn, t_b); GEZ.clear(); GEB.clear(); SCHERM.clear(); STAAT.clear(); FW.begin(t)
     if bgn == "winkeltje": bordje(img)
@@ -378,6 +386,10 @@ def frame(t):
             saldo(img, naam, koppen[naam][0], koppen[naam][1], bedrag, t_b, t0, sch=max(0.75, min(1.15, S * 0.62)), rood=rood)
     voor_camera = img
     img = camera(img, t); FW.einde(voor_camera, CROP[0], bg(bgn))
+    c0, c1, c2, c3 = CROP[0]                               # 1 dec (eigen controle): saldo-ballon half buiten beeld -> nieuwe LAYOUT-controle
+    for nm, (b0, b1, b2, b3) in WACHT.dit_frame:
+        if nm.startswith("saldo-") and (b0 < c0 - 2 or b2 > c2 + 2 or b1 < c1 - 2):
+            LAYOUT.add(f"{t:.1f} s: ballon {nm} valt (deels) buiten beeld")
     LABELS.clear(); cx0, cy0, cx1, cy1 = CROP[0]; zm_ = W / (cx1 - cx0)
     GEZICHTEN[:] = [(k_, ((v[0] - cx0) * zm_, (v[1] + 60 * v[2] - cy0) * zm_, 66 * v[2] * zm_)) for k_, v in GEZ.items()]
     if TEKST_AAN:
@@ -392,7 +404,7 @@ def frame(t):
             bw_ = 14 * len(tekst) + 40; LABELS.append((tekst, (X - bw_ / 2, Yl - 70, X + bw_ / 2, Yl - 20)))
         for s, x, y, m, kl, sch in kk: kop(img, s, x, y, m, kl, sch)
         if n in PLAATS and t_b - sc["t"] < 1.6 and n != "winkeltje":   # plaatskaartje bij elke nieuwe plek
-            p_ = ps.ease((t_b - sc["t"]) / 0.25); ps.label(img, PLAATS[n], 150 + 60 * p_, 1480, (255, 255, 255), 0.75)
+            p_ = ps.ease((t_b - sc["t"]) / 0.25); ps.label(img, PLAATS[n], 150 + 60 * p_, 110, (255, 255, 255), 0.75)
         if t_b >= T_VRAAG: EINDTEKSTEN.add(EIND_VRAAG)
         if t <= Z[-1][1] + 0.3: ondertitel(img, t)
     WACHT.einde(gezichten={k_: (v[0], v[1] + 60 * v[2], 60 * v[2]) for k_, v in GEZ.items()})
@@ -440,6 +452,11 @@ def luidheid_herstel(mp4):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-2:LRA=11,alimiter=limit=0.75:level=false",
                     "-ar", "48000", "-c:a", "aac", "-b:a", "160k", str(tmp)], check=True)
     os.replace(tmp, mp4); li, pk = luidheid(mp4); print(f"LUIDHEID na: {li:.1f} LUFS, piek {pk:.1f} dB")
+    if li < -15.5:                                         # 1 dec: limiter maakte het te zacht (-16,0): versterken tot -14 en opnieuw begrenzen
+        tmp = mp4.with_name(mp4.stem + "-tmp.mp4"); g = -14.0 - li
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-c:v", "copy", "-af", f"volume={g:.2f}dB,alimiter=limit=0.84:level=false",
+                        "-ar", "48000", "-c:a", "aac", "-b:a", "160k", str(tmp)], check=True)
+        os.replace(tmp, mp4); li, pk = luidheid(mp4); print(f"LUIDHEID na versterken: {li:.1f} LUFS, piek {pk:.1f} dB")
 def momenten(mp4):
     """momenten.jpg: één beeld per gecontroleerd zinsdeel, precies op het spreekmoment (zelf nakijken)"""
     rs = sorted((r for r in MW.ramen if r["a"] is not None and not all(e.startswith("!") for e in r["eisen"])), key=lambda r: r["a"])
