@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 04:33",
+ "bijgewerkt": "2026-12-01 05:03",
  "kanalen": {
   "weken": [
    {
@@ -2019,7 +2019,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 04:33)"
+   "tekst": "draait nu (2026-12-01 05:03)"
   },
   {
    "naam": "Git",
@@ -2044,7 +2044,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:18: alles klopt"
+   "tekst": "laatste ronde 04:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2061,8 +2061,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 04:33",
-   "volgende": "2026-12-01 05:03"
+   "laatst": "2026-12-01 05:03",
+   "volgende": "2026-12-01 05:33"
   },
   "hype": {
    "aan": true,
@@ -2076,8 +2076,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 04:18",
-   "volgende": "2026-12-01 04:48"
+   "laatst": "2026-12-01 04:48",
+   "volgende": "2026-12-01 05:18"
   },
   "titels": {
    "aan": true,
@@ -2088,7 +2088,7 @@
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 26,
-  "views_totaal": 4321,
+  "views_totaal": 4362,
   "video_aantal": 19,
   "week": {
    "views": 663,
@@ -2608,12 +2608,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-01 04:33",
+   "tijd": "2026-12-01 05:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 04:33",
+   "tijd": "2026-12-01 05:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4787,25 +4787,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 04:34",
+  "bijgewerkt": "2026-12-01 05:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 10983587,
-    "week": 283869861,
+    "5uur": 8231596,
+    "week": 284178891,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Sat 28-11": 31685547,
-     "Tue 24-11": 27573878,
+     "Tue 24-11": 27155958,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Tue 01-12": 8255654
+     "Tue 01-12": 8982604
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 54157,
+    "stap_kost": 53797,
     "naam": "hoofd",
     "week_reset": ""
    },
