@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 10:03",
+ "bijgewerkt": "2026-12-01 10:33",
  "kanalen": {
   "weken": [
    {
@@ -62,6 +62,14 @@
         "titel": "Short: Big Tech Is Spending $700 Billion on AI. For What?",
         "stand": "gepland",
         "youtube": "_Te7gcc9RAs"
+       },
+       {
+        "kanaal": "NOIRTRACES",
+        "datum": "2026-12-01",
+        "tijd": "19:00",
+        "titel": "Why Are Yellow Traffic Lights So Short?",
+        "stand": "gepland",
+        "youtube": "KUGaL5crLcE"
        }
       ]
      },
@@ -2044,7 +2052,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "81 GB vrij"
+   "tekst": "80 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2059,7 +2067,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 10:03)"
+   "tekst": "draait nu (2026-12-01 10:33)"
   },
   {
    "naam": "Git",
@@ -2084,7 +2092,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 09:48: alles klopt"
+   "tekst": "laatste ronde 10:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2101,8 +2109,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 10:03",
-   "volgende": "2026-12-01 10:33"
+   "laatst": "2026-12-01 10:33",
+   "volgende": "2026-12-01 11:03"
   },
   "hype": {
    "aan": true,
@@ -2111,13 +2119,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-01 09:10",
-   "volgende": "2026-12-01 10:10"
+   "laatst": "2026-12-01 10:10",
+   "volgende": "2026-12-01 11:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 09:48",
-   "volgende": "2026-12-01 10:18"
+   "laatst": "2026-12-01 10:18",
+   "volgende": "2026-12-01 10:48"
   },
   "titels": {
    "aan": true,
@@ -2475,7 +2483,7 @@
  ],
  "videokaart": {
   "bezig_procent": 6,
-  "geheugen_mb": 994,
+  "geheugen_mb": 749,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2648,12 +2656,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-01 10:03",
+   "tijd": "2026-12-01 10:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 10:03",
+   "tijd": "2026-12-01 10:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4835,34 +4843,34 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 10:04",
+  "bijgewerkt": "2026-12-01 10:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 8915251,
-    "week": 292670424,
+    "5uur": 9214966,
+    "week": 293760353,
     "per_dag": {
      "Sun 29-11": 51911589,
+     "Tue 01-12": 19391189,
      "Sat 28-11": 31685547,
-     "Tue 24-11": 26732240,
+     "Tue 24-11": 26328835,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Mon 30-11": 68674008,
-     "Tue 01-12": 17897855
+     "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 56333,
+    "stap_kost": 55001,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 10153980,
+    "week": 7463379,
     "per_dag": {
-     "Tue 24-11": 10153980
+     "Tue 24-11": 7463379
     },
     "script_kost": 0,
     "metingen": 0,
@@ -4872,7 +4880,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 8,
+    "week_pct": 6,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
