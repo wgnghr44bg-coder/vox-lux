@@ -35,6 +35,19 @@ def nulmeting():
     return uit
 
 
+def monetisatie(bron):
+    """Kijkuren lange video's (12 mnd en laatste 28 d; Shorts tellen niet mee) + prognose tot 4.000 uur (eigenaar 1 dec: eerst gemonetiseerd)."""
+    H = {"Authorization": "Bearer " + token(bron)}; e = dt.date.today() - dt.timedelta(days=1)
+    def uren(start):
+        r = requests.get("https://youtubeanalytics.googleapis.com/v2/reports", headers=H, timeout=60, params={"ids": "channel==MINE",
+                         "startDate": start.isoformat(), "endDate": e.isoformat(), "dimensions": "creatorContentType", "metrics": "estimatedMinutesWatched"}).json()
+        return sum(x[1] for x in r.get("rows", []) if x[0].lower() != "shorts") / 60
+    jaar, m28 = uren(e - dt.timedelta(days=364)), uren(e - dt.timedelta(days=27))
+    if jaar >= 4000: return f"{jaar:.0f}/4000 u: kijkuren-eis gehaald"
+    weken = (4000 - jaar) / (m28 / 4) if m28 > 0 else None
+    return f"{jaar:.0f}/4000 u lang (+{m28:.0f} u in 28 d" + (f", 4.000 u over ±{weken:.0f} weken bij dit tempo)" if weken and weken <= 156 else ", bij dit tempo nog jaren)" if weken else ", nog geen tempo)")
+
+
 def verschil(a, b):
     return f"{a - b:+d}" if b is not None else "nieuw"
 
@@ -53,7 +66,10 @@ def main():
         nu[naam] = [ab, w]
         n0 = nul.get(naam, (None, None)); v = vorig.get("stand", {}).get(naam, [None, None])
         ws = f"{w:,}".replace(",", ".")
-        regels.append(f"{naam}: {ab} abonnees ({verschil(ab, n0[0])} sinds start / {verschil(ab, v[0])} sinds vorige), "
+        try: mon = monetisatie(bron)
+        except Exception: mon = "kijkuren niet te meten"
+        regels.append(f"{naam}: {ab}/1000 abonnees, {mon}")
+        regels.append(f"   {ab} abonnees ({verschil(ab, n0[0])} sinds start / {verschil(ab, v[0])} sinds vorige), "
                       f"{ws} weergaven ({verschil(w, n0[1])} / {verschil(w, v[1])})")
     tekst = "\n".join(regels) + (f"\n\nVorige meting: {vorig['datum']}" if vorig.get("datum") else "")
     print(tekst)
