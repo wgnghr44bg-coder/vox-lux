@@ -79,8 +79,8 @@ def koers(p):
     if n >= len(pts):
         ex, ey = pts[-1]; d.ellipse((ex - 14, ey - 14, ex + 14, ey + 14), fill=(255, 210, 0))
         d.text((ex - 190, ey + 25), f"${v[-1]:.0f}", font=F(BLACK, 56), fill=(255, 210, 0))
-        kop(d, "-68%", 1230, 120, (235, 60, 60))
-    d.text((60, 1820), "Close prices, Nov 2025 - Nov 27 2026. Source: Yahoo Finance", font=F(BOLD, 28), fill=(150, 150, 165))
+        kop(d, "-65%", 1230, 120, (235, 60, 60))
+    d.text((60, 1820), "Close prices, Dec 2025 - Nov 30 2026. Source: Yahoo Finance", font=F(BOLD, 28), fill=(150, 150, 165))
     return im
 
 def scene_op(t):
