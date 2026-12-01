@@ -89,6 +89,14 @@ def main():
             rij["fout"] = f"YouTube-cijfers niet gelukt ({type(e).__name__})"
             print(info["naam"], "fout:", e, file=sys.stderr)
         rij["tiktok"] = tiktok.get(k, {}).get("videos", [])
+        shorts = [v for v in (rij.get("youtube") or []) if v.get("short")]
+        for t_ in rij["tiktok"]:  # TikTok-plaatjes komen niet mee; leen die van de YouTube-Short van ±dezelfde tijd
+            if t_.get("thumb") or not t_.get("tijd") or not shorts:
+                continue
+            tt = dt.datetime.fromisoformat(t_["tijd"].replace("Z", "+00:00"))
+            beste = min(shorts, key=lambda v: abs(dt.datetime.fromisoformat(v["tijd"].replace("Z", "+00:00")) - tt))
+            if abs(dt.datetime.fromisoformat(beste["tijd"].replace("Z", "+00:00")) - tt) < dt.timedelta(hours=36):
+                t_["thumb"] = beste["thumb"]
         rij["tiktok_bijgewerkt"] = tiktok.get(k, {}).get("bijgewerkt")
         uit["kanalen"].append(rij)
         print(info["naam"], len(rij.get("youtube") or []), "YouTube-video's,", len(rij["tiktok"]), "TikToks")
