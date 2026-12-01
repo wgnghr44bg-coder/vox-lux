@@ -30,6 +30,7 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 6. **Thumbnail/eerste beeld: geen los ondertitelwoord ("eye") in beeld, onderwerp groot op de voorgrond, donker met één fel accent** (Studio 30 nov).
 7. **Eindvraag = een concreet dilemma, geen ja/nee** ("Would you survive ...?" leverde 0 reacties; Studio 30 nov).
 8. **Naam- en avondklok-regels zijn nu de sterkste niche-trend** ("Never Tell It Your Name" 5,4 mln in 48 u, "NEVER Answer Your Name After Midnight" 12x); 30-45 s, meteen midden in de zin beginnen (Studio 30 nov, regisseur).
+9. **Lees de titel niet voor als eerste zin; begin midden in een persoonlijk probleem en laat het verhaal vóór 0:03 starten.** Santa-short: 9 weergaven, 20% bleef kijken, gem. 1 s; titel herhaald + 16 s uitleg, verhaal pas op 0:20 (Studio 1 dec). Crush-/schaamte-regels pieken nu ("Your Crush Can Feel What You Do" 4,6x, "if you tell a lie, it comes true" 10x).
 
 ## Shorts-niche-scan 2026-11-29 (YouTube, laatste 14 dagen, VS/Engels)
 
@@ -51,6 +52,7 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 Let op: er bestaat al een klein kanaal "The Block Towns" ("In This World, EVERYTHING Is SQUISHY", 338k). Blijf herkenbaar met onze eigen verteller Leo, de teller boven de hoofden en de verborgen hint.
 
 ## Volgende onderwerpen (Studio)
+**Regisseur 1 dec (Ask Studio):** 1) ~~crush bij in slaap vallen~~ gepland wo 2 dec; 2) In this town, when it rains, every raindrop is a lottery ticket (goede tweede); 3) In this town, every streetlamp whispers your name after curfew (reserve, 30 nov niet gemaakt); 4) In this town, you can never say "I hate you" (minder: geen directe dreiging in beeld).
 - **EERST (di 1 dec 20:00, keuze eigenaar):** In this town, GTA 6 came out… except for me.
 **Ronde 30 nov (bovenaan = eerst; altijd in de vorm "In this town, ...", zie Vaste lessen 1-4):**
 1. **In this town, every streetlamp whispers your name after curfew** (strenge stadsregel + dreiging). Eerste zin: "In this town, if a streetlamp whispers your name, you do not look up."
