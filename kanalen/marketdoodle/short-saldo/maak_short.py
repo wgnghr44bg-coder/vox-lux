@@ -19,6 +19,8 @@ NAAM_MP4 = "short-saldo"
 W, H, FPS, SS = 1080, 1920, 30, ps.SS
 FB, FS, KL, font = ps.FB, ps.FS, ps.KL, ps.font
 INK = (40, 35, 40)
+ps.C["buur"] = dict(ps.C["fdad"], shirt=(40, 140, 140))          # buurman: eigen shirtkleur (bruin botste met het decor)
+ps.C["boss"] = dict(ps.C["boss"], shirt=(28, 38, 88))             # 1 dec: pak van de baas leek op de broek van "you" (figuurwachter)
 ps.C["kassa"] = dict(broek=(50, 55, 70), shirt=(200, 40, 50), haar=(60, 40, 30), kapsel="paard", groot=1.0)   # kassamedewerker (zoals Black Friday)
 Z = json.load(open(HIER / "zinnen.json", encoding="utf-8"))
 WO = []
@@ -60,9 +62,9 @@ def kw(zin, woord, na=0.0, n=1):
             k += 1
             if k == n: return t0 + na
     print("LET OP: niet gevonden", zin, woord); LAYOUT.add(f"woord '{woord}' niet gevonden in zin {zin}"); return Z[zin][0] + na
-LIJF = {"YOU": "you", "DAD": "dad", "SIS": "sis", "KASSA": "kassa", "BUUR": "fdad", "BOSS": "boss"}
+LIJF = {"YOU": "you", "DAD": "dad", "SIS": "sis", "KASSA": "kassa", "BUUR": "buur", "BOSS": "boss"}
 NAAM = {"you": ("YOU", (255, 215, 60)), "dad": ("DAD", (120, 220, 140)), "sis": ("SISTER", (255, 150, 200)),
-        "kassa": ("CASHIER", (255, 120, 110)), "fdad": ("NEIGHBOR", (255, 170, 80)), "boss": ("BOSS", (170, 190, 255))}
+        "kassa": ("CASHIER", (255, 120, 110)), "buur": ("NEIGHBOR", (90, 220, 220)), "boss": ("BOSS", (170, 190, 255))}
 def luid(t, naam):
     if not any(Z[i][0] <= t <= Z[i][1] and LIJF.get(Z[i][4]) == naam for i in range(len(Z))): return 0.0
     s = AUD[int(t * SR): int((t + 1 / FPS) * SR)]
@@ -209,7 +211,7 @@ def saldo(img, naam, hx, top, bedrag, t, t0, sch=1.0, rood=False):
     d = ImageDraw.Draw(img); bob = math.sin((t - t0) * 3.2) * 10 * sch
     fb = font(FB, max(8, int(70 * sch * p))); fs = font(FB, max(8, int(28 * sch * p)))
     bw = max(d.textlength(bedrag, font=fb), d.textlength("BANK ACCOUNT", font=fs)) + 70 * sch * p; bh = 150 * sch * p
-    cx, cy = hx, top - 150 * sch + bob
+    cx, cy = min(max(hx, bw / 2 + 15), W - bw / 2 - 15), top - 150 * sch + bob   # ballon altijd heel in beeld
     box = (cx - bw / 2, cy - bh / 2, cx + bw / 2, cy + bh / 2)
     WACHT.plaats("saldo-" + naam, box, op="beeld"); STAAT.add("saldo-" + naam); SCHERM.append(bedrag); SCHERM.append("BANK ACCOUNT")
     kl = (225, 60, 60) if rood else (60, 185, 95)
@@ -219,7 +221,8 @@ def saldo(img, naam, hx, top, bedrag, t, t0, sch=1.0, rood=False):
     d.rounded_rectangle((box[0] + 6 * sch, box[1] + 6 * sch, box[2] - 6 * sch, box[1] + 46 * sch * p), int(20 * sch), fill=kl)
     d.text((cx, box[1] + 26 * sch * p), "BANK ACCOUNT", font=fs, fill=(255, 255, 255), anchor="mm")
     d.text((cx, box[1] + 100 * sch * p), bedrag, font=fb, fill=(200, 40, 40) if rood else (30, 120, 60), anchor="mm")
-    tip = [(cx - 18 * sch, box[3] - 2), (cx + 18 * sch, box[3] - 2), (cx, box[3] + 26 * sch)]   # puntje naar het hoofd
+    tx = min(max(hx, box[0] + 40 * sch), box[2] - 40 * sch)
+    tip = [(tx - 18 * sch, box[3] - 2), (tx + 18 * sch, box[3] - 2), (tx, box[3] + 26 * sch)]   # puntje naar het hoofd
     d.polygon(tip, fill=(255, 255, 255)); d.line([tip[0], tip[2], tip[1]], fill=INK, width=max(3, int(5 * sch)))
 def koffie(img, naam, hx, hy, S):
     """koffiebeker in de hand"""
@@ -241,7 +244,7 @@ def slijm(img, naam, hx, hy, S, t):
     STAAT.add("slijm")
 def bordje(img):
     """krijtbordje op de toonbank: COFFEE $4"""
-    d = ImageDraw.Draw(img); box = (165, 740, 345, 880); WACHT.plaats("bordje", box, op="toonbank")
+    d = ImageDraw.Draw(img); box = (690, 740, 855, 880); WACHT.plaats("bordje", box, op="toonbank")
     d.polygon([(box[0] + 20, box[3]), (box[0] + 40, box[1] + 30), (box[2] - 40, box[1] + 30), (box[2] - 20, box[3])], fill=(150, 110, 70))
     d.rounded_rectangle((box[0], box[1], box[2], box[3] - 22), 10, fill=(45, 55, 50), outline=(150, 110, 70), width=7)
     d.text(((box[0] + box[2]) / 2, box[1] + 36), "COFFEE", font=font(FB, 34), fill=(255, 255, 255), anchor="mm")
@@ -249,7 +252,7 @@ def bordje(img):
 def borden(img):
     """twee borden met eten op de eettafel"""
     d = ImageDraw.Draw(img)
-    for x in (360, 700):
+    for x in (560, 720):
         box = (x - 75, 760, x + 75, 798); WACHT.plaats("bord", box, op="tafel")
         d.ellipse(box, fill=(250, 250, 250), outline=INK, width=4); d.ellipse((x - 40, 766, x + 40, 790), fill=(230, 180, 90))
         d.ellipse((x - 20, 768, x + 12, 784), fill=(200, 70, 50))
@@ -266,41 +269,43 @@ def figuren(n, t):
     if n in ("winkeltje", "slot"):
         yg = ("hoek", -16, 60)                                                                # koffie in de hand
         kg = "wijs" if nu == I_KASSA else None
-        f = [("kassa", 560, 1290, schaal("winkeltje", "kassa", 1290), kg, -0.7, None)]
+        f = [("kassa", 560, 1190, schaal("winkeltje", "kassa", 1190), kg, -0.7, None)]
         if n == "slot":
-            yg = "schouders" if t < T_AGAIN else ("hoek", -16, 60)
+            yg = "denk" if t < T_AGAIN else ("hoek", -16, 60)
             f = []
-        return f + [("you", 250, 1430, schaal("winkeltje", "you", 1430), yg, 0.5 if n == "winkeltje" else 0.0, None)]
+        return f + [("you", 290, 1540, schaal("winkeltje", "you", 1540), yg, 0.5 if n == "winkeltje" else 0.0, None)]
     if n == "oprit":
-        bg_ = "armen-open" if nu == I_BUUR else ("hoek", -16, 125)                            # buurman leunt/wijst trots naar de auto, daarna 'wat?!'
+        bg_ = "armen-open" if nu == I_BUUR else "wijslinks"                                   # buurman wijst trots naar de auto, daarna 'wat?!'
         return [("you", 200, 1720, schaal("oprit", "you", 1720), "wijs" if T_BUUR <= t < Z[I_BUUR][0] else None, 0.6, None),
-                ("fdad", 800, 1660, schaal("oprit", "fdad", 1660), bg_, -0.5 if nu == I_BUUR else 0.3, None)]
+                ("buur", 780, 1660, schaal("oprit", "buur", 1660), bg_, -0.5 if nu == I_BUUR else 0.3, None)]
     if n == "eetkamer":
         dg = "schouders" if nu == I_LIEFDE else None
-        sg = "armen-open" if nu == I_SISRIJK else None
-        return [("dad", 300, 1260, schaal("eetkamer", "dad", 1260), dg, 0.5, None),
-                ("sis", 790, 1290, schaal("eetkamer", "sis", 1290, 0.74), sg, -0.6, None)]
+        sg = "heupen" if nu == I_SISRIJK else None
+        return [("dad", 360, 1260, schaal("eetkamer", "dad", 1260), dg, 0.5, None),
+                ("sis", 880, 1290, schaal("eetkamer", "sis", 1290, 0.8), sg, -0.6, None)]
     if n == "beurs":
         bg_ = "schouders" if nu == I_LUNCH else ("nee" if T_RAISE <= t < T_BOSS else None)
         return [("you", 230, 1380, schaal("beurs", "you", 1380), None, 0.6, None),
-                ("boss", 800, 1340, schaal("beurs", "boss", 1340), bg_, -0.5, None)]
+                ("boss", 700, 1340, schaal("beurs", "boss", 1340), bg_, -0.5, None)]
     if n == "woonkamer":
         dg = ("hoek", -16, 105) if nu == I_LENEN else None                                     # papa houdt zijn hand op: lenen
-        return [("dad", 300, 1700, schaal("woonkamer", "dad", 1700), dg, 0.6, None),
-                ("sis", 760, 1660, schaal("woonkamer", "sis", 1660, 0.74), ("hoek", -16, 60), -0.5, None)]
+        return [("dad", 300, 1820, schaal("woonkamer", "dad", 1820), dg, 0.6, None),
+                ("sis", 740, 1780, schaal("woonkamer", "sis", 1780, 0.8), ("hoek", -16, 60), -0.5, None)]
     return []
 
 # ---------- camera: wijd + langzaam inzoomen; harde wissel naar wie praat (zoals Black Friday) ----------
-WIJD = {"winkeltje": (520, 1080, 1.0), "oprit": (540, 1120, 1.0), "eetkamer": (540, 1000, 1.0), "beurs": (540, 1000, 1.0),
-        "woonkamer": (540, 1150, 1.0), "slot": (420, 1000, 1.08)}
+WIJD = {"winkeltje": (470, 1080, 1.0), "oprit": (540, 1120, 1.0), "eetkamer": (540, 900, 1.0), "beurs": (540, 1000, 1.0),
+        "woonkamer": (540, 1350, 1.15), "slot": (420, 1000, 1.08)}
 def shot(t):
     """(sleutel, cx, cy, zm) van het shot op tijd t"""
     sc = scene(t); n = sc["naam"]; nu = nu_i(t)
+    if nu is not None and Z[nu][4] == "KASSA": return (n, nu), 420, 1000, 1.2   # jij + ballon blijven in beeld
+    if nu is not None and Z[nu][4] in LIJF and n == "woonkamer": return (n, nu), 590, 1450, 1.24   # beide in beeld (ballon zusje)
     if nu is not None and Z[nu][4] in LIJF and n != "slot":
         naam = LIJF[Z[nu][4]]
         for f in figuren(n, t):
             if f[0] == naam:
-                hx, hy = hoofd(*f[:4]); return (n, nu), hx, hy + 330, 1.28
+                hx, hy = hoofd(*f[:4]); return (n, nu), hx, hy + 250, 1.28
     cx, cy, zm = WIJD[n]; return (n, "wijd", nu if n != "slot" else 0), cx, cy, zm
 CAMTRACK = []
 def _maak_track():
@@ -323,30 +328,31 @@ TW = Tekstwachter(Z, ZIE, lijf=LIJF)
 from momentwachter import Momentwachter
 MW = Momentwachter(SW, {"you pay for one coffee": ["koffie-you", "kassa"], "your bank account pops up over your head": ["saldo-you"],
                         "three dollars": ["tekst:$3", "saldo-you"], "sir the coffee is four": ["kassa:wijs", "tekst:COFFEE $4"],
-                        "the neighbor's brand-new supercar": ["fdad", "supercar"], "minus four hundred grand": ["saldo-fdad", "tekst:-$400,000"],
-                        "it's leased": ["fdad:armen-open", "supercar"], "dad's number pops up": ["saldo-dad", "dad"], "twelve dollars": ["tekst:$12"],
-                        "you said we were rich": ["sis:armen-open", "saldo-dad"], "rich in love": ["dad:schouders"],
+                        "the neighbor's brand-new supercar": ["buur", "supercar"], "minus four hundred grand": ["saldo-buur", "tekst:-$400,000"],
+                        "it's leased": ["buur:armen-open", "supercar"], "dad's number pops up": ["saldo-dad", "dad"], "twelve dollars": ["tekst:$12"],
+                        "you said we were rich": ["sis:heupen", "saldo-dad"], "rich in love": ["dad:schouders"],
                         "your boss says no raises": ["boss", "tekst:NO RAISES"], "two billion": ["saldo-boss", "tekst:$2,000,000,000"],
                         "that's my lunch money": ["boss:schouders", "saldo-boss"], "your sister's number pops up": ["saldo-sis", "sis"],
                         "one point two million": ["tekst:$1,200,000"], "i sell slime online": ["slijm", "saldo-sis"],
-                        "can i borrow twelve dollars": ["leen", "saldo-sis"], "boss or neighbor": ["tekst:NEIGHBOR?"],
+                        "can i borrow twelve dollars": ["leen", "saldo-sis", "tekst:$12"], "boss or neighbor": ["tekst:NEIGHBOR?"],
                         "your bank account pops up again": ["saldo-you"],
                         "three dollars.": ["!saldo-dad"], "rich in love sweetie": ["!dad:juich"], "two billion.": ["!saldo-you"]})
 EIND_VRAAG = "BOSS OR NEIGHBOR?"; EINDTEKSTEN = set()
 
 def koppen_nu(t):
     n = scene(t)["naam"]; k = []
-    if n == "beurs" and T_RAISE <= t < T_BOSS + 0.1: k.append(("NO RAISES", W / 2, 230, 96, (255, 90, 80), ps.pop((t - T_RAISE) / 0.3)))
+    if n == "beurs" and T_RAISE <= t < T_BOSS - 0.05: k.append(("NO RAISES", W / 2, 170, 96, (255, 90, 80), ps.pop((t - T_RAISE) / 0.3)))
+    if n == "woonkamer" and nu_i(t) == I_LENEN: k.append(("$12", W / 2, 330, 120, KL["geel"], ps.pop((t - Z[I_LENEN][0]) / 0.3)))
     if n == "slot" and t >= T_VRAAG:
-        p_ = ps.pop((t - T_VRAAG) / 0.3); k += [("BOSS OR", W / 2, 200, 100, (255, 255, 255), p_), ("NEIGHBOR?", W / 2, 315, 108, KL["geel"], p_)]
+        p_ = ps.pop((t - T_VRAAG) / 0.3); k += [("BOSS OR", W / 2, 1320, 100, (255, 255, 255), p_), ("NEIGHBOR?", W / 2, 1435, 108, KL["geel"], p_)]
     return k
 
-BEDRAG = {"you": ("$3", False), "fdad": ("-$400,000", True), "dad": ("$12", True), "boss": ("$2,000,000,000", False), "sis": ("$1,200,000", False)}
+BEDRAG = {"you": ("$3", False), "buur": ("-$400,000", True), "dad": ("$12", True), "boss": ("$2,000,000,000", False), "sis": ("$1,200,000", False)}
 def saldo_tijd(n, naam, t):
     """wanneer springt wiens saldo op (None = niet in deze scène)"""
     if naam == "you" and n == "winkeltje": return T_YOU
     if naam == "you" and n == "slot": return T_AGAIN
-    if naam == "fdad": return T_BUUR
+    if naam == "buur": return T_BUUR
     if naam == "dad" and n == "eetkamer": return T_DAD
     if naam == "boss": return T_BOSS
     if naam == "sis" and n == "woonkamer": return T_SIS
@@ -412,7 +418,7 @@ def geluid():
         i = int(t * GSR); j = min(len(uit), i + len(x))
         if j > i >= 0: uit[i:j] += x[:j - i] * g; GELUIDEN.append((t, n, zie))
     ting = _fade(_drukste(_laad("ting"), 0.5)); kas = _fade(_drukste(_laad("kassa"), 0.6)); stempel = _fade(_drukste(_laad("stempel"), 0.4))
-    zet_(T_YOU, "ting", ting, 0.5, "saldo-you"); zet_(T_BUUR, "stempel", stempel, 0.4, "saldo-fdad"); zet_(T_DAD, "ting", ting, 0.45, "saldo-dad")
+    zet_(T_YOU, "ting", ting, 0.5, "saldo-you"); zet_(T_BUUR, "stempel", stempel, 0.4, "saldo-buur"); zet_(T_DAD, "ting", ting, 0.45, "saldo-dad")
     zet_(T_BOSS, "kassa", kas, 0.4, "saldo-boss"); zet_(T_SIS, "kassa", kas, 0.4, "saldo-sis"); zet_(T_AGAIN, "ting", ting, 0.5, "saldo-you")
     uit /= max(1, np.abs(uit).max() / 0.9); sf.write(HIER / "sfx.wav", uit, GSR)
 def geluidcheck():
