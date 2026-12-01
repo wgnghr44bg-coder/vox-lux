@@ -707,6 +707,11 @@ try:
     studio_status.maak()
 except Exception as e:
     print("studio-pagina niet bijgewerkt:", e)
+try:                                                                      # alle video's met cijfers per kanaal (eigenaar 1 dec)
+    import video_cijfers
+    video_cijfers.main()
+except Exception as e:
+    print("video-cijfers niet bijgewerkt:", e)
 if ONLINE and "--niet-pushen" not in sys.argv:                          # via de wachtrij (tools/gitveilig.py), geen botsingen
     from gitveilig import bewaar
     bewaar([DOCS, STUDIO], f"dashboard {data['bijgewerkt']}")
