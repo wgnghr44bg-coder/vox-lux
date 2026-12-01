@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 19:33",
+ "bijgewerkt": "2026-12-01 20:03",
  "kanalen": {
   "weken": [
    {
@@ -194,144 +194,132 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-01 15:45",
+  "bijgewerkt": "2026-12-01 20:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": 0.5,
+    "pct": 0.8,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": 0.4,
+    "pct": 1.2,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": 0.2,
+    "pct": 0.3,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": 3.1,
+    "pct": 2.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.9,
+    "pct": -1.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -1.7,
+    "pct": -2.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": 0.4,
+    "pct": 1.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": -1.4,
+    "pct": 0.5,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 0.7,
+    "pct": 2.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": 1.2,
+    "pct": 2.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 2.8,
+    "pct": 6.5,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 0.6,
+    "pct": 0.5,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": 0.8,
+    "pct": 1.1,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -1.0,
+    "pct": -2.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": 1.7,
+    "pct": 2.0,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 4.4,
+    "pct": 4.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": -0.2,
+    "pct": -0.9,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Beurs",
+    "onderwerp": "Nvidia",
     "punten": 5,
     "bronnen": [
+     "BBC",
      "MarketWatch"
     ],
     "wat": [
-     "crash"
+     "record"
     ],
     "koppen": [
      {
-      "titel": "This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead.",
+      "titel": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
       "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e?mod=mw_rss_topstories"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Inflatie",
-    "punten": 4,
-    "bronnen": [
-     "CNBC"
-    ],
-    "wat": [
-     "rente/recessie"
-    ],
-    "koppen": [
+      "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories"
+     },
      {
-      "titel": "Euro zone inflation eases from three-year high — but rate hike still looms",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+      "titel": "How Nvidia became a money-making machine worth trillions",
+      "bron": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
      }
     ],
     "groot": false
@@ -371,28 +359,10 @@
      }
     ],
     "groot": false
-   },
-   {
-    "onderwerp": "Nvidia",
-    "punten": 3,
-    "bronnen": [
-     "BBC"
-    ],
-    "wat": [
-     "record"
-    ],
-    "koppen": [
-     {
-      "titel": "How Nvidia became a money-making machine worth trillions",
-      "bron": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "groot": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 85
+  "aantal_koppen": 88
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-01 15:55",
@@ -2274,7 +2244,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 19:33)"
+   "tekst": "draait nu (2026-12-01 20:03)"
   },
   {
    "naam": "Git",
@@ -2299,7 +2269,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2316,8 +2286,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 19:33",
-   "volgende": "2026-12-01 20:03"
+   "laatst": "2026-12-01 20:03",
+   "volgende": "2026-12-01 20:33"
   },
   "hype": {
    "aan": true,
@@ -2331,8 +2301,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 19:18",
-   "volgende": "2026-12-01 19:48"
+   "laatst": "2026-12-01 19:48",
+   "volgende": "2026-12-01 20:18"
   },
   "titels": {
    "aan": true,
@@ -2847,23 +2817,23 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-01 19:33",
+   "tijd": "2026-12-01 20:03",
    "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 19:33",
+   "tijd": "2026-12-01 20:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 19:33",
+   "tijd": "2026-12-01 20:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 19:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-01 20:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -5044,17 +5014,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 19:34",
+  "bijgewerkt": "2026-12-01 20:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 9486418,
-    "week": 302991265,
+    "5uur": 10363484,
+    "week": 302665701,
     "per_dag": {
      "Sun 29-11": 51911589,
-     "Tue 01-12": 37382306,
+     "Tue 01-12": 38259373,
      "Sat 28-11": 31685547,
-     "Tue 24-11": 17568630,
+     "Tue 24-11": 16365999,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
@@ -5062,7 +5032,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 46453,
+    "stap_kost": 47002,
     "naam": "hoofd",
     "week_reset": ""
    }
