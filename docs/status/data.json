@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 23:03",
+ "bijgewerkt": "2026-12-01 23:33",
  "kanalen": {
   "weken": [
    {
@@ -2229,7 +2229,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "77 GB vrij"
+   "tekst": "76 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2244,7 +2244,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 23:03)"
+   "tekst": "draait nu (2026-12-01 23:33)"
   },
   {
    "naam": "Git",
@@ -2269,7 +2269,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 22:48: alles klopt"
+   "tekst": "laatste ronde 23:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2286,8 +2286,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 23:03",
-   "volgende": "2026-12-01 23:33"
+   "laatst": "2026-12-01 23:33",
+   "volgende": "2026-12-02 00:03"
   },
   "hype": {
    "aan": true,
@@ -2296,18 +2296,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-01 22:10",
-   "volgende": "2026-12-01 23:10"
+   "laatst": "2026-12-01 23:10",
+   "volgende": "2026-12-02 00:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 22:48",
-   "volgende": "2026-12-01 23:18"
+   "laatst": "2026-12-01 23:18",
+   "volgende": "2026-12-01 23:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-01 21:25",
-   "volgende": "2026-12-01 23:25"
+   "laatst": "2026-12-01 23:25",
+   "volgende": "2026-12-02 01:25"
   }
  },
  "kanaal": {
@@ -2664,8 +2664,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 24,
-  "geheugen_mb": 737,
+  "bezig_procent": 25,
+  "geheugen_mb": 755,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2838,12 +2838,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-01 23:03",
+   "tijd": "2026-12-01 23:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 23:03",
+   "tijd": "2026-12-01 23:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4808,7 +4808,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-01 21:25",
+  "bijgewerkt": "2026-12-01 23:25",
   "titels": [
    {
     "map": "crisis-1933",
@@ -5025,17 +5025,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 23:05",
+  "bijgewerkt": "2026-12-01 23:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 7809032,
-    "week": 298589032,
+    "5uur": 9351210,
+    "week": 296660778,
     "per_dag": {
      "Sun 29-11": 51911589,
-     "Tue 01-12": 45004736,
+     "Tue 01-12": 46733517,
      "Sat 28-11": 31685547,
-     "Tue 24-11": 5543967,
+     "Tue 24-11": 1886933,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
@@ -5043,7 +5043,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 43098,
+    "stap_kost": 42456,
     "naam": "hoofd",
     "week_reset": ""
    }
