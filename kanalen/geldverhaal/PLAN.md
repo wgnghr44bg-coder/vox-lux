@@ -45,3 +45,10 @@ YouTube + eventueel TikTok), in de regisseur, de Studio-ronde, de online-melder 
 - Beschrijving in dezelfde vorm als de andere 4 kanalen: één zin + emoji + vraag aan kijkers 👇 + 4 hashtags; taal en.
 - 2 oude NL-video's (VWRYOyA7Ao4, YgXL2OZszm8) op privé.
 - Stijl: 2D Remotion-uitleganimatie (blokstad/src-uitleg/Proef4.tsx), Kokoro am_puck, muziek -21 dB. Eerste proef 'plane windows' goedgekeurd.
+
+## TikTok (1 dec 2026, eigenaar maakte het account)
+- TikTok-profiel: **@howisthatpossible_hq**, naam "How Is That Possible?", lamp-logo, bio "Everyday things, simply explained 🤔 Got a question? Comment 👇".
+  (@howisthatpossibletv, .tv en ...show waren bezet. Gebruikersnaam pas na 30 dagen weer te wijzigen.)
+- Staat in een EIGEN Chrome-profiel met de Claude-extensie. Kies met `list_connected_browsers` + `select_browser` de browser waar tiktok.com/profile "How Is That Possible?" toont.
+  NOOIT plaatsen in het Market Doodle-profiel (@marketdoodle) of het Odd Little Towns-profiel (@theoddlittletowns).
+- De automaat plaatst elke short ook hier (720p, AI-label aan, zelfde tijd als YouTube, korte tekst + 3-5 hashtags). Captcha/wachtwoord: nooit zelf.
