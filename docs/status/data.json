@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 05:33",
+ "bijgewerkt": "2026-12-01 06:03",
  "kanalen": {
   "weken": [
    {
@@ -2004,7 +2004,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "75 GB vrij"
+   "tekst": "71 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2019,7 +2019,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 05:33)"
+   "tekst": "draait nu (2026-12-01 06:03)"
   },
   {
    "naam": "Git",
@@ -2044,7 +2044,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 05:18: alles klopt"
+   "tekst": "laatste ronde 05:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2057,12 +2057,12 @@
   "scriptgenerator": {
    "aan": false,
    "laatst": "2026-11-09 06:00",
-   "volgende": "2026-12-01 06:00"
+   "volgende": "2026-12-02 06:00"
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 05:33",
-   "volgende": "2026-12-01 06:03"
+   "laatst": "2026-12-01 06:03",
+   "volgende": "2026-12-01 06:33"
   },
   "hype": {
    "aan": true,
@@ -2076,8 +2076,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 05:18",
-   "volgende": "2026-12-01 05:48"
+   "laatst": "2026-12-01 05:48",
+   "volgende": "2026-12-01 06:18"
   },
   "titels": {
    "aan": true,
@@ -2608,12 +2608,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-01 05:33",
+   "tijd": "2026-12-01 06:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 05:33",
+   "tijd": "2026-12-01 06:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4787,16 +4787,16 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 05:37",
+  "bijgewerkt": "2026-12-01 06:07",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6746923,
-    "week": 285372510,
+    "5uur": 5252988,
+    "week": 284948792,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Sat 28-11": 31685547,
-     "Tue 24-11": 27155958,
+     "Tue 24-11": 26732240,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
