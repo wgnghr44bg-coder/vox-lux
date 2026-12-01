@@ -1,7 +1,7 @@
 # How Is That Possible? – Studio-advies
 
 ## Vaste lessen
-(nog leeg: de maandag-Studio-ronde vult dit)
+1. Lengte 50-65 s, niet 30-45 s (1 dec, vergelijk_niche 'why are plane windows round': de 5 toppers zijn 53-78 s, met 28k-3,4M weergaven; onze 44 s). Meer stappen in het verhaal, niet trager praten.
 
 ## Volgende onderwerpen (Studio)
 **Regisseur 1 dec (Ask Studio):** verkeer en voertuigen scoren het best in de niche ("Why Trucks Have Dangling Ropes" 27x, "Why Do Trains Climb a Hill Just to Stop?" 16x; lichaam: "Why Do You Get Leg Cramps At Night?" 8,6x).
