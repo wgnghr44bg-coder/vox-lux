@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 17:33",
+ "bijgewerkt": "2026-12-01 18:03",
  "kanalen": {
   "weken": [
    {
@@ -60,7 +60,7 @@
         "datum": "2026-12-01",
         "tijd": "18:00",
         "titel": "Short: Big Tech Is Spending $700 Billion on AI. For What?",
-        "stand": "gepland",
+        "stand": "online",
         "youtube": "_Te7gcc9RAs"
        },
        {
@@ -2274,7 +2274,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 17:33)"
+   "tekst": "draait nu (2026-12-01 18:03)"
   },
   {
    "naam": "Git",
@@ -2299,7 +2299,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 17:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 17:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2316,8 +2316,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 17:33",
-   "volgende": "2026-12-01 18:03"
+   "laatst": "2026-12-01 18:03",
+   "volgende": "2026-12-01 18:33"
   },
   "hype": {
    "aan": true,
@@ -2331,8 +2331,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 17:18",
-   "volgende": "2026-12-01 17:48"
+   "laatst": "2026-12-01 17:48",
+   "volgende": "2026-12-01 18:18"
   },
   "titels": {
    "aan": true,
@@ -2343,7 +2343,7 @@
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 26,
-  "views_totaal": 4362,
+  "views_totaal": 4410,
   "video_aantal": 19,
   "week": {
    "views": 663,
@@ -2847,23 +2847,23 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-01 17:33",
+   "tijd": "2026-12-01 18:03",
    "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 17:33",
+   "tijd": "2026-12-01 18:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 17:33",
+   "tijd": "2026-12-01 18:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 17:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 17:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-01 18:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 17:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -5044,17 +5044,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 17:34",
+  "bijgewerkt": "2026-12-01 18:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 16081486,
-    "week": 303986859,
+    "5uur": 16131872,
+    "week": 303706495,
     "per_dag": {
      "Sun 29-11": 51911589,
-     "Tue 01-12": 36806466,
+     "Tue 01-12": 37195704,
      "Sat 28-11": 31685547,
-     "Tue 24-11": 19140064,
+     "Tue 24-11": 18470462,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
@@ -5062,7 +5062,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 50914,
+    "stap_kost": 48910,
     "naam": "hoofd",
     "week_reset": ""
    }
