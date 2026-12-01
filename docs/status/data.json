@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 15:33",
+ "bijgewerkt": "2026-12-01 16:03",
  "kanalen": {
   "weken": [
    {
@@ -194,53 +194,53 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-01 12:00",
+  "bijgewerkt": "2026-12-01 15:45",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": 0.6,
+    "pct": 0.5,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": 1.4,
+    "pct": 0.4,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": 0.1,
+    "pct": 0.2,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": 1.4,
+    "pct": 3.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -1.3,
+    "pct": -0.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -1.1,
+    "pct": -1.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": 7.3,
+    "pct": 0.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": 1.8,
+    "pct": -1.4,
     "groot": false,
     "grens": 8
    },
@@ -252,54 +252,72 @@
    },
    {
     "naam": "Tesla",
-    "pct": 3.4,
+    "pct": 1.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 3.8,
+    "pct": 2.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": -1.1,
+    "pct": 0.6,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -0.2,
+    "pct": 0.8,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -2.3,
+    "pct": -1.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": 2.8,
+    "pct": 1.7,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 1.4,
+    "pct": 4.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.4,
+    "pct": -0.2,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
+   {
+    "onderwerp": "Beurs",
+    "punten": 5,
+    "bronnen": [
+     "MarketWatch"
+    ],
+    "wat": [
+     "crash"
+    ],
+    "koppen": [
+     {
+      "titel": "This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead.",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e?mod=mw_rss_topstories"
+     }
+    ],
+    "groot": false
+   },
    {
     "onderwerp": "Inflatie",
     "punten": 4,
@@ -337,6 +355,24 @@
     "groot": false
    },
    {
+    "onderwerp": "Anthropic",
+    "punten": 3,
+    "bronnen": [
+     "CNBC"
+    ],
+    "wat": [
+     "beursgang"
+    ],
+    "koppen": [
+     {
+      "titel": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/01/anthropic-stock-options-traders.html"
+     }
+    ],
+    "groot": false
+   },
+   {
     "onderwerp": "Nvidia",
     "punten": 3,
     "bronnen": [
@@ -356,29 +392,29 @@
    }
   ],
   "groot": [],
-  "aantal_koppen": 80
+  "aantal_koppen": 85
  },
  "yt_swan": {
-  "bijgewerkt": "2026-12-01 08:13",
+  "bijgewerkt": "2026-12-01 15:55",
   "uren": 48,
-  "aantal_videos": 185,
+  "aantal_videos": 291,
   "onderwerpen": [
    {
     "onderwerp": "updates",
-    "views_per_uur": 233314,
-    "kanalen": 4,
+    "views_per_uur": 258649,
+    "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 426,299 views in 6 u)",
-     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 448,231 views in 6 u)",
-     "First Trade 30th November 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 662,310 views in 20 u)"
+     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 616,649 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 654,595 views in 14 u)",
+     "First Trade 30th November 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 664,057 views in 28 u)"
     ]
    },
    {
     "onderwerp": "december",
-    "views_per_uur": 182334,
+    "views_per_uur": 224496,
     "kanalen": 5,
     "in_nieuws": false,
     "sterk": false,
@@ -386,28 +422,134 @@
      "2026-12-07: SpaceX Stock Just Fell Below Its IPO Price. December 8 Could Make It Worse"
     ],
     "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 426,299 views in 6 u)",
-     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 448,231 views in 6 u)",
-     "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 1 December | Breaking (ABP NEWS, 226,297 views in 6 u)"
+     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 616,649 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 654,595 views in 14 u)",
+     "Final Trade 1st December 2026 | बनाएं आखिरी डेढ़ घंटे में कमाई की स्ट्रैटेजी #AnilSinghvi के साथ... (Zee Business, 105,009 views in 5 u)"
     ]
    },
    {
-    "onderwerp": "delimitation",
-    "views_per_uur": 168345,
-    "kanalen": 6,
+    "onderwerp": "trade",
+    "views_per_uur": 220787,
+    "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Delimitation Bill News LIVE: वोटिंग से पहले 183 सांसदों ने किया खेला!, राहुल का इशारा और...! | Hindi (ABP NEWS, 136,903 views in 5 u)",
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 75,520 views in 3 u)",
-     "Parliament Session Delimitation Bill News LIVE: संसद से LIVE | PM Modi | Rahul Gandhi | BJP (ABP NEWS, 422,972 views in 18 u)"
+     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 616,649 views in 4 u)",
+     "First Trade 30th November 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 664,057 views in 28 u)",
+     "Final Trade 1st December 2026 | बनाएं आखिरी डेढ़ घंटे में कमाई की स्ट्रैटेजी #AnilSinghvi के साथ... (Zee Business, 105,009 views in 5 u)"
+    ]
+   },
+   {
+    "onderwerp": "1st",
+    "views_per_uur": 219426,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 616,649 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 654,595 views in 14 u)",
+     "Final Trade 1st December 2026 | बनाएं आखिरी डेढ़ घंटे में कमाई की स्ट्रैटेजी #AnilSinghvi के साथ... (Zee Business, 105,009 views in 5 u)"
+    ]
+   },
+   {
+    "onderwerp": "1st december",
+    "views_per_uur": 219426,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 616,649 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 654,595 views in 14 u)",
+     "Final Trade 1st December 2026 | बनाएं आखिरी डेढ़ घंटे में कमाई की स्ट्रैटेजी #AnilSinghvi के साथ... (Zee Business, 105,009 views in 5 u)"
+    ]
+   },
+   {
+    "onderwerp": "share",
+    "views_per_uur": 186182,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 616,649 views in 4 u)",
+     "First Trade 30th November 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 664,057 views in 28 u)",
+     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 114,734 views in 14 u)"
+    ]
+   },
+   {
+    "onderwerp": "first trade",
+    "views_per_uur": 183618,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 616,649 views in 4 u)",
+     "First Trade 30th November 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 664,057 views in 28 u)",
+     "🔴 First Trade Live Updates: Stock Market | Nifty Bank, Nifty News | Stock Market Update | CNBC Awaaz (CNBC Awaaz., 69,780 views in 6 u)"
+    ]
+   },
+   {
+    "onderwerp": "billionaire",
+    "views_per_uur": 174648,
+    "kanalen": 19,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "নিজের জীবন বাঁচানো মহিলাকে অপমান করল Billionaire! (Follower House , 366,571 views in 11 u)",
+     "She Ran Away from Her Adoptive Parents and Discovered She Was the Lost Daughter of a Billionaire! (CineNusa, 724,719 views in 25 u)",
+     "YOU CAN'T BUY MY LOVE | EPISODE 1 – Billionaire vs. Poor Vendor #aigenerated #billionaire #vendor (GREMIVERSE AI, 542,111 views in 33 u)"
+    ]
+   },
+   {
+    "onderwerp": "delimitation",
+    "views_per_uur": 123104,
+    "kanalen": 4,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 255,020 views in 11 u)",
+     "Parliament Session Delimitation Bill News LIVE: संसद से LIVE | PM Modi | Rahul Gandhi | BJP (ABP NEWS, 597,480 views in 34 u)",
+     "Parliament Session Delimitation Bill News LIVE: संसद से LIVE | PM Modi | Rahul Gandhi | BJP (ABP NEWS, 443,332 views in 26 u)"
+    ]
+   },
+   {
+    "onderwerp": "gdp",
+    "views_per_uur": 119524,
+    "kanalen": 4,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 654,595 views in 14 u)",
+     "India GDP Growth Beats Expectations: How India Is Outpacing China | Indian Economy Ankit Avasthi Sir (Ankit Avasthi Insights, 233,275 views in 7 u)",
+     "TRUMP ADMITS INDIA'S ECONOMY IS GOOD | Shocking GDP Numbers Posted | By Prashant Dhawan (Adda247 Skills, 798,804 views in 25 u)"
+    ]
+   },
+   {
+    "onderwerp": "trump",
+    "views_per_uur": 116637,
+    "kanalen": 9,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [
+     "2026-11-25: Jensen Huang Is Back. How Trump Brought Him Back to Nvidia"
+    ],
+    "voorbeelden": [
+     "TRUMP ADMITS INDIA'S ECONOMY IS GOOD | Shocking GDP Numbers Posted | By Prashant Dhawan (Adda247 Skills, 798,804 views in 25 u)",
+     "'FURIOUS': Trump Accounts controversy takes UGLY turn (Fox Business, 458,182 views in 24 u)",
+     "Trump CRYPTO CRASHES As His Family Cashes In (Breaking Points, 264,314 views in 20 u)"
     ]
    },
    {
     "onderwerp": "bill",
-    "views_per_uur": 154455,
-    "kanalen": 6,
+    "views_per_uur": 115916,
+    "kanalen": 4,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [
@@ -415,80 +557,28 @@
      "2026-11-30: Short: Big Tech Is Spending $700 Billion on AI. For What?"
     ],
     "voorbeelden": [
-     "Delimitation Bill News LIVE: वोटिंग से पहले 183 सांसदों ने किया खेला!, राहुल का इशारा और...! | Hindi (ABP NEWS, 136,903 views in 5 u)",
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 75,520 views in 3 u)",
-     "Parliament Session Delimitation Bill News LIVE: संसद से LIVE | PM Modi | Rahul Gandhi | BJP (ABP NEWS, 422,972 views in 18 u)"
+     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 255,020 views in 11 u)",
+     "Parliament Session Delimitation Bill News LIVE: संसद से LIVE | PM Modi | Rahul Gandhi | BJP (ABP NEWS, 597,480 views in 34 u)",
+     "Parliament Session Delimitation Bill News LIVE: संसद से LIVE | PM Modi | Rahul Gandhi | BJP (ABP NEWS, 443,332 views in 26 u)"
     ]
    },
    {
     "onderwerp": "delimitation bill",
-    "views_per_uur": 154082,
-    "kanalen": 5,
+    "views_per_uur": 115916,
+    "kanalen": 4,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Delimitation Bill News LIVE: वोटिंग से पहले 183 सांसदों ने किया खेला!, राहुल का इशारा और...! | Hindi (ABP NEWS, 136,903 views in 5 u)",
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 75,520 views in 3 u)",
-     "Parliament Session Delimitation Bill News LIVE: संसद से LIVE | PM Modi | Rahul Gandhi | BJP (ABP NEWS, 422,972 views in 18 u)"
-    ]
-   },
-   {
-    "onderwerp": "1st december",
-    "views_per_uur": 144558,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 426,299 views in 6 u)",
-     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 448,231 views in 6 u)",
-     "Nifty Prediction & Sensex Analysis for Tomorrow & market news | 1st December 2026 | 📈🚀 (Marketguide Trading Academy, 51,687 views in 21 u)"
-    ]
-   },
-   {
-    "onderwerp": "trade",
-    "views_per_uur": 142762,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 448,231 views in 6 u)",
-     "First Trade 30th November 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 662,310 views in 20 u)",
-     "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz (CNBC Awaaz., 132,371 views in 6 u)"
-    ]
-   },
-   {
-    "onderwerp": "share",
-    "views_per_uur": 127812,
-    "kanalen": 5,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 448,231 views in 6 u)",
-     "First Trade 30th November 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 662,310 views in 20 u)",
-     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 67,749 views in 7 u)"
-    ]
-   },
-   {
-    "onderwerp": "zee",
-    "views_per_uur": 115285,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 448,231 views in 6 u)",
-     "First Trade 30th November 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 662,310 views in 20 u)",
-     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 67,749 views in 7 u)"
+     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 255,020 views in 11 u)",
+     "Parliament Session Delimitation Bill News LIVE: संसद से LIVE | PM Modi | Rahul Gandhi | BJP (ABP NEWS, 597,480 views in 34 u)",
+     "Parliament Session Delimitation Bill News LIVE: संसद से LIVE | PM Modi | Rahul Gandhi | BJP (ABP NEWS, 443,332 views in 26 u)"
     ]
    },
    {
     "onderwerp": "ipo",
-    "views_per_uur": 115062,
-    "kanalen": 17,
+    "views_per_uur": 92857,
+    "kanalen": 7,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [
@@ -497,369 +587,315 @@
      "2026-12-07: Short: SpaceX Stock Fell Below Its $135 IPO Price"
     ],
     "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 426,299 views in 6 u)",
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 75,520 views in 3 u)",
-     "The Dark Truth About Anthropic’s IPO (Cal Newport, 46,680 views in 20 u)"
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 654,595 views in 14 u)",
+     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 255,020 views in 11 u)",
+     "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्या असर? | RBI Listing Rule (Finance Gyani, 101,378 views in 10 u)"
     ]
    },
    {
-    "onderwerp": "first trade",
-    "views_per_uur": 113267,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 448,231 views in 6 u)",
-     "First Trade 30th November 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 662,310 views in 20 u)",
-     "🔴 First Trade Live Updates: Stock Market | Nifty Bank, Nifty News | Stock Market Update | CNBC Awaaz (CNBC Awaaz., 31,644 views in 4 u)"
-    ]
-   },
-   {
-    "onderwerp": "tata",
-    "views_per_uur": 102727,
-    "kanalen": 6,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 426,299 views in 6 u)",
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 75,520 views in 3 u)",
-     "BREAKING | Tata Sons' IPO Approved | Board Agrees To Take Steps To Comply With RBI Directives | LIVE (CNBC-TV18, 18,779 views in 11 u)"
-    ]
-   },
-   {
-    "onderwerp": "sons",
-    "views_per_uur": 98557,
-    "kanalen": 5,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 426,299 views in 6 u)",
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 75,520 views in 3 u)",
-     "Tata Sons Board Meets Today | US Tech stocks resume rally | APL Apollo Open offer in focus (moneycontrol, 11,435 views in 27 u)"
-    ]
-   },
-   {
-    "onderwerp": "tata sons",
-    "views_per_uur": 98557,
-    "kanalen": 5,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 426,299 views in 6 u)",
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 75,520 views in 3 u)",
-     "Tata Sons Board Meets Today | US Tech stocks resume rally | APL Apollo Open offer in focus (moneycontrol, 11,435 views in 27 u)"
-    ]
-   },
-   {
-    "onderwerp": "sons ipo",
-    "views_per_uur": 97061,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 426,299 views in 6 u)",
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 75,520 views in 3 u)"
-    ]
-   },
-   {
-    "onderwerp": "bjp",
-    "views_per_uur": 66168,
+    "onderwerp": "gdp growth",
+    "views_per_uur": 87971,
     "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 75,520 views in 3 u)",
-     "Parliament Session Delimitation Bill News LIVE: संसद से LIVE | PM Modi | Rahul Gandhi | BJP (ABP NEWS, 422,972 views in 18 u)",
-     "Parliament Session Delimitation Bill News LIVE: संसद से LIVE | PM Modi | Rahul Gandhi | BJP (ABP NEWS, 390,193 views in 26 u)"
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 654,595 views in 14 u)",
+     "India GDP Growth Beats Expectations: How India Is Outpacing China | Indian Economy Ankit Avasthi Sir (Ankit Avasthi Insights, 233,275 views in 7 u)",
+     "India’s 7.9% GDP Growth Sends a Powerful Message: The World’s Bright Spot! (TrendLok, 106,643 views in 25 u)"
     ]
    },
    {
-    "onderwerp": "aaj",
-    "views_per_uur": 52809,
-    "kanalen": 2,
+    "onderwerp": "sons",
+    "views_per_uur": 84733,
+    "kanalen": 4,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 1 December | Breaking (ABP NEWS, 226,297 views in 6 u)",
-     "Delimitation Bill News LIVE Update: परिसीमन बिल पर आर-पार आज | Lok Sabha | INDIA Bloc | Aaj Tak (Aaj Tak, 355,948 views in 23 u)"
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 654,595 views in 14 u)",
+     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 255,020 views in 11 u)",
+     "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्या असर? | RBI Listing Rule (Finance Gyani, 101,378 views in 10 u)"
     ]
    },
    {
-    "onderwerp": "nvidia",
-    "views_per_uur": 47496,
-    "kanalen": 21,
-    "in_nieuws": true,
-    "sterk": true,
-    "al_gedaan": [
-     "2026-11-19: The Man Who Built NVIDIA Just Walked Away",
-     "2026-11-19: Short: Nvidia Lost $1 Trillion While Making Record Money",
-     "2026-11-25: Jensen Huang Is Back. How Trump Brought Him Back to Nvidia",
-     "2026-11-25: Short: Jensen Huang Is Back. Nvidia Added $1 Trillion in One Day"
-    ],
-    "voorbeelden": [
-     "MUSK'S $3 TRILLION MEGA DEAL?🚨Nvidia Faces National Security Scrutiny | Stock Market Live (TraderTV Live, 112,940 views in 15 u)",
-     "Jon Stewart ROASTS Trump as Even FOX NEWS Sounds the ALARM Over Nvidia! (hott, 229,536 views in 33 u)",
-     "【NVIDIAの衝撃】米国株投資の「CEOリスク」徹底分析！トップ交代で株価はどう動く？／Tesla／Anthropic／Apple／Microsoft／Amazon《岡元兵八郎（ハッチ）×大川智宏》 (楽待 RAKUMACHI, 111,973 views in 21 u)"
-    ]
-   },
-   {
-    "onderwerp": "congress",
-    "views_per_uur": 43639,
-    "kanalen": 5,
+    "onderwerp": "tata",
+    "views_per_uur": 84733,
+    "kanalen": 4,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 75,520 views in 3 u)",
-     "JENSEN HUANG FACES CONGRESS! Market Crash or Christmas Rally? (Earn Your Leisure, 48,216 views in 4 u)",
-     "TECH STOCKS CLIMB AS BITCOIN STRUGGLES!🚨Jensen Set To Face Congress This Week| Stock Market Live (TraderTV Live, 32,151 views in 10 u)"
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 654,595 views in 14 u)",
+     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 255,020 views in 11 u)",
+     "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्या असर? | RBI Listing Rule (Finance Gyani, 101,378 views in 10 u)"
     ]
    },
    {
-    "onderwerp": "headlines",
-    "views_per_uur": 43283,
-    "kanalen": 2,
+    "onderwerp": "tata sons",
+    "views_per_uur": 84733,
+    "kanalen": 4,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 1 December | Breaking (ABP NEWS, 226,297 views in 6 u)",
-     "Delimitation | Headlines | தொகுதி மறுவரையறை மசோதாவுக்கு 371 எம்.பி.க்கள் ஆதரவு? (News18 Tamil Nadu, 166,319 views in 26 u)"
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 654,595 views in 14 u)",
+     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 255,020 views in 11 u)",
+     "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्या असर? | RBI Listing Rule (Finance Gyani, 101,378 views in 10 u)"
+    ]
+   },
+   {
+    "onderwerp": "sons ipo",
+    "views_per_uur": 84733,
+    "kanalen": 4,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026 (CNBC Awaaz., 654,595 views in 14 u)",
+     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 255,020 views in 11 u)",
+     "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्या असर? | RBI Listing Rule (Finance Gyani, 101,378 views in 10 u)"
+    ]
+   },
+   {
+    "onderwerp": "india",
+    "views_per_uur": 80893,
+    "kanalen": 7,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "India GDP Growth Beats Expectations: How India Is Outpacing China | Indian Economy Ankit Avasthi Sir (Ankit Avasthi Insights, 233,275 views in 7 u)",
+     "Delimitation Bill News LIVE Update: परिसीमन बिल पर आर-पार आज | Lok Sabha | INDIA Bloc | Aaj Tak (Aaj Tak, 401,368 views in 30 u)",
+     "India Big News Market Impact Explained, Gold price fall Gold Loan Alert! (DAY TRADER తెలుగు, 303,515 views in 25 u)"
     ]
    }
   ],
   "top_videos": [
    {
-    "id": "698jj_NgLV4",
-    "titel": "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026",
-    "kanaal": "CNBC Awaaz.",
-    "views": 426299,
-    "per_uur": 72459,
-    "uren_oud": 6,
-    "short": false
-   },
-   {
     "id": "TPPZub3QdL4",
     "titel": "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
     "kanaal": "Zee Business",
-    "views": 448231,
-    "per_uur": 69598,
-    "uren_oud": 6,
+    "views": 616649,
+    "per_uur": 146572,
+    "uren_oud": 4,
     "short": false
    },
    {
-    "id": "wqRUTlDgdIo",
-    "titel": "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 1 December | Breaking",
-    "kanaal": "ABP NEWS",
-    "views": 226297,
-    "per_uur": 36990,
-    "uren_oud": 6,
+    "id": "698jj_NgLV4",
+    "titel": "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO GDP Growth | 1st December 2026",
+    "kanaal": "CNBC Awaaz.",
+    "views": 654595,
+    "per_uur": 48015,
+    "uren_oud": 14,
     "short": false
+   },
+   {
+    "id": "xfq4mg6qwko",
+    "titel": "Iran's top security official issues stark warning to US",
+    "kanaal": "CNN",
+    "views": 1160118,
+    "per_uur": 45458,
+    "uren_oud": 26,
+    "short": false
+   },
+   {
+    "id": "ZnWafsytnN4",
+    "titel": "Breaking News | கூட்டணி முடிவை அறிவித்தார் மு.க.ஸ்டாலின் | DMK alliance decision MK Stalin speech",
+    "kanaal": "News18 Tamil Nadu",
+    "views": 1112407,
+    "per_uur": 42919,
+    "uren_oud": 26,
+    "short": true
+   },
+   {
+    "id": "igASJQellBE",
+    "titel": "India GDP Growth Beats Expectations: How India Is Outpacing China | Indian Economy Ankit Avasthi Sir",
+    "kanaal": "Ankit Avasthi Insights",
+    "views": 233275,
+    "per_uur": 35760,
+    "uren_oud": 7,
+    "short": false
+   },
+   {
+    "id": "gCTf3VGye0o",
+    "titel": "নিজের জীবন বাঁচানো মহিলাকে অপমান করল Billionaire!",
+    "kanaal": "Follower House ",
+    "views": 366571,
+    "per_uur": 33610,
+    "uren_oud": 11,
+    "short": true
+   },
+   {
+    "id": "M6U3ss3S1uE",
+    "titel": "TRUMP ADMITS INDIA'S ECONOMY IS GOOD | Shocking GDP Numbers Posted | By Prashant Dhawan",
+    "kanaal": "Adda247 Skills",
+    "views": 798804,
+    "per_uur": 31553,
+    "uren_oud": 25,
+    "short": false
+   },
+   {
+    "id": "vj0x4QEkULw",
+    "titel": "She Ran Away from Her Adoptive Parents and Discovered She Was the Lost Daughter of a Billionaire!",
+    "kanaal": "CineNusa",
+    "views": 724719,
+    "per_uur": 29096,
+    "uren_oud": 25,
+    "short": true
    },
    {
     "id": "vID7btNMGQ4",
     "titel": "First Trade 30th November 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
     "kanaal": "Zee Business",
-    "views": 662310,
-    "per_uur": 32605,
-    "uren_oud": 20,
-    "short": false
-   },
-   {
-    "id": "XtNkHHx4htU",
-    "titel": "Delimitation Bill News LIVE: वोटिंग से पहले 183 सांसदों ने किया खेला!, राहुल का इशारा और...! | Hindi",
-    "kanaal": "ABP NEWS",
-    "views": 136903,
-    "per_uur": 28179,
-    "uren_oud": 5,
-    "short": false
-   },
-   {
-    "id": "pkEt2ppXcJ0",
-    "titel": "'FURIOUS': Trump Accounts controversy takes UGLY turn",
-    "kanaal": "Fox Business",
-    "views": 451385,
-    "per_uur": 27093,
-    "uren_oud": 17,
+    "views": 664057,
+    "per_uur": 23663,
+    "uren_oud": 28,
     "short": false
    },
    {
     "id": "h9eQ25PyZkI",
     "titel": "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026",
     "kanaal": "Prabhjot Speaks",
-    "views": 75520,
-    "per_uur": 24602,
-    "uren_oud": 3,
+    "views": 255020,
+    "per_uur": 23570,
+    "uren_oud": 11,
     "short": true
    },
    {
-    "id": "L65gFlGW7m8",
-    "titel": "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz",
-    "kanaal": "CNBC Awaaz.",
-    "views": 132371,
-    "per_uur": 23607,
-    "uren_oud": 6,
+    "id": "woY3JQCbFYQ",
+    "titel": "Final Trade 1st December 2026 | बनाएं आखिरी डेढ़ घंटे में कमाई की स्ट्रैटेजी #AnilSinghvi के साथ...",
+    "kanaal": "Zee Business",
+    "views": 105009,
+    "per_uur": 22975,
+    "uren_oud": 5,
     "short": false
    },
    {
-    "id": "RRWKyOXqOL0",
-    "titel": "Parliament Session Delimitation Bill News LIVE: संसद से LIVE | PM Modi | Rahul Gandhi | BJP",
+    "id": "Lv26uh82ZGY",
+    "titel": "Priyanka Gandhi Viral : PM Modi के करीबी मंत्री से क्या बात कर रही Priyanka Gandhi #shorts #congress",
     "kanaal": "ABP NEWS",
-    "views": 422972,
-    "per_uur": 23434,
-    "uren_oud": 18,
-    "short": false
-   },
-   {
-    "id": "KKFFxJTwC3g",
-    "titel": "Stock Market Timings Changed! Market to Open at Night? Big Update",
-    "kanaal": "Dr. Mukul Agrawal : Stock Market Coach",
-    "views": 377903,
-    "per_uur": 19950,
-    "uren_oud": 19,
-    "short": false
-   },
-   {
-    "id": "BJrXCrR_IWQ",
-    "titel": "Delimitation Bill News LIVE Update: परिसीमन बिल पर आर-पार आज | Lok Sabha | INDIA Bloc | Aaj Tak",
-    "kanaal": "Aaj Tak",
-    "views": 355948,
-    "per_uur": 15819,
+    "views": 435461,
+    "per_uur": 19078,
     "uren_oud": 23,
+    "short": true
+   },
+   {
+    "id": "pkEt2ppXcJ0",
+    "titel": "'FURIOUS': Trump Accounts controversy takes UGLY turn",
+    "kanaal": "Fox Business",
+    "views": 458182,
+    "per_uur": 18770,
+    "uren_oud": 24,
+    "short": false
+   },
+   {
+    "id": "eSr9y8Hm7tk",
+    "titel": "Nifty and Sensex live stream | nifty live | INDIAN MARKET LIVE STREAM | WITH SANDEEP SIR #nifty",
+    "kanaal": "Tradevix Sebi Registered",
+    "views": 105670,
+    "per_uur": 17848,
+    "uren_oud": 6,
     "short": false
    },
    {
     "id": "i0qOR7gVeLk",
     "titel": "Parliament Session Delimitation Bill News LIVE: संसद से LIVE | PM Modi | Rahul Gandhi | BJP",
     "kanaal": "ABP NEWS",
-    "views": 390193,
-    "per_uur": 15038,
+    "views": 597480,
+    "per_uur": 17731,
+    "uren_oud": 34,
+    "short": false
+   },
+   {
+    "id": "2uwkY8FEdac",
+    "titel": "How Billionaires Avoid Paying Taxes 😳",
+    "kanaal": "Trevor Noah",
+    "views": 257443,
+    "per_uur": 17259,
+    "uren_oud": 15,
+    "short": true
+   },
+   {
+    "id": "RRWKyOXqOL0",
+    "titel": "Parliament Session Delimitation Bill News LIVE: संसद से LIVE | PM Modi | Rahul Gandhi | BJP",
+    "kanaal": "ABP NEWS",
+    "views": 443332,
+    "per_uur": 17184,
     "uren_oud": 26,
     "short": false
    },
    {
-    "id": "mNDb3RarKCw",
-    "titel": "'NEW REGULATIONS': Mamdani used Black Friday to TARGET Amazon",
-    "kanaal": "Fox Business",
-    "views": 208615,
-    "per_uur": 13316,
-    "uren_oud": 16,
+    "id": "W0ivmgkFuwU",
+    "titel": "YOU CAN'T BUY MY LOVE | EPISODE 1 – Billionaire vs. Poor Vendor #aigenerated #billionaire #vendor",
+    "kanaal": "GREMIVERSE AI",
+    "views": 542111,
+    "per_uur": 16253,
+    "uren_oud": 33,
+    "short": true
+   },
+   {
+    "id": "KKFFxJTwC3g",
+    "titel": "Stock Market Timings Changed! Market to Open at Night? Big Update",
+    "kanaal": "Dr. Mukul Agrawal : Stock Market Coach",
+    "views": 414204,
+    "per_uur": 15518,
+    "uren_oud": 27,
     "short": false
    },
    {
-    "id": "oaht5Ipe1V4",
-    "titel": "Rahul Gandhi on Delimitation Bill Voting Breaking News LIVE: राहुल गांधी ने तोड़ी चुप्पी, बड़ा ऐलान!",
-    "kanaal": "ABP NEWS",
-    "views": 220088,
-    "per_uur": 12773,
-    "uren_oud": 17,
-    "short": false
+    "id": "NHW7SIWgG3k",
+    "titel": "CEO Miliarder Menyamar Menjadi Tukang Buah #drama #ceo #viral",
+    "kanaal": "Sira Marama",
+    "views": 483787,
+    "per_uur": 15069,
+    "uren_oud": 32,
+    "short": true
    },
    {
-    "id": "nPNMJ5P6mR4",
-    "titel": "JENSEN HUANG FACES CONGRESS! Market Crash or Christmas Rally?",
-    "kanaal": "Earn Your Leisure",
-    "views": 48216,
-    "per_uur": 12366,
-    "uren_oud": 4,
-    "short": false
-   },
-   {
-    "id": "tynO4RZybR0",
-    "titel": "甲骨文炸了！推倒美股崩盤第一張骨牌！違約率狂飆23%、資料中心損失72%！華爾街撤資、散戶逃命上演世紀大逃殺！【#環球大戰線】20261130-P1 葉思敏 楊永明 王尚智 呂禮詩",
-    "kanaal": "寰宇新聞 頻道",
-    "views": 205765,
-    "per_uur": 11328,
-    "uren_oud": 18,
-    "short": false
-   },
-   {
-    "id": "6GrkREweT3A",
-    "titel": "Big Breaking on Delimitation Bill Voting LIVE Updates: पलट गए आंकड़े! | Rahul | Akhilesh | Amit Shah",
-    "kanaal": "ABP NEWS",
-    "views": 186963,
-    "per_uur": 10899,
-    "uren_oud": 17,
-    "short": false
-   },
-   {
-    "id": "4camebv1kgI",
-    "titel": "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz",
-    "kanaal": "Zee Business",
-    "views": 67749,
-    "per_uur": 10420,
+    "id": "hsR1kWEAKTY",
+    "titel": "Biggest property price plunge in 40 years lifts recession risk | The Business | ABC NEWS",
+    "kanaal": "ABC News (Australia)",
+    "views": 99264,
+    "per_uur": 13858,
     "uren_oud": 7,
     "short": false
    },
    {
-    "id": "6guk5ACOfMA",
-    "titel": "🔴 First Trade Live Updates: Stock Market | Nifty Bank, Nifty News | Stock Market Update | CNBC Awaaz",
-    "kanaal": "CNBC Awaaz.",
-    "views": 31644,
-    "per_uur": 8399,
-    "uren_oud": 4,
+    "id": "ja1h2MD8XBk",
+    "titel": "Trump CRYPTO CRASHES As His Family Cashes In",
+    "kanaal": "Breaking Points",
+    "views": 264314,
+    "per_uur": 13275,
+    "uren_oud": 20,
     "short": false
    },
    {
-    "id": "GlN-MeBgflA",
-    "titel": "Sandeep Chaudhary :  Sharad Pawar के परिवार में कलह हुई | Delimitation Bill #shorts",
-    "kanaal": "ABP NEWS",
-    "views": 238916,
-    "per_uur": 7989,
+    "id": "BJrXCrR_IWQ",
+    "titel": "Delimitation Bill News LIVE Update: परिसीमन बिल पर आर-पार आज | Lok Sabha | INDIA Bloc | Aaj Tak",
+    "kanaal": "Aaj Tak",
+    "views": 401368,
+    "per_uur": 13268,
     "uren_oud": 30,
-    "short": true
-   },
-   {
-    "id": "lk6qN08WcqI",
-    "titel": "Viral Shorts : 55 करोड़ से 140 करोड़ हुई आबादी, लेकिन नहीं बढ़ीं सीटें #delimitation  #short",
-    "kanaal": "ABP NEWS",
-    "views": 302136,
-    "per_uur": 7970,
-    "uren_oud": 38,
-    "short": true
-   },
-   {
-    "id": "P1QX6hx4wR0",
-    "titel": "【米国株】今回の急落は1998年型。LTCM危機の後に起きた急反発と、2027年に向けた3つのシナリオ",
-    "kanaal": "江守哲の米国株投資チャンネル",
-    "views": 175714,
-    "per_uur": 7927,
-    "uren_oud": 22,
     "short": false
    },
    {
-    "id": "1Ss6yC5ZknU",
-    "titel": "MUSK'S $3 TRILLION MEGA DEAL?🚨Nvidia Faces National Security Scrutiny | Stock Market Live",
-    "kanaal": "TraderTV Live",
-    "views": 112940,
-    "per_uur": 7521,
-    "uren_oud": 15,
+    "id": "hZfkt4EZ1qI",
+    "titel": "The Trump Crypto Empire Is Falling Apart",
+    "kanaal": "The Bulwark",
+    "views": 490447,
+    "per_uur": 12654,
+    "uren_oud": 39,
     "short": false
    },
    {
-    "id": "Aas0msHFuAg",
-    "titel": "Iran used Starlink to attack US forces: Report",
-    "kanaal": "Fox News",
-    "views": 264258,
-    "per_uur": 7208,
-    "uren_oud": 37,
-    "short": true
-   },
-   {
-    "id": "TmRGbVzOKh0",
-    "titel": "Jon Stewart ROASTS Trump as Even FOX NEWS Sounds the ALARM Over Nvidia!",
-    "kanaal": "hott",
-    "views": 229536,
-    "per_uur": 6923,
-    "uren_oud": 33,
-    "short": true
+    "id": "QJb2ebeFXcc",
+    "titel": "India Big News Market Impact Explained, Gold price fall Gold Loan Alert!",
+    "kanaal": "DAY TRADER తెలుగు",
+    "views": 303515,
+    "per_uur": 12327,
+    "uren_oud": 25,
+    "short": false
    }
   ],
   "kanalen_zoals_wij": [
@@ -867,169 +903,169 @@
     "id": "HogW-SBsYE4",
     "titel": "Volkswagen is in Serious Crisis",
     "kanaal": "ColdFusion",
-    "views": 530674,
-    "uren_oud": 17,
-    "per_uur": 30819,
-    "keer_gewoon": 21.8,
+    "views": 645260,
+    "uren_oud": 25,
+    "per_uur": 25842,
+    "keer_gewoon": 18.4,
     "uitschieter": true
    },
    {
     "id": "-3FrLOvXHY8",
     "titel": "The Only Economic Variable That Matters (to most people)",
     "kanaal": "How Money Works",
-    "views": 325998,
-    "uren_oud": 17,
-    "per_uur": 18792,
-    "keer_gewoon": 20.7,
+    "views": 352934,
+    "uren_oud": 25,
+    "per_uur": 14062,
+    "keer_gewoon": 15.5,
     "uitschieter": true
    },
    {
     "id": "4hPRHFTY08I",
     "titel": "AI Is Speedrunning India's Economic Demise",
     "kanaal": "Economics Explained",
-    "views": 1974673,
-    "uren_oud": 137,
-    "per_uur": 14414,
-    "keer_gewoon": 13.1,
+    "views": 1994900,
+    "uren_oud": 145,
+    "per_uur": 13782,
+    "keer_gewoon": 12.8,
     "uitschieter": true
    },
    {
     "id": "qV-JDd4V41k",
     "titel": "Why Xbox is Dying",
     "kanaal": "ColdFusion",
-    "views": 1060255,
-    "uren_oud": 67,
-    "per_uur": 15938,
-    "keer_gewoon": 11.3,
-    "uitschieter": true
-   },
-   {
-    "id": "mEjs368IjXE",
-    "titel": "It’s Over…I’m Finally Selling My House",
-    "kanaal": "Graham Stephan",
-    "views": 223546,
-    "uren_oud": 10,
-    "per_uur": 21988,
-    "keer_gewoon": 9.2,
-    "uitschieter": true
-   },
-   {
-    "id": "Z-rVf-35xZA",
-    "titel": "The World's Fastest-Growing Economy Is Really Weird",
-    "kanaal": "Economics Explained",
-    "views": 372031,
-    "uren_oud": 38,
-    "per_uur": 9794,
-    "keer_gewoon": 8.9,
+    "views": 1082032,
+    "uren_oud": 74,
+    "per_uur": 14569,
+    "keer_gewoon": 10.4,
     "uitschieter": true
    },
    {
     "id": "Twk1VhXwxRI",
     "titel": "Why The Market (actually) Cared So Much About Jensen Huang's Return",
     "kanaal": "How Money Works",
-    "views": 643162,
-    "uren_oud": 80,
-    "per_uur": 8014,
-    "keer_gewoon": 8.8,
+    "views": 652259,
+    "uren_oud": 88,
+    "per_uur": 7412,
+    "keer_gewoon": 8.2,
+    "uitschieter": true
+   },
+   {
+    "id": "Z-rVf-35xZA",
+    "titel": "The World's Fastest-Growing Economy Is Really Weird",
+    "kanaal": "Economics Explained",
+    "views": 383470,
+    "uren_oud": 46,
+    "per_uur": 8385,
+    "keer_gewoon": 7.8,
+    "uitschieter": true
+   },
+   {
+    "id": "mEjs368IjXE",
+    "titel": "It’s Over…I’m Finally Selling My House",
+    "kanaal": "Graham Stephan",
+    "views": 269450,
+    "uren_oud": 18,
+    "per_uur": 15039,
+    "keer_gewoon": 6.5,
     "uitschieter": true
    },
    {
     "id": "UWvObtGg6Rk",
     "titel": "The Real Reason NVIDIA’s Board Folded",
     "kanaal": "ColdFusion",
-    "views": 1093255,
-    "uren_oud": 135,
-    "per_uur": 8116,
-    "keer_gewoon": 5.7,
-    "uitschieter": true
-   },
-   {
-    "id": "IlTHGU-zoj8",
-    "titel": "SELL STOCKS NOW or buy",
-    "kanaal": "Meet Kevin",
-    "views": 90052,
-    "uren_oud": 14,
-    "per_uur": 6503,
-    "keer_gewoon": 4.4,
-    "uitschieter": true
-   },
-   {
-    "id": "suA21sZrItg",
-    "titel": "Major Bank *JUST* Collapsed",
-    "kanaal": "Meet Kevin",
-    "views": 475486,
-    "uren_oud": 73,
-    "per_uur": 6518,
-    "keer_gewoon": 4.4,
-    "uitschieter": true
-   },
-   {
-    "id": "nrCgxDSiNLc",
-    "titel": "Friday's Major Bank Failure was WORSE than Thought.",
-    "kanaal": "Meet Kevin",
-    "views": 182212,
-    "uren_oud": 33,
-    "per_uur": 5572,
-    "keer_gewoon": 3.7,
+    "views": 1097993,
+    "uren_oud": 142,
+    "per_uur": 7707,
+    "keer_gewoon": 5.5,
     "uitschieter": true
    },
    {
     "id": "nQD2-_ohYBE",
     "titel": "China’s Luxury Megastores: So Big, They Look Like Warehouses | WSJ",
     "kanaal": "The Wall Street Journal",
-    "views": 1088000,
-    "uren_oud": 85,
-    "per_uur": 12774,
-    "keer_gewoon": 3.6,
+    "views": 1106068,
+    "uren_oud": 93,
+    "per_uur": 11903,
+    "keer_gewoon": 3.5,
+    "uitschieter": true
+   },
+   {
+    "id": "UCoZt1sCgjA",
+    "titel": "The First Domino *JUST* Fell.",
+    "kanaal": "Meet Kevin",
+    "views": 9695,
+    "uren_oud": 1,
+    "per_uur": 8031,
+    "keer_gewoon": 3.1,
     "uitschieter": true
    },
    {
     "id": "W3SW67r-qgk",
     "titel": "How AI Data Centers Are Causing A Shortage Of Construction Workers And Raising Prices",
     "kanaal": "CNBC",
-    "views": 356102,
-    "uren_oud": 64,
-    "per_uur": 5550,
-    "keer_gewoon": 3.1,
-    "uitschieter": true
-   },
-   {
-    "id": "afc4zrgEee4",
-    "titel": "We're Back.",
-    "kanaal": "Meet Kevin",
-    "views": 59235,
-    "uren_oud": 15,
-    "per_uur": 3921,
-    "keer_gewoon": 2.6,
+    "views": 363733,
+    "uren_oud": 72,
+    "per_uur": 5058,
+    "keer_gewoon": 2.9,
     "uitschieter": true
    },
    {
     "id": "LIQXGtPzxBA",
     "titel": "It's Not Just You: Why Everything You Buy Sucks Now",
     "kanaal": "CNBC Make It",
-    "views": 359924,
-    "uren_oud": 88,
-    "per_uur": 4083,
-    "keer_gewoon": 2.4,
+    "views": 371875,
+    "uren_oud": 96,
+    "per_uur": 3877,
+    "keer_gewoon": 2.3,
     "uitschieter": true
    },
    {
     "id": "vPejm76LYls",
     "titel": "Delivery apps are drowning in AI slop...",
     "kanaal": "Logically Answered",
-    "views": 55203,
-    "uren_oud": 83,
-    "per_uur": 664,
-    "keer_gewoon": 2.3,
+    "views": 55907,
+    "uren_oud": 91,
+    "per_uur": 615,
+    "keer_gewoon": 2.2,
+    "uitschieter": true
+   },
+   {
+    "id": "suA21sZrItg",
+    "titel": "Major Bank *JUST* Collapsed",
+    "kanaal": "Meet Kevin",
+    "views": 475886,
+    "uren_oud": 81,
+    "per_uur": 5897,
+    "keer_gewoon": 2.2,
     "uitschieter": true
    },
    {
     "id": "z9Cd0WqlFwQ",
     "titel": "I Make $323K/Year In DC – And Spend Less Than $20K/Year",
     "kanaal": "CNBC Make It",
-    "views": 402731,
-    "uren_oud": 134,
-    "per_uur": 3002,
+    "views": 406038,
+    "uren_oud": 142,
+    "per_uur": 2861,
+    "keer_gewoon": 1.7,
+    "uitschieter": false
+   },
+   {
+    "id": "IlTHGU-zoj8",
+    "titel": "SELL STOCKS NOW or buy",
+    "kanaal": "Meet Kevin",
+    "views": 97529,
+    "uren_oud": 22,
+    "per_uur": 4516,
+    "keer_gewoon": 1.7,
+    "uitschieter": false
+   },
+   {
+    "id": "nrCgxDSiNLc",
+    "titel": "Friday's Major Bank Failure was WORSE than Thought.",
+    "kanaal": "Meet Kevin",
+    "views": 184273,
+    "uren_oud": 40,
+    "per_uur": 4556,
     "keer_gewoon": 1.7,
     "uitschieter": false
    },
@@ -1037,29 +1073,29 @@
     "id": "fEd-Zo4SooU",
     "titel": "The Cult $3K Hit That Upended Watchmaking’s Boldest Brand | WSJ Coveted",
     "kanaal": "The Wall Street Journal",
-    "views": 51278,
-    "uren_oud": 12,
-    "per_uur": 4396,
-    "keer_gewoon": 1.2,
+    "views": 67546,
+    "uren_oud": 19,
+    "per_uur": 3479,
+    "keer_gewoon": 1.0,
     "uitschieter": false
    },
    {
     "id": "EmcSeYrO7Eo",
     "titel": "Jensen Huang’s Nvidia Ouster and Return: What Actually Happened | WSJ",
     "kanaal": "The Wall Street Journal",
-    "views": 469774,
-    "uren_oud": 128,
-    "per_uur": 3656,
+    "views": 484934,
+    "uren_oud": 136,
+    "per_uur": 3560,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
    {
-    "id": "AXzPn8X7nh0",
-    "titel": "Elon Musk NEW Speech JUST left them SPEECHLESS",
+    "id": "afc4zrgEee4",
+    "titel": "We're Back.",
     "kanaal": "Meet Kevin",
-    "views": 113758,
-    "uren_oud": 76,
-    "per_uur": 1492,
+    "views": 60186,
+    "uren_oud": 23,
+    "per_uur": 2633,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -1067,59 +1103,49 @@
     "id": "zzKlEGCLXvc",
     "titel": "The Crash Is The Plan",
     "kanaal": "Andrei Jikh",
-    "views": 554494,
-    "uren_oud": 11,
-    "per_uur": 49661,
+    "views": 731992,
+    "uren_oud": 19,
+    "per_uur": 38698,
     "keer_gewoon": 1.0,
-    "uitschieter": false
-   },
-   {
-    "id": "AXiZXG365tI",
-    "titel": "The 1962 Crash is Happening AGAIN.",
-    "kanaal": "Meet Kevin",
-    "views": 90076,
-    "uren_oud": 78,
-    "per_uur": 1154,
-    "keer_gewoon": 0.8,
-    "uitschieter": false
-   },
-   {
-    "id": "Ufx_lTaCwLA",
-    "titel": "WARNING: The Next 10 Days.",
-    "kanaal": "Meet Kevin",
-    "views": 85259,
-    "uren_oud": 85,
-    "per_uur": 1009,
-    "keer_gewoon": 0.7,
     "uitschieter": false
    },
    {
     "id": "uKiAh7zMgJM",
     "titel": "Why Chornobyl’s $1.5B Nuclear Structure Is No Longer Secure | WSJ",
     "kanaal": "The Wall Street Journal",
-    "views": 335034,
-    "uren_oud": 157,
-    "per_uur": 2130,
+    "views": 348320,
+    "uren_oud": 165,
+    "per_uur": 2110,
     "keer_gewoon": 0.6,
     "uitschieter": false
    },
    {
-    "id": "wa6K77ohfIc",
-    "titel": "OMG what's HAPPENING? buyin' the dip",
+    "id": "AXzPn8X7nh0",
+    "titel": "Elon Musk NEW Speech JUST left them SPEECHLESS",
     "kanaal": "Meet Kevin",
-    "views": 79677,
+    "views": 114257,
+    "uren_oud": 84,
+    "per_uur": 1361,
+    "keer_gewoon": 0.5,
+    "uitschieter": false
+   },
+   {
+    "id": "AXiZXG365tI",
+    "titel": "The 1962 Crash is Happening AGAIN.",
+    "kanaal": "Meet Kevin",
+    "views": 90536,
     "uren_oud": 86,
-    "per_uur": 922,
-    "keer_gewoon": 0.6,
+    "per_uur": 1055,
+    "keer_gewoon": 0.4,
     "uitschieter": false
    },
    {
-    "id": "yQZeTqUGleI",
-    "titel": "it's starting",
+    "id": "Ufx_lTaCwLA",
+    "titel": "WARNING: The Next 10 Days.",
     "kanaal": "Meet Kevin",
-    "views": 52666,
-    "uren_oud": 85,
-    "per_uur": 621,
+    "views": 85395,
+    "uren_oud": 92,
+    "per_uur": 925,
     "keer_gewoon": 0.4,
     "uitschieter": false
    },
@@ -1127,29 +1153,39 @@
     "id": "_dOANeJ0zPs",
     "titel": "Why America’s Food Banks Are In Crisis",
     "kanaal": "CNBC",
-    "views": 80807,
-    "uren_oud": 160,
-    "per_uur": 505,
+    "views": 81671,
+    "uren_oud": 168,
+    "per_uur": 486,
     "keer_gewoon": 0.3,
     "uitschieter": false
    },
    {
-    "id": "DO-eWNkpcHs",
-    "titel": "Survive the Jobpocalypse: Step by Step.",
+    "id": "yQZeTqUGleI",
+    "titel": "it's starting",
     "kanaal": "Meet Kevin",
-    "views": 35267,
-    "uren_oud": 82,
-    "per_uur": 430,
-    "keer_gewoon": 0.3,
+    "views": 52775,
+    "uren_oud": 93,
+    "per_uur": 570,
+    "keer_gewoon": 0.2,
     "uitschieter": false
    },
    {
     "id": "T9tN5Pev0PA",
     "titel": "How the Office Became One of the Worst Places to Actually Do Work",
     "kanaal": "The Wall Street Journal",
-    "views": 5732,
-    "uren_oud": 12,
-    "per_uur": 475,
+    "views": 7174,
+    "uren_oud": 20,
+    "per_uur": 362,
+    "keer_gewoon": 0.1,
+    "uitschieter": false
+   },
+   {
+    "id": "DO-eWNkpcHs",
+    "titel": "Survive the Jobpocalypse: Step by Step.",
+    "kanaal": "Meet Kevin",
+    "views": 35427,
+    "uren_oud": 90,
+    "per_uur": 394,
     "keer_gewoon": 0.1,
     "uitschieter": false
    },
@@ -1157,9 +1193,9 @@
     "id": "tOmOUC0zilc",
     "titel": "Jensen Huang, Trump and the 11 Days That Rocked Nvidia",
     "kanaal": "The Wall Street Journal",
-    "views": 15562,
-    "uren_oud": 112,
-    "per_uur": 139,
+    "views": 15649,
+    "uren_oud": 119,
+    "per_uur": 131,
     "keer_gewoon": 0.0,
     "uitschieter": false
    }
@@ -2094,7 +2130,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 15:33)"
+   "tekst": "draait nu (2026-12-01 16:03)"
   },
   {
    "naam": "Git",
@@ -2119,7 +2155,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 15:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2136,8 +2172,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 15:33",
-   "volgende": "2026-12-01 16:03"
+   "laatst": "2026-12-01 16:03",
+   "volgende": "2026-12-01 16:33"
   },
   "hype": {
    "aan": true,
@@ -2151,8 +2187,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 15:18",
-   "volgende": "2026-12-01 15:48"
+   "laatst": "2026-12-01 15:48",
+   "volgende": "2026-12-01 16:18"
   },
   "titels": {
    "aan": true,
@@ -2488,7 +2524,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 1023,
+  "geheugen_mb": 1028,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2667,23 +2703,23 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-01 15:33",
+   "tijd": "2026-12-01 16:03",
    "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 15:33",
+   "tijd": "2026-12-01 16:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 15:33",
+   "tijd": "2026-12-01 16:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 15:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-01 16:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4864,15 +4900,15 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 15:34",
+  "bijgewerkt": "2026-12-01 16:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 9120723,
-    "week": 299355419,
+    "5uur": 10557774,
+    "week": 300792470,
     "per_dag": {
      "Sun 29-11": 51911589,
-     "Tue 01-12": 28511912,
+     "Tue 01-12": 29948963,
      "Sat 28-11": 31685547,
      "Tue 24-11": 22803179,
      "Wed 25-11": 20919861,
@@ -4882,7 +4918,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 52051,
+    "stap_kost": 50390,
     "naam": "hoofd",
     "week_reset": ""
    }
