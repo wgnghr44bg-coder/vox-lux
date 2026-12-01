@@ -75,8 +75,8 @@ for k, (sp, sc, z) in enumerate(regels):
 t = 0.3; delen = [np.zeros(int(t * SR), np.float32)]; tijden = []
 for k, ((sp, sc, z), c) in enumerate(zip(regels, clips)):
     tijden.append([round(t, 3), round(t + len(c) / SR, 3), z, sc, sp])
-    p = 0.35 if k + 1 < len(regels) and regels[k + 1][0] != sp else 0.45
-    if z.endswith("?") and sp == "N": p = 0.8
+    p = 0.24 if k + 1 < len(regels) and regels[k + 1][0] != sp else 0.32   # 1 dec: korter, short moet onder 42 s
+    if z.endswith("?") and sp == "N": p = 0.6
     if k + 1 == len(regels): p = 1.2
     p = max(p, STILTE.get(k, 0))
     delen += [c, np.zeros(int(p * SR), np.float32)]; t += len(c) / SR + p
