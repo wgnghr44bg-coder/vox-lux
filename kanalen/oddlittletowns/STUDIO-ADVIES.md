@@ -76,3 +76,6 @@ Let op: er bestaat al een klein kanaal "The Block Towns" ("In This World, EVERYT
 - **Tijd:** publiek vooral VS. Doordeweeks 19:00-22:00 NL, weekend 16:00-19:00 NL. Elke dag hetzelfde venster is genoeg, niet op de minuut.
 - **Lang:** ja, compilaties van 4-8 Shorts als verhalenbundel van 3-5 min; 1x per week (of per 2 weken), vrijdagmiddag/zaterdag (17:00-20:00 NL). Later 7-10 min proberen als de kijkers blijven.
 - **Groei:** premisse in frame 1 + directe zin ("In this town, everyone ... except me"); elke 15 s een wending, escalatie of nieuwe vraag; kort einde of loop; terugkerende elementen (vaste verteller, vaste regels/figuren) zodat mensen abonneren; een vraag bij het verhaal vastzetten in de reacties.
+
+## TikTok-lessen
+(nog leeg: de maandag-Studio-ronde vult dit uit de TikTok Studio-cijfers)

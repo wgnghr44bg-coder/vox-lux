@@ -137,3 +137,6 @@ De automaat kiest hier bovenaan als er geen groter nieuws is. Altijd eerst de fe
 - **Opbouw:**
   - Logo linksboven weg.
   - Geen harde 50/50-scheiding: laat het onderwerp over het midden reiken, met de tekst er strak naast of deels achter.
+
+## TikTok-lessen
+(nog leeg: de maandag-Studio-ronde vult dit uit de TikTok Studio-cijfers)

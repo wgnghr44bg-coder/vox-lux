@@ -183,3 +183,6 @@ Eerste 4 uur per short:
 - Geld- en tijdscenario's die uit de hand lopen: NVIDIA, Black Friday.
 - Game-mechanieken in het echt en gekke dieren.
 - Eind november snel meer interesse in kerst en oud & nieuw.
+
+## TikTok-lessen
+(nog leeg: de maandag-Studio-ronde vult dit uit de TikTok Studio-cijfers)

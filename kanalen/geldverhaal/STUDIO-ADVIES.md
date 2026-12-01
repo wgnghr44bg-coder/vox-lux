@@ -10,3 +10,6 @@
 3. Why Do Escalators Have Brushes on the Sides?
 4. How Do Steel Ships Float?
 - Studio 1 dec: Plane Windows-script sterk (vraag, belofte "and it's a scary one", jaartal 1954, heldere uitleg): die opbouw aanhouden. Tijd 19:00 strak aanhouden.
+
+## TikTok-lessen
+(nog leeg: de maandag-Studio-ronde vult dit uit de TikTok Studio-cijfers)
