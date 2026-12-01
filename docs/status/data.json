@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 12:03",
+ "bijgewerkt": "2026-12-01 12:33",
  "kanalen": {
   "weken": [
    {
@@ -75,7 +75,16 @@
      },
      {
       "datum": "2026-12-02",
-      "items": []
+      "items": [
+       {
+        "kanaal": "BlackswanVault",
+        "datum": "2026-12-02",
+        "tijd": "18:00",
+        "titel": "Wall Street Gives CoreWeave a 68% Default Chance",
+        "stand": "gepland",
+        "youtube": "iZbRcqYGQE4"
+       }
+      ]
      },
      {
       "datum": "2026-12-03",
@@ -2070,7 +2079,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "80 GB vrij"
+   "tekst": "78 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2085,7 +2094,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 12:03)"
+   "tekst": "draait nu (2026-12-01 12:33)"
   },
   {
    "naam": "Git",
@@ -2110,7 +2119,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 11:48: alles klopt"
+   "tekst": "laatste ronde 12:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2127,8 +2136,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 12:03",
-   "volgende": "2026-12-01 12:33"
+   "laatst": "2026-12-01 12:33",
+   "volgende": "2026-12-01 13:03"
   },
   "hype": {
    "aan": true,
@@ -2137,13 +2146,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-01 11:10",
-   "volgende": "2026-12-01 12:10"
+   "laatst": "2026-12-01 12:10",
+   "volgende": "2026-12-01 13:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 11:48",
-   "volgende": "2026-12-01 12:18"
+   "laatst": "2026-12-01 12:18",
+   "volgende": "2026-12-01 12:48"
   },
   "titels": {
    "aan": true,
@@ -2501,7 +2510,7 @@
  ],
  "videokaart": {
   "bezig_procent": 6,
-  "geheugen_mb": 749,
+  "geheugen_mb": 667,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2674,12 +2683,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-01 12:03",
+   "tijd": "2026-12-01 12:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 12:03",
+   "tijd": "2026-12-01 12:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4861,17 +4870,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 12:03",
+  "bijgewerkt": "2026-12-01 12:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 8499014,
-    "week": 293615220,
+    "5uur": 8429811,
+    "week": 294561498,
     "per_dag": {
      "Sun 29-11": 51911589,
-     "Tue 01-12": 19391189,
+     "Tue 01-12": 20724979,
      "Sat 28-11": 31685547,
-     "Tue 24-11": 26183702,
+     "Tue 24-11": 25796190,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
@@ -4879,28 +4888,9 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 55157,
+    "stap_kost": 55678,
     "naam": "hoofd",
     "week_reset": ""
-   },
-   {
-    "account": "account2",
-    "5uur": 0,
-    "week": 466054,
-    "per_dag": {
-     "Tue 24-11": 466054
-    },
-    "script_kost": 0,
-    "metingen": 0,
-    "stap_kost": 0,
-    "naam": "Account 2",
-    "week_reset": "za 10:59",
-    "5uur_pct": 0,
-    "5uur_scripts_over": null,
-    "5uur_stappen_over": null,
-    "week_pct": 0,
-    "week_scripts_over": null,
-    "week_stappen_over": null
    }
   ]
  },
