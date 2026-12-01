@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 14:03",
+ "bijgewerkt": "2026-12-01 14:33",
  "kanalen": {
   "weken": [
    {
@@ -2094,7 +2094,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 14:03)"
+   "tekst": "draait nu (2026-12-01 14:33)"
   },
   {
    "naam": "Git",
@@ -2118,8 +2118,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": true,
-   "tekst": "laatste ronde 13:48: alles klopt"
+   "ok": false,
+   "tekst": "laatste ronde 14:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2136,8 +2136,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 14:03",
-   "volgende": "2026-12-01 14:33"
+   "laatst": "2026-12-01 14:33",
+   "volgende": "2026-12-01 15:03"
   },
   "hype": {
    "aan": true,
@@ -2146,13 +2146,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-01 13:10",
-   "volgende": "2026-12-01 14:10"
+   "laatst": "2026-12-01 14:10",
+   "volgende": "2026-12-01 15:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 13:48",
-   "volgende": "2026-12-01 14:18"
+   "laatst": "2026-12-01 14:18",
+   "volgende": "2026-12-01 14:48"
   },
   "titels": {
    "aan": true,
@@ -2200,7 +2200,7 @@
     "duur": "1:57:49",
     "privacy": "public",
     "publiceer": "2026-11-28T20:00:31Z",
-    "views": 77,
+    "views": 80,
     "verwerkt": "processed"
    },
    {
@@ -2454,12 +2454,12 @@
   "geplande": 2,
   "runs": {
    "goed": 4,
-   "totaal": 17,
-   "procent": 24
+   "totaal": 18,
+   "procent": 22
   },
-  "fouten": 3,
+  "fouten": 5,
   "zelfcontrole": {
-   "goed": 10,
+   "goed": 9,
    "totaal": 13
   }
  },
@@ -2575,12 +2575,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-11-30 22:11",
-   "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken voor 2026-12-10 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-11-30 22:18",
    "tekst": "sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
    "fout": false,
@@ -2657,22 +2651,39 @@
    "tekst": "hype-wachter: SEINTJE TITEL dansplaag-1518 (2026-12-27): 'Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep' -> voorstel 'The Dancing Plague of Strasbourg, 1518 | History for Slee",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-01 14:18",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-01 14:03",
+   "tijd": "2026-12-01 14:18",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-01 14:33",
    "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 14:03",
+   "tijd": "2026-12-01 14:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 14:03",
+   "tijd": "2026-12-01 14:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-01 14:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 14:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4853,17 +4864,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 14:04",
+  "bijgewerkt": "2026-12-01 14:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 10291212,
-    "week": 299112831,
+    "5uur": 11443108,
+    "week": 299742161,
     "per_dag": {
      "Sun 29-11": 51911589,
-     "Tue 01-12": 26250223,
+     "Tue 01-12": 27895889,
      "Sat 28-11": 31685547,
-     "Tue 24-11": 24822279,
+     "Tue 24-11": 23805943,
      "Wed 25-11": 20919861,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
@@ -4871,7 +4882,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 53391,
+    "stap_kost": 53205,
     "naam": "hoofd",
     "week_reset": ""
    }
