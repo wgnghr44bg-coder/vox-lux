@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 11:33",
+ "bijgewerkt": "2026-12-01 12:03",
  "kanalen": {
   "weken": [
    {
@@ -185,7 +185,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-01 08:00",
+  "bijgewerkt": "2026-12-01 12:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -273,24 +273,42 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": 0.9,
+    "pct": 2.8,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 2.0,
+    "pct": 1.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.1,
+    "pct": 0.4,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
+   {
+    "onderwerp": "Inflatie",
+    "punten": 4,
+    "bronnen": [
+     "CNBC"
+    ],
+    "wat": [
+     "rente/recessie"
+    ],
+    "koppen": [
+     {
+      "titel": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+     }
+    ],
+    "groot": false
+   },
    {
     "onderwerp": "Netflix",
     "punten": 4,
@@ -320,7 +338,7 @@
     ],
     "koppen": [
      {
-      "titel": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "titel": "How Nvidia became a money-making machine worth trillions",
       "bron": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
      }
@@ -329,7 +347,7 @@
    }
   ],
   "groot": [],
-  "aantal_koppen": 74
+  "aantal_koppen": 80
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-01 08:13",
@@ -2067,7 +2085,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 11:33)"
+   "tekst": "draait nu (2026-12-01 12:03)"
   },
   {
    "naam": "Git",
@@ -2092,7 +2110,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 11:18: alles klopt"
+   "tekst": "laatste ronde 11:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2109,8 +2127,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 11:33",
-   "volgende": "2026-12-01 12:03"
+   "laatst": "2026-12-01 12:03",
+   "volgende": "2026-12-01 12:33"
   },
   "hype": {
    "aan": true,
@@ -2124,8 +2142,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 11:18",
-   "volgende": "2026-12-01 11:48"
+   "laatst": "2026-12-01 11:48",
+   "volgende": "2026-12-01 12:18"
   },
   "titels": {
    "aan": true,
@@ -2227,7 +2245,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 203,
+    "views": 204,
     "verwerkt": "processed"
    },
    {
@@ -2656,12 +2674,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-01 11:33",
+   "tijd": "2026-12-01 12:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 11:33",
+   "tijd": "2026-12-01 12:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4843,11 +4861,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 11:33",
+  "bijgewerkt": "2026-12-01 12:03",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 9214966,
+    "5uur": 8499014,
     "week": 293615220,
     "per_dag": {
      "Sun 29-11": 51911589,
@@ -4861,16 +4879,16 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 55071,
+    "stap_kost": 55157,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "account2",
     "5uur": 0,
-    "week": 2886461,
+    "week": 466054,
     "per_dag": {
-     "Tue 24-11": 2886461
+     "Tue 24-11": 466054
     },
     "script_kost": 0,
     "metingen": 0,
@@ -4880,7 +4898,7 @@
     "5uur_pct": 0,
     "5uur_scripts_over": null,
     "5uur_stappen_over": null,
-    "week_pct": 2,
+    "week_pct": 0,
     "week_scripts_over": null,
     "week_stappen_over": null
    }
