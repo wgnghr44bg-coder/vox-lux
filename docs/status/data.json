@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 00:03",
+ "bijgewerkt": "2026-12-02 00:33",
  "kanalen": {
   "weken": [
    {
@@ -2229,7 +2229,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "76 GB vrij"
+   "tekst": "75 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2244,7 +2244,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 00:03)"
+   "tekst": "draait nu (2026-12-02 00:33)"
   },
   {
    "naam": "Git",
@@ -2269,7 +2269,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:48: alles klopt"
+   "tekst": "laatste ronde 00:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2286,8 +2286,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 00:03",
-   "volgende": "2026-12-02 00:33"
+   "laatst": "2026-12-02 00:33",
+   "volgende": "2026-12-02 01:03"
   },
   "hype": {
    "aan": true,
@@ -2296,13 +2296,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-01 23:10",
-   "volgende": "2026-12-02 00:10"
+   "laatst": "2026-12-02 00:10",
+   "volgende": "2026-12-02 01:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 23:48",
-   "volgende": "2026-12-02 00:18"
+   "laatst": "2026-12-02 00:18",
+   "volgende": "2026-12-02 00:48"
   },
   "titels": {
    "aan": true,
@@ -2659,7 +2659,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 24,
+  "bezig_procent": 25,
   "geheugen_mb": 881,
   "totaal_mb": 8192
  },
@@ -2833,12 +2833,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-02 00:03",
+   "tijd": "2026-12-02 00:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-02 00:03",
+   "tijd": "2026-12-02 00:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -5020,24 +5020,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 00:04",
+  "bijgewerkt": "2026-12-02 00:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 11925616,
-    "week": 296619567,
+    "5uur": 12318487,
+    "week": 296380106,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
-     "Wed 25-11": 20191177,
+     "Wed 25-11": 19558844,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
-     "Mon 30-11": 68674008
+     "Mon 30-11": 68674008,
+     "Wed 02-12": 392871
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 41360,
+    "stap_kost": 42127,
     "naam": "hoofd",
     "week_reset": ""
    }
