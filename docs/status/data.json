@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 09:03",
+ "bijgewerkt": "2026-12-01 09:33",
  "kanalen": {
   "weken": [
    {
@@ -2036,7 +2036,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "80 GB vrij"
+   "tekst": "81 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2051,7 +2051,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 09:03)"
+   "tekst": "draait nu (2026-12-01 09:33)"
   },
   {
    "naam": "Git",
@@ -2076,7 +2076,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 08:48: alles klopt"
+   "tekst": "laatste ronde 09:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2093,8 +2093,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 09:03",
-   "volgende": "2026-12-01 09:33"
+   "laatst": "2026-12-01 09:33",
+   "volgende": "2026-12-01 10:03"
   },
   "hype": {
    "aan": true,
@@ -2103,18 +2103,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-01 08:10",
-   "volgende": "2026-12-01 09:10"
+   "laatst": "2026-12-01 09:10",
+   "volgende": "2026-12-01 10:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 08:48",
-   "volgende": "2026-12-01 09:18"
+   "laatst": "2026-12-01 09:18",
+   "volgende": "2026-12-01 09:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-01 07:25",
-   "volgende": "2026-12-01 09:25"
+   "laatst": "2026-12-01 09:25",
+   "volgende": "2026-12-01 11:25"
   }
  },
  "kanaal": {
@@ -2442,7 +2442,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beelden en geluid samenvoegen",
+   "beweging en hoofdstuktitels",
    "video samenvoegen (ffmpeg)",
    "stem inspreken (OmniVoice)"
   ],
@@ -2458,7 +2458,7 @@
    "stap": 4
   },
   {
-   "naam": "beelden en geluid samenvoegen",
+   "naam": "beweging en hoofdstuktitels",
    "stap": 4
   },
   {
@@ -2645,12 +2645,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-01 09:03",
+   "tijd": "2026-12-01 09:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 09:03",
+   "tijd": "2026-12-01 09:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4615,7 +4615,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-01 08:40",
+  "bijgewerkt": "2026-12-01 09:25",
   "titels": [
    {
     "map": "crisis-1933",
@@ -4829,15 +4829,15 @@
     "bekeken": "2026-12-01"
    }
   ],
-  "model": "gebruikt"
+  "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 09:05",
+  "bijgewerkt": "2026-12-01 09:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 8537472,
-    "week": 290731580,
+    "5uur": 8197127,
+    "week": 291225350,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Sat 28-11": 31685547,
@@ -4846,11 +4846,11 @@
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Tue 01-12": 15959011
+     "Tue 01-12": 16452781
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 55327,
+    "stap_kost": 56350,
     "naam": "hoofd",
     "week_reset": ""
    },
