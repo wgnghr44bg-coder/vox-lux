@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 03:33",
+ "bijgewerkt": "2026-12-01 04:03",
  "kanalen": {
   "weken": [
    {
@@ -2019,7 +2019,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 03:33)"
+   "tekst": "draait nu (2026-12-01 04:03)"
   },
   {
    "naam": "Git",
@@ -2044,7 +2044,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 03:18: alles klopt"
+   "tekst": "laatste ronde 03:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2061,8 +2061,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 03:33",
-   "volgende": "2026-12-01 04:03"
+   "laatst": "2026-12-01 04:03",
+   "volgende": "2026-12-01 04:33"
   },
   "hype": {
    "aan": true,
@@ -2076,8 +2076,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 03:18",
-   "volgende": "2026-12-01 03:48"
+   "laatst": "2026-12-01 03:48",
+   "volgende": "2026-12-01 04:18"
   },
   "titels": {
    "aan": true,
@@ -2608,12 +2608,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-01 03:33",
+   "tijd": "2026-12-01 04:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 03:33",
+   "tijd": "2026-12-01 04:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4787,12 +4787,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 03:34",
+  "bijgewerkt": "2026-12-01 04:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 16191783,
-    "week": 283000433,
+    "5uur": 13747045,
+    "week": 283660442,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Sat 28-11": 31685547,
@@ -4801,11 +4801,11 @@
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Tue 01-12": 6761530
+     "Tue 01-12": 7421539
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 55701,
+    "stap_kost": 54795,
     "naam": "hoofd",
     "week_reset": ""
    },
