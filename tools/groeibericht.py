@@ -43,9 +43,13 @@ def monetisatie(bron):
                          "startDate": start.isoformat(), "endDate": e.isoformat(), "dimensions": "creatorContentType", "metrics": "estimatedMinutesWatched"}).json()
         return sum(x[1] for x in r.get("rows", []) if x[0].lower() != "shorts") / 60
     jaar, m28 = uren(e - dt.timedelta(days=364)), uren(e - dt.timedelta(days=27))
-    if jaar >= 4000: return f"{jaar:.0f}/4000 u: kijkuren-eis gehaald"
+    r = requests.get("https://youtubeanalytics.googleapis.com/v2/reports", headers=H, timeout=60, params={"ids": "channel==MINE",
+                     "startDate": (e - dt.timedelta(days=89)).isoformat(), "endDate": e.isoformat(), "dimensions": "creatorContentType", "metrics": "views"}).json()
+    sv = sum(x[1] for x in r.get("rows", []) if x[0].lower() == "shorts")
+    kort = f"; shorts 90 d {sv:,}/10 mln".replace(",", ".")
+    if jaar >= 4000: return f"{jaar:.0f}/4000 u: kijkuren-eis gehaald" + kort
     weken = (4000 - jaar) / (m28 / 4) if m28 > 0 else None
-    return f"{jaar:.0f}/4000 u lang (+{m28:.0f} u in 28 d" + (f", 4.000 u over ±{weken:.0f} weken bij dit tempo)" if weken and weken <= 156 else ", bij dit tempo nog jaren)" if weken else ", nog geen tempo)")
+    return f"{jaar:.0f}/4000 u lang (+{m28:.0f} u in 28 d" + (f", 4.000 u over ±{weken:.0f} weken bij dit tempo)" if weken and weken <= 156 else ", bij dit tempo nog jaren)" if weken else ", nog geen tempo)") + kort
 
 
 def verschil(a, b):
