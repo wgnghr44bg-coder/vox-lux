@@ -85,7 +85,7 @@ def meet(H, rij, vandaag):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--kanaal"); ap.add_argument("--opnieuw", action="store_true"); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("--kanaal"); ap.add_argument("--opnieuw", action="store_true"); ap.add_argument("--geen-commit", action="store_true"); a = ap.parse_args()
     nu = dt.datetime.now(dt.timezone.utc); vandaag = nu.date().isoformat(); verslag = []
     for kanaal, env in KANALEN.items():
         if a.kanaal and kanaal != a.kanaal: continue

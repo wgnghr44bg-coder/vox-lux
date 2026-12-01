@@ -67,7 +67,7 @@ def samenvatting(kanaal=None, meting="m48"):
             uit.append(f"  {k}: n={len(rs)}, views {gem('views')}, % bekeken {gem('pct_bekeken')}, retentie 3s {gem('ret_3s')}, "
                        f"abo/1000 {gem('abo_per_1000')}, shares/1000 {gem('shares_per_1000')}" + ("  (te weinig data: < 3)" if len(rs) < 3 else ""))
     groep("hooksoort", lambda r: r.get("hooksoort") or "onbekend")
-    groep("lengte", lambda r: "< 35 s" if (r.get("lengte_s") or 0) < 35 else "35-55 s" if r["lengte_s"] < 55 else "55-75 s" if r["lengte_s"] < 75 else "> 75 s")
+    groep("soort + lengte", lambda r: r.get("soort", "?") + " " + ("< 35 s" if (r.get("lengte_s") or 0) < 35 else "35-55 s" if r["lengte_s"] < 55 else "55-75 s" if r["lengte_s"] < 75 else "> 75 s"))
     goed = [r for r in rijen if r.get("verwachting")]
     if goed:
         uit.append("\nVerwachting vooraf vs uitkomst (klopt ons oordeel?):")
