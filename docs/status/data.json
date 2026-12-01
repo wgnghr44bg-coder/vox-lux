@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 23:33",
+ "bijgewerkt": "2026-12-02 00:03",
  "kanalen": {
   "weken": [
    {
@@ -2244,7 +2244,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 23:33)"
+   "tekst": "draait nu (2026-12-02 00:03)"
   },
   {
    "naam": "Git",
@@ -2269,7 +2269,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:18: alles klopt"
+   "tekst": "laatste ronde 23:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2286,8 +2286,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 23:33",
-   "volgende": "2026-12-02 00:03"
+   "laatst": "2026-12-02 00:03",
+   "volgende": "2026-12-02 00:33"
   },
   "hype": {
    "aan": true,
@@ -2301,8 +2301,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 23:18",
-   "volgende": "2026-12-01 23:48"
+   "laatst": "2026-12-01 23:48",
+   "volgende": "2026-12-02 00:18"
   },
   "titels": {
    "aan": true,
@@ -2316,14 +2316,14 @@
   "views_totaal": 4410,
   "video_aantal": 19,
   "week": {
-   "views": 825,
-   "uren": 156,
+   "views": 677,
+   "uren": 135,
    "abonnees": 3
   },
   "vorige_week": {
-   "views": 684,
-   "uren": 147,
-   "abonnees": 6
+   "views": 795,
+   "uren": 171,
+   "abonnees": 5
   },
   "recent": [
    {
@@ -2350,7 +2350,7 @@
     "duur": "1:57:49",
     "privacy": "public",
     "publiceer": "2026-11-28T20:00:31Z",
-    "views": 83,
+    "views": 84,
     "verwerkt": "processed"
    },
    {
@@ -2418,11 +2418,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-03",
-    "views": 124,
-    "abonnees": 0
-   },
    {
     "dag": "2026-11-04",
     "views": 24,
@@ -2540,7 +2535,7 @@
    },
    {
     "dag": "2026-11-27",
-    "views": 115,
+    "views": 114,
     "abonnees": 2
    },
    {
@@ -2555,17 +2550,17 @@
    }
   ],
   "maand": {
-   "views": 2419,
-   "uren": 500,
+   "views": 2294,
+   "uren": 489,
    "abonnees": 14
   },
   "vorige_maand": {
-   "views": 1783,
-   "uren": 423,
+   "views": 1803,
+   "uren": 424,
    "abonnees": 6
   },
   "jaar": {
-   "views": 5002,
+   "views": 5001,
    "uren": 953,
    "abonnees": 26
   },
@@ -2574,8 +2569,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1495,
-    "uren": 321
+    "views": 1488,
+    "uren": 318
    },
    {
     "id": "OC0WGLbKD8M",
@@ -2601,8 +2596,8 @@
    "valt_eruit_vanaf": "2027-09-18",
    "tempo_uren_per_dag": 17.4,
    "tempo_abonnees_per_dag": 0.5,
-   "datum_uren": "2027-05-25",
-   "datum_abonnees": "2032-04-02"
+   "datum_uren": "2027-05-27",
+   "datum_abonnees": "2032-04-03"
   }
  },
  "kpi": {
@@ -2664,8 +2659,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 755,
+  "bezig_procent": 24,
+  "geheugen_mb": 881,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2708,12 +2703,6 @@
  "gpu_slot": false,
  "week": [
   {
-   "datum": "2026-12-01",
-   "plek": false,
-   "video": "",
-   "soort": ""
-  },
-  {
    "datum": "2026-12-02",
    "plek": false,
    "video": "",
@@ -2745,6 +2734,12 @@
   },
   {
    "datum": "2026-12-07",
+   "plek": false,
+   "video": "",
+   "soort": ""
+  },
+  {
+   "datum": "2026-12-08",
    "plek": false,
    "video": "",
    "soort": ""
@@ -2838,12 +2833,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-01 23:33",
+   "tijd": "2026-12-02 00:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 23:33",
+   "tijd": "2026-12-02 00:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -5025,25 +5020,24 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 23:34",
+  "bijgewerkt": "2026-12-02 00:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 9351210,
-    "week": 296660778,
+    "5uur": 11925616,
+    "week": 296619567,
     "per_dag": {
      "Sun 29-11": 51911589,
-     "Tue 01-12": 46733517,
+     "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
-     "Tue 24-11": 1886933,
-     "Wed 25-11": 20919861,
+     "Wed 25-11": 20191177,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 42456,
+    "stap_kost": 41360,
     "naam": "hoofd",
     "week_reset": ""
    }
