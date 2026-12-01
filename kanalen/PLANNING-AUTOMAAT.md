@@ -31,7 +31,7 @@ het beste met de hype mee te gaan ... alles automatisch zonder bericht, ik vertr
 | Kanaal | Ma | Di | Wo | Do | Vr | Za | Zo |
 |---|---|---|---|---|---|---|---|
 | Market Doodle | short 16:30 | short 16:30 | short 16:30 | short 16:30 | short 16:30 | **lang 17:00** + short 17:30 | short 14:00 |
-| BlackswanVault | — | short 18:00 | — | **lang 17:00** (+ short) | short 18:00 | short 18:00 | **lang 17:00** (+ short) |
+| BlackswanVault (Shorts ook TikTok @blackswanvault) | — | short 18:00 | — | **lang 17:00** (+ short) | short 18:00 | short 18:00 | **lang 17:00** (+ short) |
 | Sleep Archives | | | | **slaapvideo 21:00** | | | **slaapvideo 21:00** |
 | Odd Little Towns | short 20:00 | short 20:00 | short 20:00 | short 20:00 | short 20:00 | short 17:00 + **lang 18:00** | short 17:00 |
 | How Is That Possible? (YouTube + TikTok @howisthatpossible_hq) | — | short 19:00 | — | short 19:00 | — | short 19:00 | — |
