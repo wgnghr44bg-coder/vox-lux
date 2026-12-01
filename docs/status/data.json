@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 08:33",
+ "bijgewerkt": "2026-12-01 09:03",
  "kanalen": {
   "weken": [
    {
@@ -2036,7 +2036,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "72 GB vrij"
+   "tekst": "80 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2051,7 +2051,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 08:33)"
+   "tekst": "draait nu (2026-12-01 09:03)"
   },
   {
    "naam": "Git",
@@ -2076,7 +2076,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 08:18: alles klopt"
+   "tekst": "laatste ronde 08:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2084,7 +2084,7 @@
   "routine": {
    "aan": false,
    "laatst": "2026-11-10 09:00",
-   "volgende": "2026-12-01 09:00"
+   "volgende": "2026-12-03 09:00"
   },
   "scriptgenerator": {
    "aan": false,
@@ -2093,8 +2093,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 08:33",
-   "volgende": "2026-12-01 09:03"
+   "laatst": "2026-12-01 09:03",
+   "volgende": "2026-12-01 09:33"
   },
   "hype": {
    "aan": true,
@@ -2108,8 +2108,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 08:18",
-   "volgende": "2026-12-01 08:48"
+   "laatst": "2026-12-01 08:48",
+   "volgende": "2026-12-01 09:18"
   },
   "titels": {
    "aan": true,
@@ -2224,11 +2224,176 @@
     "verwerkt": "processed"
    }
   ],
-  "dagen": [],
-  "maand": null,
-  "vorige_maand": null,
-  "jaar": null,
-  "top": [],
+  "dagen": [
+   {
+    "dag": "2026-11-03",
+    "views": 124,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-04",
+    "views": 24,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-05",
+    "views": 29,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-06",
+    "views": 48,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-07",
+    "views": 71,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-08",
+    "views": 88,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-11-09",
+    "views": 35,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-10",
+    "views": 77,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-11",
+    "views": 118,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-11-12",
+    "views": 142,
+    "abonnees": 2
+   },
+   {
+    "dag": "2026-11-13",
+    "views": 65,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-11-14",
+    "views": 88,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-15",
+    "views": 68,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-16",
+    "views": 80,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-17",
+    "views": 14,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-11-18",
+    "views": 82,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-19",
+    "views": 87,
+    "abonnees": 2
+   },
+   {
+    "dag": "2026-11-20",
+    "views": 66,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-21",
+    "views": 81,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-22",
+    "views": 106,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-11-23",
+    "views": 101,
+    "abonnees": 2
+   },
+   {
+    "dag": "2026-11-24",
+    "views": 147,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-25",
+    "views": 125,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-26",
+    "views": 147,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-27",
+    "views": 115,
+    "abonnees": 2
+   },
+   {
+    "dag": "2026-11-28",
+    "views": 129,
+    "abonnees": 0
+   }
+  ],
+  "maand": {
+   "views": 2257,
+   "uren": 468,
+   "abonnees": 13
+  },
+  "vorige_maand": {
+   "views": 1783,
+   "uren": 423,
+   "abonnees": 6
+  },
+  "jaar": {
+   "views": 4840,
+   "uren": 921,
+   "abonnees": 25
+  },
+  "top": [
+   {
+    "id": "_duWLxwIEss",
+    "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
+    "duur": "2:03:36",
+    "views": 1401,
+    "uren": 305
+   },
+   {
+    "id": "OC0WGLbKD8M",
+    "titel": "Life Aboard the Hindenburg, May 1937 | History for Sleep",
+    "duur": "1:56:34",
+    "views": 164,
+    "uren": 30
+   },
+   {
+    "id": "_4LgG7iUoy0",
+    "titel": "Life Aboard the Titanic, April 1912 | History for Sleep",
+    "duur": "2:27:47",
+    "views": 131,
+    "uren": 13
+   }
+  ],
   "partner": {
    "uren": 921,
    "uren_doel": 4000,
@@ -2237,9 +2402,9 @@
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
    "tempo_uren_per_dag": 16.3,
-   "tempo_abonnees_per_dag": 0,
+   "tempo_abonnees_per_dag": 0.46,
    "datum_uren": "2027-06-08",
-   "datum_abonnees": null
+   "datum_abonnees": "2032-08-29"
   }
  },
  "kpi": {
@@ -2278,7 +2443,8 @@
    "routine zonder Claude",
    "video bouwen",
    "beelden en geluid samenvoegen",
-   "video samenvoegen (ffmpeg)"
+   "video samenvoegen (ffmpeg)",
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2298,11 +2464,15 @@
   {
    "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 0,
-  "geheugen_mb": 1027,
+  "bezig_procent": 6,
+  "geheugen_mb": 1011,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2390,12 +2560,6 @@
  "logboek": [
   {
    "tijd": "2026-11-30 22:11",
-   "tekst": "bewaker: keten gestart voor scott-antarctica-1912",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-30 22:11",
    "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken voor 2026-12-10 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
@@ -2471,16 +2635,22 @@
    "tekst": "routine-lokaal: scott-antarctica-1912: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 091",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-01 08:37",
+   "tekst": "hype-wachter: SEINTJE TITEL dansplaag-1518 (2026-12-27): 'Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep' -> voorstel 'The Dancing Plague of Strasbourg, 1518 | History for Slee",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-01 08:33",
+   "tijd": "2026-12-01 09:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 08:33",
+   "tijd": "2026-12-01 09:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4445,7 +4615,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-01 07:25",
+  "bijgewerkt": "2026-12-01 08:40",
   "titels": [
    {
     "map": "crisis-1933",
@@ -4549,14 +4719,14 @@
    {
     "map": "troje",
     "datum": "2026-12-17",
-    "titel": "The Last Quiet Night in Troy, 1200 BC | History for Sleep",
+    "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
     "fouten": [],
     "let_op": [],
     "voorstel": "",
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-11-30"
+    "bekeken": "2026-12-01"
    },
    {
     "map": "kerst-loopgraven-1914",
@@ -4573,18 +4743,30 @@
    {
     "map": "bethlehem",
     "datum": "2026-12-24",
-    "titel": "Life in Bethlehem, the First Christmas | History for Sleep",
+    "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "fouten": [],
     "let_op": [],
     "voorstel": "",
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-11-30"
+    "bekeken": "2026-12-01"
+   },
+   {
+    "map": "dansplaag-1518",
+    "datum": "2026-12-27",
+    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "fouten": [],
+    "let_op": [],
+    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
+    "waarom": "bevat een bekende gebeurtenis, plaats en jaar wat beter aansluit bij click-through data",
+    "youtube": "",
+    "concurrent": [],
+    "bekeken": "2026-12-01"
    },
    {
     "map": "boeren-winter-1300",
-    "datum": "2026-12-27",
+    "datum": "2026-12-31",
     "titel": "A Winter in a Medieval Village, 1300 | History for Sleep",
     "fouten": [],
     "let_op": [],
@@ -4611,18 +4793,6 @@
     "bekeken": "2026-11-30"
    },
    {
-    "map": "dansplaag-1518",
-    "datum": "2026-12-27",
-    "titel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [],
-    "bekeken": "2026-11-30"
-   },
-   {
     "map": "rome-44-vc",
     "datum": "2027-01-02",
     "titel": "Life in Rome When Caesar Ruled, 44 BC | History for Sleep",
@@ -4639,17 +4809,35 @@
      }
     ],
     "bekeken": "2026-11-30"
+   },
+   {
+    "map": "mary-celeste-1872",
+    "datum": "2027-01-03",
+    "titel": "Life Aboard the Mary Celeste, November 1872 | History for Sleep",
+    "fouten": [],
+    "let_op": [],
+    "voorstel": "",
+    "waarom": "",
+    "youtube": "",
+    "concurrent": [
+     {
+      "titel": "Ghost Stories of the American South | Stories NOT for Sleep",
+      "kanaal": "Bedtime & Historian ",
+      "per_dag": 1180
+     }
+    ],
+    "bekeken": "2026-12-01"
    }
   ],
-  "model": "niet nodig"
+  "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 08:40",
+  "bijgewerkt": "2026-12-01 09:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 7455859,
-    "week": 289088245,
+    "5uur": 8537472,
+    "week": 290731580,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Sat 28-11": 31685547,
@@ -4658,11 +4846,11 @@
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Tue 01-12": 14315676
+     "Tue 01-12": 15959011
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 54934,
+    "stap_kost": 55327,
     "naam": "hoofd",
     "week_reset": ""
    },
