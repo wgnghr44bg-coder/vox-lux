@@ -18,6 +18,7 @@ het beste met de hype mee te gaan ... alles automatisch zonder bericht, ik vertr
 | elke 15 min | `Online-melder` (pc) | Het ENIGE ntfy-bericht: "<kanaal>: Video/Short staat online" met titel en link, voor alle drie de kanalen (`tools/online_melder.py`). |
 | 13:00 dagelijks | `odd-little-towns-automaat` (Claude) | Odd Little Towns-short in de vaste blokstijl (hype-verhaal, eigen stem, beat), alle controles, YouTube + TikTok om **20:00** (ma-vr) / **17:00** (za-zo); za ook een lange video (eigen verzonnen verhaal, 4-6 min) om 18:00. |
 | di/do/za 10:00 | `how-is-that-possible-automaat` (Claude) | How Is That Possible? (5e kanaal, was Geldverhaal; eigenaar 1 dec): 2D-uitlegshort volgens `blokstad/src-uitleg/RECEPT.md`, feitencheck, `poort.py --uitleg`, YouTube om **19:00**. CPU-werk (Remotion), geen GPU. TikTok later. |
+| do 08:00 | `Groeibericht donderdag` (pc) | Kort ntfy-groeibericht voor alle 5 kanalen: abonnees/weergaven t.o.v. start en vorige meting (`tools/groeibericht.py`; eigenaar 1 dec: "maandag en donderdag"). Maandag doet de Studio-ronde dit. |
 | ma 07:00 | `youtube-studio-ronde` (Claude) | Uitgebreide Ask Studio-ronde voor alle vijf: analyse, trending, tijden en frequentie, thumbnails. Past de regels en deze planning aan. |
 | — | `Market Doodle nee-wachter` (pc) | Uitgezet: er gaan geen berichten met een Nee-knop meer uit. |
 
