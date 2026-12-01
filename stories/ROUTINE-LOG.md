@@ -518,3 +518,15 @@ ValueError: empty separator)
 - 2026-11-30 00:39 bewaker: SEINTJE londen-kerst-1843 (2026-12-13) is vandaag 2x gestopt, morgen opnieuw
 - 2026-11-30 01:03 zelfcontrole: kerst-loopgraven-1914: SCRIPT FOUT, terug naar ombouwen (zie scriptcheck.json)
 - 2026-11-30 01:03 zelfcontrole: troje: SCRIPT FOUT, terug naar ombouwen (zie scriptcheck.json)
+- 2026-11-30 01:48 sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
+- 2026-11-30 02:48 sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-11-30 08:30 hype-wachter: SEINTJE TITEL YouTube ijstijd-20000-vc: op YouTube staat 'A Winter Night in the Ice Age, 20,000 BC | History for Sleep' (aanpassen in Studio kost geen views)
+- 2026-11-30 22:11 beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
+- 2026-11-30 22:11 bewaker: keten gestart voor scott-antarctica-1912
+- 2026-11-30 22:11 routine-lokaal: scott-antarctica-1912: opnieuw maken voor 2026-12-10 21:00 (eigen stem, nieuwe toon)
+- 2026-11-30 22:18 sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
+- 2026-11-30 22:18 sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-11-30 23:23 routine-lokaal: scott-antarctica-1912: 5 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 037, 040
+- 2026-11-30 23:23 routine-lokaal: scott-antarctica-1912: beelden-wachter: 1 beelden lijken op een ander beeld (091), nieuwe maken
+- 2026-11-30 23:30 routine-lokaal: scott-antarctica-1912: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 091
+- 2026-12-01 06:25 routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
