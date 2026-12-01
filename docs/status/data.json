@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01 05:03",
+ "bijgewerkt": "2026-12-01 05:33",
  "kanalen": {
   "weken": [
    {
@@ -2004,7 +2004,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "81 GB vrij"
+   "tekst": "75 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2019,7 +2019,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-01 05:03)"
+   "tekst": "draait nu (2026-12-01 05:33)"
   },
   {
    "naam": "Git",
@@ -2044,7 +2044,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:48: alles klopt"
+   "tekst": "laatste ronde 05:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2061,8 +2061,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-01 05:03",
-   "volgende": "2026-12-01 05:33"
+   "laatst": "2026-12-01 05:33",
+   "volgende": "2026-12-01 06:03"
   },
   "hype": {
    "aan": true,
@@ -2071,18 +2071,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-01 04:10",
-   "volgende": "2026-12-01 05:10"
+   "laatst": "2026-12-01 05:10",
+   "volgende": "2026-12-01 06:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-01 04:48",
-   "volgende": "2026-12-01 05:18"
+   "laatst": "2026-12-01 05:18",
+   "volgende": "2026-12-01 05:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-01 03:25",
-   "volgende": "2026-12-01 05:25"
+   "laatst": "2026-12-01 05:25",
+   "volgende": "2026-12-01 07:25"
   }
  },
  "kanaal": {
@@ -2410,7 +2410,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beweging en hoofdstuktitels",
+   "16mm-look",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2425,7 +2425,7 @@
    "stap": 4
   },
   {
-   "naam": "beweging en hoofdstuktitels",
+   "naam": "16mm-look",
    "stap": 4
   },
   {
@@ -2435,7 +2435,7 @@
  ],
  "videokaart": {
   "bezig_procent": 26,
-  "geheugen_mb": 880,
+  "geheugen_mb": 848,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2608,12 +2608,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-01 05:03",
+   "tijd": "2026-12-01 05:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-01 05:03",
+   "tijd": "2026-12-01 05:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -3998,10 +3998,10 @@
     true,
     true,
     true,
-    false,
+    true,
     false
    ],
-   "gereed": 60,
+   "gereed": 80,
    "thumb": "thumbs/scott-antarctica-1912.jpg"
   },
   {
@@ -4588,7 +4588,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-01 03:25",
+  "bijgewerkt": "2026-12-01 05:25",
   "titels": [
    {
     "map": "crisis-1933",
@@ -4787,12 +4787,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-01 05:05",
+  "bijgewerkt": "2026-12-01 05:37",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 8231596,
-    "week": 284178891,
+    "5uur": 6746923,
+    "week": 285372510,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Sat 28-11": 31685547,
@@ -4801,11 +4801,11 @@
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Tue 01-12": 8982604
+     "Tue 01-12": 10176223
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 53797,
+    "stap_kost": 53805,
     "naam": "hoofd",
     "week_reset": ""
    },
