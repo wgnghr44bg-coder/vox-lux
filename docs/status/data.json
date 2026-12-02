@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 05:33",
+ "bijgewerkt": "2026-12-02 06:03",
  "kanalen": {
   "weken": [
    {
@@ -1958,7 +1958,7 @@
    {
     "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
     "map": "blackbeard-1718",
-    "detail": "Onderwerp & planning",
+    "detail": "Video bouwen",
     "soort": "nu"
    }
   ],
@@ -2220,7 +2220,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "75 GB vrij"
+   "tekst": "77 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2235,7 +2235,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 05:33)"
+   "tekst": "draait nu (2026-12-02 06:03)"
   },
   {
    "naam": "Git",
@@ -2260,7 +2260,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 05:18: alles klopt"
+   "tekst": "laatste ronde 05:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2273,12 +2273,12 @@
   "scriptgenerator": {
    "aan": false,
    "laatst": "2026-11-09 06:00",
-   "volgende": "2026-12-02 06:00"
+   "volgende": "2026-12-03 06:00"
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 05:33",
-   "volgende": "2026-12-02 06:03"
+   "laatst": "2026-12-02 06:03",
+   "volgende": "2026-12-02 06:33"
   },
   "hype": {
    "aan": true,
@@ -2292,8 +2292,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 05:18",
-   "volgende": "2026-12-02 05:48"
+   "laatst": "2026-12-02 05:48",
+   "volgende": "2026-12-02 06:18"
   },
   "titels": {
    "aan": true,
@@ -2395,7 +2395,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 208,
+    "views": 211,
     "verwerkt": "processed"
    },
    {
@@ -2613,18 +2613,21 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 0,
+ "stap": 4,
  "huidig": {
   "map": "blackbeard-1718",
   "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
   "datum": "2027-08-14",
   "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 0,
-  "stapnaam": "Onderwerp & planning",
+  "stap": 4,
+  "stapnaam": "Video bouwen",
   "voortgang": null,
-  "detail": "",
+  "detail": "bezig",
   "taken": [
-   "routine zonder Claude"
+   "routine zonder Claude",
+   "video bouwen",
+   "beelden en geluid samenvoegen",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2632,6 +2635,18 @@
   {
    "naam": "routine zonder Claude",
    "stap": 0
+  },
+  {
+   "naam": "video bouwen",
+   "stap": 4
+  },
+  {
+   "naam": "beelden en geluid samenvoegen",
+   "stap": 4
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
   }
  ],
  "videokaart": {
@@ -2809,12 +2824,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-02 05:33",
+   "tijd": "2026-12-02 06:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-02 05:33",
+   "tijd": "2026-12-02 06:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4199,10 +4214,10 @@
     true,
     true,
     true,
-    true,
+    false,
     false
    ],
-   "gereed": 80,
+   "gereed": 60,
    "thumb": "thumbs/scott-antarctica-1912.jpg"
   },
   {
@@ -4984,11 +4999,11 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 05:34",
+  "bijgewerkt": "2026-12-02 06:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 5547695,
+    "5uur": 4277404,
     "week": 295824903,
     "per_dag": {
      "Sun 29-11": 51911589,
