@@ -553,3 +553,14 @@ ValueError: empty separator)
 
 - 2026-12-02 Doodle-hype: What If You Swap The Bodies On A Tesla And A Hellcat?? (66179 views/uur)
 - 2026-12-02 12:33 routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
+- 2026-12-02 13:50 sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
+- 2026-12-02 14:48 sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-02 22:10 bewaker: SEINTJE scott-antarctica-1912 (2026-12-10) is vandaag 2x gestopt, morgen opnieuw
+- 2026-12-02 22:10 bewaker: keten gestart voor londen-kerst-1843
+- 2026-12-02 22:10 routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)
+- 2026-12-02 22:15 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)
+- 2026-12-02 22:15 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
+- 2026-12-02 22:19 sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
+- 2026-12-02 22:19 sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-02 22:23 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
+- 2026-12-02 22:24 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
