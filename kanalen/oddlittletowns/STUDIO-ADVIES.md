@@ -20,6 +20,7 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 **Beste nu:** In this town gekke regel (short), daarna In this town game-hype (short). **Zwakst:** Blokverhaal lang. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
 ## Vaste lessen
+- (2 dec 2026, 26 u na publicatie, screenshot eigenaar) MAATSTAF = 'GTA 6 came out… except for me' (c-Z9Kd_eiY8): 9.930 views, +24 abonnees, 80,7% bleef kijken, gem. 0:46 van 0:55 (85%), 67% kijkt tot het eind, groei nog rechtlijnig. Elke nieuwe short hiermee vergelijken; wat hij anders doet (hype-onderwerp, eigen probleem van de ik-figuur, teller boven ieders hoofd, raadsel 'spot the clue') is het recept.
 (bijgehouden door de Studio-ronde; de automaat past ze bij elke run toe)
 1. **Geen kerst- of feestdagverhalen als hoofdonderwerp.** Shorts-scan 29 nov: kerstverhalen halen maar ±2k weergaven per dag, er zijn geen kleine winnaars, en onze kerst-short bleef op 2 views.
 2. **Altijd "In this town, ..." (eigenaar 29 nov: "ik wil in this town").** Kies één gekke regel die je ziet, net zo absurd als de best bekeken "everyone ..."-video's (scan ±170k per dag), maar altijd in de vorm "In this town, everyone ... (except me)". Voorbeelden: "In this town, everyone lives on an airplane", "In this town, everyone jumps every nine seconds".
