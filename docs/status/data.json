@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 01:33",
+ "bijgewerkt": "2026-12-02 02:03",
  "kanalen": {
   "weken": [
    {
@@ -2235,7 +2235,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 01:33)"
+   "tekst": "draait nu (2026-12-02 02:03)"
   },
   {
    "naam": "Git",
@@ -2260,7 +2260,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 01:18: alles klopt"
+   "tekst": "laatste ronde 01:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2277,8 +2277,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 01:33",
-   "volgende": "2026-12-02 02:03"
+   "laatst": "2026-12-02 02:03",
+   "volgende": "2026-12-02 02:33"
   },
   "hype": {
    "aan": true,
@@ -2292,8 +2292,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 01:18",
-   "volgende": "2026-12-02 01:48"
+   "laatst": "2026-12-02 01:48",
+   "volgende": "2026-12-02 02:18"
   },
   "titels": {
    "aan": true,
@@ -2650,7 +2650,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
+  "bezig_procent": 24,
   "geheugen_mb": 881,
   "totaal_mb": 8192
  },
@@ -2824,12 +2824,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-02 01:33",
+   "tijd": "2026-12-02 02:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-02 01:33",
+   "tijd": "2026-12-02 02:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4999,11 +4999,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 01:34",
+  "bijgewerkt": "2026-12-02 02:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 12424627,
+    "5uur": 7338897,
     "week": 298187372,
     "per_dag": {
      "Sun 29-11": 51911589,
@@ -5017,7 +5017,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 43647,
+    "stap_kost": 43709,
     "naam": "hoofd",
     "week_reset": ""
    }
