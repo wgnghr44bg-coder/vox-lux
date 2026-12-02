@@ -52,3 +52,6 @@ YouTube + eventueel TikTok), in de regisseur, de Studio-ronde, de online-melder 
 - Staat in een EIGEN Chrome-profiel met de Claude-extensie. Kies met `list_connected_browsers` + `select_browser` de browser waar tiktok.com/profile "How Is That Possible?" toont.
   NOOIT plaatsen in het Market Doodle-profiel (@marketdoodle) of het Odd Little Towns-profiel (@theoddlittletowns).
 - De automaat plaatst elke short ook hier (720p, AI-label aan, zelfde tijd als YouTube, korte tekst + 3-5 hashtags). Captcha/wachtwoord: nooit zelf.
+
+## Naam omgezet (2 dec 2026)
+- YouTube-naam **How Is That Possible?** en handle **@howisthatpossible_hq** (gelijk aan TikTok; @howisthatpossibletv was bezet). Gepubliceerd 2 dec ±01:20.
