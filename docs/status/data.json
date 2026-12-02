@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 23:03",
+ "bijgewerkt": "2026-12-02 23:33",
  "kanalen": {
   "weken": [
    {
@@ -2230,7 +2230,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 23:03)"
+   "tekst": "draait nu (2026-12-02 23:33)"
   },
   {
    "naam": "Git",
@@ -2255,7 +2255,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 22:48: alles klopt"
+   "tekst": "laatste ronde 23:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2272,8 +2272,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 23:03",
-   "volgende": "2026-12-02 23:33"
+   "laatst": "2026-12-02 23:33",
+   "volgende": "2026-12-03 00:03"
   },
   "hype": {
    "aan": true,
@@ -2282,23 +2282,23 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-02 22:10",
-   "volgende": "2026-12-02 23:10"
+   "laatst": "2026-12-02 23:10",
+   "volgende": "2026-12-03 00:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 22:48",
-   "volgende": "2026-12-02 23:18"
+   "laatst": "2026-12-02 23:18",
+   "volgende": "2026-12-02 23:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-02 21:25",
-   "volgende": "2026-12-02 23:25"
+   "laatst": "2026-12-02 23:25",
+   "volgende": "2026-12-03 01:25"
   }
  },
  "kanaal": {
   "naam": "Sleep Archives",
-  "abonnees": 26,
+  "abonnees": 27,
   "views_totaal": 4496,
   "video_aantal": 19,
   "week": {
@@ -2581,14 +2581,14 @@
   "partner": {
    "uren": 966,
    "uren_doel": 4000,
-   "abonnees": 26,
+   "abonnees": 27,
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
    "tempo_uren_per_dag": 17.9,
    "tempo_abonnees_per_dag": 0.5,
    "datum_uren": "2027-05-21",
-   "datum_abonnees": "2032-04-03"
+   "datum_abonnees": "2032-04-01"
   }
  },
  "kpi": {
@@ -2629,7 +2629,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 924,
+  "geheugen_mb": 906,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -4768,7 +4768,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-02 21:25",
+  "bijgewerkt": "2026-12-02 23:25",
   "titels": [
    {
     "map": "thanksgiving-1621",
@@ -4973,11 +4973,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 23:04",
+  "bijgewerkt": "2026-12-02 23:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2078152,
+    "5uur": 1938055,
     "week": 302907287,
     "per_dag": {
      "Sun 29-11": 51911589,
@@ -4990,7 +4990,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 34089,
+    "stap_kost": 32792,
     "naam": "hoofd",
     "week_reset": ""
    }
