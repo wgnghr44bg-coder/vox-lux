@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 22:33",
+ "bijgewerkt": "2026-12-02 23:03",
  "kanalen": {
   "weken": [
    {
@@ -1964,9 +1964,9 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-    "map": "londen-kerst-1843",
-    "detail": "Beelden maken · 99%",
+    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+    "map": "blackbeard-1718",
+    "detail": "",
     "soort": "nu"
    }
   ],
@@ -2219,8 +2219,8 @@
   },
   {
    "naam": "Taak 'routine'",
-   "ok": false,
-   "tekst": "niet gevonden"
+   "ok": true,
+   "tekst": "laatste keer goed (2026-11-10 09:00)"
   },
   {
    "naam": "Taak 'scriptgenerator'",
@@ -2230,7 +2230,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 22:33)"
+   "tekst": "draait nu (2026-12-02 23:03)"
   },
   {
    "naam": "Git",
@@ -2255,7 +2255,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 22:19: alles klopt"
+   "tekst": "laatste ronde 22:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2272,8 +2272,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 22:33",
-   "volgende": "2026-12-02 23:03"
+   "laatst": "2026-12-02 23:03",
+   "volgende": "2026-12-02 23:33"
   },
   "hype": {
    "aan": true,
@@ -2287,8 +2287,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 22:18",
-   "volgende": "2026-12-02 22:48"
+   "laatst": "2026-12-02 22:48",
+   "volgende": "2026-12-02 23:18"
   },
   "titels": {
    "aan": true,
@@ -2600,7 +2600,7 @@
   },
   "fouten": 1,
   "zelfcontrole": {
-   "goed": 12,
+   "goed": 13,
    "totaal": 13
   }
  },
@@ -2613,40 +2613,23 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 2,
+ "stap": -1,
  "huidig": {
-  "map": "londen-kerst-1843",
-  "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-  "datum": "2026-12-13",
-  "thumb": "",
-  "stap": 2,
-  "stapnaam": "Beelden maken",
-  "voortgang": 99,
-  "detail": "86 van 86 beelden",
-  "taken": [
-   "routine zonder Claude",
-   "stem inspreken (OmniVoice)",
-   "beelden maken (ComfyUI)"
-  ],
+  "map": "blackbeard-1718",
+  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+  "datum": "2027-08-14",
+  "thumb": "thumbs/blackbeard-1718.jpg",
+  "stap": -1,
+  "stapnaam": "",
+  "voortgang": null,
+  "detail": "",
+  "taken": [],
   "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "routine zonder Claude",
-   "stap": 0
-  },
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
-  },
-  {
-   "naam": "beelden maken (ComfyUI)",
-   "stap": 2
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 14,
-  "geheugen_mb": 6963,
+  "bezig_procent": 25,
+  "geheugen_mb": 924,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2733,18 +2716,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-02 14:48",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives b",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-02 22:10",
-   "tekst": "bewaker: SEINTJE scott-antarctica-1912 (2026-12-10) is vandaag 2x gestopt, morgen opnieuw",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-02 22:10",
    "tekst": "bewaker: keten gestart voor londen-kerst-1843",
    "fout": false,
@@ -2815,13 +2786,26 @@
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-02 22:37",
+   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-02 22:38",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-02 22:33",
-   "tekst": "Zelfcontrole: Taak 'routine': niet gevonden",
-   "fout": true
+   "tijd": "2026-12-02 22:38",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
   }
  ],
  "opgelost": [
@@ -4989,24 +4973,24 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 22:39",
+  "bijgewerkt": "2026-12-02 23:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1879517,
-    "week": 302665647,
+    "5uur": 2078152,
+    "week": 302907287,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
-     "Wed 02-12": 26237256,
+     "Wed 02-12": 26478897,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 34277,
+    "stap_kost": 34089,
     "naam": "hoofd",
     "week_reset": ""
    }
