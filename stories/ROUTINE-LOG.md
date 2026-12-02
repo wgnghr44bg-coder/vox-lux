@@ -530,3 +530,20 @@ ValueError: empty separator)
 - 2026-11-30 23:23 routine-lokaal: scott-antarctica-1912: beelden-wachter: 1 beelden lijken op een ander beeld (091), nieuwe maken
 - 2026-11-30 23:30 routine-lokaal: scott-antarctica-1912: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 091
 - 2026-12-01 06:25 routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
+- 2026-12-01 06:25 bewaker: keten gestart voor scott-antarctica-1912
+- 2026-12-01 06:25 routine-lokaal: scott-antarctica-1912: opnieuw maken voor 2026-12-10 21:00 (eigen stem, nieuwe toon)
+- 2026-12-01 06:26 routine-lokaal: scott-antarctica-1912: beeldcontrole brak af zonder uitslag, opnieuw ()
+- 2026-12-01 06:57 routine-lokaal: scott-antarctica-1912: 2 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 037
+- 2026-12-01 06:57 routine-lokaal: scott-antarctica-1912: beelden-wachter: 1 beelden lijken op een ander beeld (091), nieuwe maken
+- 2026-12-01 07:03 routine-lokaal: scott-antarctica-1912: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 091
+- 2026-12-01 08:37 hype-wachter: SEINTJE TITEL dansplaag-1518 (2026-12-27): 'Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep' -> voorstel 'The Dancing Plague of Strasbourg, 1518 | History for Sleep' (bevat een bekende gebeurtenis, plaats en jaar wat beter aansluit bij click-through data)
+- 2026-12-01 14:18 sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
+- 2026-12-01 15:18 sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-01 22:10 bewaker: keten gestart voor scott-antarctica-1912
+- 2026-12-01 22:10 routine-lokaal: scott-antarctica-1912: opnieuw maken voor 2026-12-10 21:00 (eigen stem, nieuwe toon)
+- 2026-12-01 22:18 sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
+- 2026-12-01 22:18 sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-01 22:34 routine-lokaal: scott-antarctica-1912: 1 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 037
+- 2026-12-01 22:34 routine-lokaal: scott-antarctica-1912: beelden-wachter: 1 beelden lijken op een ander beeld (091), nieuwe maken
+- 2026-12-01 22:36 routine-lokaal: scott-antarctica-1912: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën
+- 2026-12-02 05:11 routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
