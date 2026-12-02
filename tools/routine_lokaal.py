@@ -314,6 +314,25 @@ def beelden_wachter(m):
         varianten(m, nrs, "lijkt")
 
 
+def gelijk_oud(m):
+    """Eigenaar 2 dec 2026: "dat niet teveel lijkt op de andere qua beelden ... en dat hij ook andere scenes maakt als ze
+    teveel op de andere lijken", "alle kanalen". Beelden die te veel lijken op beelden uit eerdere Sleep-video's
+    (tools/gelijkwachter.py, beeldbank kanalen/beeldbank/sleep) krijgen een nieuw, ander beeld (zelfde aanpak als hierboven)."""
+    for ronde in range(2):
+        r = run([OMNI, str(HIER / "gelijkwachter.py"), "check", "sleep", str(m / "afbeeldingen"), "--map", str(m),
+                 "--naam", m.name])
+        if "GELIJK: GOED" in r.stdout:
+            return
+        if "GELIJK: TE GELIJK" not in r.stdout:
+            log(f"{m.name}: gelijkwachter gaf geen uitslag ({r.stderr.strip()[-150:]})"); return
+        nrs = sorted({Path(x).stem for x in re.findall(r"^\| (\S+\.(?:png|jpg)) \|", r.stdout, re.M)})
+        if not nrs:
+            return
+        log(f"{m.name}: gelijkwachter: {len(nrs)} beelden lijken op eerdere video's ({', '.join(nrs)}), nieuwe maken")
+        varianten(m, nrs, "lijktoud")
+    log(f"{m.name}: gelijkwachter na 2 rondes nog TE GELIJK, zie GELIJKWACHTER.md")
+
+
 def maak_video(m, datum, test=False):
     plan_t = planning(m)[0]
     if "nieuwe opbouw" not in planning(m)[2] and not (m / "src-feiten" / "begin.txt").exists():
@@ -370,6 +389,7 @@ def maak_video(m, datum, test=False):
     elif "BEELDEN GOED" not in r.stdout:
         raise RuntimeError("beeldcontrole: " + r.stdout.strip().splitlines()[-1][:200])
     beelden_wachter(m)
+    gelijk_oud(m)
     thumb = thumbnail(m, plan_t)
     if not thumb:
         raise RuntimeError("geen goede thumbnail")
@@ -483,6 +503,7 @@ if __name__ == "__main__":
     try:
         maak_video(m, datum)
         log(f"{m.name}: KLAAR, gepland op {datum} 21:00")
+        run([OMNI, str(HIER / "gelijkwachter.py"), "bewaar", "sleep", str(m / "afbeeldingen"), "--naam", m.name])  # beeldbank
         klaar_seintje(m, datum)
     except Exception as e:
         log(f"{m.name}: GESTOPT ({e}); niets online gezet")

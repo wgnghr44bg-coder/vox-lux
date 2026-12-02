@@ -37,3 +37,7 @@ stories/HYPE-SIGNAAL.md
 # Market Doodle: geluidseffecten (CC0 van freesound.org, bronnen in gekozen.json) alleen op de pc
 kanalen/marketdoodle/geluiden/*.mp3
 kanalen/marketdoodle/geluiden/*.wav
+
+# gelijkwachter-beeldbank: lokaal op de pc, niet in git (2 dec 2026)
+kanalen/beeldbank/*/
+kanalen/beeldbank/drempels.json
