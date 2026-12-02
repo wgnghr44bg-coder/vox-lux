@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 15:33",
+ "bijgewerkt": "2026-12-02 16:03",
  "kanalen": {
   "weken": [
    {
@@ -210,112 +210,137 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-02 12:00",
+  "bijgewerkt": "2026-12-02 15:45",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": 0.8,
+    "pct": -0.1,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": 1.3,
+    "pct": -0.7,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": 0.2,
+    "pct": 0.6,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": 2.7,
+    "pct": -3.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.8,
+    "pct": -0.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -2.4,
+    "pct": -0.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": 1.6,
+    "pct": -1.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": 1.4,
+    "pct": 0.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 2.3,
+    "pct": -0.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": 2.6,
+    "pct": -1.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 5.4,
+    "pct": -1.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": -0.1,
+    "pct": -0.4,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": 0.6,
+    "pct": 1.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -2.1,
+    "pct": 0.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": -0.1,
+    "pct": -0.3,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 1.4,
+    "pct": 1.3,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.8,
+    "pct": 1.4,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
+   {
+    "onderwerp": "Nvidia",
+    "punten": 5,
+    "bronnen": [
+     "BBC",
+     "CNBC"
+    ],
+    "wat": [
+     "rechtszaak",
+     "record"
+    ],
+    "koppen": [
+     {
+      "titel": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+     },
+     {
+      "titel": "How Nvidia became a money-making machine worth trillions",
+      "bron": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "groot": false
+   },
    {
     "onderwerp": "Bitcoin",
     "punten": 5,
@@ -345,27 +370,9 @@
     ],
     "koppen": [
      {
-      "titel": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
+      "titel": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
       "bron": "CNBC",
       "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Nvidia",
-    "punten": 3,
-    "bronnen": [
-     "BBC"
-    ],
-    "wat": [
-     "record"
-    ],
-    "koppen": [
-     {
-      "titel": "How Nvidia became a money-making machine worth trillions",
-      "bron": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
      }
     ],
     "groot": false
@@ -390,57 +397,42 @@
    }
   ],
   "groot": [],
-  "aantal_koppen": 93
+  "aantal_koppen": 94
  },
  "yt_swan": {
-  "bijgewerkt": "2026-12-02 08:11",
+  "bijgewerkt": "2026-12-02 15:55",
   "uren": 48,
-  "aantal_videos": 286,
+  "aantal_videos": 290,
   "onderwerpen": [
    {
     "onderwerp": "updates",
-    "views_per_uur": 234583,
-    "kanalen": 3,
+    "views_per_uur": 248701,
+    "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 2nd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 434,204 views in 6 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 409,662 views in 6 u)",
-     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 633,481 views in 20 u)"
+     "First Trade 2nd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 609,657 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 627,370 views in 14 u)",
+     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 635,615 views in 28 u)"
     ]
    },
    {
     "onderwerp": "billionaire",
-    "views_per_uur": 211779,
-    "kanalen": 21,
+    "views_per_uur": 247323,
+    "kanalen": 26,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "নিজের জীবন বাঁচানো মহিলাকে অপমান করল Billionaire! (Follower House , 1,128,932 views in 27 u)",
-     "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96 (Eyewitness News ABC7NY, 276,220 views in 8 u)",
-     "She Ran Away from Her Adoptive Parents and Discovered She Was the Lost Daughter of a Billionaire! (CineNusa, 907,559 views in 41 u)"
-    ]
-   },
-   {
-    "onderwerp": "trump",
-    "views_per_uur": 187754,
-    "kanalen": 9,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [
-     "2026-11-25: Jensen Huang Is Back. How Trump Brought Him Back to Nvidia"
-    ],
-    "voorbeelden": [
-     "Trump family’s crypto firm rocked by token meltdown (CNN, 1,029,412 views in 17 u)",
-     "Trump official claims inflation is DOWN on air… it BACKFIRES INSTANTLY (Brian Tyler Cohen, 500,603 views in 15 u)",
-     "'This isn't real!' Harry Enten’s speechless at new Trump tariffs (CNN, 172,526 views in 8 u)"
+     "নিজের জীবন বাঁচানো মহিলাকে অপমান করল Billionaire! (Follower House , 1,246,830 views in 35 u)",
+     "Remembering the life and legacy of billionaire investor Warren Buffett (CNBC Television, 408,530 views in 15 u)",
+     "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96 (Eyewitness News ABC7NY, 386,815 views in 16 u)"
     ]
    },
    {
     "onderwerp": "december",
-    "views_per_uur": 168812,
+    "views_per_uur": 215676,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
@@ -448,105 +440,132 @@
      "2026-12-07: SpaceX Stock Just Fell Below Its IPO Price. December 8 Could Make It Worse"
     ],
     "voorbeelden": [
-     "First Trade 2nd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 434,204 views in 6 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 409,662 views in 6 u)",
-     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 633,481 views in 20 u)"
+     "First Trade 2nd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 609,657 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 627,370 views in 14 u)",
+     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 635,615 views in 28 u)"
     ]
    },
    {
     "onderwerp": "trade",
-    "views_per_uur": 142289,
+    "views_per_uur": 201628,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 2nd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 434,204 views in 6 u)",
-     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 633,481 views in 20 u)",
-     "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz (CNBC Awaaz., 101,789 views in 6 u)"
-    ]
-   },
-   {
-    "onderwerp": "2nd december",
-    "views_per_uur": 137846,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 2nd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 434,204 views in 6 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 409,662 views in 6 u)"
+     "First Trade 2nd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 609,657 views in 4 u)",
+     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 635,615 views in 28 u)",
+     "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz (CNBC Awaaz., 61,768 views in 6 u)"
     ]
    },
    {
     "onderwerp": "share",
-    "views_per_uur": 129652,
+    "views_per_uur": 195173,
     "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 2nd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 434,204 views in 6 u)",
-     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 633,481 views in 20 u)",
-     "First Trade 30th November 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 665,709 views in 44 u)"
+     "First Trade 2nd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 609,657 views in 4 u)",
+     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 635,615 views in 28 u)",
+     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI MPC Meeting | GDP (CNBC Awaaz., 63,392 views in 3 u)"
     ]
    },
    {
-    "onderwerp": "first",
-    "views_per_uur": 119476,
+    "onderwerp": "2nd",
+    "views_per_uur": 189171,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 2nd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 434,204 views in 6 u)",
-     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 633,481 views in 20 u)",
-     "First Trade 30th November 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 665,709 views in 44 u)"
+     "First Trade 2nd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 609,657 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 627,370 views in 14 u)"
+    ]
+   },
+   {
+    "onderwerp": "2nd december",
+    "views_per_uur": 189171,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 2nd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 609,657 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 627,370 views in 14 u)"
     ]
    },
    {
     "onderwerp": "first trade",
-    "views_per_uur": 119476,
+    "views_per_uur": 176748,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 2nd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 434,204 views in 6 u)",
-     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 633,481 views in 20 u)",
-     "First Trade 30th November 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 665,709 views in 44 u)"
+     "First Trade 2nd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 609,657 views in 4 u)",
+     "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 635,615 views in 28 u)",
+     "🔴 First Trade Live Updates: Stock Market | Nifty Bank, Nifty News | Stock Market Update | CNBC Awaaz (CNBC Awaaz., 50,406 views in 6 u)"
     ]
    },
    {
-    "onderwerp": "buffett",
-    "views_per_uur": 105240,
-    "kanalen": 3,
+    "onderwerp": "warren",
+    "views_per_uur": 114211,
+    "kanalen": 6,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Warren Buffett Dies at 96: How He Conducted His Business Life | WSJ News (WSJ News, 292,091 views in 8 u)",
-     "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96 (Eyewitness News ABC7NY, 276,220 views in 8 u)",
-     "BREAKING: 'Oracle of Omaha' Warren Buffett dead at 96 (Fox News, 241,235 views in 8 u)"
+     "Warren Buffett Dies at 96: How He Conducted His Business Life | WSJ News (WSJ News, 435,014 views in 15 u)",
+     "Remembering the life and legacy of billionaire investor Warren Buffett (CNBC Television, 408,530 views in 15 u)",
+     "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96 (Eyewitness News ABC7NY, 386,815 views in 16 u)"
     ]
    },
    {
     "onderwerp": "warren buffett",
-    "views_per_uur": 105240,
-    "kanalen": 3,
+    "views_per_uur": 114211,
+    "kanalen": 6,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Warren Buffett Dies at 96: How He Conducted His Business Life | WSJ News (WSJ News, 292,091 views in 8 u)",
-     "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96 (Eyewitness News ABC7NY, 276,220 views in 8 u)",
-     "BREAKING: 'Oracle of Omaha' Warren Buffett dead at 96 (Fox News, 241,235 views in 8 u)"
+     "Warren Buffett Dies at 96: How He Conducted His Business Life | WSJ News (WSJ News, 435,014 views in 15 u)",
+     "Remembering the life and legacy of billionaire investor Warren Buffett (CNBC Television, 408,530 views in 15 u)",
+     "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96 (Eyewitness News ABC7NY, 386,815 views in 16 u)"
+    ]
+   },
+   {
+    "onderwerp": "trump",
+    "views_per_uur": 90440,
+    "kanalen": 6,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [
+     "2026-11-25: Jensen Huang Is Back. How Trump Brought Him Back to Nvidia"
+    ],
+    "voorbeelden": [
+     "Trump family’s crypto firm rocked by token meltdown (CNN, 1,120,185 views in 25 u)",
+     "Trump official claims inflation is DOWN on air… it BACKFIRES INSTANTLY (Brian Tyler Cohen, 550,087 views in 22 u)",
+     "Trump CRYPTO CRASHES As His Family Cashes In (Breaking Points, 308,549 views in 44 u)"
+    ]
+   },
+   {
+    "onderwerp": "rbi",
+    "views_per_uur": 88488,
+    "kanalen": 4,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 627,370 views in 14 u)",
+     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI MPC Meeting | GDP (CNBC Awaaz., 63,392 views in 3 u)",
+     "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्या असर? | RBI Listing Rule (Finance Gyani, 318,816 views in 34 u)"
     ]
    },
    {
     "onderwerp": "ipo",
-    "views_per_uur": 100823,
-    "kanalen": 7,
+    "views_per_uur": 73254,
+    "kanalen": 6,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [
@@ -555,116 +574,98 @@
      "2026-12-07: Short: SpaceX Stock Fell Below Its $135 IPO Price"
     ],
     "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 409,662 views in 6 u)",
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 384,484 views in 27 u)",
-     "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्या असर? | RBI Listing Rule (Finance Gyani, 265,217 views in 26 u)"
-    ]
-   },
-   {
-    "onderwerp": "tata",
-    "views_per_uur": 93936,
-    "kanalen": 4,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 409,662 views in 6 u)",
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 384,484 views in 27 u)",
-     "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्या असर? | RBI Listing Rule (Finance Gyani, 265,217 views in 26 u)"
-    ]
-   },
-   {
-    "onderwerp": "sons ipo",
-    "views_per_uur": 93936,
-    "kanalen": 4,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 409,662 views in 6 u)",
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 384,484 views in 27 u)",
-     "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्या असर? | RBI Listing Rule (Finance Gyani, 265,217 views in 26 u)"
-    ]
-   },
-   {
-    "onderwerp": "tata sons",
-    "views_per_uur": 93936,
-    "kanalen": 4,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 409,662 views in 6 u)",
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 384,484 views in 27 u)",
-     "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्या असर? | RBI Listing Rule (Finance Gyani, 265,217 views in 26 u)"
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 627,370 views in 14 u)",
+     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 402,566 views in 35 u)",
+     "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्या असर? | RBI Listing Rule (Finance Gyani, 318,816 views in 34 u)"
     ]
    },
    {
     "onderwerp": "crypto",
-    "views_per_uur": 91138,
+    "views_per_uur": 72718,
     "kanalen": 7,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Trump family’s crypto firm rocked by token meltdown (CNN, 1,029,412 views in 17 u)",
-     "Trump CRYPTO CRASHES As His Family Cashes In (Breaking Points, 303,829 views in 36 u)",
-     "Dec 1 | Live Market Analysis for Gold and Crypto | NFP NEWS (Traders Paradise Live, 84,373 views in 13 u)"
+     "Trump family’s crypto firm rocked by token meltdown (CNN, 1,120,185 views in 25 u)",
+     "Trump CRYPTO CRASHES As His Family Cashes In (Breaking Points, 308,549 views in 44 u)",
+     "Trump's family crypto just CRASHED. Then a billionaire said THIS (The Beltway Brief, 166,408 views in 38 u)"
     ]
    },
    {
-    "onderwerp": "bill",
-    "views_per_uur": 90640,
-    "kanalen": 5,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [
-     "2026-11-20: Anthropic Warned About the End of Humanity. Then It Raised $81 Billion",
-     "2026-11-30: Short: Big Tech Is Spending $700 Billion on AI. For What?"
-    ],
-    "voorbeelden": [
-     "Delimitation Bill Voting News LIVE Updates: 30 सांसदों की क्रॉस वोटिंग? | Rahul | Akhilesh | NCP DMK (ABP NEWS, 485,149 views in 28 u)",
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 384,484 views in 27 u)",
-     "Delimitation Bill Voting News LIVE: आखिरी 3 घंटे पहले सांसद ने छोड़ा साथ?, वोटिंग से पहले 9 गायब? (ABP NEWS, 285,003 views in 23 u)"
-    ]
-   },
-   {
-    "onderwerp": "delimitation",
-    "views_per_uur": 88624,
+    "onderwerp": "dies",
+    "views_per_uur": 70431,
     "kanalen": 4,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Delimitation Bill Voting News LIVE Updates: 30 सांसदों की क्रॉस वोटिंग? | Rahul | Akhilesh | NCP DMK (ABP NEWS, 485,149 views in 28 u)",
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 384,484 views in 27 u)",
-     "Delimitation Bill Voting News LIVE: आखिरी 3 घंटे पहले सांसद ने छोड़ा साथ?, वोटिंग से पहले 9 गायब? (ABP NEWS, 285,003 views in 23 u)"
+     "Warren Buffett Dies at 96: How He Conducted His Business Life | WSJ News (WSJ News, 435,014 views in 15 u)",
+     "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96 (Eyewitness News ABC7NY, 386,815 views in 16 u)",
+     "BREAKING: Billionaire investor Warren Buffett dies at 96 (MS NOW, 134,946 views in 15 u)"
     ]
    },
    {
-    "onderwerp": "delimitation bill",
-    "views_per_uur": 88624,
+    "onderwerp": "tata sons",
+    "views_per_uur": 67949,
     "kanalen": 4,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Delimitation Bill Voting News LIVE Updates: 30 सांसदों की क्रॉस वोटिंग? | Rahul | Akhilesh | NCP DMK (ABP NEWS, 485,149 views in 28 u)",
-     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 384,484 views in 27 u)",
-     "Delimitation Bill Voting News LIVE: आखिरी 3 घंटे पहले सांसद ने छोड़ा साथ?, वोटिंग से पहले 9 गायब? (ABP NEWS, 285,003 views in 23 u)"
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 627,370 views in 14 u)",
+     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 402,566 views in 35 u)",
+     "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्या असर? | RBI Listing Rule (Finance Gyani, 318,816 views in 34 u)"
     ]
    },
    {
-    "onderwerp": "rbi",
-    "views_per_uur": 84761,
+    "onderwerp": "sons ipo",
+    "views_per_uur": 67949,
     "kanalen": 4,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 409,662 views in 6 u)",
-     "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्या असर? | RBI Listing Rule (Finance Gyani, 265,217 views in 26 u)",
-     "India GDP Beats RBI: Economy grows 7.9% | Ankit Agrawal Study IQ (StudyIQ IAS, 154,732 views in 29 u)"
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 627,370 views in 14 u)",
+     "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026 (Prabhjot Speaks, 402,566 views in 35 u)",
+     "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्या असर? | RBI Listing Rule (Finance Gyani, 318,816 views in 34 u)"
+    ]
+   },
+   {
+    "onderwerp": "family",
+    "views_per_uur": 61891,
+    "kanalen": 4,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Trump family’s crypto firm rocked by token meltdown (CNN, 1,120,185 views in 25 u)",
+     "Trump CRYPTO CRASHES As His Family Cashes In (Breaking Points, 308,549 views in 44 u)",
+     "My Billionaire Best Friend’s Family Is Crazy (Her Story, 143,063 views in 26 u)"
+    ]
+   },
+   {
+    "onderwerp": "life",
+    "views_per_uur": 55332,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Warren Buffett Dies at 96: How He Conducted His Business Life | WSJ News (WSJ News, 435,014 views in 15 u)",
+     "Remembering the life and legacy of billionaire investor Warren Buffett (CNBC Television, 408,530 views in 15 u)"
+    ]
+   },
+   {
+    "onderwerp": "ipo rbi",
+    "views_per_uur": 54848,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026 (CNBC Awaaz., 627,370 views in 14 u)",
+     "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्या असर? | RBI Listing Rule (Finance Gyani, 318,816 views in 34 u)"
     ]
    }
   ],
@@ -673,226 +674,226 @@
     "id": "Tqod9FF6yoU",
     "titel": "Investing in the stock market can feel complex. Our smart technology makes it simple.",
     "kanaal": "PhonePe Invest App",
-    "views": 3826737,
-    "per_uur": 156199,
-    "uren_oud": 24,
+    "views": 7253475,
+    "per_uur": 224920,
+    "uren_oud": 32,
     "short": true
    },
    {
     "id": "ESk0Bye5v-c",
     "titel": "First Trade 2nd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
     "kanaal": "Zee Business",
-    "views": 434204,
-    "per_uur": 70179,
-    "uren_oud": 6,
+    "views": 609657,
+    "per_uur": 143723,
+    "uren_oud": 4,
     "short": false
    },
    {
     "id": "q8Us1x21b7U",
     "titel": "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Tata Sons IPO |RBI MPC Meeting |2nd December 2026",
     "kanaal": "CNBC Awaaz.",
-    "views": 409662,
-    "per_uur": 67667,
-    "uren_oud": 6,
+    "views": 627370,
+    "per_uur": 45448,
+    "uren_oud": 14,
     "short": false
    },
    {
     "id": "RrDFrTeIjZo",
     "titel": "Trump family’s crypto firm rocked by token meltdown",
     "kanaal": "CNN",
-    "views": 1029412,
-    "per_uur": 60069,
-    "uren_oud": 17,
+    "views": 1120185,
+    "per_uur": 45011,
+    "uren_oud": 25,
     "short": false
    },
    {
     "id": "gCTf3VGye0o",
     "titel": "নিজের জীবন বাঁচানো মহিলাকে অপমান করল Billionaire!",
     "kanaal": "Follower House ",
-    "views": 1128932,
-    "per_uur": 41571,
-    "uren_oud": 27,
+    "views": 1246830,
+    "per_uur": 35719,
+    "uren_oud": 35,
+    "short": true
+   },
+   {
+    "id": "2uwkY8FEdac",
+    "titel": "How Billionaires Avoid Paying Taxes 😳",
+    "kanaal": "Trevor Noah",
+    "views": 1153919,
+    "per_uur": 29651,
+    "uren_oud": 39,
     "short": true
    },
    {
     "id": "ikQ8n6XBrv8",
     "titel": "Warren Buffett Dies at 96: How He Conducted His Business Life | WSJ News",
     "kanaal": "WSJ News",
-    "views": 292091,
-    "per_uur": 38052,
-    "uren_oud": 8,
+    "views": 435014,
+    "per_uur": 28200,
+    "uren_oud": 15,
+    "short": false
+   },
+   {
+    "id": "vO7ed_rcWZ8",
+    "titel": "Remembering the life and legacy of billionaire investor Warren Buffett",
+    "kanaal": "CNBC Television",
+    "views": 408530,
+    "per_uur": 27132,
+    "uren_oud": 15,
     "short": false
    },
    {
     "id": "QJBAMcmo_sk",
     "titel": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96",
     "kanaal": "Eyewitness News ABC7NY",
-    "views": 276220,
-    "per_uur": 35475,
-    "uren_oud": 8,
+    "views": 386815,
+    "per_uur": 24897,
+    "uren_oud": 16,
     "short": true
    },
    {
     "id": "uVWAnhvQJ-Q",
     "titel": "Trump official claims inflation is DOWN on air… it BACKFIRES INSTANTLY",
     "kanaal": "Brian Tyler Cohen",
-    "views": 500603,
-    "per_uur": 34145,
-    "uren_oud": 15,
-    "short": false
-   },
-   {
-    "id": "xfq4mg6qwko",
-    "titel": "Iran's top security official issues stark warning to US",
-    "kanaal": "CNN",
-    "views": 1384245,
-    "per_uur": 33139,
-    "uren_oud": 42,
-    "short": false
-   },
-   {
-    "id": "H6q9JGWVBqA",
-    "titel": "BREAKING: 'Oracle of Omaha' Warren Buffett dead at 96",
-    "kanaal": "Fox News",
-    "views": 241235,
-    "per_uur": 31713,
-    "uren_oud": 8,
-    "short": false
-   },
-   {
-    "id": "DsmLrSufMXg",
-    "titel": "'MASSIVE COLLAPSE': Iran threatens America's economy with SWEEPING retaliation",
-    "kanaal": "Fox Business",
-    "views": 388936,
-    "per_uur": 31337,
-    "uren_oud": 12,
+    "views": 550087,
+    "per_uur": 24545,
+    "uren_oud": 22,
     "short": false
    },
    {
     "id": "TPPZub3QdL4",
     "titel": "First Trade 1st December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
     "kanaal": "Zee Business",
-    "views": 633481,
-    "per_uur": 30966,
-    "uren_oud": 20,
+    "views": 635615,
+    "per_uur": 22534,
+    "uren_oud": 28,
     "short": false
-   },
-   {
-    "id": "2uwkY8FEdac",
-    "titel": "How Billionaires Avoid Paying Taxes 😳",
-    "kanaal": "Trevor Noah",
-    "views": 927445,
-    "per_uur": 29758,
-    "uren_oud": 31,
-    "short": true
-   },
-   {
-    "id": "ZnWafsytnN4",
-    "titel": "Breaking News | கூட்டணி முடிவை அறிவித்தார் மு.க.ஸ்டாலின் | DMK alliance decision MK Stalin speech",
-    "kanaal": "News18 Tamil Nadu",
-    "views": 1209816,
-    "per_uur": 28690,
-    "uren_oud": 42,
-    "short": true
    },
    {
     "id": "igASJQellBE",
     "titel": "India GDP Growth Beats Expectations: How India Is Outpacing China | Indian Economy Ankit Avasthi Sir",
     "kanaal": "Ankit Avasthi Insights",
-    "views": 602731,
-    "per_uur": 26467,
-    "uren_oud": 23,
+    "views": 654328,
+    "per_uur": 21437,
+    "uren_oud": 31,
     "short": false
    },
    {
-    "id": "vj0x4QEkULw",
-    "titel": "She Ran Away from Her Adoptive Parents and Discovered She Was the Lost Daughter of a Billionaire!",
-    "kanaal": "CineNusa",
-    "views": 907559,
-    "per_uur": 22050,
-    "uren_oud": 41,
+    "id": "UryRMPqUptQ",
+    "titel": "How To School A Socialist On Economics | Jubilee | Socialism Vs Capitalism",
+    "kanaal": "He Said She Said What?",
+    "views": 488797,
+    "per_uur": 20868,
+    "uren_oud": 23,
     "short": true
    },
    {
-    "id": "etMGr9UdJMo",
-    "titel": "'This isn't real!' Harry Enten’s speechless at new Trump tariffs",
-    "kanaal": "CNN",
-    "views": 172526,
-    "per_uur": 21142,
-    "uren_oud": 8,
+    "id": "DsmLrSufMXg",
+    "titel": "'MASSIVE COLLAPSE': Iran threatens America's economy with SWEEPING retaliation",
+    "kanaal": "Fox Business",
+    "views": 410157,
+    "per_uur": 20343,
+    "uren_oud": 20,
     "short": false
    },
    {
-    "id": "M6U3ss3S1uE",
-    "titel": "TRUMP ADMITS INDIA'S ECONOMY IS GOOD | Shocking GDP Numbers Posted | By Prashant Dhawan",
-    "kanaal": "Adda247 Skills",
-    "views": 878469,
-    "per_uur": 21134,
-    "uren_oud": 42,
+    "id": "C9tOVwIea3A",
+    "titel": "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI MPC Meeting | GDP",
+    "kanaal": "CNBC Awaaz.",
+    "views": 63392,
+    "per_uur": 20184,
+    "uren_oud": 3,
     "short": false
+   },
+   {
+    "id": "6s27slOIKCA",
+    "titel": "भारत अब अगली बड़ी छलांग लगाने को तैयार?",
+    "kanaal": "Macro Café",
+    "views": 520214,
+    "per_uur": 19897,
+    "uren_oud": 26,
+    "short": true
    },
    {
     "id": "S60JDSENPZk",
     "titel": "Billionaire Husband Told His Wife to Stay in the Background… Then the CEO Reveal Shocked Everyone! 😱",
     "kanaal": "Us Good Stories",
-    "views": 377093,
-    "per_uur": 19026,
-    "uren_oud": 20,
+    "views": 541607,
+    "per_uur": 19645,
+    "uren_oud": 28,
     "short": true
    },
    {
-    "id": "nBZI1v7JNlY",
-    "titel": "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz",
-    "kanaal": "CNBC Awaaz.",
-    "views": 101789,
-    "per_uur": 18218,
-    "uren_oud": 6,
+    "id": "fO3YCkaSbtU",
+    "titel": "From Billionaire to Millionaire 😩",
+    "kanaal": "Danny Rayes",
+    "views": 367179,
+    "per_uur": 19412,
+    "uren_oud": 19,
+    "short": true
+   },
+   {
+    "id": "QH_dNbEm120",
+    "titel": "90yo taxi driver rents yacht, pretends to be a billionaire & fools 20+ models 😂#shorts #viral",
+    "kanaal": "Celeb Rush",
+    "views": 534775,
+    "per_uur": 19160,
+    "uren_oud": 28,
+    "short": true
+   },
+   {
+    "id": "H6q9JGWVBqA",
+    "titel": "BREAKING: 'Oracle of Omaha' Warren Buffett dead at 96",
+    "kanaal": "Fox News",
+    "views": 255657,
+    "per_uur": 16648,
+    "uren_oud": 15,
     "short": false
    },
    {
-    "id": "_q0e0DLv8mE",
-    "titel": "Delimitation Bill Voting News LIVE Updates: 30 सांसदों की क्रॉस वोटिंग? | Rahul | Akhilesh | NCP DMK",
-    "kanaal": "ABP NEWS",
-    "views": 485149,
-    "per_uur": 17444,
-    "uren_oud": 28,
+    "id": "XI3wJfA45rw",
+    "titel": "Market Crash Ka Asli Reason Exposed! 3 Big Shocks",
+    "kanaal": "Abhishek Kar",
+    "views": 54044,
+    "per_uur": 15285,
+    "uren_oud": 4,
     "short": false
    },
    {
     "id": "AvpvdrM8ITQ",
     "titel": "XI JINPING SCARED OF INDIAN STOCK MARKET? | Shocking Report on China's Plan | By Prashant Dhawan",
     "kanaal": "Adda247 Skills",
-    "views": 392523,
-    "per_uur": 16390,
-    "uren_oud": 24,
+    "views": 410577,
+    "per_uur": 12952,
+    "uren_oud": 32,
     "short": false
    },
    {
-    "id": "vID7btNMGQ4",
-    "titel": "First Trade 30th November 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
-    "kanaal": "Zee Business",
-    "views": 665709,
-    "per_uur": 15023,
-    "uren_oud": 44,
-    "short": false
-   },
-   {
-    "id": "kha0A5qXsCo",
-    "titel": "I didn't give sensitive information to Alice Huang: Nvidia CEO",
-    "kanaal": "CNN",
-    "views": 133195,
-    "per_uur": 14950,
-    "uren_oud": 9,
-    "short": false
+    "id": "Lv26uh82ZGY",
+    "titel": "Priyanka Gandhi Viral : PM Modi के करीबी मंत्री से क्या बात कर रही Priyanka Gandhi #shorts #congress",
+    "kanaal": "ABP NEWS",
+    "views": 558835,
+    "per_uur": 11934,
+    "uren_oud": 47,
+    "short": true
    },
    {
     "id": "h9eQ25PyZkI",
     "titel": "BJP LEADERS RESIGN IN MANIPUR | TATA SONS IPO | CONGRESS OPPOSES DELIMITATION BILL - DEC 1, 2026",
     "kanaal": "Prabhjot Speaks",
-    "views": 384484,
-    "per_uur": 14204,
-    "uren_oud": 27,
+    "views": 402566,
+    "per_uur": 11561,
+    "uren_oud": 35,
     "short": true
+   },
+   {
+    "id": "0YWxIXD3wWI",
+    "titel": "Russia is Absolutely Crumbling Right Now",
+    "kanaal": "Paul Warburg",
+    "views": 377385,
+    "per_uur": 10987,
+    "uren_oud": 34,
+    "short": false
    }
   ],
   "kanalen_zoals_wij": [
@@ -900,139 +901,119 @@
     "id": "HogW-SBsYE4",
     "titel": "Volkswagen is in Serious Crisis",
     "kanaal": "ColdFusion",
-    "views": 875627,
-    "uren_oud": 41,
-    "per_uur": 21243,
-    "keer_gewoon": 15.3,
-    "uitschieter": true
-   },
-   {
-    "id": "4hPRHFTY08I",
-    "titel": "AI Is Speedrunning India's Economic Demise",
-    "kanaal": "Economics Explained",
-    "views": 2046191,
-    "uren_oud": 161,
-    "per_uur": 12709,
-    "keer_gewoon": 12.2,
+    "views": 957041,
+    "uren_oud": 49,
+    "per_uur": 19544,
+    "keer_gewoon": 14.2,
     "uitschieter": true
    },
    {
     "id": "-3FrLOvXHY8",
     "titel": "The Only Economic Variable That Matters (to most people)",
     "kanaal": "How Money Works",
-    "views": 403273,
-    "uren_oud": 41,
-    "per_uur": 9753,
-    "keer_gewoon": 10.9,
+    "views": 415063,
+    "uren_oud": 49,
+    "per_uur": 8454,
+    "keer_gewoon": 9.5,
     "uitschieter": true
    },
    {
     "id": "21c-okOvav8",
     "titel": "Airbnb Hosts Are (Finally) Getting What They Deserve...",
     "kanaal": "Logically Answered",
-    "views": 45382,
-    "uren_oud": 16,
-    "per_uur": 2897,
-    "keer_gewoon": 10.7,
+    "views": 55112,
+    "uren_oud": 23,
+    "per_uur": 2354,
+    "keer_gewoon": 9.0,
     "uitschieter": true
    },
    {
     "id": "qV-JDd4V41k",
     "titel": "Why Xbox is Dying",
     "kanaal": "ColdFusion",
-    "views": 1121022,
-    "uren_oud": 91,
-    "per_uur": 12384,
-    "keer_gewoon": 8.9,
+    "views": 1134961,
+    "uren_oud": 98,
+    "per_uur": 11549,
+    "keer_gewoon": 8.4,
     "uitschieter": true
    },
    {
     "id": "Twk1VhXwxRI",
     "titel": "Why The Market (actually) Cared So Much About Jensen Huang's Return",
     "kanaal": "How Money Works",
-    "views": 673165,
-    "uren_oud": 104,
-    "per_uur": 6457,
-    "keer_gewoon": 7.2,
+    "views": 679346,
+    "uren_oud": 112,
+    "per_uur": 6065,
+    "keer_gewoon": 6.8,
     "uitschieter": true
    },
    {
     "id": "Z-rVf-35xZA",
     "titel": "The World's Fastest-Growing Economy Is Really Weird",
     "kanaal": "Economics Explained",
-    "views": 413132,
-    "uren_oud": 62,
-    "per_uur": 6665,
-    "keer_gewoon": 6.4,
+    "views": 423607,
+    "uren_oud": 70,
+    "per_uur": 6075,
+    "keer_gewoon": 5.9,
     "uitschieter": true
    },
    {
     "id": "UWvObtGg6Rk",
     "titel": "Something Strange is Going on With NVIDIA",
     "kanaal": "ColdFusion",
-    "views": 1109062,
-    "uren_oud": 159,
-    "per_uur": 6988,
-    "keer_gewoon": 5.0,
-    "uitschieter": true
-   },
-   {
-    "id": "mEjs368IjXE",
-    "titel": "I’m Selling My $3M House…What Happened",
-    "kanaal": "Graham Stephan",
-    "views": 364108,
-    "uren_oud": 34,
-    "per_uur": 10657,
-    "keer_gewoon": 5.0,
+    "views": 1112266,
+    "uren_oud": 166,
+    "per_uur": 6682,
+    "keer_gewoon": 4.8,
     "uitschieter": true
    },
    {
     "id": "nQD2-_ohYBE",
     "titel": "China’s Luxury Megastores: So Big, They Look Like Warehouses | WSJ",
     "kanaal": "The Wall Street Journal",
-    "views": 1160613,
-    "uren_oud": 109,
-    "per_uur": 10631,
-    "keer_gewoon": 4.0,
+    "views": 1173551,
+    "uren_oud": 117,
+    "per_uur": 10037,
+    "keer_gewoon": 4.4,
+    "uitschieter": true
+   },
+   {
+    "id": "mEjs368IjXE",
+    "titel": "I’m Selling My $3M House…What Happened",
+    "kanaal": "Graham Stephan",
+    "views": 379308,
+    "uren_oud": 42,
+    "per_uur": 9049,
+    "keer_gewoon": 4.4,
     "uitschieter": true
    },
    {
     "id": "W3SW67r-qgk",
     "titel": "How AI Data Centers Are Causing A Shortage Of Construction Workers And Raising Prices",
     "kanaal": "CNBC",
-    "views": 388554,
-    "uren_oud": 88,
-    "per_uur": 4407,
-    "keer_gewoon": 2.7,
+    "views": 393875,
+    "uren_oud": 96,
+    "per_uur": 4107,
+    "keer_gewoon": 2.6,
     "uitschieter": true
    },
    {
     "id": "UCoZt1sCgjA",
     "titel": "The First Domino *JUST* Fell.",
     "kanaal": "Meet Kevin",
-    "views": 128624,
-    "uren_oud": 17,
-    "per_uur": 7368,
-    "keer_gewoon": 2.7,
+    "views": 136498,
+    "uren_oud": 25,
+    "per_uur": 5415,
+    "keer_gewoon": 2.4,
     "uitschieter": true
    },
    {
     "id": "LIQXGtPzxBA",
     "titel": "It's Not Just You: Why Everything You Buy Sucks Now",
     "kanaal": "CNBC Make It",
-    "views": 394280,
-    "uren_oud": 112,
-    "per_uur": 3515,
-    "keer_gewoon": 2.1,
-    "uitschieter": true
-   },
-   {
-    "id": "vPejm76LYls",
-    "titel": "Delivery apps are drowning in AI slop...",
-    "kanaal": "Logically Answered",
-    "views": 57546,
-    "uren_oud": 107,
-    "per_uur": 537,
+    "views": 400810,
+    "uren_oud": 120,
+    "per_uur": 3343,
     "keer_gewoon": 2.0,
     "uitschieter": true
    },
@@ -1040,29 +1021,29 @@
     "id": "suA21sZrItg",
     "titel": "Major Bank *JUST* Collapsed",
     "kanaal": "Meet Kevin",
-    "views": 477052,
-    "uren_oud": 97,
-    "per_uur": 4920,
-    "keer_gewoon": 1.8,
+    "views": 477245,
+    "uren_oud": 105,
+    "per_uur": 4558,
+    "keer_gewoon": 2.0,
+    "uitschieter": true
+   },
+   {
+    "id": "vPejm76LYls",
+    "titel": "Delivery apps are drowning in AI slop...",
+    "kanaal": "Logically Answered",
+    "views": 58063,
+    "uren_oud": 115,
+    "per_uur": 505,
+    "keer_gewoon": 1.9,
     "uitschieter": false
    },
    {
     "id": "z9Cd0WqlFwQ",
     "titel": "I Make $323K/Year In DC – And Spend Less Than $20K/Year",
     "kanaal": "CNBC Make It",
-    "views": 419323,
-    "uren_oud": 158,
-    "per_uur": 2651,
-    "keer_gewoon": 1.6,
-    "uitschieter": false
-   },
-   {
-    "id": "BWfcEVgggfc",
-    "titel": "Santa Green & Marvell Earnings",
-    "kanaal": "Meet Kevin",
-    "views": 41208,
-    "uren_oud": 10,
-    "per_uur": 4255,
+    "views": 421537,
+    "uren_oud": 166,
+    "per_uur": 2541,
     "keer_gewoon": 1.6,
     "uitschieter": false
    },
@@ -1070,29 +1051,39 @@
     "id": "EmcSeYrO7Eo",
     "titel": "Jensen Huang’s Nvidia Ouster and Return: What Actually Happened | WSJ",
     "kanaal": "The Wall Street Journal",
-    "views": 520736,
-    "uren_oud": 152,
-    "per_uur": 3415,
-    "keer_gewoon": 1.3,
+    "views": 529094,
+    "uren_oud": 160,
+    "per_uur": 3302,
+    "keer_gewoon": 1.4,
     "uitschieter": false
    },
    {
     "id": "nrCgxDSiNLc",
     "titel": "Friday's Major Bank Failure was WORSE than Thought.",
     "kanaal": "Meet Kevin",
-    "views": 187895,
-    "uren_oud": 57,
-    "per_uur": 3314,
-    "keer_gewoon": 1.2,
+    "views": 188517,
+    "uren_oud": 64,
+    "per_uur": 2925,
+    "keer_gewoon": 1.3,
+    "uitschieter": false
+   },
+   {
+    "id": "BWfcEVgggfc",
+    "titel": "Santa Green & Marvell Earnings",
+    "kanaal": "Meet Kevin",
+    "views": 45507,
+    "uren_oud": 17,
+    "per_uur": 2610,
+    "keer_gewoon": 1.1,
     "uitschieter": false
    },
    {
     "id": "fEd-Zo4SooU",
     "titel": "The Cult $3K Hit That Upended Watchmaking’s Boldest Brand | WSJ Coveted",
     "kanaal": "The Wall Street Journal",
-    "views": 94234,
-    "uren_oud": 36,
-    "per_uur": 2642,
+    "views": 99759,
+    "uren_oud": 43,
+    "per_uur": 2298,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -1100,9 +1091,9 @@
     "id": "IlTHGU-zoj8",
     "titel": "SELL STOCKS NOW or buy",
     "kanaal": "Meet Kevin",
-    "views": 103128,
-    "uren_oud": 38,
-    "per_uur": 2725,
+    "views": 103835,
+    "uren_oud": 46,
+    "per_uur": 2277,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -1110,9 +1101,9 @@
     "id": "zzKlEGCLXvc",
     "titel": "The Crash Is The Plan",
     "kanaal": "Andrei Jikh",
-    "views": 1065200,
-    "uren_oud": 35,
-    "per_uur": 30291,
+    "views": 1156031,
+    "uren_oud": 43,
+    "per_uur": 26937,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -1120,9 +1111,9 @@
     "id": "afc4zrgEee4",
     "titel": "We're Back.",
     "kanaal": "Meet Kevin",
-    "views": 60835,
-    "uren_oud": 39,
-    "per_uur": 1556,
+    "views": 60953,
+    "uren_oud": 47,
+    "per_uur": 1301,
     "keer_gewoon": 0.6,
     "uitschieter": false
    },
@@ -1130,39 +1121,29 @@
     "id": "AXzPn8X7nh0",
     "titel": "Elon Musk NEW Speech JUST left them SPEECHLESS",
     "kanaal": "Meet Kevin",
-    "views": 115205,
-    "uren_oud": 100,
-    "per_uur": 1149,
-    "keer_gewoon": 0.4,
+    "views": 115347,
+    "uren_oud": 108,
+    "per_uur": 1068,
+    "keer_gewoon": 0.5,
     "uitschieter": false
    },
    {
     "id": "AXiZXG365tI",
     "titel": "The 1962 Crash is Happening AGAIN.",
     "kanaal": "Meet Kevin",
-    "views": 91116,
-    "uren_oud": 102,
-    "per_uur": 893,
-    "keer_gewoon": 0.3,
-    "uitschieter": false
-   },
-   {
-    "id": "Ufx_lTaCwLA",
-    "titel": "WARNING: The Next 10 Days.",
-    "kanaal": "Meet Kevin",
-    "views": 85573,
-    "uren_oud": 109,
-    "per_uur": 788,
-    "keer_gewoon": 0.3,
+    "views": 91219,
+    "uren_oud": 110,
+    "per_uur": 831,
+    "keer_gewoon": 0.4,
     "uitschieter": false
    },
    {
     "id": "T9tN5Pev0PA",
     "titel": "How the Office Became One of the Worst Places to Actually Do Work",
     "kanaal": "The Wall Street Journal",
-    "views": 10287,
-    "uren_oud": 36,
-    "per_uur": 285,
+    "views": 10969,
+    "uren_oud": 44,
+    "per_uur": 250,
     "keer_gewoon": 0.1,
     "uitschieter": false
    },
@@ -1170,9 +1151,9 @@
     "id": "DO-eWNkpcHs",
     "titel": "Survive the Jobpocalypse: Step by Step.",
     "kanaal": "Meet Kevin",
-    "views": 35992,
-    "uren_oud": 106,
-    "per_uur": 339,
+    "views": 36114,
+    "uren_oud": 114,
+    "per_uur": 317,
     "keer_gewoon": 0.1,
     "uitschieter": false
    },
@@ -1180,9 +1161,9 @@
     "id": "tOmOUC0zilc",
     "titel": "Jensen Huang, Trump and the 11 Days That Rocked Nvidia",
     "kanaal": "The Wall Street Journal",
-    "views": 15887,
-    "uren_oud": 136,
-    "per_uur": 117,
+    "views": 15979,
+    "uren_oud": 143,
+    "per_uur": 111,
     "keer_gewoon": 0.0,
     "uitschieter": false
    }
@@ -2257,7 +2238,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 15:33)"
+   "tekst": "draait nu (2026-12-02 16:03)"
   },
   {
    "naam": "Git",
@@ -2282,7 +2263,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 15:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2299,8 +2280,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 15:33",
-   "volgende": "2026-12-02 16:03"
+   "laatst": "2026-12-02 16:03",
+   "volgende": "2026-12-02 16:33"
   },
   "hype": {
    "aan": true,
@@ -2314,8 +2295,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 15:18",
-   "volgende": "2026-12-02 15:48"
+   "laatst": "2026-12-02 15:48",
+   "volgende": "2026-12-02 16:18"
   },
   "titels": {
    "aan": true,
@@ -2650,8 +2631,8 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 1003,
+  "bezig_procent": 24,
+  "geheugen_mb": 1019,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2830,8 +2811,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-02 15:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-02 16:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -5000,25 +4981,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 15:33",
+  "bijgewerkt": "2026-12-02 16:03",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 15743096,
-    "week": 303894710,
+    "5uur": 15786184,
+    "week": 303071314,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
-     "Wed 02-12": 23364833,
+     "Wed 02-12": 23407920,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Wed 25-11": 4101487
+     "Wed 25-11": 3235004
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 42833,
+    "stap_kost": 42810,
     "naam": "hoofd",
     "week_reset": ""
    }
