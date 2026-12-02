@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 20:33",
+ "bijgewerkt": "2026-12-02 21:03",
  "kanalen": {
   "weken": [
    {
@@ -2237,7 +2237,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 20:33)"
+   "tekst": "draait nu (2026-12-02 21:03)"
   },
   {
    "naam": "Git",
@@ -2262,7 +2262,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2279,8 +2279,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 20:33",
-   "volgende": "2026-12-02 21:03"
+   "laatst": "2026-12-02 21:03",
+   "volgende": "2026-12-02 21:33"
   },
   "hype": {
    "aan": true,
@@ -2294,8 +2294,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 20:18",
-   "volgende": "2026-12-02 20:48"
+   "laatst": "2026-12-02 20:48",
+   "volgende": "2026-12-02 21:18"
   },
   "titels": {
    "aan": true,
@@ -2306,11 +2306,11 @@
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 26,
-  "views_totaal": 4438,
+  "views_totaal": 4496,
   "video_aantal": 19,
   "week": {
-   "views": 676,
-   "uren": 134,
+   "views": 759,
+   "uren": 149,
    "abonnees": 3
   },
   "vorige_week": {
@@ -2540,11 +2540,16 @@
     "dag": "2026-11-29",
     "views": 162,
     "abonnees": 1
+   },
+   {
+    "dag": "2026-11-30",
+    "views": 83,
+    "abonnees": 0
    }
   ],
   "maand": {
-   "views": 2293,
-   "uren": 488,
+   "views": 2376,
+   "uren": 503,
    "abonnees": 14
   },
   "vorige_maand": {
@@ -2553,8 +2558,8 @@
    "abonnees": 6
   },
   "jaar": {
-   "views": 5000,
-   "uren": 951,
+   "views": 5083,
+   "uren": 967,
    "abonnees": 26
   },
   "top": [
@@ -2562,15 +2567,15 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1488,
-    "uren": 318
+    "views": 1534,
+    "uren": 328
    },
    {
     "id": "OC0WGLbKD8M",
     "titel": "Life Aboard the Hindenburg, May 1937 | History for Sleep",
     "duur": "1:56:34",
-    "views": 196,
-    "uren": 40
+    "views": 203,
+    "uren": 43
    },
    {
     "id": "KU6eoe5vy-U",
@@ -2581,15 +2586,15 @@
    }
   ],
   "partner": {
-   "uren": 951,
+   "uren": 966,
    "uren_doel": 4000,
    "abonnees": 26,
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 17.4,
+   "tempo_uren_per_dag": 17.9,
    "tempo_abonnees_per_dag": 0.5,
-   "datum_uren": "2027-05-27",
+   "datum_uren": "2027-05-21",
    "datum_abonnees": "2032-04-03"
   }
  },
@@ -2631,7 +2636,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 861,
+  "geheugen_mb": 836,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2810,8 +2815,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-02 20:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-02 21:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4980,25 +4985,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 20:33",
+  "bijgewerkt": "2026-12-02 21:03",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1681435,
-    "week": 302486265,
+    "5uur": 1701404,
+    "week": 302343060,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
-     "Wed 02-12": 25046268,
+     "Wed 02-12": 25109325,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Wed 25-11": 1011607
+     "Wed 25-11": 805346
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 38722,
+    "stap_kost": 35303,
     "naam": "hoofd",
     "week_reset": ""
    }
