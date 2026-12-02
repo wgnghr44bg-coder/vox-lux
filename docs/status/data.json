@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 16:33",
+ "bijgewerkt": "2026-12-02 17:03",
  "kanalen": {
   "weken": [
    {
@@ -2219,7 +2219,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 16:33)"
+   "tekst": "draait nu (2026-12-02 17:03)"
   },
   {
    "naam": "Git",
@@ -2244,7 +2244,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 16:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 16:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2261,8 +2261,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 16:33",
-   "volgende": "2026-12-02 17:03"
+   "laatst": "2026-12-02 17:03",
+   "volgende": "2026-12-02 17:33"
   },
   "hype": {
    "aan": true,
@@ -2276,8 +2276,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 16:18",
-   "volgende": "2026-12-02 16:48"
+   "laatst": "2026-12-02 16:48",
+   "volgende": "2026-12-02 17:18"
   },
   "titels": {
    "aan": true,
@@ -2613,7 +2613,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 1014,
+  "geheugen_mb": 782,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2792,8 +2792,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-02 16:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-02 17:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4962,25 +4962,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 16:33",
+  "bijgewerkt": "2026-12-02 17:03",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 16302702,
-    "week": 303587833,
+    "5uur": 15270448,
+    "week": 303368763,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
-     "Wed 02-12": 23924438,
+     "Wed 02-12": 24357740,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Wed 25-11": 3235004
+     "Wed 25-11": 2582633
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 43277,
+    "stap_kost": 41790,
     "naam": "hoofd",
     "week_reset": ""
    }
