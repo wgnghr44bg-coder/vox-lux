@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 22:03",
+ "bijgewerkt": "2026-12-02 22:33",
  "kanalen": {
   "weken": [
    {
@@ -1964,20 +1964,13 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "",
+    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
-  "daarna": [
-   {
-    "wanneer": "na Blackbeard",
-    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-    "map": "londen-kerst-1843",
-    "detail": "keten maakt de video voor zo 13-12 21:00"
-   }
-  ],
+  "daarna": [],
   "publicaties": [
    {
     "datum": "2026-12-05",
@@ -2226,8 +2219,8 @@
   },
   {
    "naam": "Taak 'routine'",
-   "ok": true,
-   "tekst": "laatste keer goed (2026-11-10 09:00)"
+   "ok": false,
+   "tekst": "niet gevonden"
   },
   {
    "naam": "Taak 'scriptgenerator'",
@@ -2237,7 +2230,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 22:03)"
+   "tekst": "draait nu (2026-12-02 22:33)"
   },
   {
    "naam": "Git",
@@ -2261,8 +2254,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": false,
-   "tekst": "laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen"
+   "ok": true,
+   "tekst": "laatste ronde 22:19: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2279,8 +2272,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 22:03",
-   "volgende": "2026-12-02 22:33"
+   "laatst": "2026-12-02 22:33",
+   "volgende": "2026-12-02 23:03"
   },
   "hype": {
    "aan": true,
@@ -2289,13 +2282,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-02 21:10",
-   "volgende": "2026-12-02 22:10"
+   "laatst": "2026-12-02 22:10",
+   "volgende": "2026-12-02 23:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 21:48",
-   "volgende": "2026-12-02 22:18"
+   "laatst": "2026-12-02 22:18",
+   "volgende": "2026-12-02 22:48"
   },
   "titels": {
    "aan": true,
@@ -2602,10 +2595,10 @@
   "geplande": 2,
   "runs": {
    "goed": 3,
-   "totaal": 21,
-   "procent": 14
+   "totaal": 20,
+   "procent": 15
   },
-  "fouten": 2,
+  "fouten": 1,
   "zelfcontrole": {
    "goed": 12,
    "totaal": 13
@@ -2620,23 +2613,40 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": -1,
+ "stap": 2,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": -1,
-  "stapnaam": "",
-  "voortgang": null,
-  "detail": "",
-  "taken": [],
+  "map": "londen-kerst-1843",
+  "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+  "datum": "2026-12-13",
+  "thumb": "",
+  "stap": 2,
+  "stapnaam": "Beelden maken",
+  "voortgang": 99,
+  "detail": "86 van 86 beelden",
+  "taken": [
+   "routine zonder Claude",
+   "stem inspreken (OmniVoice)",
+   "beelden maken (ComfyUI)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "routine zonder Claude",
+   "stap": 0
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  },
+  {
+   "naam": "beelden maken (ComfyUI)",
+   "stap": 2
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 945,
+  "bezig_procent": 14,
+  "geheugen_mb": 6963,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2723,116 +2733,98 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-01 22:10",
-   "tekst": "bewaker: keten gestart voor scott-antarctica-1912",
+   "tijd": "2026-12-02 14:48",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives b",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-02 22:10",
+   "tekst": "bewaker: SEINTJE scott-antarctica-1912 (2026-12-10) is vandaag 2x gestopt, morgen opnieuw",
    "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-01 22:10",
-   "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken voor 2026-12-10 21:00 (eigen stem, nieuwe toon)",
+   "tijd": "2026-12-02 22:10",
+   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
    "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-01 22:18",
+   "tijd": "2026-12-02 22:10",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-02 22:15",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-02 22:15",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-02 22:19",
    "tekst": "sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
    "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-01 22:18",
+   "tijd": "2026-12-02 22:19",
    "tekst": "sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives be",
    "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-01 22:34",
-   "tekst": "routine-lokaal: scott-antarctica-1912: 1 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 037",
+   "tijd": "2026-12-02 22:23",
+   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
    "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-01 22:34",
-   "tekst": "routine-lokaal: scott-antarctica-1912: beelden-wachter: 1 beelden lijken op een ander beeld (091), nieuwe maken",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-01 22:36",
-   "tekst": "routine-lokaal: scott-antarctica-1912: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-02 05:11",
-   "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "tijd": "2026-12-02 22:24",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   },
   {
-   "tijd": "2026-12-02 05:11",
-   "tekst": "bewaker: keten gestart voor scott-antarctica-1912",
+   "tijd": "2026-12-02 22:25",
+   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
    "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-02 05:11",
-   "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken voor 2026-12-10 21:00 (eigen stem, nieuwe toon)",
+   "tijd": "2026-12-02 22:25",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-02 05:31",
-   "tekst": "routine-lokaal: scott-antarctica-1912: 1 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën",
+   "tijd": "2026-12-02 22:29",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
    "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-02 12:33",
-   "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-02 13:50",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-02 14:48",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives b",
-   "fout": true,
+   "tijd": "2026-12-02 22:29",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
+   "fout": false,
    "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-02 14:48",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives b",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-02 22:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-02 22:33",
+   "tekst": "Zelfcontrole: Taak 'routine': niet gevonden",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-11-30 01:48",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-11-30 02:48",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives b",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-01 06:25",
    "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
@@ -2866,6 +2858,18 @@
   {
    "tijd": "2026-12-02 13:50",
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-02 14:48",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives b",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-02 22:24",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -3763,7 +3767,7 @@
    "datum": "2026-12-13",
    "reserve": false,
    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-   "status": "bezig (2026-11-30, routine-lokaal)",
+   "status": "bezig (2026-12-02, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "reis",
@@ -4985,24 +4989,24 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 22:03",
+  "bijgewerkt": "2026-12-02 22:39",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1073878,
-    "week": 301860008,
+    "5uur": 1879517,
+    "week": 302665647,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
-     "Wed 02-12": 25431618,
+     "Wed 02-12": 26237256,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 34900,
+    "stap_kost": 34277,
     "naam": "hoofd",
     "week_reset": ""
    }
