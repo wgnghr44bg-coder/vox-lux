@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 12:03",
+ "bijgewerkt": "2026-12-02 12:33",
  "kanalen": {
   "weken": [
    {
@@ -75,7 +75,16 @@
      },
      {
       "datum": "2026-12-02",
-      "items": []
+      "items": [
+       {
+        "kanaal": "Market Doodle",
+        "datum": "2026-12-02",
+        "tijd": "16:30",
+        "titel": "What If Real Life Had a Health Bar? 🎮",
+        "stand": "gepland",
+        "youtube": "XkhDxNFu3oo"
+       }
+      ]
      },
      {
       "datum": "2026-12-03",
@@ -2223,7 +2232,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "75 GB vrij"
+   "tekst": "74 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2238,7 +2247,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 12:03)"
+   "tekst": "draait nu (2026-12-02 12:33)"
   },
   {
    "naam": "Git",
@@ -2263,7 +2272,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 11:48: alles klopt"
+   "tekst": "laatste ronde 12:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2280,8 +2289,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 12:03",
-   "volgende": "2026-12-02 12:33"
+   "laatst": "2026-12-02 12:33",
+   "volgende": "2026-12-02 13:03"
   },
   "hype": {
    "aan": true,
@@ -2290,13 +2299,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-02 11:10",
-   "volgende": "2026-12-02 12:10"
+   "laatst": "2026-12-02 12:10",
+   "volgende": "2026-12-02 13:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 11:48",
-   "volgende": "2026-12-02 12:18"
+   "laatst": "2026-12-02 12:18",
+   "volgende": "2026-12-02 12:48"
   },
   "titels": {
    "aan": true,
@@ -2629,9 +2638,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "16mm-look",
-   "video samenvoegen (ffmpeg)",
-   "stem inspreken (OmniVoice)"
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2645,21 +2652,13 @@
    "stap": 4
   },
   {
-   "naam": "16mm-look",
-   "stap": 4
-  },
-  {
    "naam": "video samenvoegen (ffmpeg)",
-   "stap": -1
-  },
-  {
-   "naam": "stem inspreken (OmniVoice)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 7,
-  "geheugen_mb": 1263,
+  "bezig_procent": 17,
+  "geheugen_mb": 1091,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2699,7 +2698,7 @@
    "ok": true
   }
  ],
- "gpu_slot": true,
+ "gpu_slot": false,
  "week": [
   {
    "datum": "2026-12-02",
@@ -4996,25 +4995,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 12:05",
+  "bijgewerkt": "2026-12-02 12:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3192536,
-    "week": 293331677,
+    "5uur": 6014898,
+    "week": 295848731,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
-     "Wed 02-12": 9133103,
+     "Wed 02-12": 11955464,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Wed 25-11": 7770184
+     "Wed 25-11": 7464876
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 53936,
+    "stap_kost": 49924,
     "naam": "hoofd",
     "week_reset": ""
    }
