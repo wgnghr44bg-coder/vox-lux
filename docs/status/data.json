@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 23:33",
+ "bijgewerkt": "2026-12-03 00:03",
  "kanalen": {
   "weken": [
    {
@@ -1970,7 +1970,26 @@
     "soort": "nu"
    }
   ],
-  "daarna": [],
+  "daarna": [
+   {
+    "wanneer": "na Blackbeard",
+    "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "map": "scott-antarctica-1912",
+    "detail": "keten maakt de video voor do 10-12 21:00"
+   },
+   {
+    "wanneer": "na Scott",
+    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "detail": "keten maakt de video voor zo 13-12 21:00"
+   },
+   {
+    "wanneer": "na Londen",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
+    "detail": "keten maakt de video voor do 17-12 21:00"
+   }
+  ],
   "publicaties": [
    {
     "datum": "2026-12-05",
@@ -2033,6 +2052,14 @@
     "dag": "zo",
     "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
+    "stand": "script klaar, video volgt",
+    "kleur": "zacht"
+   },
+   {
+    "datum": "2026-12-24",
+    "dag": "do",
+    "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
+    "map": "bethlehem",
     "stand": "script klaar, video volgt",
     "kleur": "zacht"
    }
@@ -2230,7 +2257,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 23:33)"
+   "tekst": "draait nu (2026-12-03 00:03)"
   },
   {
    "naam": "Git",
@@ -2254,8 +2281,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": true,
-   "tekst": "laatste ronde 23:18: alles klopt"
+   "ok": false,
+   "tekst": "laatste ronde 23:48: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2272,8 +2299,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 23:33",
-   "volgende": "2026-12-03 00:03"
+   "laatst": "2026-12-03 00:03",
+   "volgende": "2026-12-03 00:33"
   },
   "hype": {
    "aan": true,
@@ -2287,8 +2314,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 23:18",
-   "volgende": "2026-12-02 23:48"
+   "laatst": "2026-12-02 23:48",
+   "volgende": "2026-12-03 00:18"
   },
   "titels": {
    "aan": true,
@@ -2302,13 +2329,13 @@
   "views_totaal": 4496,
   "video_aantal": 19,
   "week": {
-   "views": 759,
-   "uren": 149,
+   "views": 634,
+   "uren": 118,
    "abonnees": 3
   },
   "vorige_week": {
-   "views": 795,
-   "uren": 171,
+   "views": 860,
+   "uren": 167,
    "abonnees": 5
   },
   "recent": [
@@ -2404,11 +2431,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-04",
-    "views": 24,
-    "abonnees": 0
-   },
    {
     "dag": "2026-11-05",
     "views": 29,
@@ -2541,14 +2563,14 @@
    }
   ],
   "maand": {
-   "views": 2376,
-   "uren": 503,
+   "views": 2352,
+   "uren": 502,
    "abonnees": 14
   },
   "vorige_maand": {
-   "views": 1803,
-   "uren": 424,
-   "abonnees": 6
+   "views": 1822,
+   "uren": 421,
+   "abonnees": 5
   },
   "jaar": {
    "views": 5083,
@@ -2560,14 +2582,14 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1534,
+    "views": 1527,
     "uren": 328
    },
    {
     "id": "OC0WGLbKD8M",
     "titel": "Life Aboard the Hindenburg, May 1937 | History for Sleep",
     "duur": "1:56:34",
-    "views": 203,
+    "views": 193,
     "uren": 43
    },
    {
@@ -2587,20 +2609,20 @@
    "valt_eruit_vanaf": "2027-09-18",
    "tempo_uren_per_dag": 17.9,
    "tempo_abonnees_per_dag": 0.5,
-   "datum_uren": "2027-05-21",
-   "datum_abonnees": "2032-04-01"
+   "datum_uren": "2027-05-22",
+   "datum_abonnees": "2032-04-02"
   }
  },
  "kpi": {
   "geplande": 2,
   "runs": {
    "goed": 3,
-   "totaal": 20,
-   "procent": 15
+   "totaal": 21,
+   "procent": 14
   },
-  "fouten": 1,
+  "fouten": 2,
   "zelfcontrole": {
-   "goed": 13,
+   "goed": 12,
    "totaal": 13
   }
  },
@@ -2672,12 +2694,6 @@
  "gpu_slot": false,
  "week": [
   {
-   "datum": "2026-12-02",
-   "plek": false,
-   "video": "",
-   "soort": ""
-  },
-  {
    "datum": "2026-12-03",
    "plek": false,
    "video": "",
@@ -2712,15 +2728,15 @@
    "plek": false,
    "video": "",
    "soort": ""
+  },
+  {
+   "datum": "2026-12-09",
+   "plek": false,
+   "video": "",
+   "soort": ""
   }
  ],
  "logboek": [
-  {
-   "tijd": "2026-12-02 22:10",
-   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
-   "fout": false,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-02 22:10",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
@@ -2798,23 +2814,28 @@
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-02 23:48",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-02 22:38",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  }
- ],
- "opgelost": [
-  {
-   "tijd": "2026-12-01 06:25",
-   "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "tijd": "2026-12-02 23:48",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
    "klaar": false
   },
+  {
+   "tijd": "2026-12-03 00:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 23:48: 1 ding(en) klopt niet, zie meldingen",
+   "fout": true
+  }
+ ],
+ "opgelost": [
   {
    "tijd": "2026-12-01 14:18",
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
@@ -2853,6 +2874,12 @@
   },
   {
    "tijd": "2026-12-02 22:24",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-02 22:38",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
    "fout": true,
    "klaar": false
@@ -4973,11 +5000,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 23:34",
+  "bijgewerkt": "2026-12-03 00:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1938055,
+    "5uur": 1648516,
     "week": 302907287,
     "per_dag": {
      "Sun 29-11": 51911589,
@@ -4990,7 +5017,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 32792,
+    "stap_kost": 31448,
     "naam": "hoofd",
     "week_reset": ""
    }
