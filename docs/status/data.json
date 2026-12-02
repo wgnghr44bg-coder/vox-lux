@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 08:33",
+ "bijgewerkt": "2026-12-02 09:03",
  "kanalen": {
   "weken": [
    {
@@ -2256,7 +2256,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 08:33)"
+   "tekst": "draait nu (2026-12-02 09:03)"
   },
   {
    "naam": "Git",
@@ -2281,7 +2281,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 08:18: alles klopt"
+   "tekst": "laatste ronde 08:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2298,8 +2298,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 08:33",
-   "volgende": "2026-12-02 09:03"
+   "laatst": "2026-12-02 09:03",
+   "volgende": "2026-12-02 09:33"
   },
   "hype": {
    "aan": true,
@@ -2313,8 +2313,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 08:18",
-   "volgende": "2026-12-02 08:48"
+   "laatst": "2026-12-02 08:48",
+   "volgende": "2026-12-02 09:18"
   },
   "titels": {
    "aan": true,
@@ -2416,7 +2416,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 213,
+    "views": 215,
     "verwerkt": "processed"
    },
    {
@@ -5009,25 +5009,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 08:33",
+  "bijgewerkt": "2026-12-02 09:03",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1951106,
-    "week": 297288903,
+    "5uur": 1865502,
+    "week": 297010645,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
-     "Wed 25-11": 13455946,
+     "Wed 25-11": 12960518,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Wed 02-12": 7404567
+     "Wed 02-12": 7621737
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 52149,
+    "stap_kost": 53278,
     "naam": "hoofd",
     "week_reset": ""
    }
