@@ -3,6 +3,7 @@
 ## Vaste lessen
 1. Lengte 50-65 s, niet 30-45 s (1 dec, vergelijk_niche 'why are plane windows round': de 5 toppers zijn 53-78 s, met 28k-3,4M weergaven; onze 44 s). Meer stappen in het verhaal, niet trager praten.
 2. Verhaal met hoofdpersoon die wordt uitgelachen en gelijk krijgt; seconde 0 een handeling; alledaagse vergelijking; slot = payoff + teaser; ondertitels woord voor woord (1 dec, OPBOUW.md in vergelijk/2026-12-01-opbouw: beide toppers doen dit).
+3. **Seconde 0 = gevaar of contrast als stelling, geen rustige vraag ("Have you ever noticed...").** Plane Windows 2 weergaven in 31 u, Yellow Lights 0 in 13 u (weinig data). Kies herkenbaar lichaam/dagelijks leven met een verborgen reden, geen schoolboek-weetjes. Studio wil 20-32 s, maar de toppers zijn 53-78 s (les 1): lengte nog niet omgooien (Studio 2 dec, regisseur).
 
 ## Volgende onderwerpen (Studio)
 **Regisseur 1 dec (Ask Studio):** verkeer en voertuigen scoren het best in de niche ("Why Trucks Have Dangling Ropes" 27x, "Why Do Trains Climb a Hill Just to Stop?" 16x; lichaam: "Why Do You Get Leg Cramps At Night?" 8,6x).

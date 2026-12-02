@@ -29,6 +29,7 @@ Wat hieruit volgt staat als vaste regel in `README.md` onder "Studio-regels".
 8. **Short over hetzelfde onderwerp pas ±24 uur na de lange video**, niet op hetzelfde uur (Studio 30 nov).
 9. **Nooit na 20:00 NL publiceren** (Studio 28 nov).
 10. **Geen crypto-prijsvideo's: dat publiek is er niet.** Bitcoin lang kreeg 4 vertoningen in 2 dagen (0 weergaven), de Short 35% bleef kijken; Big Tech/Nvidia/AI-geld wel (Studio 30 nov, regisseur).
+11. **Titel = de uitkomst met naam of hard getal, geen "Is ...?"-vraag; thumbnail = het bewijs (naam + cijfer).** Harvard lang 0 weergaven in 38 u; topper over hetzelfde onderwerp 2,5 mln met "Harvard Just Discovered AI Isn't Actually Working". Short: één tekstlaag in frame 1 ($700B had er drie; nog maar 2 weergaven, dus te weinig data) (Studio + niche 2 dec, regisseur).
 
 ## Volgende onderwerpen (Studio)
 De automaat kiest hier bovenaan als er geen groter nieuws is. Altijd eerst de feiten en bronnen nakijken (Studio kan fout zitten).

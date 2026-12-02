@@ -28,6 +28,7 @@ In Chrome: `https://studio.youtube.com/channel/UCpZH0qpHIzdjZTJLeO47mvA` (28 nov
 6. **Uitspraak en stem foutloos en gelijk;** kijkers letten op uitspraak van historische namen (Studio 30 nov).
 7. **Winter en kou, gewone mensen in de oudheid, eenzame grensgebieden** zijn nu sterk in de niche (Studio 28 + 30 nov).
 8. **Geen vaktaal in de eerste 70 s** ("scientists call this the Last Glacial Maximum"): dat maakt wakker. Ice Age zakte naar 57,9% op 1:11 (Studio 30 nov, regisseur).
+9. **Eerste 3 minuten: mensen, kou, vuur; geen wetenschappelijk bewijs (ijskernen, pollen), en het eerste beeld na 30-40 s wisselen.** Ice Age zakt op 1:11 naar 57,6%; 1,5 min hetzelfde mammoetbeeld (Studio 2 dec, regisseur).
 
 ## Volgende onderwerpen (Studio)
 De keten kiest hier bovenaan voor de volgende vrije zondag 21:00 (feestdagen en hype gaan voor).
@@ -35,6 +36,7 @@ De keten kiest hier bovenaan voor de volgende vrije zondag 21:00 (feestdagen en 
 1. **A Winter in a Medieval Castle, 1650 | History for Sleep** (Kleine IJstijd, haardvuur, wandkleden tegen de tocht)
 2. **Life Along the Appian Way, 150 AD | History for Sleep** (gewone Romeinen, herbergen, avondroutine)
 3. **A Winter in the Klondike, 1897 | History for Sleep** (goudzoekers, stilte, sneeuw; vervolg op Oregon Trail)
+- Studio 2 dec: Pompeii (zoekterm nr. 3), stormen/vuurtorenwachters in de winter ("How Lighthouse Keepers Survived Winter Storms" 944k, 73,7x), pioniersgezinnen in de prairiewinter (11,1x). Zoektermen: the man in the iron mask, mayflower, pompeii, dancing plague, guy fawkes.
 - Shorts (alleen als de eigenaar Sleep-Shorts wil; de keten maakt ze nu niet): 30-45 s teaser uit een goede lange video, bv. "How people slept in a medieval castle" of de Dust Bowl-keuken uit 1933, met gerelateerde video naar de volledige video.
 
 Oudere lijst (ronde 28 nov nacht):

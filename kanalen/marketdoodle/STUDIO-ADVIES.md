@@ -32,6 +32,7 @@ In Chrome: `https://studio.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw?authuser
 8. **Max 1 upload per dag, vaste tijd.** 28 nov 4 uploads op één dag; uploads om 03:00-04:00 's nachts (Studio 28 + 30 nov).
 9. **Short over hetzelfde onderwerp als de lange video = brug met cliffhanger** naar de lange video (gerelateerde video zet de eigenaar in Studio).
 10. **Eindvraag moet in 2 woorden te beantwoorden zijn** ("House or supercar?"), geen open vraag. $1/seconde: 53,4% bleef kijken maar 0 reacties (Studio 30 nov, regisseur).
+11. **Geen geld-short na geld-short: wissel af met games, krachten of gekke wetenschap; de "jij" doet iets (actie), niet alleen iets zien.** Bankrekening 62,9% bleef kijken maar 311 weergaven na 15 u; Card Never Declined 60,3% en 1.605. Geen harde zoemer (klacht bij $1/seconde) (Studio 2 dec, regisseur).
 
 ## Volgende onderwerpen (Studio)
 De automaat kiest hier bovenaan en streept af wat gemaakt is. De eerste zin leest nooit letterlijk de titel voor, maar laat wél meteen de kern van het onderwerp zien (ronde 28 nov nacht).
