@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02T13:04:51+01:00",
+ "bijgewerkt": "2026-12-02T13:36:40+01:00",
  "kanalen": [
   {
    "id": "doodle",
@@ -16,7 +16,7 @@
      "titel": "What If Everyone Could See Your Bank Account? 💳",
      "tijd": "2026-12-01T15:30:18Z",
      "id": "wxhRCpH1cEc",
-     "views": 460
+     "views": 489
     },
     {
      "titel": "What If Your Card Never Declined for 24 Hours? 💳",
@@ -37,9 +37,9 @@
      "tijd": "2026-12-02T15:30:00Z"
     }
    ],
-   "stap": "video",
-   "tekst": "Short wordt getekend",
-   "sinds": "2026-12-02T13:04:51"
+   "stap": "wacht",
+   "tekst": "What If Real Life Had a Health Bar staat klaar voor 16:30",
+   "sinds": "2026-12-02T12:22:11"
   },
   {
    "id": "swan",
@@ -72,9 +72,9 @@
     }
    ],
    "volgende": [],
-   "stap": "wacht",
-   "tekst": "Rust. Maakt elke dag 12:15",
-   "sinds": "2026-12-02T07:54:55"
+   "stap": "stem",
+   "tekst": "stem inspreken",
+   "sinds": "2026-12-02T13:35:49"
   },
   {
    "id": "sleep",
@@ -91,7 +91,7 @@
      "titel": "A Winter Night in the Ice Age, 20,000 BC | History for Sleep",
      "tijd": "2026-11-28T20:00:31Z",
      "id": "z1E4tQDqMG0",
-     "views": 90
+     "views": 93
     },
     {
      "titel": "The First Thanksgiving, Plymouth 1621 | History for Sleep",
@@ -127,7 +127,7 @@
    "kleur": "#ffb74d",
    "url": "https://www.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ",
    "maakt": "elke dag 13:00",
-   "abonnees": 17,
+   "abonnees": 18,
    "weergaven": 1289,
    "videos": 2,
    "laatste": [
@@ -135,7 +135,7 @@
      "titel": "In this town, GTA 6 came out… except for me",
      "tijd": "2026-12-01T19:00:38Z",
      "id": "c-Z9Kd_eiY8",
-     "views": 5965
+     "views": 6295
     },
     {
      "titel": "In this town, Santa makes bad kids disappear",
@@ -144,10 +144,15 @@
      "views": 8
     }
    ],
-   "volgende": [],
-   "stap": "research",
-   "tekst": "Vervolg op de GTA-uitschieter voorbereiden",
-   "sinds": "2026-12-02T13:03:15"
+   "volgende": [
+    {
+     "titel": "In this town, everyone lives inside GTA 6",
+     "tijd": "2026-12-02T19:00:00Z"
+    }
+   ],
+   "stap": "wacht",
+   "tekst": "In this town, everyone lives inside GTA 6 staat klaar voor 20:00",
+   "sinds": "2026-12-02T13:29:32"
   },
   {
    "id": "uitleg",
@@ -174,9 +179,9 @@
     }
    ],
    "volgende": [],
-   "stap": "wacht",
-   "tekst": "Rust. Maakt di/do/za 10:00",
-   "sinds": "2026-12-02T07:54:56"
+   "stap": "script",
+   "tekst": "Script 17 zinnen, hook: stelling",
+   "sinds": "2026-12-02T13:35:07"
   }
  ]
 }

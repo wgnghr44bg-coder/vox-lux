@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 13:03",
+ "bijgewerkt": "2026-12-02 13:33",
  "kanalen": {
   "weken": [
    {
@@ -2226,7 +2226,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "74 GB vrij"
+   "tekst": "73 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2241,7 +2241,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 13:03)"
+   "tekst": "draait nu (2026-12-02 13:33)"
   },
   {
    "naam": "Git",
@@ -2266,7 +2266,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 12:48: alles klopt"
+   "tekst": "laatste ronde 13:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2283,8 +2283,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 13:03",
-   "volgende": "2026-12-02 13:33"
+   "laatst": "2026-12-02 13:33",
+   "volgende": "2026-12-02 14:03"
   },
   "hype": {
    "aan": true,
@@ -2293,18 +2293,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-02 12:10",
-   "volgende": "2026-12-02 13:10"
+   "laatst": "2026-12-02 13:10",
+   "volgende": "2026-12-02 14:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 12:48",
-   "volgende": "2026-12-02 13:18"
+   "laatst": "2026-12-02 13:18",
+   "volgende": "2026-12-02 13:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-02 11:25",
-   "volgende": "2026-12-02 13:25"
+   "laatst": "2026-12-02 13:25",
+   "volgende": "2026-12-02 15:25"
   }
  },
  "kanaal": {
@@ -2630,8 +2630,7 @@
   "voortgang": null,
   "detail": "",
   "taken": [
-   "stem inspreken (OmniVoice)",
-   "video samenvoegen (ffmpeg)"
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2639,15 +2638,11 @@
   {
    "naam": "stem inspreken (OmniVoice)",
    "stap": -1
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
-   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 0,
-  "geheugen_mb": 848,
+  "bezig_procent": 25,
+  "geheugen_mb": 1067,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2687,7 +2682,7 @@
    "ok": true
   }
  ],
- "gpu_slot": false,
+ "gpu_slot": true,
  "week": [
   {
    "datum": "2026-12-02",
@@ -4786,7 +4781,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-02 11:25",
+  "bijgewerkt": "2026-12-02 13:25",
   "titels": [
    {
     "map": "thanksgiving-1621",
@@ -4991,25 +4986,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 13:04",
+  "bijgewerkt": "2026-12-02 13:36",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6322161,
-    "week": 297486713,
+    "5uur": 11132620,
+    "week": 301492468,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
-     "Wed 02-12": 13726728,
+     "Wed 02-12": 18537187,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Wed 25-11": 7331595
+     "Wed 25-11": 6526891
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 48077,
+    "stap_kost": 44982,
     "naam": "hoofd",
     "week_reset": ""
    }
