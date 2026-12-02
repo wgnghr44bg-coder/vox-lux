@@ -9,6 +9,7 @@ Een Market Doodle-short mag pas naar de eigenaar of online als ALLE wachters in 
   momenten.jpg      beelden op de precieze spreekmomenten (zelf nakijken), TEKSTCONTROLE.jpg
   SCRIPTCHECK.md    elke zin uit script.txt met wat je ziet + waarom hij klopt, status OK (eigenaar 28 nov: "snap die zin niet")
   luidheid          -15,5 .. -12,5 LUFS, true peak <= -0,9 dB
+  GELIJKWACHTER.md  beelden lijken niet te veel op eerdere video's van het kanaal (tools/gelijkwachter.py, 2 dec 2026)
   python tools/poort.py <map> [video.mp4]   -> "POORT: OPEN" of een lijst met wat er mis is (exit 1)
 """
 import re, subprocess, sys
@@ -46,7 +47,29 @@ def poort(map_, video=None):
         fout += beweging(video)
     if st.exists():
         fout += opbouw(st, video)
+    fout += gelijk(m, video, "doodle")
     return fout
+
+
+# Eigenaar 2 dec 2026: "dat niet teveel lijkt op de andere qua beelden ... en dat hij ook andere scenes maakt als ze teveel op
+# de andere lijken", "geld voor alles tiktok en youtube", "alle kanalen". Health Bar bleek voor 52% gelijk aan Saldo.
+VENV = "C:/Users/rane/omnivoice-venv/Scripts/python.exe"
+
+
+def gelijk(map_, video, kanaal):
+    m = Path(map_); p = m / "GELIJKWACHTER.md"
+    cmd = f"{VENV} C:/Users/rane/Documents/vox-lux-routine/tools/gelijkwachter.py check {kanaal} {video or '<mp4>'} --map {m}"
+    if not p.exists():
+        return [f"GELIJKWACHTER.md ontbreekt: draai {cmd}"]
+    if video and Path(video).exists() and Path(video).stat().st_mtime > p.stat().st_mtime + 1:
+        return [f"GELIJKWACHTER.md is ouder dan de video (opnieuw gerenderd): draai opnieuw {cmd}"]
+    r = re.search(r"\*\*(\d+) fout", p.read_text(encoding="utf-8"))
+    if not r:
+        return ["GELIJKWACHTER.md: geen uitslag gevonden"]
+    if int(r.group(1)):
+        return [f"GELIJKWACHTER: {r.group(1)} scènes lijken te veel op eerdere video's van dit kanaal (zie GELIJKWACHTER.md en "
+                "gelijk.jpg): maak die scènes ANDERS (ander decor/plek, camerahoek, kleuren, actie), render opnieuw en check opnieuw"]
+    return []
 
 
 # Eigenaar 30 nov 2026: "maak als standaard hoe de opbouw is zoals Black Friday ... de 2 die nu online staan zijn echt saai en
@@ -109,10 +132,13 @@ def poort_uitleg(map_, video):
     else:
         li, pk = float(I[-1]), float(P[-1]) if P else 0.0
         if not (-15.5 <= li <= -12.5 and pk <= -0.9): fout.append(f"luidheid {li:.1f} LUFS / piek {pk:.1f} dB")
-    return fout + beweging(video)
+    return fout + beweging(video) + gelijk(m, video, "how")
 
 
 if __name__ == "__main__":
+    if sys.argv[1] == "--gelijk":                       # andere kanalen: python tools/poort.py --gelijk <kanaal> <map> <mp4>
+        f = gelijk(sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else None, sys.argv[2])
+        print("GELIJK: GOED" if not f else "GELIJK: DICHT\n" + "\n".join("- " + x for x in f)); sys.exit(1 if f else 0)
     if sys.argv[1] == "--uitleg":                       # How Is That Possible?: python tools/poort.py --uitleg <map> <mp4>
         f = poort_uitleg(sys.argv[2], sys.argv[3])
         print("POORT: OPEN" if not f else "POORT: DICHT\n" + "\n".join("- " + x for x in f)); sys.exit(1 if f else 0)
