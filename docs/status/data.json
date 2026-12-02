@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 11:33",
+ "bijgewerkt": "2026-12-02 12:03",
  "kanalen": {
   "weken": [
    {
@@ -185,7 +185,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-02 08:00",
+  "bijgewerkt": "2026-12-02 12:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -273,19 +273,19 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": 0.4,
+    "pct": -0.1,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 1.0,
+    "pct": 1.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.3,
+    "pct": 0.8,
     "groot": false,
     "grens": 4
    }
@@ -328,24 +328,6 @@
     "groot": false
    },
    {
-    "onderwerp": "Netflix",
-    "punten": 4,
-    "bronnen": [
-     "NYT"
-    ],
-    "wat": [
-     "CEO/top weg"
-    ],
-    "koppen": [
-     {
-      "titel": "Fired Warner Bros. Film Chiefs Land at Netflix",
-      "bron": "NYT",
-      "link": "https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html"
-     }
-    ],
-    "groot": false
-   },
-   {
     "onderwerp": "Nvidia",
     "punten": 3,
     "bronnen": [
@@ -383,7 +365,7 @@
    }
   ],
   "groot": [],
-  "aantal_koppen": 91
+  "aantal_koppen": 93
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-02 08:11",
@@ -2241,7 +2223,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "77 GB vrij"
+   "tekst": "75 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2256,7 +2238,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 11:33)"
+   "tekst": "draait nu (2026-12-02 12:03)"
   },
   {
    "naam": "Git",
@@ -2281,7 +2263,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 11:18: alles klopt"
+   "tekst": "laatste ronde 11:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2298,8 +2280,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 11:33",
-   "volgende": "2026-12-02 12:03"
+   "laatst": "2026-12-02 12:03",
+   "volgende": "2026-12-02 12:33"
   },
   "hype": {
    "aan": true,
@@ -2313,8 +2295,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 11:18",
-   "volgende": "2026-12-02 11:48"
+   "laatst": "2026-12-02 11:48",
+   "volgende": "2026-12-02 12:18"
   },
   "titels": {
    "aan": true,
@@ -2648,7 +2630,8 @@
    "routine zonder Claude",
    "video bouwen",
    "16mm-look",
-   "video samenvoegen (ffmpeg)"
+   "video samenvoegen (ffmpeg)",
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2668,11 +2651,15 @@
   {
    "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 24,
-  "geheugen_mb": 787,
+  "bezig_procent": 7,
+  "geheugen_mb": 1263,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2712,7 +2699,7 @@
    "ok": true
   }
  ],
- "gpu_slot": false,
+ "gpu_slot": true,
  "week": [
   {
    "datum": "2026-12-02",
@@ -5009,25 +4996,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 11:35",
+  "bijgewerkt": "2026-12-02 12:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1681170,
-    "week": 291983111,
+    "5uur": 3192536,
+    "week": 293331677,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
-     "Wed 25-11": 7932984,
+     "Wed 02-12": 9133103,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Wed 02-12": 7621737
+     "Wed 25-11": 7770184
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 57223,
+    "stap_kost": 53936,
     "naam": "hoofd",
     "week_reset": ""
    }
