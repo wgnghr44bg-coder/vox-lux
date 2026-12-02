@@ -36,3 +36,13 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 - Stap 6: TikTok ja: ingepland 1 dec 16:30 (Amsterdam), AI-label aan (checked=true via JS; screenshot bevroor weer na de schakelaar), #whatif #funny #money #bankaccount. In de contentlijst gezien: "1 dec, 16:30 (GMT+1) Amsterdam".
 - Stap 8: upload van gisteren (Card Never Declined, VUBnhKl4LPw) is openbaar op Market Doodle.
 - Sleep-keten (Scott) gepauzeerd tijdens stem en render, daarna steeds hervat.
+
+## 2026-12-02 (automaat draaide om 08:30 NIET; ingehaald door een ander Claude-account, 11:45-12:45)
+- Stap 1: API-check: niets ingepland voor vandaag; laatste short Bank Account (wxhRCpH1cEc, 1 dec, openbaar).
+- Stap 2-4: onderwerp uit dagplan: What If Real Life Had a Health Bar (short-healthbar). Gebouwd op short-saldo (ballon = HP-balk). 13 zinnen, 5 plekken (koffiezaak, oprit, eetkamer, kantoor, woonkamer), 5 sprekers, 39,9 s; frame 1 = balk loopt al leeg (44 -> 40); ladder koffie +5 -> buurman 100 -> papa kookt (zusje 12) -> BOSS FIGHT; omslag zusje 999 door een koekje; clou papa wil ook een koekje; eindvraag "FULL HEALTH OR $1 MILLION?" in beeld en stem; loop naar "health bar pops up". Stem lokaal (OmniVoice, stem.py), stemtempo 183 w/min, tempowachter 0. Geen zoemer (alleen ting/slok/hap/stempel).
+- Vooraf: vergelijk_niche (toppers 7-27k, kort, getal per gebeurtenis, eten = genezing). Chrome was eerst niet verbonden: geen transcripten gelezen. Overgenomen: elke scène één zichtbare getal-verandering.
+- Vaste lessen: kern in zin 1, iets geks + beweging in seconde 0, eindvraag in beeld én stem, 1 upload op 16:30, titel 37 tekens zonder #.
+- Poort: eerst tekstwachter 2 fouten: "walks" (baas stond stil -> loopt nu echt binnen) en "drops" (vals alarm: "drops to twelve" = getal zakt; tekstwachter aangepast zodat "drops to <getal>" niet meer als voorwerp-laten-vallen telt). Eigen controle: "+5 HP"-kop over het hoofd van de kassière en dubbel met ondertitel -> weg; zusje at niet echt -> koekje naar de mond + hap eruit; baas wees van je weg -> wijst nu naar jou; piek -0,8 dB -> limiter 0,8. Daarna POORT: OPEN, momenten.jpg en TEKSTCONTROLE.jpg zelf nagekeken.
+- Stap 5: YouTube XkhDxNFu3oo, privé, publishAt 2026-12-02T15:30Z (16:30 NL), kanaal Market Doodle (API gecontroleerd); AI-label meegestuurd (API geeft het bij lezen niet terug).
+- Stap 6: TikTok NEE: de verbonden Chrome is ingelogd als @howisthatpossible_hq, niet @marketdoodle (er was maar 1 browser verbonden). Eigenaar gevraagd.
+- Sleep-keten (Scott) bevroren tijdens stem en render, daarna hervat.
