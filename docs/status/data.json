@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 06:03",
+ "bijgewerkt": "2026-12-02 06:33",
  "kanalen": {
   "weken": [
    {
@@ -2235,7 +2235,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 06:03)"
+   "tekst": "draait nu (2026-12-02 06:33)"
   },
   {
    "naam": "Git",
@@ -2260,7 +2260,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 05:48: alles klopt"
+   "tekst": "laatste ronde 06:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2277,8 +2277,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 06:03",
-   "volgende": "2026-12-02 06:33"
+   "laatst": "2026-12-02 06:33",
+   "volgende": "2026-12-02 07:03"
   },
   "hype": {
    "aan": true,
@@ -2287,13 +2287,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-02 05:10",
-   "volgende": "2026-12-02 06:10"
+   "laatst": "2026-12-02 06:10",
+   "volgende": "2026-12-02 07:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 05:48",
-   "volgende": "2026-12-02 06:18"
+   "laatst": "2026-12-02 06:18",
+   "volgende": "2026-12-02 06:48"
   },
   "titels": {
    "aan": true,
@@ -2341,7 +2341,7 @@
     "duur": "1:57:49",
     "privacy": "public",
     "publiceer": "2026-11-28T20:00:31Z",
-    "views": 85,
+    "views": 87,
     "verwerkt": "processed"
    },
    {
@@ -2395,7 +2395,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 211,
+    "views": 210,
     "verwerkt": "processed"
    },
    {
@@ -2650,7 +2650,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
+  "bezig_procent": 24,
   "geheugen_mb": 672,
   "totaal_mb": 8192
  },
@@ -2824,12 +2824,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-02 06:03",
+   "tijd": "2026-12-02 06:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-02 06:03",
+   "tijd": "2026-12-02 06:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4999,11 +4999,11 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 06:04",
+  "bijgewerkt": "2026-12-02 06:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 4277404,
+    "5uur": 2970627,
     "week": 295824903,
     "per_dag": {
      "Sun 29-11": 51911589,
