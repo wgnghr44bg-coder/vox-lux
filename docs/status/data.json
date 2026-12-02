@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 07:33",
+ "bijgewerkt": "2026-12-02 08:03",
  "kanalen": {
   "weken": [
    {
@@ -185,7 +185,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-01 20:00",
+  "bijgewerkt": "2026-12-02 08:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -195,25 +195,25 @@
    },
    {
     "naam": "Nasdaq",
-    "pct": 1.2,
+    "pct": 1.3,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": 0.3,
+    "pct": 0.2,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": 2.4,
+    "pct": 2.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -1.0,
+    "pct": -0.8,
     "groot": false,
     "grens": 8
    },
@@ -225,92 +225,104 @@
    },
    {
     "naam": "Alphabet",
-    "pct": 1.9,
+    "pct": 1.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": 0.5,
+    "pct": 1.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 2.9,
+    "pct": 2.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": 2.1,
+    "pct": 2.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 6.5,
+    "pct": 5.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 0.5,
+    "pct": -0.1,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": 1.1,
+    "pct": 0.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -2.4,
+    "pct": -2.1,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": 2.0,
+    "pct": 0.4,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 4.6,
+    "pct": 1.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": -0.9,
+    "pct": 0.3,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Nvidia",
+    "onderwerp": "Bitcoin",
     "punten": 5,
     "bronnen": [
-     "BBC",
-     "MarketWatch"
+     "CNBC"
     ],
     "wat": [
-     "record"
+     "crash"
     ],
     "koppen": [
      {
-      "titel": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories"
-     },
+      "titel": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Musk",
+    "punten": 4,
+    "bronnen": [
+     "CNBC"
+    ],
+    "wat": [
+     "overname/deal"
+    ],
+    "koppen": [
      {
-      "titel": "How Nvidia became a money-making machine worth trillions",
-      "bron": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
+      "titel": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html"
      }
     ],
     "groot": false
@@ -334,26 +346,44 @@
     "groot": false
    },
    {
-    "onderwerp": "Anthropic",
+    "onderwerp": "Nvidia",
     "punten": 3,
+    "bronnen": [
+     "BBC"
+    ],
+    "wat": [
+     "record"
+    ],
+    "koppen": [
+     {
+      "titel": "How Nvidia became a money-making machine worth trillions",
+      "bron": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Microsoft",
+    "punten": 2,
     "bronnen": [
      "CNBC"
     ],
     "wat": [
-     "beursgang"
+     "cijfers"
     ],
     "koppen": [
      {
-      "titel": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
+      "titel": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
       "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/01/anthropic-stock-options-traders.html"
+      "link": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
      }
     ],
     "groot": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 88
+  "aantal_koppen": 91
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-01 15:55",
@@ -2022,8 +2052,8 @@
     "dag": "do",
     "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
     "map": "troje",
-    "stand": "script moet nog (opnieuw) gemaakt worden",
-    "kleur": "fout"
+    "stand": "script klaar, video volgt",
+    "kleur": "zacht"
    },
    {
     "datum": "2026-12-19",
@@ -2038,14 +2068,14 @@
     "dag": "zo",
     "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
-    "stand": "script moet nog (opnieuw) gemaakt worden",
-    "kleur": "fout"
+    "stand": "script klaar, video volgt",
+    "kleur": "zacht"
    }
   ],
   "routine_aan": false
  },
  "scripts": {
-  "klaar_tot": "2026-12-13",
+  "klaar_tot": "2027-01-07",
   "rij": [
    {
     "datum": "2026-12-06",
@@ -2079,7 +2109,7 @@
     "map": "londen-kerst-1843",
     "klaar": true,
     "stand": "video wordt gemaakt",
-    "controle": "nog niet",
+    "controle": "GOED",
     "flesch": 69,
     "niveau": 7.1,
     "leesbaar": "GOED",
@@ -2090,26 +2120,26 @@
     "datum": "2026-12-17",
     "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
     "map": "troje",
-    "klaar": false,
-    "stand": "script afgekeurd, moet opnieuw",
-    "controle": "FOUT",
-    "flesch": null,
-    "niveau": null,
-    "leesbaar": null,
-    "toon": null,
+    "klaar": true,
+    "stand": "script klaar en 's nachts goedgekeurd",
+    "controle": "GOED",
+    "flesch": 82,
+    "niveau": 4.4,
+    "leesbaar": "MAKKELIJK",
+    "toon": "TOON GOED",
     "afspraken": []
    },
    {
     "datum": "2026-12-20",
     "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
-    "klaar": false,
-    "stand": "script afgekeurd, moet opnieuw",
-    "controle": "FOUT",
-    "flesch": null,
-    "niveau": null,
-    "leesbaar": null,
-    "toon": null,
+    "klaar": true,
+    "stand": "script klaar en 's nachts goedgekeurd",
+    "controle": "GOED",
+    "flesch": 67,
+    "niveau": 7.2,
+    "leesbaar": "GOED",
+    "toon": "TOON GOED",
     "afspraken": []
    },
    {
@@ -2152,19 +2182,6 @@
     "afspraken": []
    },
    {
-    "datum": "2027-01-02",
-    "titel": "Life in Rome When Caesar Ruled, 44 BC | History for Sleep",
-    "map": "rome-44-vc",
-    "klaar": true,
-    "stand": "script klaar en 's nachts goedgekeurd",
-    "controle": "GOED",
-    "flesch": 65,
-    "niveau": 7.7,
-    "leesbaar": "GOED",
-    "toon": "TOON GOED",
-    "afspraken": []
-   },
-   {
     "datum": "2027-01-03",
     "titel": "Life Aboard the Mary Celeste, November 1872 | History for Sleep",
     "map": "mary-celeste-1872",
@@ -2174,6 +2191,19 @@
     "flesch": 73,
     "niveau": 6.5,
     "leesbaar": "MAKKELIJK",
+    "toon": "TOON GOED",
+    "afspraken": []
+   },
+   {
+    "datum": "2027-01-07",
+    "titel": "Life in Rome When Caesar Ruled, 44 BC | History for Sleep",
+    "map": "rome-44-vc",
+    "klaar": true,
+    "stand": "script klaar en 's nachts goedgekeurd",
+    "controle": "GOED",
+    "flesch": 65,
+    "niveau": 7.7,
+    "leesbaar": "GOED",
     "toon": "TOON GOED",
     "afspraken": []
    },
@@ -2235,7 +2265,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 07:33)"
+   "tekst": "draait nu (2026-12-02 08:03)"
   },
   {
    "naam": "Git",
@@ -2249,18 +2279,18 @@
   },
   {
    "naam": "Script kerst-loopgraven-1914",
-   "ok": false,
-   "tekst": "  - (nacht 2026-11-30)"
+   "ok": true,
+   "tekst": "afgekeurd in de nacht van 2026-11-30, inmiddels hersteld; wordt opnieuw gecontroleerd"
   },
   {
    "naam": "Script troje",
-   "ok": false,
-   "tekst": "SCRIPT FOUT (1 punten) (nacht 2026-11-30)"
+   "ok": true,
+   "tekst": "afgekeurd in de nacht van 2026-11-30, inmiddels hersteld; wordt opnieuw gecontroleerd"
   },
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 07:18: alles klopt"
+   "tekst": "laatste ronde 07:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2277,8 +2307,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 07:33",
-   "volgende": "2026-12-02 08:03"
+   "laatst": "2026-12-02 08:03",
+   "volgende": "2026-12-02 08:33"
   },
   "hype": {
    "aan": true,
@@ -2292,8 +2322,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 07:18",
-   "volgende": "2026-12-02 07:48"
+   "laatst": "2026-12-02 07:48",
+   "volgende": "2026-12-02 08:18"
   },
   "titels": {
    "aan": true,
@@ -2598,9 +2628,9 @@
    "totaal": 19,
    "procent": 21
   },
-  "fouten": 2,
+  "fouten": 0,
   "zelfcontrole": {
-   "goed": 11,
+   "goed": 13,
    "totaal": 13
   }
  },
@@ -2651,7 +2681,7 @@
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 667,
+  "geheugen_mb": 606,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2822,18 +2852,7 @@
    "klaar": false
   }
  ],
- "fouten": [
-  {
-   "tijd": "2026-12-02 07:33",
-   "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
-   "fout": true
-  },
-  {
-   "tijd": "2026-12-02 07:33",
-   "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
-   "fout": true
-  }
- ],
+ "fouten": [],
  "opgelost": [
   {
    "tijd": "2026-11-30 01:03",
@@ -3675,8 +3694,8 @@
    "datum": "2026-12-20",
    "reserve": false,
    "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
-   "status": "script-klaar (oude opbouw; scriptcheck FOUT 2026-11-30: opnieuw ombouwen, zie scriptcheck.json)",
-   "soort": "script oud",
+   "status": "script-klaar (nieuwe opbouw; regisseur 2 dec: 1 feitjeskop hersteld, scriptcheck GOED)",
+   "soort": "script nieuw",
    "id": "",
    "afspeellijst": "oorlog",
    "opening": "scène",
@@ -3781,7 +3800,7 @@
    "soort": "bezig",
    "id": "",
    "afspeellijst": "reis",
-   "opening": "scène",
+   "opening": "voorwerp",
    "stappen": [
     true,
     false,
@@ -4151,7 +4170,7 @@
   },
   {
    "map": "rome-44-vc",
-   "datum": "2027-01-02",
+   "datum": "2027-01-07",
    "reserve": false,
    "titel": "Life in Rome When Caesar Ruled, 44 BC | History for Sleep",
    "status": "script-klaar (nieuwe opbouw, opbouw Sleepy 15 nov, 2026-11-15, Claude)",
@@ -4212,12 +4231,12 @@
    "opening": "scène",
    "stappen": [
     true,
-    true,
+    false,
     true,
     false,
     false
    ],
-   "gereed": 60,
+   "gereed": 40,
    "thumb": "thumbs/scott-antarctica-1912.jpg"
   },
   {
@@ -4411,8 +4430,8 @@
    "datum": "2026-12-17",
    "reserve": false,
    "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-   "status": "script-klaar (oude opbouw; scriptcheck FOUT 2026-11-30: opnieuw ombouwen, zie scriptcheck.json)",
-   "soort": "script oud",
+   "status": "script-klaar (nieuwe opbouw; regisseur 2 dec: 1 feitjeskop hersteld, scriptcheck GOED)",
+   "soort": "script nieuw",
    "id": "",
    "afspeellijst": "oudheid",
    "opening": "mythe",
@@ -4999,12 +5018,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 07:34",
+  "bijgewerkt": "2026-12-02 08:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1542560,
-    "week": 295824903,
+    "5uur": 3006560,
+    "week": 297288903,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
@@ -5013,11 +5032,11 @@
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Wed 02-12": 5940567
+     "Wed 02-12": 7404567
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 49772,
+    "stap_kost": 52149,
     "naam": "hoofd",
     "week_reset": ""
    }
