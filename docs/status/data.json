@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 10:33",
+ "bijgewerkt": "2026-12-02 11:03",
  "kanalen": {
   "weken": [
    {
@@ -2241,7 +2241,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "76 GB vrij"
+   "tekst": "80 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2256,7 +2256,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 10:33)"
+   "tekst": "draait nu (2026-12-02 11:03)"
   },
   {
    "naam": "Git",
@@ -2281,7 +2281,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 10:18: alles klopt"
+   "tekst": "laatste ronde 10:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2298,8 +2298,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 10:33",
-   "volgende": "2026-12-02 11:03"
+   "laatst": "2026-12-02 11:03",
+   "volgende": "2026-12-02 11:33"
   },
   "hype": {
    "aan": true,
@@ -2313,8 +2313,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 10:18",
-   "volgende": "2026-12-02 10:48"
+   "laatst": "2026-12-02 10:48",
+   "volgende": "2026-12-02 11:18"
   },
   "titels": {
    "aan": true,
@@ -2416,7 +2416,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 215,
+    "views": 216,
     "verwerkt": "processed"
    },
    {
@@ -2647,7 +2647,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beweging en hoofdstuktitels",
+   "16mm-look",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2662,7 +2662,7 @@
    "stap": 4
   },
   {
-   "naam": "beweging en hoofdstuktitels",
+   "naam": "16mm-look",
    "stap": 4
   },
   {
@@ -2671,8 +2671,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 690,
+  "bezig_procent": 24,
+  "geheugen_mb": 691,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -5009,17 +5009,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 10:33",
+  "bijgewerkt": "2026-12-02 11:06",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 1681170,
-    "week": 292882738,
+    "week": 292363720,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
-     "Wed 25-11": 8832612,
+     "Wed 25-11": 8313593,
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
