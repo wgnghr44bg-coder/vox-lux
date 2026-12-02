@@ -18,6 +18,8 @@ Wat hieruit volgt staat als vaste regel in `README.md` onder "Studio-regels".
 **Beste nu:** Nvidia (short), daarna Beursnieuws (short). **Zwakst:** AI-bubbel. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
 ## Vaste lessen
+- (Ask Studio 2 dec 2026 avond, eigenaar vroeg waarom zo weinig views) Shorts gaan pas breder bij ≥ 40-45% "bleef kijken". Jensen Is Back haalde 46,5% (556 views), Congress Grilled 20,6%. Begin met het schokkendste gevolg of conflict van een bekende naam ("Jensen Huang is back. 11 days after he resigned..."), nooit met een nieuwssamenvatting ("Congress just questioned..."). Shorts 30-40 s. Brede macro-onderwerpen (Big Tech-uitgaven, Black Friday) doen het slecht; bekende naam + concreet getal wel.
+- (idem) Lange video's: het knelpunt is de klik (CTR), niet de kijkduur (26-31% is goed). Titel = bekende naam + tegenstrijdigheid of verborgen gevaar (Take-Two na GTA 6: 3,93% CTR; Nvidia-oprichter: 4,83%), geen algemene nieuwstitel (Jensen/Trump: 0,5%). Zet een lange video en een Short over hetzelfde onderwerp niet vlak na elkaar online; laat de lange eerst staan of koppel de Short via "Gerelateerde video".
 (bijgehouden door de Studio-ronde op maandag; de automaat past ze bij ELKE run toe en schrijft in het log welke les hij gebruikte)
 1. **Nvidia/Jensen en AI-techleiders boven macro en retail.** Jensen-Short 532 weergaven, 129,7% bekeken; Black Friday-Short 25% bleef kijken, Bitcoin-Short 35,2% (Studio 30 nov).
 2. **Lange video: kernbelofte in de eerste 5-15 s, nooit beginnen met een datum** ("On Thursday November 19th..."). Anthropic en Take-Two: 58% na 15 s (Studio 30 nov).
