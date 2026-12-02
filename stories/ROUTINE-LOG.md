@@ -564,3 +564,9 @@ ValueError: empty separator)
 - 2026-12-02 22:19 sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives bewaker' kijken)
 - 2026-12-02 22:23 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
 - 2026-12-02 22:24 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
+- 2026-12-02 22:25 bewaker: keten gestart voor londen-kerst-1843
+- 2026-12-02 22:25 routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)
+- 2026-12-02 22:29 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)
+- 2026-12-02 22:29 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
+- 2026-12-02 22:37 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
+- 2026-12-02 22:38 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
