@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 06:33",
+ "bijgewerkt": "2026-12-02 07:03",
  "kanalen": {
   "weken": [
    {
@@ -2220,7 +2220,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "77 GB vrij"
+   "tekst": "76 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2235,7 +2235,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 06:33)"
+   "tekst": "draait nu (2026-12-02 07:03)"
   },
   {
    "naam": "Git",
@@ -2260,7 +2260,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 06:18: alles klopt"
+   "tekst": "laatste ronde 06:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2277,8 +2277,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 06:33",
-   "volgende": "2026-12-02 07:03"
+   "laatst": "2026-12-02 07:03",
+   "volgende": "2026-12-02 07:33"
   },
   "hype": {
    "aan": true,
@@ -2292,8 +2292,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 06:18",
-   "volgende": "2026-12-02 06:48"
+   "laatst": "2026-12-02 06:48",
+   "volgende": "2026-12-02 07:18"
   },
   "titels": {
    "aan": true,
@@ -2395,7 +2395,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 210,
+    "views": 211,
     "verwerkt": "processed"
    },
    {
@@ -2650,8 +2650,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 24,
-  "geheugen_mb": 672,
+  "bezig_procent": 25,
+  "geheugen_mb": 667,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2824,12 +2824,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-02 06:33",
+   "tijd": "2026-12-02 07:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-02 06:33",
+   "tijd": "2026-12-02 07:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4999,7 +4999,7 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 06:34",
+  "bijgewerkt": "2026-12-02 07:04",
   "accounts": [
    {
     "account": "hoofd",
@@ -5017,7 +5017,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 49476,
+    "stap_kost": 49170,
     "naam": "hoofd",
     "week_reset": ""
    }
