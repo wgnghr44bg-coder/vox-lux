@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02 17:03",
+ "bijgewerkt": "2026-12-02 17:33",
  "kanalen": {
   "weken": [
    {
@@ -2219,7 +2219,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-02 17:03)"
+   "tekst": "draait nu (2026-12-02 17:33)"
   },
   {
    "naam": "Git",
@@ -2244,7 +2244,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 16:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 17:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2261,8 +2261,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-02 17:03",
-   "volgende": "2026-12-02 17:33"
+   "laatst": "2026-12-02 17:33",
+   "volgende": "2026-12-02 18:03"
   },
   "hype": {
    "aan": true,
@@ -2271,18 +2271,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-02 16:10",
-   "volgende": "2026-12-02 17:10"
+   "laatst": "2026-12-02 17:10",
+   "volgende": "2026-12-02 18:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-02 16:48",
-   "volgende": "2026-12-02 17:18"
+   "laatst": "2026-12-02 17:18",
+   "volgende": "2026-12-02 17:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-02 15:25",
-   "volgende": "2026-12-02 17:25"
+   "laatst": "2026-12-02 17:25",
+   "volgende": "2026-12-02 19:25"
   }
  },
  "kanaal": {
@@ -2792,8 +2792,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-02 17:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-02 17:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 17:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4757,7 +4757,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-02 15:25",
+  "bijgewerkt": "2026-12-02 17:25",
   "titels": [
    {
     "map": "thanksgiving-1621",
@@ -4962,12 +4962,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-02 17:03",
+  "bijgewerkt": "2026-12-02 17:33",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 15270448,
-    "week": 303368763,
+    "5uur": 12430318,
+    "week": 302851186,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
@@ -4976,11 +4976,11 @@
      "Thu 26-11": 29124254,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Wed 25-11": 2582633
+     "Wed 25-11": 2065056
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 41790,
+    "stap_kost": 40864,
     "naam": "hoofd",
     "week_reset": ""
    }
