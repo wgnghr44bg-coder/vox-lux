@@ -1,0 +1,7 @@
+# Bronnen Short Huang/Congres (2 dec 2026)
+- Huang besloten, getranscribeerd verhoor op di 1 dec 2026 bij twee House-commissies (Foreign Affairs + Select Committee on China), ± 12 uur (sommige bronnen 11): Nikkei Asia "Nvidia's Huang leaves US lawmakers with questions after 12-hour grilling" (https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling); Business Standard 2 dec "Five takeaways from Jensen Huang's 11-hour questioning"; NBC News live blog; dtnext 2 dec ("12-hour House interview").
+- Kernvraag: komen Nvidia's beste chips in China terecht; leden van beide partijen zeggen nog vragen te hebben; Huang: Nvidia volgt de Amerikaanse wet: Nikkei, Business Standard, Particle.
+- Algemeen jurist Tim Teter de volgende ochtend bij dezelfde commissies: Business Standard / live-updates 2 dec. In de stem "Next up" (geen tijd genoemd).
+- Koers NVDA: slot 1 dec $156,67 (+2,7% t.o.v. 30 nov $152,55); hoogste slot 6 okt $239,24 → -34,5% ("about a third"): Yahoo chart-API (nvda.json), 2 dec.
+- Bewust NIET gebruikt (eigenaar/dagplan: alleen zakelijk, geen beschuldigingen): privéleven, Alice Huang/Megaspeed, uitspraak van Meeks over omgeleide chips, donatie. De koers daalde niet door het verhoor: geen oorzaak gesuggereerd.
+- Beelden: Wikimedia Commons, zie echt/bronnen.tsv (Huang: CC BY 4.0 Stanford 2026; Capitool: CC BY-SA 2.0; zaal: PD; H100: CC BY 3.0 Geekerwan).
