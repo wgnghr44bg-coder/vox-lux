@@ -59,6 +59,10 @@ def main():
             if vid in gezien: continue
             gezien.add(vid)
             if eerste: continue
+            # alleen echt nieuwe video's melden (2 dec: na verwijderen schoof een oude video in de lijst en werd hij gemeld)
+            import datetime as _dt
+            pub = _dt.datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
+            if (_dt.datetime.now(_dt.timezone.utc) - pub).total_seconds() > 2 * 86400: continue
             import re
             d = v["contentDetails"]["duration"]; sec = sum(int(n) * {"H": 3600, "M": 60, "S": 1}[u] for n, u in re.findall(r"(\d+)([HMS])", d))
             short = sec <= 180
