@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03 01:03",
+ "bijgewerkt": "2026-12-03 01:33",
  "kanalen": {
   "weken": [
    {
@@ -2242,7 +2242,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "72 GB vrij"
+   "tekst": "71 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2257,7 +2257,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-03 01:03)"
+   "tekst": "draait nu (2026-12-03 01:33)"
   },
   {
    "naam": "Git",
@@ -2282,7 +2282,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 00:48: alles klopt"
+   "tekst": "laatste ronde 01:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2299,8 +2299,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-03 01:03",
-   "volgende": "2026-12-03 01:33"
+   "laatst": "2026-12-03 01:33",
+   "volgende": "2026-12-03 02:03"
   },
   "hype": {
    "aan": true,
@@ -2309,18 +2309,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-03 00:10",
-   "volgende": "2026-12-03 01:10"
+   "laatst": "2026-12-03 01:10",
+   "volgende": "2026-12-03 02:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-03 00:48",
-   "volgende": "2026-12-03 01:18"
+   "laatst": "2026-12-03 01:18",
+   "volgende": "2026-12-03 01:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-02 23:25",
-   "volgende": "2026-12-03 01:25"
+   "laatst": "2026-12-03 01:25",
+   "volgende": "2026-12-03 03:25"
   }
  },
  "kanaal": {
@@ -2363,7 +2363,7 @@
     "duur": "1:57:49",
     "privacy": "public",
     "publiceer": "2026-11-28T20:00:31Z",
-    "views": 93,
+    "views": 94,
     "verwerkt": "processed"
    },
    {
@@ -2417,7 +2417,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 217,
+    "views": 218,
     "verwerkt": "processed"
    },
    {
@@ -2582,8 +2582,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1527,
-    "uren": 328
+    "views": 1526,
+    "uren": 327
    },
    {
     "id": "OC0WGLbKD8M",
@@ -2672,7 +2672,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 24,
+  "bezig_procent": 25,
   "geheugen_mb": 688,
   "totaal_mb": 8192
  },
@@ -4805,7 +4805,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-02 23:25",
+  "bijgewerkt": "2026-12-03 01:25",
   "titels": [
    {
     "map": "thanksgiving-1621",
@@ -5010,11 +5010,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-03 01:04",
+  "bijgewerkt": "2026-12-03 01:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1500158,
+    "5uur": 1432629,
     "week": 302907287,
     "per_dag": {
      "Sun 29-11": 51911589,
@@ -5027,7 +5027,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 30486,
+    "stap_kost": 29683,
     "naam": "hoofd",
     "week_reset": ""
    }
