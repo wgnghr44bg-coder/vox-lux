@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03 07:33",
+ "bijgewerkt": "2026-12-03 08:03",
  "kanalen": {
   "weken": [
    {
@@ -43,7 +43,7 @@
         "kanaal": "NOIRTRACES",
         "datum": "2026-12-01",
         "tijd": "01:02",
-        "titel": "Why Are Plane Windows Round?",
+        "titel": "The Scary Reason Plane Windows Are Round",
         "stand": "online",
         "youtube": "tX7_kA4F7IA"
        },
@@ -210,11 +210,11 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-02 20:00",
+  "bijgewerkt": "2026-12-03 08:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": 0.1,
+    "pct": -0.0,
     "groot": false,
     "grens": 2.5
    },
@@ -226,43 +226,43 @@
    },
    {
     "naam": "Dow Jones",
-    "pct": 0.7,
+    "pct": 0.6,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": -2.7,
+    "pct": -3.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": 0.0,
+    "pct": -0.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -0.3,
+    "pct": 0.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -2.5,
+    "pct": -2.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": -0.4,
+    "pct": -0.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": -0.8,
+    "pct": -0.3,
     "groot": false,
     "grens": 8
    },
@@ -274,114 +274,54 @@
    },
    {
     "naam": "Broadcom",
-    "pct": -0.2,
+    "pct": -0.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 0.1,
+    "pct": 0.4,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": 0.6,
+    "pct": 0.3,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": 0.1,
+    "pct": -0.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": -0.5,
+    "pct": -4.5,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 0.5,
+    "pct": -0.2,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 1.4,
+    "pct": 0.7,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Nvidia",
-    "punten": 5,
-    "bronnen": [
-     "BBC",
-     "CNBC"
-    ],
-    "wat": [
-     "rechtszaak",
-     "record"
-    ],
-    "koppen": [
-     {
-      "titel": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
-     },
-     {
-      "titel": "How Nvidia became a money-making machine worth trillions",
-      "bron": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Bitcoin",
-    "punten": 5,
-    "bronnen": [
-     "CNBC"
-    ],
-    "wat": [
-     "crash"
-    ],
-    "koppen": [
-     {
-      "titel": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Musk",
+    "onderwerp": "Wall Street",
     "punten": 4,
     "bronnen": [
-     "CNBC"
-    ],
-    "wat": [
-     "overname/deal"
-    ],
-    "koppen": [
-     {
-      "titel": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Wall Street",
-    "punten": 2,
-    "bronnen": [
-     "CNBC"
+     "CNBC",
+     "MarketWatch"
     ],
     "wat": [
      "cijfers"
@@ -391,31 +331,23 @@
       "titel": "Macy's stock drops 15% as guidance underwhelms Wall Street",
       "bron": "CNBC",
       "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Microsoft",
-    "punten": 2,
-    "bronnen": [
-     "CNBC"
-    ],
-    "wat": [
-     "cijfers"
-    ],
-    "koppen": [
+     },
      {
-      "titel": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
+      "titel": "Macy's stock drops 15% as guidance underwhelms Wall Street",
+      "bron": "CNBC business",
+      "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html"
+     },
+     {
+      "titel": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories"
      }
     ],
     "groot": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 102
+  "aantal_koppen": 101
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-02 15:55",
@@ -1966,7 +1898,7 @@
    {
     "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
     "map": "troje",
-    "detail": "Beelden maken · 13%",
+    "detail": "Beelden maken · 93%",
     "soort": "nu"
    }
   ],
@@ -2223,7 +2155,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "92 GB vrij"
+   "tekst": "90 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2238,7 +2170,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-03 07:33)"
+   "tekst": "draait nu (2026-12-03 08:03)"
   },
   {
    "naam": "Git",
@@ -2263,7 +2195,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 07:18: alles klopt"
+   "tekst": "laatste ronde 07:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2280,8 +2212,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-03 07:33",
-   "volgende": "2026-12-03 08:03"
+   "laatst": "2026-12-03 08:03",
+   "volgende": "2026-12-03 08:33"
   },
   "hype": {
    "aan": true,
@@ -2295,8 +2227,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-03 07:18",
-   "volgende": "2026-12-03 07:48"
+   "laatst": "2026-12-03 07:48",
+   "volgende": "2026-12-03 08:18"
   },
   "titels": {
    "aan": true,
@@ -2624,11 +2556,13 @@
   "thumb": "",
   "stap": 2,
   "stapnaam": "Beelden maken",
-  "voortgang": 13,
-  "detail": "11 van 83 beelden",
+  "voortgang": 93,
+  "detail": "77 van 83 beelden",
   "taken": [
    "routine zonder Claude",
-   "beelden maken (ComfyUI)"
+   "beelden maken (ComfyUI)",
+   "stem inspreken (OmniVoice)",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2640,11 +2574,19 @@
   {
    "naam": "beelden maken (ComfyUI)",
    "stap": 2
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 93,
-  "geheugen_mb": 4699,
+  "bezig_procent": 98,
+  "geheugen_mb": 7016,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2823,7 +2765,7 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-03 07:33",
+   "tijd": "2026-12-03 08:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4982,25 +4924,25 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-03 07:37",
+  "bijgewerkt": "2026-12-03 08:07",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 642576,
-    "week": 297877036,
+    "5uur": 2616538,
+    "week": 299850998,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
-     "Thu 03-12": 642576,
+     "Thu 03-12": 2616538,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
      "Thu 26-11": 23451427
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26535,
+    "stap_kost": 25519,
     "naam": "hoofd",
     "week_reset": ""
    }
