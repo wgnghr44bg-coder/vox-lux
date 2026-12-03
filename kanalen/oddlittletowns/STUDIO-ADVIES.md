@@ -19,10 +19,11 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 
 **Beste nu:** In this town gekke regel (short), daarna In this town game-hype (short). **Zwakst:** Blokverhaal lang. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
-**Plan nu:** GTA-recept herhalen: hype-onderwerp, "iedereen X behalve ik", tellers boven de hoofden, gekke wending en loop; hush-trend als het past. Za 5 dec eerste lange video.
+**Plan nu:** elke short begint met een EIGEN probleem van Leo ("iedereen kreeg X, behalve ik"), met het gekste beeld/rekwisiet in frame 1 (nooit Leo die stilstaat op de stoep); 3 snelle acties die precies bij het onderwerp horen; wending rond 0:30; nieuwe figuren en een nieuw trucje (geen vervolg/remix van GTA).
 (één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
 
 ## Vaste lessen
+- (Ask Studio 3 dec 2026, eigenaar: "alleen een gaat hard") Eerste uren: GTA 'except me' 80,7% bleef kijken / 85% bekeken; vervolg 'everyone lives inside GTA 6' 33% / 52% (YouTube stopte na 6 vertoningen); Santa 0%. Oorzaken: (1) hook legt een wereldregel uit i.p.v. een persoonlijk probleem; (2) frame 1 = Leo stil op een stoep bij daglicht i.p.v. een duidelijk beeld (bij de winnaar: nacht, vuurwerk, tv met '6' op 99%); (3) vervolg voelde als remix: zelfde figuren (Max, postbode, bakker, oma) en zelfde teller-trucje; (4) voorbeelden in het midden pasten niet strak bij het onderwerp (salto van de steiger). Recept: hook 0-4 s = 'iedereen kreeg/kan X, behalve ik' of 'ik ben de enige die...'; frame 1 = het gekste rekwisiet/actie; 3 snelle acties die onmiskenbaar bij het onderwerp horen (0:09-0:24); wending 'er klopt iets niet met mij' rond 0:28-0:35; geen vervolg op een hit met dezelfde figuren, wel hetzelfde recept met een nieuw onderwerp.
 - (2 dec 2026, 26 u na publicatie, screenshot eigenaar) MAATSTAF = 'GTA 6 came out… except for me' (c-Z9Kd_eiY8): 9.930 views, +24 abonnees, 80,7% bleef kijken, gem. 0:46 van 0:55 (85%), 67% kijkt tot het eind, groei nog rechtlijnig. Elke nieuwe short hiermee vergelijken; wat hij anders doet (hype-onderwerp, eigen probleem van de ik-figuur, teller boven ieders hoofd, raadsel 'spot the clue') is het recept.
 (bijgehouden door de Studio-ronde; de automaat past ze bij elke run toe)
 1. **Geen kerst- of feestdagverhalen als hoofdonderwerp.** Shorts-scan 29 nov: kerstverhalen halen maar ±2k weergaven per dag, er zijn geen kleine winnaars, en onze kerst-short bleef op 2 views.
