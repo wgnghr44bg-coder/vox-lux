@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03 20:33",
+ "bijgewerkt": "2026-12-03 21:03",
  "kanalen": {
   "weken": [
    {
@@ -2264,7 +2264,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-03 20:33)"
+   "tekst": "draait nu (2026-12-03 21:03)"
   },
   {
    "naam": "Git",
@@ -2289,7 +2289,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2306,8 +2306,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-03 20:33",
-   "volgende": "2026-12-03 21:03"
+   "laatst": "2026-12-03 21:03",
+   "volgende": "2026-12-03 21:33"
   },
   "hype": {
    "aan": true,
@@ -2321,8 +2321,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-03 20:18",
-   "volgende": "2026-12-03 20:48"
+   "laatst": "2026-12-03 20:48",
+   "volgende": "2026-12-03 21:18"
   },
   "titels": {
    "aan": true,
@@ -2336,8 +2336,8 @@
   "views_totaal": 4512,
   "video_aantal": 19,
   "week": {
-   "views": 634,
-   "uren": 118,
+   "views": 725,
+   "uren": 136,
    "abonnees": 3
   },
   "vorige_week": {
@@ -2388,7 +2388,7 @@
     "duur": "2:06:10",
     "privacy": "public",
     "publiceer": "2026-11-21T20:00:12Z",
-    "views": 134,
+    "views": 133,
     "verwerkt": "processed"
    },
    {
@@ -2424,7 +2424,7 @@
     "duur": "2:42:38",
     "privacy": "public",
     "publiceer": "2026-11-08T10:53:11Z",
-    "views": 18,
+    "views": 19,
     "verwerkt": "processed"
    },
    {
@@ -2567,11 +2567,16 @@
     "dag": "2026-11-30",
     "views": 83,
     "abonnees": 0
+   },
+   {
+    "dag": "2026-12-01",
+    "views": 91,
+    "abonnees": 0
    }
   ],
   "maand": {
-   "views": 2352,
-   "uren": 502,
+   "views": 2443,
+   "uren": 520,
    "abonnees": 14
   },
   "vorige_maand": {
@@ -2580,8 +2585,8 @@
    "abonnees": 5
   },
   "jaar": {
-   "views": 5083,
-   "uren": 967,
+   "views": 5174,
+   "uren": 985,
    "abonnees": 26
   },
   "top": [
@@ -2589,15 +2594,15 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1526,
-    "uren": 327
+    "views": 1586,
+    "uren": 335
    },
    {
     "id": "OC0WGLbKD8M",
     "titel": "Life Aboard the Hindenburg, May 1937 | History for Sleep",
     "duur": "1:56:34",
-    "views": 193,
-    "uren": 43
+    "views": 206,
+    "uren": 46
    },
    {
     "id": "KU6eoe5vy-U",
@@ -2608,15 +2613,15 @@
    }
   ],
   "partner": {
-   "uren": 966,
+   "uren": 985,
    "uren_doel": 4000,
    "abonnees": 27,
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 17.9,
+   "tempo_uren_per_dag": 18.5,
    "tempo_abonnees_per_dag": 0.5,
-   "datum_uren": "2027-05-22",
+   "datum_uren": "2027-05-15",
    "datum_abonnees": "2032-04-02"
   }
  },
@@ -2658,7 +2663,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 1028,
+  "geheugen_mb": 1018,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2837,13 +2842,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-03 20:33",
+   "tijd": "2026-12-03 21:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-03 20:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-03 21:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -5001,25 +5006,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-03 20:34",
+  "bijgewerkt": "2026-12-03 21:03",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 12713218,
-    "week": 311515221,
+    "5uur": 12733644,
+    "week": 310643014,
     "per_dag": {
-     "Thu 03-12": 32323288,
+     "Thu 03-12": 32387110,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Thu 26-11": 5408900
+     "Thu 26-11": 4472872
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 36336,
+    "stap_kost": 36337,
     "naam": "hoofd",
     "week_reset": ""
    }
