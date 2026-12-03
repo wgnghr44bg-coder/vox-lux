@@ -1,0 +1,16 @@
+# SCRIPTCHECK short-buffett (3 dec 2026)
+
+| zin | wat je ziet | waarom het klopt | status |
+|---|---|---|---|
+| It's 1965, and you hand a young Warren Buffett one thousand dollars for a dying textile mill. | Oude textielfabriek met weefgetouwen, kaartje "1965"; vanaf frame 1 een groene teller "YOUR $1,000 / $1,000" boven je hoofd; jij geeft een envelop met geld aan de jonge belegger (wit overhemd), die klapt. | Kern (Warren Buffett + $1,000 + 1965) in zin 1, bedrag groot in beeld in seconde 0; Berkshire was in 1965 echt een noodlijdende textielfabriek. | OK |
+| Our savings? For a sock factory?! | Papa (paarse trui) met beide handen op zijn hoofd, boos gezicht. | Reactie van een ander personage: hij vindt het een slechte deal (textiel). | OK |
+| By 1980: thirty-four thousand. | Rolschaatsbaan met discobal, kaartje "1980"; jouw teller rolt van $1,000 naar $34,000 met groene pijl; zusje schaatst achter je. | Feit: koers eind 1980 $425 / eind 1964 ±$12,4 = ±34x. Nieuwe plek en tijd. | OK |
+| Never selling! | Jij met handen in de zij (vastberaden), teller $34,000. | Jij besluit vast te houden: de kern van het verhaal. | OK |
+| 1988: he buys Coca-Cola. Three hundred thousand. | Tankstation bij zonsondergang, kaartje "1988"; jij en zusje met glazen colaflesjes (geen logo), zusje heft haar flesje; teller rolt naar $300,000. | Feit: Berkshire kocht in 1988 Coca-Cola-aandelen; koers eind 1988 ±$4.700 = ±380x, dus "passes three hundred thousand" klopt. | OK |
+| Drink faster! We own a piece! | Zusje steekt haar flesje naar voren, jij drinkt uit je flesje. | Grap: elke cola is nu een beetje van jullie. | OK |
+| 1999: everyone buys internet stocks and laughs at him. | Kleurig internetkantoor 1999 (pingpongtafel, zitzakken, lavalamp), kaartje "1999"; boven de baas een blauwe teller "DOT-COM $$$", hij lacht met armen omhoog; jouw teller $4.5 MILLION met rode pijl omlaag, jij haalt je schouders op. | Feit: eind 1999 lachte iedereen om Buffett ("lost his touch"), Berkshire zakte dat jaar. Wending rond 20 s. | OK |
+| Old man doesn't get the internet! | De baas praat druk met zijn handen en lacht. | Wat critici toen echt zeiden, als grap van de baas. | OK |
+| Then the bubble pops, and yours keeps climbing. | Bij 'pops' plof-geluid en de baas-teller wordt rood "$0" met pijl omlaag, baas met handen op zijn hoofd; jouw teller stijgt naar $5.7 MILLION, jij juicht. | Feit: in 2000 crashten internetaandelen en steeg Berkshire (+26%). Omslag. | OK |
+| By 2024: fifty-five million dollars. | Dek van een jacht op zee, kaartje "2024"; jouw teller rolt naar $55 MILLION, jij juicht. | Feit: Berkshire-brief 2024: +5.502.284% sinds 1965 = $1.000 wordt ±$55 miljoen. | OK |
+| Funny. I sold mine for a pet website. | Papa haalt zijn schouders op; jij grijpt naar je hoofd. | Clou: papa die "sock factory" riep had ook gekocht, maar verkocht voor een dot-com (terug naar 1999). | OK |
+| Cash out, or hold? Choose, before you hand Warren Buffett a thousand dollars again. | Terug in de fabriek van 1965: groot "CASH OUT / OR HOLD?" in beeld; jij spreidt je armen (kiezen) en houdt dan de envelop weer klaar en de $1,000-teller springt weer op. | Eindvraag in 2 woorden in stem én beeld; loop naar het begin. | OK |

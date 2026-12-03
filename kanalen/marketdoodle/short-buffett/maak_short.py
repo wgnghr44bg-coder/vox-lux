@@ -21,6 +21,7 @@ NAAM_MP4 = "short-buffett"
 W, H, FPS, SS = 1080, 1920, 30, ps.SS
 FB, FS, KL, font = ps.FB, ps.FS, ps.KL, ps.font
 INK = (40, 35, 40)
+ps.C["dad"] = dict(ps.C["dad"], shirt=(120, 70, 160))             # 3 dec: paarse trui (groene plant op het jacht leek op zijn trui: figuurwachter)
 ps.C["friend"] = dict(ps.C["friend"], shirt=(235, 235, 225), broek=(70, 70, 80))   # jonge belegger 1965: wit overhemd, geen karikatuur
 ps.C["boss"] = dict(ps.C["boss"], shirt=(28, 38, 88))             # 1 dec: pak van de baas leek op de broek van "you" (figuurwachter)
 ps.C["kassa"] = dict(broek=(50, 55, 70), shirt=(200, 40, 50), haar=(60, 40, 30), kapsel="paard", groot=1.0)   # kassamedewerker (zoals Black Friday)
@@ -262,7 +263,7 @@ def figuren(n, t):
                 ("friend", 870, 1260, schaal("fabriek", "friend", 1260, 0.78), fg, -0.6, None),
                 ("you", 520, 1310, schaal("fabriek", "you", 1310, 0.78), yg, 0.5, None)]
     if n == "slot":
-        yg = ("hoek", -16, 95) if t >= T_AGAIN - 0.3 else "denk"                              # loop: je houdt de envelop weer klaar
+        yg = ("hoek", -16, 95) if t >= T_AGAIN - 0.3 else "armen-open"   # 3 dec: "denk" hield de hand voor de mond                              # loop: je houdt de envelop weer klaar
         return [("you", 400, 1330, schaal("fabriek", "you", 1330, 0.8), yg, 0.3, None)]
     if n == "rolschaats":
         t0 = SC[1]["t"]; yx = 340 + 55 * math.sin((t - t0) * 1.4)                             # jij glijdt heen en weer (handen binnen beeld)
@@ -275,7 +276,7 @@ def figuren(n, t):
         return [("you", 270, 1560, schaal("tankstation", "you", 1560, 0.9), yg, 0.5, None),
                 ("sis", 730, 1600, schaal("tankstation", "sis", 1600, 0.9), sg, -0.5, None)]
     if n == "dotcom":
-        bg_ = "wijslinks" if nu == I_BOSS else "hoofdhanden" if t >= T_POP else "juich" if t >= T_LACH else None
+        bg_ = "praat" if nu == I_BOSS else "hoofdhanden" if t >= T_POP else "juich" if t >= T_LACH else None   # 3 dec: praat i.p.v. wijzen (arm kwam in jouw gezicht)
         yg = "juich" if t >= T_CLIMB else "schouders" if t >= T_LACH else None
         return [("you", 370, 1160, schaal("dotcom", "you", 1160, 0.8), yg, 0.5, None),
                 ("boss", 760, 1190, schaal("dotcom", "boss", 1190, 0.8), bg_, -0.5, None)]
@@ -328,7 +329,7 @@ MW = Momentwachter(SW, {"you hand a young warren buffett one thousand dollars": 
                         "never selling": ["you:heupen", "saldo-you"], "he buys coca-cola": ["cola-sis", "cola-you"],
                         "three hundred thousand": ["tekst:$300,000"], "drink faster we own a piece": ["cola-sis", "cola-you"],
                         "everyone buys internet stocks": ["saldo-boss", "tekst:DOT-COM"], "laughs at him": ["boss:juich"],
-                        "old man doesn't get the internet": ["boss:wijslinks"], "the bubble pops": ["tekst:$0", "boss:hoofdhanden"],
+                        "old man doesn't get the internet": ["boss:praat"], "the bubble pops": ["tekst:$0", "boss:hoofdhanden"],
                         "yours keeps climbing": ["you:juich", "saldo-you"], "fifty-five million dollars": ["tekst:$55 MILLION", "you:juich"],
                         "i sold mine for a pet website": ["dad", "!dad:juich"], "cash out or hold": ["tekst:OR HOLD?"],
                         "you hand warren buffett a thousand dollars again": ["envelop-you"]})
