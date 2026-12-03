@@ -20,6 +20,9 @@ In Chrome: `https://studio.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw?authuser
 
 **Beste nu:** What if (animatie) (short), daarna What if de wereld (short). **Zwakst:** What if (lang). Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
+**Plan nu:** Onderwerp in de eerste 3 seconden; geld, game-regels in het echt en geheimen; elke short nieuwe plekken (gelijkwachter).
+(één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
+
 ## Vaste lessen
 (bijgehouden door de Studio-ronde op maandag; de automaat past ze bij ELKE run toe en schrijft in het log welke les hij gebruikte)
 1. **Onderwerp in de eerste zin/3 s.** NVIDIA (kernvraag meteen) 82,6% bekeken; cyborg (vraag pas op 15 s) 53,8% na 15 s (Studio 28 + 30 nov).

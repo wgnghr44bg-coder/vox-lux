@@ -19,6 +19,9 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 
 **Beste nu:** In this town gekke regel (short), daarna In this town game-hype (short). **Zwakst:** Blokverhaal lang. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
+**Plan nu:** GTA-recept herhalen: hype-onderwerp, "iedereen X behalve ik", tellers boven de hoofden, gekke wending en loop; hush-trend als het past. Za 5 dec eerste lange video.
+(één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
+
 ## Vaste lessen
 - (2 dec 2026, 26 u na publicatie, screenshot eigenaar) MAATSTAF = 'GTA 6 came out… except for me' (c-Z9Kd_eiY8): 9.930 views, +24 abonnees, 80,7% bleef kijken, gem. 0:46 van 0:55 (85%), 67% kijkt tot het eind, groei nog rechtlijnig. Elke nieuwe short hiermee vergelijken; wat hij anders doet (hype-onderwerp, eigen probleem van de ik-figuur, teller boven ieders hoofd, raadsel 'spot the clue') is het recept.
 (bijgehouden door de Studio-ronde; de automaat past ze bij elke run toe)

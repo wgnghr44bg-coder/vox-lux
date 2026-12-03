@@ -18,6 +18,9 @@ In Chrome: `https://studio.youtube.com/channel/UCpZH0qpHIzdjZTJLeO47mvA` (28 nov
 
 **Beste nu:** History for sleep (lang), daarna Slaapverhalen geschiedenis (lang). **Zwakst:** Middeleeuwen voor het slapen. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
+**Plan nu:** Titels "Life in [plaats], [jaartal]", thumbnail met mensen en warm licht, eerste 1-2 minuten heel zacht.
+(één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
+
 ## Vaste lessen
 (bijgehouden door de Studio-ronde op maandag; de keten past ze toe bij onderwerp, titel, thumbnail en begin)
 1. **Titel: "Life in/A Year in [plaats], [jaartal] | History for Sleep".** Great Depression 1933 CTR 3,81%, Hindenburg 1937 3,19%; "Quiet WW2 Facts to Fall Asleep To" 0,50% (Studio 30 nov).
