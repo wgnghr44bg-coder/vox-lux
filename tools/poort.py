@@ -10,10 +10,13 @@ Een Market Doodle-short mag pas naar de eigenaar of online als ALLE wachters in 
   SCRIPTCHECK.md    elke zin uit script.txt met wat je ziet + waarom hij klopt, status OK (eigenaar 28 nov: "snap die zin niet")
   luidheid          -15,5 .. -12,5 LUFS, true peak <= -0,9 dB
   GELIJKWACHTER.md  beelden lijken niet te veel op eerdere video's van het kanaal (tools/gelijkwachter.py, 2 dec 2026)
+  BEELDCONTROLE.md  elk beeld per figuur nagekeken: hoed op hoofd, niets zweeft/door iets heen, ... (tools/beeldcontrole.py, 3 dec 2026)
   python tools/poort.py <map> [video.mp4]   -> "POORT: OPEN" of een lijst met wat er mis is (exit 1)
 """
 import re, subprocess, sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+from beeldcontrole import check as beeld
 
 def poort(map_, video=None):
     m = Path(map_); fout = []
@@ -48,6 +51,7 @@ def poort(map_, video=None):
     if st.exists():
         fout += opbouw(st, video)
     fout += gelijk(m, video, "doodle")
+    fout += beeld(m, video)
     return fout
 
 
@@ -132,13 +136,16 @@ def poort_uitleg(map_, video):
     else:
         li, pk = float(I[-1]), float(P[-1]) if P else 0.0
         if not (-15.5 <= li <= -12.5 and pk <= -0.9): fout.append(f"luidheid {li:.1f} LUFS / piek {pk:.1f} dB")
-    return fout + beweging(video) + gelijk(m, video, "how")
+    return fout + beweging(video) + gelijk(m, video, "how") + beeld(m, video)
 
 
 if __name__ == "__main__":
     if sys.argv[1] == "--gelijk":                       # andere kanalen: python tools/poort.py --gelijk <kanaal> <map> <mp4>
         f = gelijk(sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else None, sys.argv[2])
         print("GELIJK: GOED" if not f else "GELIJK: DICHT\n" + "\n".join("- " + x for x in f)); sys.exit(1 if f else 0)
+    if sys.argv[1] == "--beeld":                        # ALLE andere kanalen (Odd Towns, Blackswan, Sleep...): python tools/poort.py --beeld <map> <mp4> [log]
+        f = beeld(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None, sys.argv[4] if len(sys.argv) > 4 else None)
+        print("BEELD: GOED" if not f else "BEELD: FOUT" + chr(10) + chr(10).join("- " + x for x in f)); sys.exit(1 if f else 0)
     if sys.argv[1] == "--uitleg":                       # How Is That Possible?: python tools/poort.py --uitleg <map> <mp4>
         f = poort_uitleg(sys.argv[2], sys.argv[3])
         print("POORT: OPEN" if not f else "POORT: DICHT\n" + "\n".join("- " + x for x in f)); sys.exit(1 if f else 0)
