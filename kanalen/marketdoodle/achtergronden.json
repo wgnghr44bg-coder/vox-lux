@@ -1426,5 +1426,90 @@
    "k": 1.09,
    "_uitleg": "gemeten 28 nov (short-krachten): tafel 0,75 m = 360 px (blad 780, poot 1140) -> ooghoogte 1,6 m op y 380"
   }
+ },
+ "v-fabriek": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1150,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 700,
+   "k": 1.5,
+   "_uitleg": "weefgetouw ±1,5 m = 750 px op voet y 1240 (3 dec, Buffett-short)"
+  }
+ },
+ "v-rolschaats": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1010,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 850,
+   "k": 1.6,
+   "_uitleg": "reling ±1 m = 150 px op voet y 1010"
+  }
+ },
+ "v-tankstation": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1100,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 760,
+   "k": 0.86,
+   "_uitleg": "benzinepomp ±1,8 m = 300 px op voet y 1090"
+  }
+ },
+ "v-dotcom": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    880,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 650,
+   "k": 1.75,
+   "_uitleg": "bureau 0,75 m = 270 px op voet y 1000"
+  }
+ },
+ "v-jacht": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1150,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 790,
+   "k": 1.26,
+   "_uitleg": "tafeltje ±0,5 m = 300 px op voet y 1600"
+  }
  }
 }
