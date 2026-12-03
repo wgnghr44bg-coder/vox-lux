@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03 06:33",
+ "bijgewerkt": "2026-12-03 07:03",
  "kanalen": {
   "weken": [
    {
@@ -172,8 +172,8 @@
         "datum": "2026-12-10",
         "tijd": "21:00",
         "titel": "Captain Scott's Expedition to the South Pole, 1911",
-        "stand": "wordt gemaakt",
-        "youtube": ""
+        "stand": "gepland",
+        "youtube": "9MScU0VBy30"
        }
       ]
      },
@@ -1964,25 +1964,13 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "Video bouwen",
+    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
   "daarna": [
-   {
-    "wanneer": "na Blackbeard",
-    "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "map": "scott-antarctica-1912",
-    "detail": "keten maakt de video voor do 10-12 21:00"
-   },
-   {
-    "wanneer": "na Scott",
-    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-    "map": "londen-kerst-1843",
-    "detail": "keten maakt de video voor zo 13-12 21:00"
-   },
    {
     "wanneer": "na Londen",
     "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
@@ -2012,8 +2000,8 @@
     "dag": "do",
     "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
     "map": "scott-antarctica-1912",
-    "stand": "wordt nu gemaakt",
-    "kleur": "nu"
+    "stand": "staat klaar op YouTube",
+    "kleur": "goed"
    },
    {
     "datum": "2026-12-12",
@@ -2087,13 +2075,13 @@
     "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
     "map": "scott-antarctica-1912",
     "klaar": true,
-    "stand": "video wordt gemaakt",
+    "stand": "video staat klaar",
     "controle": "GOED",
     "flesch": 71,
     "niveau": 6.7,
     "leesbaar": "MAKKELIJK",
     "toon": "TOON GOED",
-    "afspraken": []
+    "afspraken": null
    },
    {
     "datum": "2026-12-13",
@@ -2242,7 +2230,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "70 GB vrij"
+   "tekst": "92 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2257,7 +2245,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-03 06:33)"
+   "tekst": "draait nu (2026-12-03 07:03)"
   },
   {
    "naam": "Git",
@@ -2282,7 +2270,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 06:18: alles klopt"
+   "tekst": "laatste ronde 06:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2299,8 +2287,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-03 06:33",
-   "volgende": "2026-12-03 07:03"
+   "laatst": "2026-12-03 07:03",
+   "volgende": "2026-12-03 07:33"
   },
   "hype": {
    "aan": true,
@@ -2314,8 +2302,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-03 06:18",
-   "volgende": "2026-12-03 06:48"
+   "laatst": "2026-12-03 06:48",
+   "volgende": "2026-12-03 07:18"
   },
   "titels": {
    "aan": true,
@@ -2345,6 +2333,15 @@
     "duur": "2:17:38",
     "privacy": "private",
     "publiceer": "2027-07-03T19:00:00Z",
+    "views": 0,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "9MScU0VBy30",
+    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "duur": "2:02:43",
+    "privacy": "private",
+    "publiceer": "2026-12-10T20:00:00Z",
     "views": 0,
     "verwerkt": "processed"
    },
@@ -2418,15 +2415,6 @@
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
     "views": 219,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "qFRyJ6twOzY",
-    "titel": "Life on the Oregon Trail, 1846 | History for Sleep",
-    "duur": "1:47:15",
-    "privacy": "public",
-    "publiceer": "2026-10-31T20:18:28Z",
-    "views": 352,
     "verwerkt": "processed"
    }
   ],
@@ -2614,11 +2602,11 @@
   }
  },
  "kpi": {
-  "geplande": 2,
+  "geplande": 3,
   "runs": {
-   "goed": 3,
-   "totaal": 21,
-   "procent": 14
+   "goed": 4,
+   "totaal": 19,
+   "procent": 21
   },
   "fouten": 0,
   "zelfcontrole": {
@@ -2635,21 +2623,20 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": 2,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
-  "voortgang": null,
-  "detail": "bezig",
+  "map": "londen-kerst-1843",
+  "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+  "datum": "2026-12-13",
+  "thumb": "",
+  "stap": 2,
+  "stapnaam": "Beelden maken",
+  "voortgang": 99,
+  "detail": "86 van 86 beelden",
   "taken": [
    "routine zonder Claude",
-   "video bouwen",
-   "16mm-look",
-   "video samenvoegen (ffmpeg)"
+   "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2659,21 +2646,17 @@
    "stap": 0
   },
   {
-   "naam": "video bouwen",
-   "stap": 4
+   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stap": 2
   },
   {
-   "naam": "16mm-look",
-   "stap": 4
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
+   "naam": "stem inspreken (OmniVoice)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 688,
+  "bezig_procent": 95,
+  "geheugen_mb": 7233,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2760,36 +2743,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-02 22:19",
-   "tekst": "sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-02 22:19",
-   "tekst": "sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, scott-antarctica-1912 op bezig staat (taak 'Sleep Archives be",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-02 22:23",
-   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-02 22:24",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-02 22:25",
-   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-02 22:25",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
@@ -2840,6 +2793,36 @@
   {
    "tijd": "2026-12-03 00:18",
    "tekst": "sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-03 06:54",
+   "tekst": "scott-antarctica-1912: geüpload https://youtu.be/9MScU0VBy30 (privé, publiek 2026-12-10T20:00:00Z), kanaal Sleep Archives gecontroleerd",
+   "fout": false,
+   "klaar": true
+  },
+  {
+   "tijd": "2026-12-03 06:59",
+   "tekst": "scott-antarctica-1912: KLAAR",
+   "fout": false,
+   "klaar": true
+  },
+  {
+   "tijd": "2026-12-03 06:59",
+   "tekst": "routine-lokaal: scott-antarctica-1912: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-10 21:00",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-03 06:59",
+   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-03 06:59",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
   }
@@ -3788,7 +3771,7 @@
    "datum": "2026-12-13",
    "reserve": false,
    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-   "status": "bezig (2026-12-02, routine-lokaal)",
+   "status": "bezig (2026-12-03, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "reis",
@@ -4216,9 +4199,9 @@
    "datum": "2026-12-10",
    "reserve": false,
    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-   "status": "bezig (2026-12-03, routine-lokaal)",
-   "soort": "bezig",
-   "id": "",
+   "status": "klaar",
+   "soort": "gepland",
+   "id": "9MScU0VBy30",
    "afspeellijst": "reis",
    "opening": "scène",
    "stappen": [
@@ -4226,9 +4209,9 @@
     true,
     true,
     true,
-    false
+    true
    ],
-   "gereed": 80,
+   "gereed": 100,
    "thumb": "thumbs/scott-antarctica-1912.jpg"
   },
   {
@@ -5010,7 +4993,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-03 06:36",
+  "bijgewerkt": "2026-12-03 07:05",
   "accounts": [
    {
     "account": "hoofd",
