@@ -47,6 +47,8 @@ MAXWPM, ZINPAUZE = 195, 0.32                              # per zin; pauze tusse
 clips = []
 for k, (sp, sc, z) in enumerate(regels):
     v, spd = STEM[sp]
+    _tr = dict((int(a), float(b)) for a, b in (x.split(':') for x in os.environ.get('TRAAG', '').split(',') if x.strip()))
+    if k in _tr: spd *= _tr[k]   # 3 dec: zinnen met jaartallen/bedragen rustiger (tempowachter)
     cfg = VoiceConfig(voice=v, speed=spd, seed=23, num_step=inst["model"]["num_step"], guidance_scale=inst["model"]["guidance_scale"], denoise=inst["model"]["denoise"])
     # 25 nov (eigenaar: "It's 6 a.m. Your bank app gaat te snel in een zin, klinkt heel raar"): elke ZIN los inspreken en er een
     # echte pauze tussen zetten; per zin niet sneller dan MAXWPM (anders andere seed, en anders de rustigste poging).
