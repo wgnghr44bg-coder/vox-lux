@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03 05:03",
+ "bijgewerkt": "2026-12-03 05:33",
  "kanalen": {
   "weken": [
    {
@@ -1964,19 +1964,13 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "Video bouwen",
+    "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "map": "scott-antarctica-1912",
+    "detail": "Controles",
     "soort": "nu"
    }
   ],
   "daarna": [
-   {
-    "wanneer": "na Blackbeard",
-    "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "map": "scott-antarctica-1912",
-    "detail": "keten maakt de video voor do 10-12 21:00"
-   },
    {
     "wanneer": "na Scott",
     "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
@@ -2242,7 +2236,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "71 GB vrij"
+   "tekst": "70 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2257,7 +2251,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-03 05:03)"
+   "tekst": "draait nu (2026-12-03 05:33)"
   },
   {
    "naam": "Git",
@@ -2282,7 +2276,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:48: alles klopt"
+   "tekst": "laatste ronde 05:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2299,8 +2293,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-03 05:03",
-   "volgende": "2026-12-03 05:33"
+   "laatst": "2026-12-03 05:33",
+   "volgende": "2026-12-03 06:03"
   },
   "hype": {
    "aan": true,
@@ -2309,18 +2303,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-03 04:10",
-   "volgende": "2026-12-03 05:10"
+   "laatst": "2026-12-03 05:10",
+   "volgende": "2026-12-03 06:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-03 04:48",
-   "volgende": "2026-12-03 05:18"
+   "laatst": "2026-12-03 05:18",
+   "volgende": "2026-12-03 05:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-03 03:25",
-   "volgende": "2026-12-03 05:25"
+   "laatst": "2026-12-03 05:25",
+   "volgende": "2026-12-03 07:25"
   }
  },
  "kanaal": {
@@ -2635,23 +2629,26 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": 5,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
+  "map": "scott-antarctica-1912",
+  "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+  "datum": "2026-12-10",
+  "thumb": "thumbs/scott-antarctica-1912.jpg",
+  "stap": 5,
+  "stapnaam": "Controles",
   "voortgang": null,
-  "detail": "bezig",
+  "detail": "",
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beweging en hoofdstuktitels",
+   "videocontrole",
    "video samenvoegen (ffmpeg)"
   ],
-  "eind": null
+  "eind": {
+   "klaar": "2026-12-03 06:49",
+   "youtube": "2026-12-03 07:09"
+  }
  },
  "nu_bezig": [
   {
@@ -2663,8 +2660,8 @@
    "stap": 4
   },
   {
-   "naam": "beweging en hoofdstuktitels",
-   "stap": 4
+   "naam": "videocontrole",
+   "stap": 5
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
@@ -2672,8 +2669,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 688,
+  "bezig_procent": 48,
+  "geheugen_mb": 2601,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -4805,7 +4802,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-03 03:25",
+  "bijgewerkt": "2026-12-03 05:25",
   "titels": [
    {
     "map": "thanksgiving-1621",
@@ -5010,7 +5007,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-03 05:03",
+  "bijgewerkt": "2026-12-03 05:34",
   "accounts": [
    {
     "account": "hoofd",
