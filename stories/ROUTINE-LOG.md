@@ -575,3 +575,5 @@ ValueError: empty separator)
 - 2026-12-03 00:10 routine-lokaal: scott-antarctica-1912: opnieuw maken voor 2026-12-10 21:00 (eigen stem, nieuwe toon)
 - 2026-12-03 00:18 sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
 - 2026-12-03 06:54 scott-antarctica-1912: geüpload https://youtu.be/9MScU0VBy30 (privé, publiek 2026-12-10T20:00:00Z), kanaal Sleep Archives gecontroleerd
+- 2026-12-03 06:59 scott-antarctica-1912: KLAAR
+- 2026-12-03 06:59 routine-lokaal: scott-antarctica-1912: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-10 21:00
