@@ -91,3 +91,5 @@ De regisseur vult dit elke ochtend in, met de nieuwste dag bovenaan. De automate
 - 2026-11-29 (regisseur): geen tijdwijziging. Ask Studio BlackswanVault: zondag piek 19:00-20:00, lang 16:30-17:00 en short 18:30-19:00 is goed. Market Doodle: 17:30 houden.
 - 2026-11-28 laat: Sleep weer aan, 2x per week wo+za 21:00. Volgorde op hype: wo 9 dec Scott/Amundsen, za 12 Londen kerst 1843, wo 16 Troje, za 19 kerstbestand 1914, wo 23 Bethlehem, za 26 dansplaag 1518. Za 5 dec Pearl Harbor.
 - 2026-11-28: eerste versie. Market Doodle short 17:30 (Ask Studio), BlackswanVault 17:00/18:30 (Ask Studio), Sleep za 21:00 (op pauze).
+
+**4 dec 00:45 (eigenaar):** How-short van vandaag staat AL online: 'Your Car Just Got Stuck in a Snowstorm' (AxG4FiGBNJQ + TikTok). How-automaat 4 dec: geen nieuwe short maken, alleen stap 6/7. 'Why Do You Only Get Shocked in Winter?' schuift naar **za 5 dec 19:00**. Nieuwe How-stem: eigen stem eigenaar (blokstad/voice/mijnstem3/stem_zeg.py), zie RECEPT.md.
