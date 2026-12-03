@@ -16,7 +16,7 @@ from pathlib import Path
 LIJST = [
     "1. Hoofddeksel (hoed, pet, muts, kroon, helm) zit OP het hoofd: geen kier, niet erin gezakt, niet scheef ernaast.",
     "2. Niets zweeft: mensen staan met hun voeten op de grond, voorwerpen staan/liggen op iets of hangen ergens aan (behalve als het expres valt/vliegt).",
-    "3. Niets gaat door iets heen: geen lichaam door vloer, muur, auto, meubel of ander persoon; geen voorwerp door een hand.",
+    "3. Niets gaat door iets heen: geen lichaam door vloer, muur, dak (auto!), meubel of ander persoon; geen voorwerp door een hand. Binnenkant van auto/bus/lift is hol: geen massief blok of fel wit vlak in de cabine (leek op 4 dec een laag zand).",
     "4. Wat iemand vasthoudt zit IN de hand (niet ernaast of erboven); gebaren kloppen met wat er gezegd wordt.",
     "5. Geen dubbele, halve of verdwenen figuren/voorwerpen; niemand half uit beeld zonder reden.",
     "6. Tekst, labels en ondertitels: niet afgesneden, niet over gezichten, goed gespeld, juiste naam boven de juiste persoon.",
@@ -79,9 +79,10 @@ def check(map_, video=None, log=None):
     if video and Path(video).exists() and rij:
         verwacht = int((duur(video) - 0.4) / 1.5) + 1
         if len(rij) < verwacht * 0.9: fout.append(f"BEELDCONTROLE: maar {len(rij)} beelden nagekeken, verwacht ±{verwacht}")
+    if not log and (m / "render.log").exists(): log = m / "render.log"   # 3D-wachters uit de render-log (render met --log=verbose, kopie als <map>/render.log)
     if log and Path(log).exists():
         lt = Path(log).read_text(encoding="utf-8", errors="replace")
-        for l in sorted(set(re.findall(r"(HOEDWACHTER: hoed zonder hoofd[^\"]*|ZWEEFWACHTER: [^\"]*niets eronder[^\"]*)", lt)))[:5]:
+        for l in sorted(set(re.findall(r"(HOEDWACHTER: hoed zonder hoofd[^\"]*|ZWEEFWACHTER: [^\"]*niets eronder[^\"]*|RUIMTEWACHTER: [^\"]*)", lt)))[:8]:
             fout.append("render-log: " + l.strip())
     return fout
 
