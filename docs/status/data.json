@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03 12:03",
+ "bijgewerkt": "2026-12-03 12:33",
  "kanalen": {
   "weken": [
    {
@@ -112,6 +112,14 @@
         "titel": "What If You Gave Warren Buffett $1,000 in 1965? 📈",
         "stand": "gepland",
         "youtube": "Dep9ATUJTA0"
+       },
+       {
+        "kanaal": "BlackswanVault",
+        "datum": "2026-12-03",
+        "tijd": "18:00",
+        "titel": "Warren Buffett Left $160 Billion. Not to His Kids",
+        "stand": "gepland",
+        "youtube": "9DONN0qyyNA"
        }
       ]
      },
@@ -2307,7 +2315,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-03 12:03)"
+   "tekst": "draait nu (2026-12-03 12:33)"
   },
   {
    "naam": "Git",
@@ -2332,7 +2340,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 11:48: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 12:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2349,8 +2357,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-03 12:03",
-   "volgende": "2026-12-03 12:33"
+   "laatst": "2026-12-03 12:33",
+   "volgende": "2026-12-03 13:03"
   },
   "hype": {
    "aan": true,
@@ -2359,13 +2367,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-03 11:10",
-   "volgende": "2026-12-03 12:10"
+   "laatst": "2026-12-03 12:10",
+   "volgende": "2026-12-03 13:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-03 11:48",
-   "volgende": "2026-12-03 12:18"
+   "laatst": "2026-12-03 12:18",
+   "volgende": "2026-12-03 12:48"
   },
   "titels": {
    "aan": true,
@@ -2422,7 +2430,7 @@
     "duur": "1:57:49",
     "privacy": "public",
     "publiceer": "2026-11-28T20:00:31Z",
-    "views": 105,
+    "views": 104,
     "verwerkt": "processed"
    },
    {
@@ -2701,7 +2709,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 497,
+  "geheugen_mb": 802,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2874,13 +2882,13 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-03 12:03",
+   "tijd": "2026-12-03 12:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-03 12:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 11:48: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-03 12:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 12:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -5038,14 +5046,14 @@
   "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-03 12:03",
+  "bijgewerkt": "2026-12-03 12:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 13073003,
-    "week": 308220754,
+    "5uur": 14890693,
+    "week": 310554086,
     "per_dag": {
-     "Thu 03-12": 13073003,
+     "Thu 03-12": 15406335,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
@@ -5056,7 +5064,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28795,
+    "stap_kost": 29811,
     "naam": "hoofd",
     "week_reset": ""
    }
