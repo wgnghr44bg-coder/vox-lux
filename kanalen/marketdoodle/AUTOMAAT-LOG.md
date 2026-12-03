@@ -47,3 +47,18 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 - Stap 6: TikTok NEE: de verbonden Chrome is ingelogd als @howisthatpossible_hq, niet @marketdoodle (er was maar 1 browser verbonden). Eigenaar gevraagd.
 - Stap 6 (12:55, na verbinden van alle 4 Chrome-profielen, Browser 2 = @marketdoodle): TikTok JA: ingepland 2 dec 16:30 (Amsterdam), AI-label aan ("Door AI gegenereerde content"), #whatif #funny #gaming #healthbar, 720p-versie. In de contentlijst gezien: "2 dec, 16:30 (GMT+1) Amsterdam".
 - Sleep-keten (Scott) bevroren tijdens stem en render, daarna hervat.
+
+## 2026-12-03 (automaat-2, run 08:33-10:10)
+- Verbruik bij start: 5-uurslimiet 24%, week 21%; geen andere automaat-run bezig. Stopregel (na za 6 dec 22:00) niet van toepassing.
+- Stap 1: API-check: niets ingepland voor vandaag; laatste short Health Bar (XkhDxNFu3oo, 2 dec).
+- Stap 2-4: onderwerp uit dagplan: What If You Gave Warren Buffett $1,000 in 1965? (short-buffett). Feiten nagekeken: Berkshire-brief 2024 +5.502.284% (1965-2024) = $1.000 -> ±$55 mln; 1980 ±$34k, 1988 Coca-Cola ±$380k, 1999 "lost his touch", 2000 steeg Berkshire terwijl dot-com crashte. Respectvol: geen woord over zijn overlijden, geen portret.
+- Opbouw = Black Friday: 12 zinnen, 5 NIEUWE decors via ComfyUI (textielfabriek 1965, rolschaatsbaan 1980, tankstation 1988, internetkantoor 1999, jacht 2024; dotcom 1x opnieuw: twee kamers boven elkaar), 4 sprekers (verteller, papa, jij, zusje, baas), 41,7 s; teller "YOUR $1,000" boven je hoofd vanaf frame 1, wending 20 s (iedereen lacht), omslag bubbel knapt (baas $0), clou papa verkocht voor een "pet website", eindvraag "CASH OUT OR HOLD?" in beeld en stem, loop naar "hand Warren Buffett a thousand dollars again".
+- Vooraf: vergelijk_niche + transcript top 2 gelezen. Overgenomen: bedrag meteen in beeld, tijdsprongen met één groeiend getal, 1999-tegenslag als wending en daarna de omslag.
+- Hook: actie ("It's 1965, and you hand..."); alternatieven cijfer en verhaal in het register.
+- Vaste lessen: 1 (kern Warren Buffett + $1,000 in zin 1), 5 (titel 49 tekens), 7 + 10 (eindvraag 2 woorden, stem én beeld), 8 (1 upload, vaste tijd 16:30). TikTok-lessen: nog leeg.
+- Stem: lokaal (OmniVoice, stem.py). Eerst 51 s en 54 s -> script ingekort ("I'm rich!" weg, papa-clou zonder jaartal); zinnen met jaartallen/bedragen rustiger ingesproken (nieuw in stem.py: TRAAG=zin:factor) -> tempowachter 0.
+- Eigen controle vond: figuren te groot en envelop over gezichten (fabriek: nieuwe opstelling), twee tellers over elkaar bij inzoomen (kantoor: naast elkaar + geen close-ups, camera wijder), handen buiten beeld, zusje schaatste achter je langs, hand voor de mond (denk-gebaar) in het slot, arm van de baas in jouw gezicht, papa's groene trui = groene plant op het jacht (figuurwachter) -> paars. Tekstwachter-alarm "Never selling" (spijt) opgelost met handen in de zij. Daarna alle wachters 0, gelijkwachter GOED (0 van 28 scènes te gelijk), POORT: OPEN, luidheid -14,7 LUFS / -1,6 dB; momenten.jpg en TEKSTCONTROLE.jpg zelf nagekeken.
+- Stap 5: YouTube Dep9ATUJTA0, privé, publishAt 2026-12-03T15:30Z (16:30 NL), kanaal Market Doodle (API gecontroleerd); AI-label meegestuurd (API geeft het bij lezen niet terug).
+- Stap 6: TikTok JA: Browser 3 = @marketdoodle (Browser 2 is nu @blackswanvault, 1 = @howisthatpossible_hq, 4 = @theoddlittletowns), 720p, ingepland 3 dec 16:30 (GMT+1) Amsterdam, AI-label aan, #whatif #funny #investing #warrenbuffett. In de contentlijst gezien.
+- Stap 8: upload van gisteren (Health Bar, XkhDxNFu3oo) is openbaar op Market Doodle.
+- Register: youtube + tiktok (tt-Dep9ATUJTA0); beeldbank bewaard (gelijkwachter). Sleep-keten gepauzeerd tijdens decors/stem/render, daarna hervat.
