@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03 03:33",
+ "bijgewerkt": "2026-12-03 04:03",
  "kanalen": {
   "weken": [
    {
@@ -2257,7 +2257,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-03 03:33)"
+   "tekst": "draait nu (2026-12-03 04:03)"
   },
   {
    "naam": "Git",
@@ -2282,7 +2282,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 03:18: alles klopt"
+   "tekst": "laatste ronde 03:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2299,8 +2299,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-03 03:33",
-   "volgende": "2026-12-03 04:03"
+   "laatst": "2026-12-03 04:03",
+   "volgende": "2026-12-03 04:33"
   },
   "hype": {
    "aan": true,
@@ -2314,8 +2314,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-03 03:18",
-   "volgende": "2026-12-03 03:48"
+   "laatst": "2026-12-03 03:48",
+   "volgende": "2026-12-03 04:18"
   },
   "titels": {
    "aan": true,
@@ -5010,11 +5010,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-03 03:34",
+  "bijgewerkt": "2026-12-03 04:03",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 829186,
+    "5uur": 0,
     "week": 302907287,
     "per_dag": {
      "Sun 29-11": 51911589,
@@ -5027,7 +5027,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26682,
+    "stap_kost": 26512,
     "naam": "hoofd",
     "week_reset": ""
    }
