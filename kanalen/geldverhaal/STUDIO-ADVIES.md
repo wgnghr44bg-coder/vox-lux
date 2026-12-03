@@ -5,11 +5,12 @@
 1. Lengte 50-65 s, niet 30-45 s (1 dec, vergelijk_niche 'why are plane windows round': de 5 toppers zijn 53-78 s, met 28k-3,4M weergaven; onze 44 s). Meer stappen in het verhaal, niet trager praten.
 2. Verhaal met hoofdpersoon die wordt uitgelachen en gelijk krijgt; seconde 0 een handeling; alledaagse vergelijking; slot = payoff + teaser; ondertitels woord voor woord (1 dec, OPBOUW.md in vergelijk/2026-12-01-opbouw: beide toppers doen dit).
 3. **Seconde 0 = gevaar of contrast als stelling, geen rustige vraag ("Have you ever noticed...").** Plane Windows 2 weergaven in 31 u, Yellow Lights 0 in 13 u (weinig data). Kies herkenbaar lichaam/dagelijks leven met een verborgen reden, geen schoolboek-weetjes. Studio wil 20-32 s, maar de toppers zijn 53-78 s (les 1): lengte nog niet omgooien (Studio 2 dec, regisseur).
+4. **(Ask Studio 3 dec, nieuw kanaal, 3 shorts op rij 0-1 weergave)** YouTube test nieuwe Shorts bij een kleine groep; swipen die weg, dan stopt het. Seconde 0-2 = de inzet met een getal of gevaar als stelling (bv. "Every time you touch a doorknob in winter, your body is building up thousands of volts"), onderwerpen die mensen NU elke dag voelen (seizoen). Studio: groeiende weetjes-shorts zijn 10-30 s ("Soviet Keys" 22 s, 18 mln; "People Actually Control Traffic Lights" 28 s). **Botst met les 1 (50-65 s): de Studio-ronde beslist; tot dan zo kort als het verhaal toelaat, geen aanloop.** Plane Windows hernoemd naar "The Scary Reason Plane Windows Are Round".
 
 ## Volgende onderwerpen (Studio)
 **Regisseur 1 dec (Ask Studio):** verkeer en voertuigen scoren het best in de niche ("Why Trucks Have Dangling Ropes" 27x, "Why Do Trains Climb a Hill Just to Stop?" 16x; lichaam: "Why Do You Get Leg Cramps At Night?" 8,6x).
 1. ~~Why Are Yellow Traffic Lights So Short?~~ ingepland di 1 dec 19:00 (KUGaL5crLcE)
-2. Why Do You Get Static Shocks in Winter? (seizoen; zorg voor een zichtbaar moment: deurklink, vonk)
+2. Why Do You Get Static Shocks in Winter? (seizoen; zorg voor een zichtbaar moment: deurklink, vonk) **→ dagplan vr 4 dec 19:00 (Ask Studio 3 dec: beste van 4). Titel "Why Do You Only Get Shocked in Winter?"; eerste zin: "Every time you touch a doorknob in winter, your body is building up thousands of volts."**
 3. Why Do Escalators Have Brushes on the Sides?
 4. How Do Steel Ships Float?
 - Studio 1 dec: Plane Windows-script sterk (vraag, belofte "and it's a scary one", jaartal 1954, heldere uitleg): die opbouw aanhouden. Tijd 19:00 strak aanhouden.

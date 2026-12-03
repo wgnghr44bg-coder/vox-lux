@@ -32,6 +32,7 @@ Wat hieruit volgt staat als vaste regel in `README.md` onder "Studio-regels".
 9. **Nooit na 20:00 NL publiceren** (Studio 28 nov).
 10. **Geen crypto-prijsvideo's: dat publiek is er niet.** Bitcoin lang kreeg 4 vertoningen in 2 dagen (0 weergaven), de Short 35% bleef kijken; Big Tech/Nvidia/AI-geld wel (Studio 30 nov, regisseur).
 11. **Titel = de uitkomst met naam of hard getal, geen "Is ...?"-vraag; thumbnail = het bewijs (naam + cijfer).** Harvard lang 0 weergaven in 38 u; topper over hetzelfde onderwerp 2,5 mln met "Harvard Just Discovered AI Isn't Actually Working". Short: één tekstlaag in frame 1 ($700B had er drie; nog maar 2 weergaven, dus te weinig data) (Studio + niche 2 dec, regisseur).
+- **(Ask Studio + toppers 3 dec)** $700B-Short: gem. 7 s bekeken, 0% CTR; de verrassing (44% meer code, werk bleef gelijk) kwam pas na 32 s en de titel ('For What?') gaf geen oordeel. Zet de uitkomst met getal in zin 1; toppers in deze niche geven een duidelijk oordeel ('the AI bubble is actually collapsing', 'The Trillion Dollar AI Gamble'). Grote namen + groot nieuws werken het best (Nvidia/Jensen, nu Buffett).
 
 ## Volgende onderwerpen (Studio)
 De automaat kiest hier bovenaan als er geen groter nieuws is. Altijd eerst de feiten en bronnen nakijken (Studio kan fout zitten).

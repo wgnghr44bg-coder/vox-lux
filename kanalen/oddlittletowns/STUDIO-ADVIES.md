@@ -33,6 +33,7 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 8. **Naam- en avondklok-regels zijn nu de sterkste niche-trend** ("Never Tell It Your Name" 5,4 mln in 48 u, "NEVER Answer Your Name After Midnight" 12x); 30-45 s, meteen midden in de zin beginnen (Studio 30 nov, regisseur).
 9. **Lees de titel niet voor als eerste zin; begin midden in een persoonlijk probleem en laat het verhaal vóór 0:03 starten.** Santa-short: 9 weergaven, 20% bleef kijken, gem. 1 s; titel herhaald + 16 s uitleg, verhaal pas op 0:20 (Studio 1 dec). Crush-/schaamte-regels pieken nu ("Your Crush Can Feel What You Do" 4,6x, "if you tell a lie, it comes true" 10x).
 10. **Herhaal de GTA-formule: getal/status in beeld binnen 3 s (99%), meteen een persoonlijk probleem, 3 snelle dorpsvoorbeelden, twist dat Leo zelf het doelwit of de oorzaak is.** GTA 6 except for me: 4.200 weergaven in 12 u, 80,1% bleef kijken, 86,5% bekeken (55 s lang: lengte is dus geen probleem) (Studio 2 dec, regisseur).
+11. **Een vervolg mag niet dezelfde grap, dezelfde bewoners en dezelfde opening herhalen, en niet binnen 24 u na de uitschieter.** 'everyone lives inside GTA 6' (Cr7lPZ4SaGg): 5 weergaven in 11 u, 33,3% bleef kijken (origineel 80,1%); zelfde Max/postbode/oma, eigen probleem pas op 0:24. Vervolg = nieuwe regel + nieuwe bewoners + eigen probleem in 0-3 s, minstens 2 dagen na de vorige van hetzelfde thema (Ask Studio 3 dec).
 
 ## Shorts-niche-scan 2026-11-29 (YouTube, laatste 14 dagen, VS/Engels)
 
