@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03 06:03",
+ "bijgewerkt": "2026-12-03 06:33",
  "kanalen": {
   "weken": [
    {
@@ -2242,7 +2242,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "74 GB vrij"
+   "tekst": "70 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2257,7 +2257,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-03 06:03)"
+   "tekst": "draait nu (2026-12-03 06:33)"
   },
   {
    "naam": "Git",
@@ -2282,7 +2282,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 05:48: alles klopt"
+   "tekst": "laatste ronde 06:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2299,8 +2299,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-03 06:03",
-   "volgende": "2026-12-03 06:33"
+   "laatst": "2026-12-03 06:33",
+   "volgende": "2026-12-03 07:03"
   },
   "hype": {
    "aan": true,
@@ -2309,13 +2309,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-03 05:10",
-   "volgende": "2026-12-03 06:10"
+   "laatst": "2026-12-03 06:10",
+   "volgende": "2026-12-03 07:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-03 05:48",
-   "volgende": "2026-12-03 06:18"
+   "laatst": "2026-12-03 06:18",
+   "volgende": "2026-12-03 06:48"
   },
   "titels": {
    "aan": true,
@@ -2326,7 +2326,7 @@
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 27,
-  "views_totaal": 4496,
+  "views_totaal": 4512,
   "video_aantal": 19,
   "week": {
    "views": 634,
@@ -5010,12 +5010,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-03 06:06",
+  "bijgewerkt": "2026-12-03 06:36",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 297746181,
+    "week": 297234460,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
@@ -5023,7 +5023,7 @@
      "Wed 02-12": 26478897,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Thu 26-11": 23963148
+     "Thu 26-11": 23451427
     },
     "script_kost": 0,
     "metingen": 0,
