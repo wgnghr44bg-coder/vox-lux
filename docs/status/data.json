@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03 05:33",
+ "bijgewerkt": "2026-12-03 06:03",
  "kanalen": {
   "weken": [
    {
@@ -1964,13 +1964,19 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "map": "scott-antarctica-1912",
-    "detail": "Controles",
+    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+    "map": "blackbeard-1718",
+    "detail": "Video bouwen",
     "soort": "nu"
    }
   ],
   "daarna": [
+   {
+    "wanneer": "na Blackbeard",
+    "wat": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "map": "scott-antarctica-1912",
+    "detail": "keten maakt de video voor do 10-12 21:00"
+   },
    {
     "wanneer": "na Scott",
     "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
@@ -2236,7 +2242,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "70 GB vrij"
+   "tekst": "74 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2251,7 +2257,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-03 05:33)"
+   "tekst": "draait nu (2026-12-03 06:03)"
   },
   {
    "naam": "Git",
@@ -2276,7 +2282,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 05:18: alles klopt"
+   "tekst": "laatste ronde 05:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2289,12 +2295,12 @@
   "scriptgenerator": {
    "aan": false,
    "laatst": "2026-11-09 06:00",
-   "volgende": "2026-12-03 06:00"
+   "volgende": "2026-12-04 06:00"
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-03 05:33",
-   "volgende": "2026-12-03 06:03"
+   "laatst": "2026-12-03 06:03",
+   "volgende": "2026-12-03 06:33"
   },
   "hype": {
    "aan": true,
@@ -2308,8 +2314,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-03 05:18",
-   "volgende": "2026-12-03 05:48"
+   "laatst": "2026-12-03 05:48",
+   "volgende": "2026-12-03 06:18"
   },
   "titels": {
    "aan": true,
@@ -2357,7 +2363,7 @@
     "duur": "1:57:49",
     "privacy": "public",
     "publiceer": "2026-11-28T20:00:31Z",
-    "views": 96,
+    "views": 98,
     "verwerkt": "processed"
    },
    {
@@ -2411,7 +2417,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 218,
+    "views": 219,
     "verwerkt": "processed"
    },
    {
@@ -2629,26 +2635,23 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 5,
+ "stap": 4,
  "huidig": {
-  "map": "scott-antarctica-1912",
-  "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-  "datum": "2026-12-10",
-  "thumb": "thumbs/scott-antarctica-1912.jpg",
-  "stap": 5,
-  "stapnaam": "Controles",
+  "map": "blackbeard-1718",
+  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+  "datum": "2027-08-14",
+  "thumb": "thumbs/blackbeard-1718.jpg",
+  "stap": 4,
+  "stapnaam": "Video bouwen",
   "voortgang": null,
-  "detail": "",
+  "detail": "bezig",
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "videocontrole",
+   "16mm-look",
    "video samenvoegen (ffmpeg)"
   ],
-  "eind": {
-   "klaar": "2026-12-03 06:49",
-   "youtube": "2026-12-03 07:09"
-  }
+  "eind": null
  },
  "nu_bezig": [
   {
@@ -2660,8 +2663,8 @@
    "stap": 4
   },
   {
-   "naam": "videocontrole",
-   "stap": 5
+   "naam": "16mm-look",
+   "stap": 4
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
@@ -2669,8 +2672,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 48,
-  "geheugen_mb": 2601,
+  "bezig_procent": 25,
+  "geheugen_mb": 688,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -4222,10 +4225,10 @@
     true,
     true,
     true,
-    false,
+    true,
     false
    ],
-   "gereed": 60,
+   "gereed": 80,
    "thumb": "thumbs/scott-antarctica-1912.jpg"
   },
   {
@@ -5007,12 +5010,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-03 05:34",
+  "bijgewerkt": "2026-12-03 06:06",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 299100375,
+    "week": 297746181,
     "per_dag": {
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
@@ -5020,7 +5023,7 @@
      "Wed 02-12": 26478897,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008,
-     "Thu 26-11": 25317342
+     "Thu 26-11": 23963148
     },
     "script_kost": 0,
     "metingen": 0,
