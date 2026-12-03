@@ -577,3 +577,9 @@ ValueError: empty separator)
 - 2026-12-03 06:54 scott-antarctica-1912: geüpload https://youtu.be/9MScU0VBy30 (privé, publiek 2026-12-10T20:00:00Z), kanaal Sleep Archives gecontroleerd
 - 2026-12-03 06:59 scott-antarctica-1912: KLAAR
 - 2026-12-03 06:59 routine-lokaal: scott-antarctica-1912: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-10 21:00
+- 2026-12-03 06:59 bewaker: keten gestart voor londen-kerst-1843
+- 2026-12-03 06:59 routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)
+- 2026-12-03 07:04 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)
+- 2026-12-03 07:04 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
+- 2026-12-03 07:12 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
+- 2026-12-03 07:13 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
