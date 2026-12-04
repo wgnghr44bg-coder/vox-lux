@@ -52,3 +52,13 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 - **How Is That Possible?:** vandaag niets (om de dag); vr 4 dec static shocks. 3 shorts op rij 0-1 weergave: Plane Windows hernoemd, les 4 (inzet in 0-2 s, seizoensonderwerp, korter; botst met les 1, Studio-ronde beslist).
 - **Sleep Archives:** niets vandaag; Pearl Harbor zo 6 dec en Scott do 10 dec staan ingepland (Scott vannacht gemaakt). Studio wil Mary Celeste eerder/middeleeuwse winter naar 27 dec; volgorde van de eigenaar blijft. Ice Age CTR naar 2,49% na nieuwe titel.
 - **Controles:** alle uploads van 2 dec openbaar op de geplande tijd en het goede kanaal, met thumbnail en korte beschrijving, geen # in titels, geen dubbele. AI-label niet leesbaar via de API (bekend). Hype-wacht 2 dec: 404 op een oude playlist (bekend, niet erg).
+
+## 2026-12-04 07:32-08:25 (ochtendrun, automaat-2 op het tijdelijke account)
+- **Verbruik:** 5-uur 1%, week 55% (reset za 5 dec 11:00): alles past, niets overgeslagen.
+- **Market Doodle:** short 16:30 "What If Everyone Had a Lie Detector? 🤥" (Studio: beste van 5, sociale geheimen boven je hoofd). Lange video za 17:00 vandaag maken: "Why Paying Everyone the Same Salary Fails". Buffett-short: 81% bekeken maar 50,5% bleef kijken (jaartal-opening) → les 12. Geen fouten.
+- **BlackswanVault:** short 18:00 Musk wil Tesla + SpaceX vóór kerst samenvoegen (Studio: beste van 4; "$1 trillion" van Studio klopt niet → feiten nakijken). Zo 6 dec lang Buffett/Berkshire blijft (Studio: ja). Week 30 nov-6 dec: 2 lang (Harvard + zo) = max. Buffett-short 3x normaal. Geen fouten.
+- **Odd Little Towns:** short 20:00 "In this town, nobody is allowed to look at the sea" (Studio-nr. 2; nr. 1 GTA-zonsondergang bewaard tot na de lange GTA-video van za 18:00 "The Town Where Nobody Survived GTA 6"). Crush 1.217 in 11 u, 78,7% bekeken. Geen fouten.
+- **How Is That Possible?:** vandaag al online (sneeuwstorm, eigenaar 00:45). Za 5 dec static shocks in de nieuwe vorm; Studio wil daarna black ice. Yellow Lights (1 weergave na 60 u) hernoemd + toppers vergeleken (les 5). 4 shorts op rij 0-1 weergave.
+- **Sleep Archives:** niets vandaag; Pearl Harbor zo 6 en Scott do 10 dec ingepland. Studio: planning sterk, niets ruilen; Ice Age CTR 1,5-1,7% en eerste 2 min te veel wetenschap.
+- **Controles:** alle uploads van 3-4 dec openbaar op het goede kanaal, thumbnail, korte beschrijving, geen # in titels, geen dubbele; Thin Ice is weg (eigenaar). AI-label niet leesbaar via de API (bekend). Hype-wacht 3 dec: nog steeds 404 op een oude playlist (bekend). Chrome: Studio werkt in Browser 1 (Browser 4 gaf "geen toegang").
+

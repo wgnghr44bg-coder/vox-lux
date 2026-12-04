@@ -37,6 +37,8 @@ In Chrome: `https://studio.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw?authuser
 10. **Eindvraag moet in 2 woorden te beantwoorden zijn** ("House or supercar?"), geen open vraag. $1/seconde: 53,4% bleef kijken maar 0 reacties (Studio 30 nov, regisseur).
 11. **Geen geld-short na geld-short: wissel af met games, krachten of gekke wetenschap; de "jij" doet iets (actie), niet alleen iets zien.** Bankrekening 62,9% bleef kijken maar 311 weergaven na 15 u; Card Never Declined 60,3% en 1.605. Geen harde zoemer (klacht bij $1/seconde) (Studio 2 dec, regisseur).
 
+12. **Short nooit openen met een jaartal of geschiedenis ("It's 1965..."); open met een herkenbare scène van nu met het getal/woord al in beeld.** Buffett-short: 81,4% bekeken (ver boven normaal) maar maar 50,5% bleef kijken en 126 weergaven in 15 u; de kijker denkt 'geschiedenisles' (Ask Studio 4 dec).
+
 ## Volgende onderwerpen (Studio)
 De automaat kiest hier bovenaan en streept af wat gemaakt is. De eerste zin leest nooit letterlijk de titel voor, maar laat wél meteen de kern van het onderwerp zien (ronde 28 nov nacht).
 **Nieuw uit de ronde van 30 nov (bovenaan = eerst; feiten en cijfers altijd eerst nakijken):**
@@ -44,7 +46,7 @@ De automaat kiest hier bovenaan en streept af wat gemaakt is. De eerste zin lees
    - Eerste zin: "Your card gets declined for a coffee, you tap it again, and suddenly every machine on Earth says APPROVED."
 2. ~~**What If You Had a Real Life Video Game HUD**~~ gemaakt 2 dec (short-healthbar, XkhDxNFu3oo) (game-regels in het echt, blauwdruk GTA-short)
    - Eerste zin: "You open your eyes and there's a health bar, a mini-map and a quest marker floating over your boring Monday."
-3. **What If Everyone Had a Visible Lie Detector Over Their Head** (sociale geheimen, zoals "see how much everyone earns")
+3. **What If Everyone Had a Visible Lie Detector Over Their Head** → dagplan vr 4 dec 16:30 (Ask Studio 4 dec: beste van 5) (sociale geheimen, zoals "see how much everyone earns")
    - Eerste zin: "Mom says she loves your new haircut, and a bright red bar pops up over her head."
 4. **What If You Earned $1 Every Time Someone Lied** (staat ook in de vorige lijst als nr. 4; maak er één van)
 - **Lange video (za 5 dec, Studio 30 nov):** "What If All Electricity Disappeared Tomorrow" als overlevingsverhaal: begin op dag 3 in het donker en ga dan terug naar het moment dat de stroom uitviel. Titel bv. "Day 3 Without Electricity" (onder 50 tekens). Of de eerder geplande "1% Smarter Every Day"; kies wat het dagplan zegt.

@@ -63,7 +63,7 @@ Let op: er bestaat al een klein kanaal "The Block Towns" ("In This World, EVERYT
 - **EERST (di 1 dec 20:00, keuze eigenaar):** In this town, GTA 6 came out… except for me.
 **Ronde 30 nov (bovenaan = eerst; altijd in de vorm "In this town, ...", zie Vaste lessen 1-4):**
 1. **In this town, every streetlamp whispers your name after curfew** (strenge stadsregel + dreiging). Eerste zin: "In this town, if a streetlamp whispers your name, you do not look up."
-2. **In this town, nobody is allowed to look at the sea** (vissersdorp, nieuwsgierigheidskloof).
+2. **In this town, nobody is allowed to look at the sea** (vissersdorp, nieuwsgierigheidskloof). → dagplan vr 4 dec 20:00 (Ask Studio 4 dec: sterkste tweede na GTA-zonsondergang; GTA-zonsondergang = reserve na de lange GTA-video van za).
 3. **In this town, the snow never melts until it takes someone** (winter, maar GEEN kerst: les 1).
 - Lange video (later): een nieuwkomer die het dorp binnenkomt en ontdekt waarom iedereen zich aan de regels houdt (6-10 min), of eerst een bundel van 4-8 Shorts.
 

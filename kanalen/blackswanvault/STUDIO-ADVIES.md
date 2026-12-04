@@ -38,6 +38,8 @@ Wat hieruit volgt staat als vaste regel in `README.md` onder "Studio-regels".
 11. **Titel = de uitkomst met naam of hard getal, geen "Is ...?"-vraag; thumbnail = het bewijs (naam + cijfer).** Harvard lang 0 weergaven in 38 u; topper over hetzelfde onderwerp 2,5 mln met "Harvard Just Discovered AI Isn't Actually Working". Short: één tekstlaag in frame 1 ($700B had er drie; nog maar 2 weergaven, dus te weinig data) (Studio + niche 2 dec, regisseur).
 - **(Ask Studio + toppers 3 dec)** $700B-Short: gem. 7 s bekeken, 0% CTR; de verrassing (44% meer code, werk bleef gelijk) kwam pas na 32 s en de titel ('For What?') gaf geen oordeel. Zet de uitkomst met getal in zin 1; toppers in deze niche geven een duidelijk oordeel ('the AI bubble is actually collapsing', 'The Trillion Dollar AI Gamble'). Grote namen + groot nieuws werken het best (Nvidia/Jensen, nu Buffett).
 
+- **(Ask Studio 4 dec)** Buffett-Short 165 weergaven in 13 u (3x normaal), 75,1% bekeken, 31,5% bleef kijken, 0 reacties: de menselijke invalshoek werkt. Eindvraag moet een concrete keuze zijn ("Would you buy X, or is it too risky?"), niet een brede morele vraag.
+
 ## Volgende onderwerpen (Studio)
 De automaat kiest hier bovenaan als er geen groter nieuws is. Altijd eerst de feiten en bronnen nakijken (Studio kan fout zitten).
 **Nieuw uit de ronde van 30 nov (bovenaan = eerst):**
