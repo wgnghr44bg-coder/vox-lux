@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04 14:03",
+ "bijgewerkt": "2026-12-04 14:33",
  "kanalen": {
   "weken": [
    {
@@ -2285,12 +2285,12 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-04 14:03)"
+   "tekst": "draait nu (2026-12-04 14:33)"
   },
   {
    "naam": "Git",
-   "ok": false,
-   "tekst": "1 commit(s) nog niet gepusht"
+   "ok": true,
+   "tekst": "alles gepusht"
   },
   {
    "naam": "Video 2026-12-06 (pearl-harbor-1941)",
@@ -2315,7 +2315,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 13:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 14:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2332,8 +2332,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-04 14:03",
-   "volgende": "2026-12-04 14:33"
+   "laatst": "2026-12-04 14:33",
+   "volgende": "2026-12-04 15:03"
   },
   "hype": {
    "aan": true,
@@ -2342,13 +2342,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-04 13:10",
-   "volgende": "2026-12-04 14:10"
+   "laatst": "2026-12-04 14:10",
+   "volgende": "2026-12-04 15:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-04 13:48",
-   "volgende": "2026-12-04 14:18"
+   "laatst": "2026-12-04 14:18",
+   "volgende": "2026-12-04 14:48"
   },
   "titels": {
    "aan": true,
@@ -2653,9 +2653,9 @@
    "totaal": 20,
    "procent": 20
   },
-  "fouten": 4,
+  "fouten": 3,
   "zelfcontrole": {
-   "goed": 11,
+   "goed": 12,
    "totaal": 14
   }
  },
@@ -2691,7 +2691,7 @@
  ],
  "videokaart": {
   "bezig_procent": 1,
-  "geheugen_mb": 478,
+  "geheugen_mb": 606,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2870,18 +2870,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-04 14:03",
-   "tekst": "Zelfcontrole: Git: 1 commit(s) nog niet gepusht",
-   "fout": true
-  },
-  {
-   "tijd": "2026-12-04 14:03",
+   "tijd": "2026-12-04 14:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-04 14:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 13:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-04 14:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 14:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -5039,25 +5034,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-04 14:04",
+  "bijgewerkt": "2026-12-04 14:33",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 15028364,
-    "week": 323032031,
+    "5uur": 14340495,
+    "week": 323072019,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
-     "Fri 04-12": 25694627,
+     "Fri 04-12": 26418726,
      "Mon 30-11": 68674008,
-     "Fri 27-11": 30181383
+     "Fri 27-11": 29497272
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 42032,
+    "stap_kost": 42432,
     "naam": "hoofd",
     "week_reset": ""
    }
