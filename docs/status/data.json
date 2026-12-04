@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04 07:33",
+ "bijgewerkt": "2026-12-04 08:03",
  "kanalen": {
   "weken": [
    {
@@ -67,7 +67,7 @@
         "kanaal": "NOIRTRACES",
         "datum": "2026-12-01",
         "tijd": "19:00",
-        "titel": "Why Are Yellow Traffic Lights So Short?",
+        "titel": "Why Yellow Lights Feel Too Short (It's On Purpose)",
         "stand": "online",
         "youtube": "KUGaL5crLcE"
        }
@@ -236,71 +236,71 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-03 20:00",
+  "bijgewerkt": "2026-12-04 08:01",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": -0.1,
-    "groot": false,
-    "grens": 2.5
-   },
-   {
-    "naam": "Nasdaq",
     "pct": 0.1,
     "groot": false,
     "grens": 2.5
    },
    {
+    "naam": "Nasdaq",
+    "pct": 0.3,
+    "groot": false,
+    "grens": 2.5
+   },
+   {
     "naam": "Dow Jones",
-    "pct": -0.3,
+    "pct": -0.2,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": -1.2,
+    "pct": -0.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -1.5,
+    "pct": -1.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -1.8,
+    "pct": -2.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -0.2,
+    "pct": 0.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": -1.5,
+    "pct": -1.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": -2.6,
+    "pct": -2.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": 0.5,
+    "pct": 0.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": -0.1,
+    "pct": 1.1,
     "groot": false,
     "grens": 8
    },
@@ -312,31 +312,31 @@
    },
    {
     "naam": "JPMorgan",
-    "pct": -1.0,
+    "pct": -1.3,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -0.3,
+    "pct": -0.5,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": -12.0,
+    "pct": -13.1,
     "groot": true,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": -2.4,
+    "pct": -0.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 2.7,
+    "pct": -2.7,
     "groot": false,
     "grens": 4
    }
@@ -346,33 +346,34 @@
     "onderwerp": "Bitcoin",
     "punten": 10,
     "bronnen": [
+     "BBC",
      "CNBC",
      "NYT",
      "koers"
     ],
     "wat": [
-     "-12.0% op één dag"
+     "-13.1% op één dag"
     ],
     "koppen": [
      {
-      "titel": "Bitcoin drops 10% as quantum security worries grow",
+      "titel": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html"
+     },
+     {
+      "titel": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+     },
+     {
+      "titel": "Bitcoin drops 12% as quantum security worries grow",
       "bron": "CNBC",
       "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
      },
      {
-      "titel": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
-     },
-     {
-      "titel": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
-     },
-     {
-      "titel": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
+      "titel": "Bitcoin hits two-year low over AI encryption fears",
+      "bron": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
      }
     ],
     "groot": true
@@ -406,27 +407,14 @@
     ],
     "koppen": [
      {
+      "titel": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
+     },
+     {
       "titel": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
       "bron": "CNBC",
       "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Microsoft",
-    "punten": 4,
-    "bronnen": [
-     "CNBC"
-    ],
-    "wat": [
-     "overname/deal"
-    ],
-    "koppen": [
-     {
-      "titel": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html"
      }
     ],
     "groot": false
@@ -448,30 +436,12 @@
      }
     ],
     "groot": false
-   },
-   {
-    "onderwerp": "Wall Street",
-    "punten": 2,
-    "bronnen": [
-     "CNBC"
-    ],
-    "wat": [
-     "cijfers"
-    ],
-    "koppen": [
-     {
-      "titel": "Macy's stock drops 15% as guidance underwhelms Wall Street",
-      "bron": "CNBC business",
-      "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html"
-     }
-    ],
-    "groot": false
    }
   ],
   "groot": [
    "Bitcoin"
   ],
-  "aantal_koppen": 114
+  "aantal_koppen": 104
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-03 15:55",
@@ -1992,18 +1962,24 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-    "map": "troje",
-    "detail": "Controles",
+    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+    "map": "blackbeard-1718",
+    "detail": "Onderwerp & planning",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Troje",
+    "wanneer": "na Blackbeard",
     "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
     "map": "londen-kerst-1843",
     "detail": "keten maakt de video voor zo 13-12 21:00"
+   },
+   {
+    "wanneer": "na Londen",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
+    "detail": "keten maakt de video voor do 17-12 21:00"
    }
   ],
   "publicaties": [
@@ -2258,7 +2234,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "56 GB vrij"
+   "tekst": "57 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2273,7 +2249,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-04 07:33)"
+   "tekst": "draait nu (2026-12-04 08:03)"
   },
   {
    "naam": "Git",
@@ -2303,7 +2279,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 07:18: alles klopt"
+   "tekst": "laatste ronde 07:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2320,8 +2296,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-04 07:33",
-   "volgende": "2026-12-04 08:03"
+   "laatst": "2026-12-04 08:03",
+   "volgende": "2026-12-04 08:33"
   },
   "hype": {
    "aan": true,
@@ -2335,8 +2311,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-04 07:18",
-   "volgende": "2026-12-04 07:48"
+   "laatst": "2026-12-04 07:48",
+   "volgende": "2026-12-04 08:18"
   },
   "titels": {
    "aan": true,
@@ -2638,8 +2614,8 @@
   "geplande": 3,
   "runs": {
    "goed": 4,
-   "totaal": 19,
-   "procent": 21
+   "totaal": 18,
+   "procent": 22
   },
   "fouten": 1,
   "zelfcontrole": {
@@ -2656,26 +2632,21 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 5,
+ "stap": 0,
  "huidig": {
-  "map": "troje",
-  "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-  "datum": "2026-12-17",
-  "thumb": "thumbs/troje.jpg",
-  "stap": 5,
-  "stapnaam": "Controles",
+  "map": "blackbeard-1718",
+  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+  "datum": "2027-08-14",
+  "thumb": "thumbs/blackbeard-1718.jpg",
+  "stap": 0,
+  "stapnaam": "Onderwerp & planning",
   "voortgang": null,
   "detail": "",
   "taken": [
    "routine zonder Claude",
-   "video bouwen",
-   "kwaliteitscontrole",
-   "video samenvoegen (ffmpeg)"
+   "stem inspreken (OmniVoice)"
   ],
-  "eind": {
-   "klaar": "2026-12-04 07:36",
-   "youtube": "2026-12-04 07:56"
-  }
+  "eind": null
  },
  "nu_bezig": [
   {
@@ -2683,21 +2654,13 @@
    "stap": 0
   },
   {
-   "naam": "video bouwen",
-   "stap": 4
-  },
-  {
-   "naam": "kwaliteitscontrole",
-   "stap": 5
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
+   "naam": "stem inspreken (OmniVoice)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 338,
+  "bezig_procent": 34,
+  "geheugen_mb": 4789,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2784,78 +2747,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-03 07:28",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-03 10:28",
-   "tekst": "routine-lokaal: troje: 5 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-03 10:28",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-03 10:36",
-   "tekst": "routine-lokaal: troje: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-03 10:42",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (No module named 'torch'); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-03 11:48",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-03 12:00",
-   "tekst": "nieuwswacht: GROOT Bitcoin (2026-12-03) LANG: Bitcoin plunges 11% as quantum security worries grow -> BlackswanVault: Short + lange video? (eigenaar beslist)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-03 12:48",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-03 22:10",
-   "tekst": "bewaker: keten gestart voor troje",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-03 22:10",
-   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-03 22:16",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-03 22:18",
-   "tekst": "sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-03 22:18",
    "tekst": "sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)",
    "fout": false,
@@ -2866,28 +2757,88 @@
    "tekst": "routine-lokaal: troje: thumbnail v3 gemaakt (TROY 1200 BC)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 07:34",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 07:35",
+   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 07:35",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 07:41",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 07:41",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 07:49",
+   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 07:50",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 07:51",
+   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 07:51",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 07:55",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 07:55",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 08:01",
+   "tekst": "nieuwswacht: GROOT Bitcoin (2026-12-04) LANG: A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison -> BlackswanVault: Short + lange video? (eigenaar ",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-04 07:33",
+   "tijd": "2026-12-04 08:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-02 22:24",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-02 22:38",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-02 23:48",
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
@@ -2921,6 +2872,18 @@
   {
    "tijd": "2026-12-03 12:48",
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 07:34",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 07:50",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -3818,7 +3781,7 @@
    "datum": "2026-12-13",
    "reserve": false,
    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-   "status": "bezig (2026-12-03, routine-lokaal)",
+   "status": "bezig (2026-12-04, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "reis",
@@ -5029,25 +4992,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-04 07:35",
+  "bijgewerkt": "2026-12-04 08:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 473183,
-    "week": 316294499,
+    "5uur": 1771856,
+    "week": 317593173,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
-     "Fri 04-12": 7895902,
+     "Fri 04-12": 9194576,
      "Fri 27-11": 41242576,
      "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 39255,
+    "stap_kost": 39962,
     "naam": "hoofd",
     "week_reset": ""
    }
