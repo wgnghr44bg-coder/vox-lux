@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04 11:33",
+ "bijgewerkt": "2026-12-04 12:03",
  "kanalen": {
   "weken": [
    {
@@ -244,7 +244,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-04 08:01",
+  "bijgewerkt": "2026-12-04 12:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -332,13 +332,13 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": -13.1,
-    "groot": true,
+    "pct": -3.1,
+    "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": -0.4,
+    "pct": -2.0,
     "groot": false,
     "grens": 7
    },
@@ -351,40 +351,22 @@
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Bitcoin",
-    "punten": 10,
+    "onderwerp": "Nvidia",
+    "punten": 5,
     "bronnen": [
-     "BBC",
-     "CNBC",
-     "NYT",
-     "koers"
+     "MarketWatch"
     ],
     "wat": [
-     "-13.1% op één dag"
+     "faillissement"
     ],
     "koppen": [
      {
-      "titel": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html"
-     },
-     {
-      "titel": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
-     },
-     {
-      "titel": "Bitcoin drops 12% as quantum security worries grow",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
-     },
-     {
-      "titel": "Bitcoin hits two-year low over AI encryption fears",
-      "bron": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+      "titel": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories"
      }
     ],
-    "groot": true
+    "groot": false
    },
    {
     "onderwerp": "Bitcoin",
@@ -426,30 +408,10 @@
      }
     ],
     "groot": false
-   },
-   {
-    "onderwerp": "Black Friday",
-    "punten": 3,
-    "bronnen": [
-     "CNBC"
-    ],
-    "wat": [
-     "record"
-    ],
-    "koppen": [
-     {
-      "titel": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html"
-     }
-    ],
-    "groot": false
    }
   ],
-  "groot": [
-   "Bitcoin"
-  ],
-  "aantal_koppen": 104
+  "groot": [],
+  "aantal_koppen": 101
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-04 08:10",
@@ -2308,7 +2270,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "64 GB vrij"
+   "tekst": "57 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2323,7 +2285,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-04 11:33)"
+   "tekst": "draait nu (2026-12-04 12:03)"
   },
   {
    "naam": "Git",
@@ -2353,7 +2315,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 11:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 11:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2370,8 +2332,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-04 11:33",
-   "volgende": "2026-12-04 12:03"
+   "laatst": "2026-12-04 12:03",
+   "volgende": "2026-12-04 12:33"
   },
   "hype": {
    "aan": true,
@@ -2385,8 +2347,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-04 11:18",
-   "volgende": "2026-12-04 11:48"
+   "laatst": "2026-12-04 11:48",
+   "volgende": "2026-12-04 12:18"
   },
   "titels": {
    "aan": true,
@@ -2443,7 +2405,7 @@
     "duur": "1:57:49",
     "privacy": "public",
     "publiceer": "2026-11-28T20:00:31Z",
-    "views": 111,
+    "views": 115,
     "verwerkt": "processed"
    },
    {
@@ -2716,13 +2678,25 @@
   "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [],
+  "taken": [
+   "stem inspreken (OmniVoice)",
+   "video samenvoegen (ffmpeg)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 41,
-  "geheugen_mb": 7888,
+  "bezig_procent": 65,
+  "geheugen_mb": 7893,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2901,13 +2875,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-04 11:33",
+   "tijd": "2026-12-04 12:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-04 11:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 11:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-04 12:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 11:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -5065,25 +5039,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-04 11:35",
+  "bijgewerkt": "2026-12-04 12:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 10563485,
-    "week": 318021897,
+    "5uur": 11891324,
+    "week": 318604906,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
-     "Fri 04-12": 17986204,
+     "Fri 04-12": 19314043,
      "Mon 30-11": 68674008,
-     "Fri 27-11": 32879672
+     "Fri 27-11": 32134842
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 39913,
+    "stap_kost": 39806,
     "naam": "hoofd",
     "week_reset": ""
    }
