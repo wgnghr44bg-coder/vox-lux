@@ -10,6 +10,7 @@ De gegevens staan buiten git (C:\\Users\\rane\\.vox-accounts), zodat de dashboar
   python tools/accounts.py vrij <taak>                 claim teruggeven (bij uitstellen), zodat de ander of de inhaalrun hem kan pakken
   python tools/accounts.py klaar <taak>                taak van vandaag is af
   python tools/accounts.py overzicht                   beide accounts + claims van vandaag
+  python tools/accounts.py vastgelopen                 claims van vandaag zonder 'klaar' die ouder zijn dan 2,5 uur (run gestopt, bv. limiet)
 
 <taak> = de naam zonder '-2', eventueel met een dagdeel erachter (bv. tiktok-cijfers-studio-avond). De datum komt er zelf bij.
 """
@@ -23,7 +24,7 @@ D = Path.home() / ".vox-accounts"
 CLAIMS = D / "claims"
 STAND = D / "stand.json"
 ACCOUNTS = ("oud", "nieuw")
-OVERNEEM_NA = timedelta(hours=3)   # claim zonder 'klaar' na 3 uur = run is vastgelopen (bv. limiet) -> ander mag
+OVERNEEM_NA = timedelta(hours=2, minutes=30)   # claim zonder 'klaar' na 2,5 uur = run is vastgelopen (bv. limiet) -> ander mag
 VERS = timedelta(hours=6)          # stand ouder dan 6 uur telt niet mee bij de voorrang
 OVERLAAT_BOVEN = 70                # eigen weeklimiet ≥ 70% en de ander zit ≥ 15 punten lager -> laat het aan de ander
 VERSCHIL = 15
@@ -114,6 +115,18 @@ def klaar(taak):
     print(f"{taak}: klaar."); return 0
 
 
+def vastgelopen():
+    """Taken waarvan de run halverwege stopte (geen 'klaar' na 2,5 uur): de verbruik-wachter start ze opnieuw."""
+    n = 0
+    for p in sorted(CLAIMS.glob(f"{nu():%Y-%m-%d}_*.json")) if CLAIMS.exists() else []:
+        i = lees(p) or {}
+        if not i.get("klaar") and nu() - datetime.fromisoformat(i.get("tijd", nu().isoformat())) >= OVERNEEM_NA:
+            print(f"VASTGELOPEN: {p.stem[11:]} (account {i.get('account', '?')}, sinds {i.get('tijd', '?')[11:16]})"); n += 1
+    if not n:
+        print("niets vastgelopen")
+    return 0
+
+
 def overzicht():
     s = lees_stand()
     print("ACCOUNTS (elk account schrijft zijn eigen verbruik bij elke run):")
@@ -150,4 +163,6 @@ if __name__ == "__main__":
         sys.exit(klaar(a[1]))
     if c == "overzicht":
         sys.exit(overzicht())
+    if c == "vastgelopen":
+        sys.exit(vastgelopen())
     sys.exit(__doc__)
