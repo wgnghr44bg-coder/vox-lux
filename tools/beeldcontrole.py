@@ -21,7 +21,9 @@ LIJST = [
     "5. Geen dubbele, halve of verdwenen figuren/voorwerpen; niemand half uit beeld zonder reden.",
     "6. Tekst, labels en ondertitels: niet afgesneden, niet over gezichten, goed gespeld, juiste naam boven de juiste persoon.",
     "7. Maten kloppen: mens naast deur, auto, bus, dier; niets reuzengroot of piepklein zonder reden.",
-    "8. Het beeld laat zien wat op dat moment gezegd wordt (richting, aantal, kleur, wie).",
+    "8. Het beeld laat zien wat op dat moment gezegd wordt (richting, aantal, kleur, wie). Wordt gezegd dat iemand iets doet (achteruit lopen!), dan moet je dat ook echt zien (4 dec: Leo 'walks backwards' maar liep zichtbaar vooruit).",
+    "9. Gezicht past bij de stem: juichen = blije wijd open lachmond, boos = boze wenkbrauwen, schrikken = open mond; geen rustig gezicht bij een enthousiaste stem (4 dec kermis).",
+    "10. Mond en beeld lopen gelijk met de stem (mond open als iemand praat, dicht in de stilte); niet een halve seconde achter (Godot: eerste 15 opwarmbeelden overslaan).",
 ]
 KOP = "| t (s) | blad | wat zie ik | uitslag |\n|---|---|---|---|\n"
 
