@@ -20,6 +20,7 @@ MIN_PAUZE, MAX_WPM, MAX_ZIN, MIN_KORT, SPRONG, MIN_ZIN_N = 0.15, 225, 225, 0.27,
 AFK = {"mr.", "mrs.", "dr.", "st.", "a", "p"}                # "a.m." aan het eind van een zin telt WEL (eigenaar: "6 a.m. Your bank app")
 
 def gewicht(w):                                         # Whisper schrijft getallen als cijfers ("$312" = "three hundred and twelve dollars")
+    if re.fullmatch(r"[,.]\d{3}[.,!?]?", w.strip()): return 1   # 4 dec: Whisper knipt "$50,000" in "$50" + ",000": het staartje is "thousand" (1 woord), niet 3
     c = re.sub(r"[^0-9]", "", w)
     return 1 if not c else min(6, len(c) + (1 if "$" in w else 0) + (1 if "%" in w else 0))
 def stilte(a, sr, t0, t1, drempel):                       # langste stil stuk (20 ms-vakjes onder de drempel) tussen t0 en t1
