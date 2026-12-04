@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04 20:33",
+ "bijgewerkt": "2026-12-04 21:03",
  "kanalen": {
   "weken": [
    {
@@ -2254,7 +2254,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-04 20:33)"
+   "tekst": "draait nu (2026-12-04 21:03)"
   },
   {
    "naam": "Git",
@@ -2284,7 +2284,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2301,8 +2301,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-04 20:33",
-   "volgende": "2026-12-04 21:03"
+   "laatst": "2026-12-04 21:03",
+   "volgende": "2026-12-04 21:33"
   },
   "hype": {
    "aan": true,
@@ -2316,8 +2316,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-04 20:18",
-   "volgende": "2026-12-04 20:48"
+   "laatst": "2026-12-04 20:48",
+   "volgende": "2026-12-04 21:18"
   },
   "titels": {
    "aan": true,
@@ -2331,9 +2331,9 @@
   "views_totaal": 4573,
   "video_aantal": 19,
   "week": {
-   "views": 578,
-   "uren": 120,
-   "abonnees": 3
+   "views": 633,
+   "uren": 124,
+   "abonnees": 4
   },
   "vorige_week": {
    "views": 887,
@@ -2562,12 +2562,17 @@
     "dag": "2026-12-01",
     "views": 91,
     "abonnees": 0
+   },
+   {
+    "dag": "2026-12-02",
+    "views": 55,
+    "abonnees": 1
    }
   ],
   "maand": {
-   "views": 2414,
-   "uren": 519,
-   "abonnees": 14
+   "views": 2469,
+   "uren": 523,
+   "abonnees": 15
   },
   "vorige_maand": {
    "views": 1860,
@@ -2575,44 +2580,44 @@
    "abonnees": 5
   },
   "jaar": {
-   "views": 5174,
-   "uren": 985,
-   "abonnees": 26
+   "views": 5229,
+   "uren": 990,
+   "abonnees": 27
   },
   "top": [
    {
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1579,
+    "views": 1617,
     "uren": 335
    },
    {
     "id": "OC0WGLbKD8M",
     "titel": "Life Aboard the Hindenburg, May 1937 | History for Sleep",
     "duur": "1:56:34",
-    "views": 185,
+    "views": 188,
     "uren": 46
    },
    {
     "id": "KU6eoe5vy-U",
     "titel": "The First Thanksgiving, Plymouth 1621 | History for Sleep",
     "duur": "2:06:10",
-    "views": 133,
+    "views": 134,
     "uren": 38
    }
   ],
   "partner": {
-   "uren": 985,
+   "uren": 989,
    "uren_doel": 4000,
    "abonnees": 27,
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 18.1,
-   "tempo_abonnees_per_dag": 0.5,
-   "datum_uren": "2027-05-21",
-   "datum_abonnees": "2032-04-03"
+   "tempo_uren_per_dag": 18.2,
+   "tempo_abonnees_per_dag": 0.54,
+   "datum_uren": "2027-05-19",
+   "datum_abonnees": "2031-11-25"
   }
  },
  "kpi": {
@@ -2660,7 +2665,7 @@
  ],
  "videokaart": {
   "bezig_procent": 1,
-  "geheugen_mb": 602,
+  "geheugen_mb": 603,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2833,13 +2838,13 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-04 20:33",
+   "tijd": "2026-12-04 21:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-04 20:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-04 21:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4997,25 +5002,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-04 20:34",
+  "bijgewerkt": "2026-12-04 21:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1995387,
-    "week": 304455275,
+    "5uur": 2771357,
+    "week": 303182132,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
-     "Fri 04-12": 29607666,
+     "Fri 04-12": 30427156,
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
      "Mon 30-11": 68674008,
-     "Fri 27-11": 7691587
+     "Fri 27-11": 5598955
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 40202,
+    "stap_kost": 39720,
     "naam": "hoofd",
     "week_reset": ""
    }
