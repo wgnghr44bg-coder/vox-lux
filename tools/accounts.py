@@ -13,6 +13,7 @@ De verbruik-wachter van het andere account ziet dat (open) en maakt de taak af. 
   python tools/accounts.py overdragen <oud|nieuw> <taak> "<waar gebleven>"   verbruik bijna op: het andere account maakt af
   python tools/accounts.py vrij <taak>                 = overdragen zonder notitie (uitstellen)
   python tools/accounts.py klaar <taak>                taak van vandaag is af
+  python tools/accounts.py advies <oud|nieuw> <prio 1-6> [loopt]   mag ik nu starten? (exit 0 ja / 3 nee) - mikt op precies 100% bij de reset
   python tools/accounts.py open                        taken die iemand moet afmaken (overgedragen, vastgelopen, blijven liggen)
   python tools/accounts.py overzicht                   beide accounts + claims van vandaag
 
@@ -211,6 +212,50 @@ def open_taken():
     return 0
 
 
+WEEK = timedelta(days=7)
+RUN_KOST = 30          # één video-run kost ±25-30% van het 5-uurslimiet
+OVERDRAGEN_5U = 92     # vanaf hier: netjes stoppen en overdragen (de rest maakt een ander account of dit account na de reset af)
+OVERDRAGEN_WEEK = 97
+
+
+def advies(acc, prio, loopt=False):
+    """Eigenaar 4 dec 2026: "als je helemaal kan uitkomen op 100% en daarna weer verder kan gaan is dat perfect".
+    Zegt of een run NU mag starten (exit 0) of moet wachten (exit 3), en of er ruimte is om vooruit te werken.
+    prio: 1 lange video, 2 Market Doodle, 3 Odd Little Towns, 4 BlackswanVault, 5 How Is That Possible?, 6 extra/vooruit."""
+    i = lees_stand().get(acc)
+    if not i or not vers(i):
+        print("START: ja (geen verse stand; schrijf eerst 'stand')"); return 0
+    v5, wk = i["vijfuur"], i["week"]
+    # tempo: waar zou het weekverbruik nu moeten staan om precies bij de reset op 100% uit te komen?
+    schema, rest_uur = None, None
+    if i.get("reset"):
+        try:
+            reset = t(i["reset"])
+            if reset.tzinfo is None:
+                reset = reset.astimezone()
+            rest = max(timedelta(0), reset - nu())
+            rest_uur = rest.total_seconds() / 3600
+            schema = round(100 * (1 - rest / WEEK))
+        except Exception:
+            pass
+    tempo = "" if schema is None else f", schema {schema}% (reset over {rest_uur:.0f} u)"
+    print(f"STAND {acc}: 5 uur {v5}%, week {wk}%{tempo}")
+    if wk >= 99:
+        print("START: nee - weeklimiet op. Andere account (TWEE ACCOUNTS) of na de reset verder."); return 3
+    if v5 + RUN_KOST > 100 and v5 >= 70:
+        print(f"START: nee - 5-uurslimiet {v5}%: een run (±{RUN_KOST}%) past er niet meer in. Na de 5-uursreset verder."); return 3
+    if loopt and v5 >= 40:
+        print(f"START: nee - er loopt al een run en 5 uur staat op {v5}% (samen past het niet). Over een half uur opnieuw."); return 3
+    if schema is not None and wk > schema + 15 and prio >= 4 and rest_uur > 24:
+        print(f"START: nee - week {wk}% loopt ver voor op schema {schema}%: eerst de hogere prioriteiten, deze later."); return 3
+    if prio >= 6 and not (schema is not None and (wk < schema - 15 or (rest_uur <= 36 and wk < 75))):
+        print("START: nee - geen ruimte over om vooruit te werken."); return 3
+    vooruit = schema is not None and (wk < schema - 15 or (rest_uur <= 36 and wk < 75))
+    print(f"START: ja{' - en er is ruimte om VOORUIT te werken (regisseur punt 8)' if vooruit else ''}."
+          f" Netjes overdragen vanaf 5 uur {OVERDRAGEN_5U}% of week {OVERDRAGEN_WEEK}%.")
+    return 0
+
+
 def overzicht():
     s = lees_stand()
     print("ACCOUNTS (elk account schrijft zijn eigen verbruik bij elke run):")
@@ -244,5 +289,6 @@ if __name__ == "__main__":
     if c == "vrij" and len(a) == 2: sys.exit(overdragen("?", a[1], "uitgesteld"))
     if c == "klaar" and len(a) == 2: sys.exit(klaar(a[1]))
     if c == "open": sys.exit(open_taken())
+    if c == "advies" and len(a) >= 3 and a[1] in ACCOUNTS: sys.exit(advies(a[1], int(a[2]), "loopt" in a[3:]))
     if c == "overzicht": sys.exit(overzicht())
     sys.exit(__doc__)
