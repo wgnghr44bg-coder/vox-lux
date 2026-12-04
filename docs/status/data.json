@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04 00:33",
+ "bijgewerkt": "2026-12-04 01:03",
  "kanalen": {
   "weken": [
    {
@@ -2264,7 +2264,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "75 GB vrij"
+   "tekst": "74 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2279,12 +2279,12 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-04 00:33)"
+   "tekst": "draait nu (2026-12-04 01:03)"
   },
   {
    "naam": "Git",
-   "ok": false,
-   "tekst": "2 commit(s) nog niet gepusht"
+   "ok": true,
+   "tekst": "alles gepusht"
   },
   {
    "naam": "Video 2026-12-06 (pearl-harbor-1941)",
@@ -2309,7 +2309,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 00:18: alles klopt"
+   "tekst": "laatste ronde 00:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2326,8 +2326,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-04 00:33",
-   "volgende": "2026-12-04 01:03"
+   "laatst": "2026-12-04 01:03",
+   "volgende": "2026-12-04 01:33"
   },
   "hype": {
    "aan": true,
@@ -2341,8 +2341,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-04 00:18",
-   "volgende": "2026-12-04 00:48"
+   "laatst": "2026-12-04 00:48",
+   "volgende": "2026-12-04 01:18"
   },
   "titels": {
    "aan": true,
@@ -2647,9 +2647,9 @@
    "totaal": 19,
    "procent": 21
   },
-  "fouten": 2,
+  "fouten": 1,
   "zelfcontrole": {
-   "goed": 12,
+   "goed": 13,
    "totaal": 14
   }
  },
@@ -2700,7 +2700,7 @@
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 516,
+  "geheugen_mb": 338,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2873,12 +2873,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-04 00:33",
-   "tekst": "Zelfcontrole: Git: 2 commit(s) nog niet gepusht",
-   "fout": true
-  },
-  {
-   "tijd": "2026-12-04 00:33",
+   "tijd": "2026-12-04 01:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -5037,25 +5032,25 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-04 00:34",
+  "bijgewerkt": "2026-12-04 01:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 14427427,
-    "week": 317153402,
+    "5uur": 13477974,
+    "week": 319003263,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
-     "Fri 04-12": 4272311,
+     "Fri 04-12": 6122172,
      "Fri 27-11": 45725070,
      "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 38011,
+    "stap_kost": 38849,
     "naam": "hoofd",
     "week_reset": ""
    }
