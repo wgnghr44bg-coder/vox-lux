@@ -110,9 +110,33 @@ def beter_bij_ander(acc):
         return None   # de ander kan het niet
     if mij["vijfuur"] >= VIJFUUR_VOL:
         return f"5-uurslimiet {acc} {mij['vijfuur']}%, {ander(acc)} {hij['vijfuur']}%"
+    # Eigenaar 4 dec: "beide accounts elke week mooi op 100%". De accounts vernieuwen op verschillende momenten, dus niet het
+    # laagste weekpercentage telt, maar wie het verst ACHTER loopt op zijn eigen schema naar 100% (dat verbruik gaat anders verloren).
+    a_mij, a_hij = achterstand(mij), achterstand(hij)
+    if a_mij is not None and a_hij is not None:
+        if a_hij >= a_mij + MARGE:
+            return f"{ander(acc)} loopt {a_hij} punten achter op zijn schema naar 100%, {acc} {a_mij}"
+        return None
     if hij["week"] + MARGE <= mij["week"]:
         return f"weeklimiet {acc} {mij['week']}%, {ander(acc)} {hij['week']}%"
     return None
+
+
+def schema_van(info):
+    """Waar het weekverbruik nu zou moeten staan om precies bij de reset op 100% uit te komen (None zonder reset)."""
+    try:
+        reset = t(info["reset"])
+        if reset.tzinfo is None:
+            reset = reset.astimezone()
+        rest = min(WEEK, max(timedelta(0), reset - nu()))
+        return round(100 * (1 - rest / WEEK)), rest.total_seconds() / 3600
+    except Exception:
+        return None, None
+
+
+def achterstand(info):
+    s, _ = schema_van(info)
+    return None if s is None else s - info["week"]
 
 
 def nieuwe_claim(p, data):
@@ -227,17 +251,7 @@ def advies(acc, prio, loopt=False):
         print("START: ja (geen verse stand; schrijf eerst 'stand')"); return 0
     v5, wk = i["vijfuur"], i["week"]
     # tempo: waar zou het weekverbruik nu moeten staan om precies bij de reset op 100% uit te komen?
-    schema, rest_uur = None, None
-    if i.get("reset"):
-        try:
-            reset = t(i["reset"])
-            if reset.tzinfo is None:
-                reset = reset.astimezone()
-            rest = max(timedelta(0), reset - nu())
-            rest_uur = rest.total_seconds() / 3600
-            schema = round(100 * (1 - rest / WEEK))
-        except Exception:
-            pass
+    schema, rest_uur = schema_van(i)
     tempo = "" if schema is None else f", schema {schema}% (reset over {rest_uur:.0f} u)"
     print(f"STAND {acc}: 5 uur {v5}%, week {wk}%{tempo}")
     if wk >= 99:
@@ -265,7 +279,9 @@ def overzicht():
             print(f"  {a:5}: nog geen stand"); continue
         leeftijd = "" if vers(i) else "  (ouder dan 3 uur)"
         r = f", week vernieuwt {i['reset'][:16].replace('T', ' ')}" if i.get("reset") else ""
-        print(f"  {a:5}: 5 uur {i['vijfuur']}%, week {i['week']}%{r}  (gemeten {i['tijd'][:16].replace('T', ' ')}){leeftijd}")
+        sv, _ = schema_van(i)
+        sch = "" if sv is None else f", schema {sv}% ({'achter' if sv >= i['week'] else 'voor'} {abs(sv - i['week'])})"
+        print(f"  {a:5}: 5 uur {i['vijfuur']}%, week {i['week']}%{sch}{r}  (gemeten {i['tijd'][:16].replace('T', ' ')}){leeftijd}")
     print(f"TAKEN {nu():%Y-%m-%d}:")
     for p in sorted(CLAIMS.glob(f"{nu():%Y-%m-%d}_*.json")) if CLAIMS.exists() else []:
         i = lees(p) or {}
