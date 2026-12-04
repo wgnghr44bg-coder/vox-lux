@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04 10:33",
+ "bijgewerkt": "2026-12-04 11:03",
  "kanalen": {
   "weken": [
    {
@@ -133,6 +133,14 @@
         "titel": "Your Car Just Got Stuck in a Snowstorm. Here Are the Next 60 Minutes",
         "stand": "online",
         "youtube": "AxG4FiGBNJQ"
+       },
+       {
+        "kanaal": "Market Doodle",
+        "datum": "2026-12-04",
+        "tijd": "16:30",
+        "titel": "What If Everyone Had a Lie Detector? 🤥",
+        "stand": "gepland",
+        "youtube": "MmwBMajcbI8"
        }
       ]
      },
@@ -2300,7 +2308,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "43 GB vrij"
+   "tekst": "42 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2315,7 +2323,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-04 10:33)"
+   "tekst": "draait nu (2026-12-04 11:03)"
   },
   {
    "naam": "Git",
@@ -2345,7 +2353,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 10:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 10:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2362,8 +2370,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-04 10:33",
-   "volgende": "2026-12-04 11:03"
+   "laatst": "2026-12-04 11:03",
+   "volgende": "2026-12-04 11:33"
   },
   "hype": {
    "aan": true,
@@ -2377,8 +2385,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-04 10:18",
-   "volgende": "2026-12-04 10:48"
+   "laatst": "2026-12-04 10:48",
+   "volgende": "2026-12-04 11:18"
   },
   "titels": {
    "aan": true,
@@ -2709,8 +2717,7 @@
   "voortgang": null,
   "detail": "",
   "taken": [
-   "stem inspreken (OmniVoice)",
-   "video samenvoegen (ffmpeg)"
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2718,15 +2725,11 @@
   {
    "naam": "stem inspreken (OmniVoice)",
    "stap": -1
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
-   "stap": -1
   }
  ],
  "videokaart": {
   "bezig_procent": 70,
-  "geheugen_mb": 7742,
+  "geheugen_mb": 7739,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2905,13 +2908,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-04 10:33",
+   "tijd": "2026-12-04 11:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-04 10:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 10:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-04 11:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 10:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -5069,25 +5072,25 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-04 10:35",
+  "bijgewerkt": "2026-12-04 11:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 5852516,
-    "week": 314869475,
+    "5uur": 8982248,
+    "week": 317999208,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
-     "Fri 04-12": 13275235,
+     "Fri 04-12": 16404967,
      "Mon 30-11": 68674008,
      "Fri 27-11": 34438220
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 39559,
+    "stap_kost": 40189,
     "naam": "hoofd",
     "week_reset": ""
    }
