@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04 01:33",
+ "bijgewerkt": "2026-12-04 02:03",
  "kanalen": {
   "weken": [
    {
@@ -2264,7 +2264,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "72 GB vrij"
+   "tekst": "69 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2279,7 +2279,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-04 01:33)"
+   "tekst": "draait nu (2026-12-04 02:03)"
   },
   {
    "naam": "Git",
@@ -2309,7 +2309,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 01:18: alles klopt"
+   "tekst": "laatste ronde 01:50: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2326,8 +2326,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-04 01:33",
-   "volgende": "2026-12-04 02:03"
+   "laatst": "2026-12-04 02:03",
+   "volgende": "2026-12-04 02:33"
   },
   "hype": {
    "aan": true,
@@ -2341,8 +2341,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-04 01:18",
-   "volgende": "2026-12-04 01:48"
+   "laatst": "2026-12-04 01:48",
+   "volgende": "2026-12-04 02:18"
   },
   "titels": {
    "aan": true,
@@ -2873,7 +2873,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-04 01:33",
+   "tijd": "2026-12-04 02:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -5032,11 +5032,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-04 01:34",
+  "bijgewerkt": "2026-12-04 02:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 14197489,
+    "5uur": 14133667,
     "week": 320303810,
     "per_dag": {
      "Thu 03-12": 39098058,
