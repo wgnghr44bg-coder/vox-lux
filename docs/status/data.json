@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05 00:03",
+ "bijgewerkt": "2026-12-05 00:33",
  "kanalen": {
   "weken": [
    {
@@ -2268,7 +2268,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-05 00:03)"
+   "tekst": "draait nu (2026-12-05 00:33)"
   },
   {
    "naam": "Git",
@@ -2298,7 +2298,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:48: alles klopt"
+   "tekst": "laatste ronde 00:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2315,8 +2315,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-05 00:03",
-   "volgende": "2026-12-05 00:33"
+   "laatst": "2026-12-05 00:33",
+   "volgende": "2026-12-05 01:03"
   },
   "hype": {
    "aan": true,
@@ -2325,13 +2325,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-04 23:10",
-   "volgende": "2026-12-05 00:10"
+   "laatst": "2026-12-05 00:10",
+   "volgende": "2026-12-05 01:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-04 23:48",
-   "volgende": "2026-12-05 00:18"
+   "laatst": "2026-12-05 00:18",
+   "volgende": "2026-12-05 00:48"
   },
   "titels": {
    "aan": true,
@@ -2867,7 +2867,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-05 00:03",
+   "tijd": "2026-12-05 00:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -5026,12 +5026,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-05 00:05",
+  "bijgewerkt": "2026-12-05 00:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 11828536,
-    "week": 308475149,
+    "5uur": 12147724,
+    "week": 308868002,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
@@ -5039,12 +5039,12 @@
      "Fri 04-12": 40783719,
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
-     "Sat 05-12": 535410,
+     "Sat 05-12": 928263,
      "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 38696,
+    "stap_kost": 37143,
     "naam": "hoofd",
     "week_reset": ""
    },
