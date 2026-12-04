@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04 18:33",
+ "bijgewerkt": "2026-12-04 19:03",
  "kanalen": {
   "weken": [
    {
@@ -2231,7 +2231,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "65 GB vrij"
+   "tekst": "52 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2246,7 +2246,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-04 18:33)"
+   "tekst": "draait nu (2026-12-04 19:03)"
   },
   {
    "naam": "Git",
@@ -2276,7 +2276,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 18:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 18:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2293,8 +2293,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-04 18:33",
-   "volgende": "2026-12-04 19:03"
+   "laatst": "2026-12-04 19:03",
+   "volgende": "2026-12-04 19:33"
   },
   "hype": {
    "aan": true,
@@ -2308,8 +2308,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-04 18:18",
-   "volgende": "2026-12-04 18:48"
+   "laatst": "2026-12-04 18:48",
+   "volgende": "2026-12-04 19:18"
   },
   "titels": {
    "aan": true,
@@ -2640,13 +2640,18 @@
   "voortgang": null,
   "detail": "",
   "taken": [
-   "stem inspreken (OmniVoice)"
+   "stem inspreken (OmniVoice)",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
  "nu_bezig": [
   {
    "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
   }
  ],
@@ -2831,13 +2836,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-04 18:33",
+   "tijd": "2026-12-04 19:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-04 18:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 18:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-04 19:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 18:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4995,25 +5000,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-04 18:34",
+  "bijgewerkt": "2026-12-04 19:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3812960,
-    "week": 312677884,
+    "5uur": 3704398,
+    "week": 312461549,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
-     "Fri 04-12": 28260029,
+     "Fri 04-12": 29490592,
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
      "Mon 30-11": 68674008,
-     "Fri 27-11": 17261833
+     "Fri 27-11": 15814937
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 42772,
+    "stap_kost": 42163,
     "naam": "hoofd",
     "week_reset": ""
    }
