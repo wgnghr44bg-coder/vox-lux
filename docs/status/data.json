@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04 13:03",
+ "bijgewerkt": "2026-12-04 14:03",
  "kanalen": {
   "weken": [
    {
@@ -2270,7 +2270,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "56 GB vrij"
+   "tekst": "65 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2285,7 +2285,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-04 13:03)"
+   "tekst": "draait nu (2026-12-04 14:03)"
   },
   {
    "naam": "Git",
@@ -2315,7 +2315,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 12:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 13:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2332,8 +2332,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-04 13:03",
-   "volgende": "2026-12-04 13:33"
+   "laatst": "2026-12-04 14:03",
+   "volgende": "2026-12-04 14:33"
   },
   "hype": {
    "aan": true,
@@ -2342,18 +2342,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-04 12:10",
-   "volgende": "2026-12-04 13:10"
+   "laatst": "2026-12-04 13:10",
+   "volgende": "2026-12-04 14:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-04 12:48",
-   "volgende": "2026-12-04 13:18"
+   "laatst": "2026-12-04 13:48",
+   "volgende": "2026-12-04 14:18"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-04 11:25",
-   "volgende": "2026-12-04 13:25"
+   "laatst": "2026-12-04 13:25",
+   "volgende": "2026-12-04 15:25"
   }
  },
  "kanaal": {
@@ -2690,8 +2690,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 64,
-  "geheugen_mb": 6545,
+  "bezig_procent": 1,
+  "geheugen_mb": 478,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2870,18 +2870,18 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-04 13:03",
+   "tijd": "2026-12-04 14:03",
    "tekst": "Zelfcontrole: Git: 1 commit(s) nog niet gepusht",
    "fout": true
   },
   {
-   "tijd": "2026-12-04 13:03",
+   "tijd": "2026-12-04 14:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-04 13:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 12:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-04 14:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 13:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4845,7 +4845,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-04 11:25",
+  "bijgewerkt": "2026-12-04 13:25",
   "titels": [
    {
     "map": "thanksgiving-1621",
@@ -5039,25 +5039,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-04 13:05",
+  "bijgewerkt": "2026-12-04 14:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 13085989,
-    "week": 321362686,
+    "5uur": 15028364,
+    "week": 323032031,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
-     "Fri 04-12": 22280565,
+     "Fri 04-12": 25694627,
      "Mon 30-11": 68674008,
-     "Fri 27-11": 31926101
+     "Fri 27-11": 30181383
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 40861,
+    "stap_kost": 42032,
     "naam": "hoofd",
     "week_reset": ""
    }
