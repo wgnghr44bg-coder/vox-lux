@@ -1511,5 +1511,294 @@
    "k": 1.26,
    "_uitleg": "tafeltje ±0,5 m = 300 px op voet y 1600"
   }
+ },
+ "v-slaapkamer": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1150,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 700,
+   "k": 0.95,
+   "_uitleg": "bed ±0,5 m hoog = ±300 px bij voet y 1150; poppetje ±720 px op y 1460 (4 dec, Lie Detector-short)"
+  }
+ },
+ "v-kapsalon": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1100,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 700,
+   "k": 0.95,
+   "_uitleg": "kappersstoel ±1 m = ±330 px op y 1100 (4 dec, Lie Detector-short)"
+  }
+ },
+ "v-chique": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1050,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 700,
+   "k": 0.95,
+   "_uitleg": "tafeltje ±0,75 m = ±230 px op y 1000 (4 dec, Lie Detector-short)"
+  }
+ },
+ "v-tvstudio": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1150,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 700,
+   "k": 0.95,
+   "_uitleg": "podiumrand; poppetje ±720 px op y 1460 (4 dec, Lie Detector-short)"
+  }
+ },
+ "v-picknick": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1150,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 700,
+   "k": 0.95,
+   "_uitleg": "picknickmand ±0,3 m klein in de verte; poppetje ±720 px op y 1460 (4 dec, Lie Detector-short)"
+  }
+ },
+ "l-park": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1920,
+    700,
+    1080
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 600,
+   "k": 1.2,
+   "_uitleg": "liggend 1920x1080: poppetje ±475 px op voet y 1000 (deur/stoel ±0,4 van de beeldhoogte), 4 dec, video-salaris"
+  }
+ },
+ "l-keuken2": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1920,
+    700,
+    1080
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 600,
+   "k": 1.2,
+   "_uitleg": "liggend 1920x1080: poppetje ±475 px op voet y 1000 (deur/stoel ±0,4 van de beeldhoogte), 4 dec, video-salaris"
+  }
+ },
+ "l-glaskantoor": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1920,
+    700,
+    1080
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 600,
+   "k": 1.2,
+   "_uitleg": "liggend 1920x1080: poppetje ±475 px op voet y 1000 (deur/stoel ±0,4 van de beeldhoogte), 4 dec, video-salaris"
+  }
+ },
+ "l-uitzendbureau": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1920,
+    700,
+    1080
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 600,
+   "k": 1.2,
+   "_uitleg": "liggend 1920x1080: poppetje ±475 px op voet y 1000 (deur/stoel ±0,4 van de beeldhoogte), 4 dec, video-salaris"
+  }
+ },
+ "l-steeg": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1920,
+    700,
+    1080
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 600,
+   "k": 1.2,
+   "_uitleg": "liggend 1920x1080: poppetje ±475 px op voet y 1000 (deur/stoel ±0,4 van de beeldhoogte), 4 dec, video-salaris"
+  }
+ },
+ "l-wachtkamer": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1920,
+    700,
+    1080
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 600,
+   "k": 1.2,
+   "_uitleg": "liggend 1920x1080: poppetje ±475 px op voet y 1000 (deur/stoel ±0,4 van de beeldhoogte), 4 dec, video-salaris"
+  }
+ },
+ "l-sovjetfabriek": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1920,
+    700,
+    1080
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 600,
+   "k": 1.2,
+   "_uitleg": "liggend 1920x1080: poppetje ±475 px op voet y 1000 (deur/stoel ±0,4 van de beeldhoogte), 4 dec, video-salaris"
+  }
+ },
+ "l-kibboets": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1920,
+    700,
+    1080
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 600,
+   "k": 1.2,
+   "_uitleg": "liggend 1920x1080: poppetje ±475 px op voet y 1000 (deur/stoel ±0,4 van de beeldhoogte), 4 dec, video-salaris"
+  }
+ },
+ "l-startup": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1920,
+    700,
+    1080
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 600,
+   "k": 1.2,
+   "_uitleg": "liggend 1920x1080: poppetje ±475 px op voet y 1000 (deur/stoel ±0,4 van de beeldhoogte), 4 dec, video-salaris"
+  }
+ },
+ "l-kaarslicht": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1920,
+    700,
+    1080
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 600,
+   "k": 1.2,
+   "_uitleg": "liggend 1920x1080: poppetje ±475 px op voet y 1000 (deur/stoel ±0,4 van de beeldhoogte), 4 dec, video-salaris"
+  }
+ },
+ "l-stadhuisplein": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1920,
+    700,
+    1080
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 600,
+   "k": 1.2,
+   "_uitleg": "liggend 1920x1080: poppetje ±475 px op voet y 1000 (deur/stoel ±0,4 van de beeldhoogte), 4 dec, video-salaris"
+  }
+ },
+ "l-badkamer2": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1920,
+    700,
+    1080
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 600,
+   "k": 1.2,
+   "_uitleg": "liggend 1920x1080: poppetje ±475 px op voet y 1000 (deur/stoel ±0,4 van de beeldhoogte), 4 dec, video-salaris"
+  }
  }
 }

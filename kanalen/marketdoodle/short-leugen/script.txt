@@ -1,0 +1,16 @@
+# What If Everyone Had a Lie Detector? (4 dec 2026, automaat-2). Opbouw = Black Friday: haak (jij belt je baas vanuit bed: "stuck in traffic", LIE boven je hoofd),
+# ladder kapsalon (mama's kapsel, jij liegt -> huisarrest) -> chique restaurant (papa "my treat", LIE) -> tv-studio (politicus, detector ontploft = wending),
+# omslag park (zusje's tekening: jij zegt de waarheid, detector wordt groen TRUTH), loop + eindvraag. Nieuwe decors (ComfyUI).
+N|slaapkamer|You tell your boss you're stuck in traffic, and the lie detector over your head flashes LIE.
+YOU|slaapkamer|I mean, my bed is in traffic?
+N|kapsalon|At the salon, Mom shows off her brand new haircut.
+YOU|kapsalon|Wow! It's amazing!
+MOM|kapsalon|You're grounded.
+N|chique|At dinner, Dad grabs the bill.
+DAD|chique|My treat, kids!
+SIS|chique|Dad, your head says LIE.
+N|tvstudio|Then a politician goes live on TV, and his lie detector explodes.
+BOSS|tvstudio|No more questions!
+N|picknick|In the park, your little sister shows you her drawing.
+YOU|picknick|It's the best drawing ever.
+N|slot|Truth, or peace? Pick one, before you tell your boss you're stuck in traffic again.
