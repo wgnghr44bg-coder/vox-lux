@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04 19:03",
+ "bijgewerkt": "2026-12-04 19:33",
  "kanalen": {
   "weken": [
    {
@@ -2246,7 +2246,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-04 19:03)"
+   "tekst": "draait nu (2026-12-04 19:33)"
   },
   {
    "naam": "Git",
@@ -2276,7 +2276,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 18:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2293,8 +2293,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-04 19:03",
-   "volgende": "2026-12-04 19:33"
+   "laatst": "2026-12-04 19:33",
+   "volgende": "2026-12-04 20:03"
   },
   "hype": {
    "aan": true,
@@ -2303,18 +2303,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-04 18:10",
-   "volgende": "2026-12-04 19:10"
+   "laatst": "2026-12-04 19:10",
+   "volgende": "2026-12-04 20:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-04 18:48",
-   "volgende": "2026-12-04 19:18"
+   "laatst": "2026-12-04 19:18",
+   "volgende": "2026-12-04 19:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-04 17:25",
-   "volgende": "2026-12-04 19:25"
+   "laatst": "2026-12-04 19:25",
+   "volgende": "2026-12-04 21:25"
   }
  },
  "kanaal": {
@@ -2836,13 +2836,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-04 19:03",
+   "tijd": "2026-12-04 19:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-04 19:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 18:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-04 19:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4806,7 +4806,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-04 17:25",
+  "bijgewerkt": "2026-12-04 19:25",
   "titels": [
    {
     "map": "thanksgiving-1621",
@@ -5000,25 +5000,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-04 19:04",
+  "bijgewerkt": "2026-12-04 19:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3704398,
-    "week": 312461549,
+    "5uur": 3145531,
+    "week": 309352416,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
-     "Fri 04-12": 29490592,
+     "Fri 04-12": 29564257,
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
      "Mon 30-11": 68674008,
-     "Fri 27-11": 15814937
+     "Fri 27-11": 12632138
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 42163,
+    "stap_kost": 41461,
     "naam": "hoofd",
     "week_reset": ""
    }
