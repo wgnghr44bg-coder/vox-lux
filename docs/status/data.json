@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04 23:33",
+ "bijgewerkt": "2026-12-05 00:03",
  "kanalen": {
   "weken": [
    {
@@ -1982,6 +1982,12 @@
   "daarna": [
    {
     "wanneer": "na Blackbeard",
+    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "detail": "keten maakt de video voor zo 13-12 21:00"
+   },
+   {
+    "wanneer": "na Londen",
     "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
     "map": "troje",
     "detail": "keten maakt de video voor do 17-12 21:00"
@@ -2058,6 +2064,14 @@
     "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
     "stand": "script klaar, video volgt",
+    "kleur": "zacht"
+   },
+   {
+    "datum": "2026-12-26",
+    "dag": "za",
+    "titel": "—",
+    "map": "",
+    "stand": "vrije plek: de routine kiest een onderwerp",
     "kleur": "zacht"
    }
   ],
@@ -2239,7 +2253,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "65 GB vrij"
+   "tekst": "69 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2254,7 +2268,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-04 23:33)"
+   "tekst": "draait nu (2026-12-05 00:03)"
   },
   {
    "naam": "Git",
@@ -2284,7 +2298,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:18: alles klopt"
+   "tekst": "laatste ronde 23:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2301,8 +2315,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-04 23:33",
-   "volgende": "2026-12-05 00:03"
+   "laatst": "2026-12-05 00:03",
+   "volgende": "2026-12-05 00:33"
   },
   "hype": {
    "aan": true,
@@ -2316,8 +2330,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-04 23:18",
-   "volgende": "2026-12-04 23:48"
+   "laatst": "2026-12-04 23:48",
+   "volgende": "2026-12-05 00:18"
   },
   "titels": {
    "aan": true,
@@ -2331,13 +2345,13 @@
   "views_totaal": 4573,
   "video_aantal": 19,
   "week": {
-   "views": 633,
-   "uren": 124,
-   "abonnees": 4
+   "views": 519,
+   "uren": 99,
+   "abonnees": 2
   },
   "vorige_week": {
-   "views": 887,
-   "uren": 179,
+   "views": 949,
+   "uren": 194,
    "abonnees": 5
   },
   "recent": [
@@ -2433,11 +2447,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-06",
-    "views": 48,
-    "abonnees": 0
-   },
    {
     "dag": "2026-11-07",
     "views": 71,
@@ -2570,13 +2579,13 @@
    }
   ],
   "maand": {
-   "views": 2469,
-   "uren": 523,
+   "views": 2421,
+   "uren": 510,
    "abonnees": 15
   },
   "vorige_maand": {
-   "views": 1860,
-   "uren": 431,
+   "views": 1908,
+   "uren": 436,
    "abonnees": 5
   },
   "jaar": {
@@ -2589,15 +2598,15 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1617,
-    "uren": 335
+    "views": 1601,
+    "uren": 329
    },
    {
     "id": "OC0WGLbKD8M",
     "titel": "Life Aboard the Hindenburg, May 1937 | History for Sleep",
     "duur": "1:56:34",
-    "views": 188,
-    "uren": 46
+    "views": 167,
+    "uren": 43
    },
    {
     "id": "KU6eoe5vy-U",
@@ -2614,10 +2623,10 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 18.2,
+   "tempo_uren_per_dag": 17.9,
    "tempo_abonnees_per_dag": 0.54,
-   "datum_uren": "2027-05-19",
-   "datum_abonnees": "2031-11-25"
+   "datum_uren": "2027-05-23",
+   "datum_abonnees": "2031-11-26"
   }
  },
  "kpi": {
@@ -2685,7 +2694,7 @@
  ],
  "videokaart": {
   "bezig_procent": 1,
-  "geheugen_mb": 837,
+  "geheugen_mb": 843,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2728,12 +2737,6 @@
  "gpu_slot": false,
  "week": [
   {
-   "datum": "2026-12-04",
-   "plek": false,
-   "video": "",
-   "soort": ""
-  },
-  {
    "datum": "2026-12-05",
    "plek": true,
    "video": "",
@@ -2768,6 +2771,12 @@
    "plek": false,
    "video": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
    "soort": "gepland"
+  },
+  {
+   "datum": "2026-12-11",
+   "plek": false,
+   "video": "",
+   "soort": ""
   }
  ],
  "logboek": [
@@ -2858,7 +2867,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-04 23:33",
+   "tijd": "2026-12-05 00:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -5017,24 +5026,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-04 23:35",
+  "bijgewerkt": "2026-12-05 00:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 10641389,
-    "week": 306057439,
+    "5uur": 11828536,
+    "week": 308475149,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
-     "Fri 04-12": 38901418,
+     "Fri 04-12": 40783719,
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
+     "Sat 05-12": 535410,
      "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 39195,
+    "stap_kost": 38696,
     "naam": "hoofd",
     "week_reset": ""
    },
