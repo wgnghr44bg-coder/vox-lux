@@ -609,3 +609,10 @@ ValueError: empty separator)
 - 2026-12-04 07:41 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
 - 2026-12-04 07:49 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
 - 2026-12-04 07:50 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
+- 2026-12-04 07:51 bewaker: keten gestart voor londen-kerst-1843
+- 2026-12-04 07:51 routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)
+- 2026-12-04 07:55 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)
+- 2026-12-04 07:55 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
+- 2026-12-04 08:01 nieuwswacht: GROOT Bitcoin (2026-12-04) LANG: A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison -> BlackswanVault: Short + lange video? (eigenaar beslist)
+- 2026-12-04 08:03 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
+- 2026-12-04 08:04 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
