@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04 10:03",
+ "bijgewerkt": "2026-12-04 10:33",
  "kanalen": {
   "weken": [
    {
@@ -2036,7 +2036,7 @@
    {
     "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
     "map": "blackbeard-1718",
-    "detail": "Beelden maken · 99%",
+    "detail": "",
     "soort": "nu"
    }
   ],
@@ -2300,7 +2300,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "56 GB vrij"
+   "tekst": "43 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2315,7 +2315,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-04 10:03)"
+   "tekst": "draait nu (2026-12-04 10:33)"
   },
   {
    "naam": "Git",
@@ -2345,7 +2345,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 09:48: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 10:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2362,8 +2362,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-04 10:03",
-   "volgende": "2026-12-04 10:33"
+   "laatst": "2026-12-04 10:33",
+   "volgende": "2026-12-04 11:03"
   },
   "hype": {
    "aan": true,
@@ -2372,13 +2372,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-04 09:10",
-   "volgende": "2026-12-04 10:10"
+   "laatst": "2026-12-04 10:10",
+   "volgende": "2026-12-04 11:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-04 09:48",
-   "volgende": "2026-12-04 10:18"
+   "laatst": "2026-12-04 10:18",
+   "volgende": "2026-12-04 10:48"
   },
   "titels": {
    "aan": true,
@@ -2680,8 +2680,8 @@
   "geplande": 3,
   "runs": {
    "goed": 4,
-   "totaal": 19,
-   "procent": 21
+   "totaal": 20,
+   "procent": 20
   },
   "fouten": 3,
   "zelfcontrole": {
@@ -2698,35 +2698,35 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 2,
+ "stap": -1,
  "huidig": {
   "map": "blackbeard-1718",
   "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
   "datum": "2027-08-14",
   "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 2,
-  "stapnaam": "Beelden maken",
-  "voortgang": 99,
-  "detail": "84 van 84 beelden",
+  "stap": -1,
+  "stapnaam": "",
+  "voortgang": null,
+  "detail": "",
   "taken": [
-   "beelden maken (ComfyUI)",
-   "stem inspreken (OmniVoice)"
+   "stem inspreken (OmniVoice)",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
  "nu_bezig": [
   {
-   "naam": "beelden maken (ComfyUI)",
-   "stap": 2
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
   },
   {
-   "naam": "stem inspreken (OmniVoice)",
+   "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 98,
-  "geheugen_mb": 7123,
+  "bezig_procent": 70,
+  "geheugen_mb": 7742,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2814,12 +2814,6 @@
  "logboek": [
   {
    "tijd": "2026-12-04 07:35",
-   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-04 07:35",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
@@ -2895,33 +2889,33 @@
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 10:18",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-04 09:18",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "tijd": "2026-12-04 10:18",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)",
    "fout": true,
    "klaar": false
   },
   {
-   "tijd": "2026-12-04 10:03",
+   "tijd": "2026-12-04 10:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-04 10:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 09:48: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-04 10:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 10:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-03 07:13",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-03 07:28",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
@@ -2961,6 +2955,12 @@
   {
    "tijd": "2026-12-04 08:04",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-04 09:18",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
    "klaar": false
   }
@@ -5069,25 +5069,25 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-04 10:06",
+  "bijgewerkt": "2026-12-04 10:35",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 5044436,
-    "week": 316201373,
+    "5uur": 5852516,
+    "week": 314869475,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
-     "Fri 04-12": 12467155,
+     "Fri 04-12": 13275235,
      "Mon 30-11": 68674008,
-     "Fri 27-11": 36578197
+     "Fri 27-11": 34438220
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 39658,
+    "stap_kost": 39559,
     "naam": "hoofd",
     "week_reset": ""
    }
