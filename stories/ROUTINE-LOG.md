@@ -593,3 +593,13 @@ ValueError: empty separator)
 - 2026-12-03 10:28 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
 - 2026-12-03 10:36 routine-lokaal: troje: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
 - 2026-12-03 10:42 routine-lokaal: troje: opnieuw maken GESTOPT (No module named 'torch'); de oude versie blijft staan
+- 2026-12-03 11:48 sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
+- 2026-12-03 12:00 nieuwswacht: GROOT Bitcoin (2026-12-03) LANG: Bitcoin plunges 11% as quantum security worries grow -> BlackswanVault: Short + lange video? (eigenaar beslist)
+- 2026-12-03 12:48 sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-03 22:10 bewaker: keten gestart voor troje
+- 2026-12-03 22:10 routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)
+- 2026-12-03 22:16 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
+- 2026-12-03 22:18 sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
+- 2026-12-03 22:18 sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-03 22:25 routine-lokaal: troje: thumbnail v3 gemaakt (TROY 1200 BC)
+- 2026-12-04 07:34 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
