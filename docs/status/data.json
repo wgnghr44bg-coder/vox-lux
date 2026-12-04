@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04 05:03",
+ "bijgewerkt": "2026-12-04 05:33",
  "kanalen": {
   "weken": [
    {
@@ -2264,7 +2264,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "66 GB vrij"
+   "tekst": "65 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2279,7 +2279,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-04 05:03)"
+   "tekst": "draait nu (2026-12-04 05:33)"
   },
   {
    "naam": "Git",
@@ -2309,7 +2309,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:48: alles klopt"
+   "tekst": "laatste ronde 05:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2326,8 +2326,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-04 05:03",
-   "volgende": "2026-12-04 05:33"
+   "laatst": "2026-12-04 05:33",
+   "volgende": "2026-12-04 06:03"
   },
   "hype": {
    "aan": true,
@@ -2336,24 +2336,24 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-04 04:10",
-   "volgende": "2026-12-04 05:10"
+   "laatst": "2026-12-04 05:10",
+   "volgende": "2026-12-04 06:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-04 04:48",
-   "volgende": "2026-12-04 05:18"
+   "laatst": "2026-12-04 05:18",
+   "volgende": "2026-12-04 05:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-04 03:25",
-   "volgende": "2026-12-04 05:25"
+   "laatst": "2026-12-04 05:25",
+   "volgende": "2026-12-04 07:25"
   }
  },
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 27,
-  "views_totaal": 4547,
+  "views_totaal": 4552,
   "video_aantal": 19,
   "week": {
    "views": 578,
@@ -2873,7 +2873,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-04 05:03",
+   "tijd": "2026-12-04 05:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4838,7 +4838,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-04 03:25",
+  "bijgewerkt": "2026-12-04 05:25",
   "titels": [
    {
     "map": "thanksgiving-1621",
@@ -5032,12 +5032,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-04 05:04",
+  "bijgewerkt": "2026-12-04 05:33",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6811596,
-    "week": 318293482,
+    "5uur": 3150408,
+    "week": 317408267,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
@@ -5045,7 +5045,7 @@
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
      "Fri 04-12": 7422719,
-     "Fri 27-11": 43714742,
+     "Fri 27-11": 42829527,
      "Mon 30-11": 68674008
     },
     "script_kost": 0,
