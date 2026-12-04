@@ -62,3 +62,20 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 - Stap 6: TikTok JA: Browser 3 = @marketdoodle (Browser 2 is nu @blackswanvault, 1 = @howisthatpossible_hq, 4 = @theoddlittletowns), 720p, ingepland 3 dec 16:30 (GMT+1) Amsterdam, AI-label aan, #whatif #funny #investing #warrenbuffett. In de contentlijst gezien.
 - Stap 8: upload van gisteren (Health Bar, XkhDxNFu3oo) is openbaar op Market Doodle.
 - Register: youtube + tiktok (tt-Dep9ATUJTA0); beeldbank bewaard (gelijkwachter). Sleep-keten gepauzeerd tijdens decors/stem/render, daarna hervat.
+
+## 2026-12-04 (automaat-2, run 07:33-)
+- Verbruik bij start: 5-uurslimiet 12%, week 57%; geen andere automaat-run bezig. Stopregel (na za 6 dec 22:00) niet van toepassing.
+- Stap 1: API-check: niets ingepland voor vandaag; laatste short Buffett (Dep9ATUJTA0, 3 dec, openbaar).
+- Stap 2-4: onderwerp uit dagplan: What If Everyone Had a Lie Detector? (short-leugen). 13 zinnen, 5 NIEUWE decors via ComfyUI (slaapkamer, kapsalon, chique restaurant, tv-studio, herfstpark), 5 sprekers (verteller, jij, mama, papa, zusje, politicus), 38,9 s. Frame 1 = rode LIE-detector knippert al boven je hoofd (telefoon met de baas); ladder kapsalon (jij liegt, mama TRUTH: huisarrest) -> restaurant (papa "my treat" = LIE, zus wijst) -> tv-studio (detector van een politicus ONTPLOFT, wending ±22 s) -> park (zusjes tekening: groen TRUTH = omslag) -> slot terug in de slaapkamer, eindvraag "TRUTH OR PEACE?" in beeld en stem, loop naar "stuck in traffic again".
+- Vooraf: vergelijk_niche (precies: bijna niets; breder "lie detector funny" 1,3-2,3 mln, sketches). Shorts hebben geen transcript-knop; beginbeeld gaf grijs scherm. Overgenomen: elke scène één leugen + meteen rood LIE, de volwassene wordt betrapt, slot = eerlijk moment.
+- Hook: actie ("You tell your boss you're stuck in traffic..."); alternatieven vraag en verhaal in het register.
+- Vaste lessen: 1 (kern lie detector in zin 1), 7 + 10 (eindvraag 2 woorden, stem én beeld), 11 (geen geld-short na Buffett; jij doet iets; geen zoemer), 12 (geen jaartal, herkenbare scène van nu met LIE al in beeld), 5 (titel 38 tekens). TikTok-lessen: nog leeg.
+- Stem lokaal (OmniVoice, stem.py). Tempowachter vond 4 te snelle zinnen -> rustiger ingesproken (TRAAG), daarna 0. Poort was eerst DICHT op BEWEGING (1,7): camera beweegt nu meer (inzoomen per zin tot 1,12, deinen), daarna OPEN.
+- Eigen controle vond: BOOM-ster doorzichtig (polygoon draaide 2x rond) -> gevuld; ster te groot over het hoofd van de politicus (figuurwachter) -> kleiner/hoger; "klap" leek gekruiste armen bij "best drawing ever" en "juich" leek handen op het hoofd -> knikken; tekening van zusje over jouw gezicht (scènewachter) -> zusje links, tekening naar jou toe; eindvraag over je gezicht (LAYOUT) -> bovenin; handen buiten beeld bij inzoomen (figuurwachter) -> figuren verder naar binnen, zoom max 1,12; mama's armen over jou heen -> meer ruimte. Piek -0,7 dB -> nogmaals begrensd (-14,9 LUFS / -2,3 dB).
+- Richting gecontroleerd: geen richtingswoorden in deze short. Hoedwachter: geen hoofddeksels. Geen watergeluid (geluiden: stempel, ting, plof, vonken, papier).
+- Alle wachters 0, gelijkwachter GOED (0 van 25 scènes te gelijk), BEELDCONTROLE 26 beelden OK, POORT: OPEN.
+- Stap 5: YouTube MmwBMajcbI8, privé, publishAt 2026-12-04T15:30Z (16:30 NL), kanaal Market Doodle (API gecontroleerd); AI-label meegestuurd (API gaf geen fout).
+- Stap 6: TikTok JA: @marketdoodle zat nu in "Browser 3" (deviceId fc517f8c; Browser 1 = @theoddlittletowns, 2 = @blackswanvault, 4 = @howisthatpossible_hq, nagekeken via account-info), 720p, ingepland 4 dec 16:30 (GMT+1) Amsterdam, AI-label aan, #whatif #funny #liedetector #animation. In de contentlijst gezien.
+- Stap 8: upload van gisteren (Buffett, Dep9ATUJTA0) is openbaar op Market Doodle.
+- Register: youtube + tiktok (tt-MmwBMajcbI8); beeldbank bewaard (gelijkwachter).
+- Let op (eigen fout): ComfyUI-decors voor de lange video en Whisper tegelijk op de GPU -> vastgelopen; mijn eigen Whisper-proces gestopt, daarna weer één zware taak tegelijk.
