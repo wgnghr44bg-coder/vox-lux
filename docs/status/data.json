@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05 23:33",
+ "bijgewerkt": "2026-12-06 00:03",
  "kanalen": {
   "weken": [
    {
@@ -181,7 +181,7 @@
         "datum": "2026-12-06",
         "tijd": "21:00",
         "titel": "Life in Hawaii Before Pearl Harbor, 1941",
-        "stand": "gepland",
+        "stand": "online",
         "youtube": "7v6ibNyBaRw"
        }
       ]
@@ -1890,22 +1890,33 @@
     "soort": "nu"
    }
   ],
-  "daarna": [],
-  "publicaties": [
+  "daarna": [
    {
-    "datum": "2026-12-05",
-    "dag": "za",
-    "titel": "—",
-    "map": "",
-    "stand": "geen video (te weinig tijd om er nog een te maken)",
-    "kleur": "zacht"
+    "wanneer": "na Blackbeard",
+    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "detail": "keten maakt de video voor zo 13-12 21:00"
    },
+   {
+    "wanneer": "na Londen",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
+    "detail": "keten maakt de video voor do 17-12 21:00"
+   },
+   {
+    "wanneer": "na Troje",
+    "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
+    "map": "kerst-loopgraven-1914",
+    "detail": "keten maakt de video voor zo 20-12 21:00"
+   }
+  ],
+  "publicaties": [
    {
     "datum": "2026-12-06",
     "dag": "zo",
     "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
     "map": "pearl-harbor-1941",
-    "stand": "staat klaar op YouTube",
+    "stand": "online",
     "kleur": "goed"
    },
    {
@@ -1970,6 +1981,14 @@
     "titel": "—",
     "map": "",
     "stand": "vrije plek: de routine kiest een onderwerp",
+    "kleur": "zacht"
+   },
+   {
+    "datum": "2026-12-27",
+    "dag": "zo",
+    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "map": "dansplaag-1518",
+    "stand": "script klaar, video volgt",
     "kleur": "zacht"
    }
   ],
@@ -2166,7 +2185,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-05 23:33)"
+   "tekst": "draait nu (2026-12-06 00:03)"
   },
   {
    "naam": "Git",
@@ -2196,7 +2215,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 23:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 23:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2213,8 +2232,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-05 23:33",
-   "volgende": "2026-12-06 00:03"
+   "laatst": "2026-12-06 00:03",
+   "volgende": "2026-12-06 00:33"
   },
   "hype": {
    "aan": true,
@@ -2228,8 +2247,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-05 23:18",
-   "volgende": "2026-12-05 23:48"
+   "laatst": "2026-12-05 23:48",
+   "volgende": "2026-12-06 00:18"
   },
   "titels": {
    "aan": true,
@@ -2243,14 +2262,14 @@
   "views_totaal": 4632,
   "video_aantal": 19,
   "week": {
-   "views": 550,
-   "uren": 115,
+   "views": 422,
+   "uren": 86,
    "abonnees": 2
   },
   "vorige_week": {
-   "views": 949,
-   "uren": 194,
-   "abonnees": 5
+   "views": 1030,
+   "uren": 202,
+   "abonnees": 6
   },
   "recent": [
    {
@@ -2345,11 +2364,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-07",
-    "views": 71,
-    "abonnees": 0
-   },
    {
     "dag": "2026-11-08",
     "views": 88,
@@ -2482,14 +2496,14 @@
    }
   ],
   "maand": {
-   "views": 2452,
-   "uren": 526,
+   "views": 2381,
+   "uren": 516,
    "abonnees": 15
   },
   "vorige_maand": {
-   "views": 1905,
+   "views": 1974,
    "uren": 430,
-   "abonnees": 5
+   "abonnees": 6
   },
   "jaar": {
    "views": 5257,
@@ -2501,15 +2515,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1618,
-    "uren": 335
-   },
-   {
-    "id": "OC0WGLbKD8M",
-    "titel": "Life Aboard the Hindenburg, May 1937 | History for Sleep",
-    "duur": "1:56:34",
-    "views": 167,
-    "uren": 43
+    "views": 1605,
+    "uren": 333
    },
    {
     "id": "KU6eoe5vy-U",
@@ -2517,6 +2524,13 @@
     "duur": "2:06:10",
     "views": 134,
     "uren": 38
+   },
+   {
+    "id": "OC0WGLbKD8M",
+    "titel": "Life Aboard the Hindenburg, May 1937 | History for Sleep",
+    "duur": "1:56:34",
+    "views": 131,
+    "uren": 39
    }
   ],
   "partner": {
@@ -2526,10 +2540,10 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 18.4,
+   "tempo_uren_per_dag": 18.2,
    "tempo_abonnees_per_dag": 0.54,
-   "datum_uren": "2027-05-17",
-   "datum_abonnees": "2031-11-26"
+   "datum_uren": "2027-05-20",
+   "datum_abonnees": "2031-11-27"
   }
  },
  "kpi": {
@@ -2569,7 +2583,7 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 26,
+  "bezig_procent": 25,
   "geheugen_mb": 996,
   "totaal_mb": 8192
  },
@@ -2613,16 +2627,10 @@
  "gpu_slot": false,
  "week": [
   {
-   "datum": "2026-12-05",
-   "plek": true,
-   "video": "",
-   "soort": "vrij"
-  },
-  {
    "datum": "2026-12-06",
    "plek": false,
    "video": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
-   "soort": "gepland"
+   "soort": "online"
   },
   {
    "datum": "2026-12-07",
@@ -2653,6 +2661,12 @@
    "plek": false,
    "video": "",
    "soort": ""
+  },
+  {
+   "datum": "2026-12-12",
+   "plek": true,
+   "video": "",
+   "soort": "vrij"
   }
  ],
  "logboek": [
@@ -2743,13 +2757,13 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-05 23:33",
+   "tijd": "2026-12-06 00:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-05 23:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 23:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-06 00:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 23:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -3932,7 +3946,7 @@
    "reserve": false,
    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
    "status": "klaar",
-   "soort": "gepland",
+   "soort": "online",
    "id": "7v6ibNyBaRw",
    "afspeellijst": "oorlog",
    "opening": "onderwerp",
@@ -4897,25 +4911,24 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-05 23:34",
+  "bijgewerkt": "2026-12-06 00:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 12717281,
-    "week": 332675535,
+    "5uur": 11575146,
+    "week": 331126095,
     "per_dag": {
-     "Sat 05-12": 54759289,
+     "Sat 05-12": 54871903,
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Mon 30-11": 68674008,
-     "Sat 28-11": 1662054
+     "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 39894,
+    "stap_kost": 39786,
     "naam": "hoofd",
     "week_reset": ""
    },
