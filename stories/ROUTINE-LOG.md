@@ -643,3 +643,16 @@ ValueError: empty separator)
 - 2026-12-05 08:00 nieuwswacht: GROOT Bitcoin (2026-12-05) LANG: Bitcoin faces a race against time to prepare for quantum threat -> BlackswanVault: Short + lange video? (eigenaar beslist)
 - 2026-12-05 08:00 nieuwswacht: GROOT Bitcoin (2026-12-05): Bitcoin sell-off tests Trump Media’s new $200 million loan -> BlackswanVault: Short? (eigenaar beslist)
 - 2026-12-05 11:36 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
+- 2026-12-05 12:48 sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
+- 2026-12-05 13:48 sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-05 20:00 nieuwswacht: GROOT Nvidia (2026-12-05): Odds that Jensen Huang departs Nvidia again rise after congressional testimony -> BlackswanVault: Short? (eigenaar beslist)
+- 2026-12-05 22:10 bewaker: SEINTJE troje (2026-12-17) is vandaag 2x gestopt, morgen opnieuw
+- 2026-12-06 00:10 beelden-wachter: SEINTJE dansplaag-1518: geen kenmerken voor 'cathedral' (beeld 002, 006, 008, 015, 016…)
+- 2026-12-06 00:10 bewaker: keten gestart voor londen-kerst-1843
+- 2026-12-06 00:10 routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)
+- 2026-12-06 00:17 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)
+- 2026-12-06 00:17 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
+- 2026-12-06 00:18 sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
+- 2026-12-06 00:18 sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-06 00:25 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
+- 2026-12-06 00:26 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
