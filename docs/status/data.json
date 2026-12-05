@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05 13:33",
+ "bijgewerkt": "2026-12-05 14:03",
  "kanalen": {
   "weken": [
    {
@@ -2196,7 +2196,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-05 13:33)"
+   "tekst": "draait nu (2026-12-05 14:03)"
   },
   {
    "naam": "Git",
@@ -2226,7 +2226,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 13:18: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 13:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2243,8 +2243,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-05 13:33",
-   "volgende": "2026-12-05 14:03"
+   "laatst": "2026-12-05 14:03",
+   "volgende": "2026-12-05 14:33"
   },
   "hype": {
    "aan": true,
@@ -2258,8 +2258,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-05 13:18",
-   "volgende": "2026-12-05 13:48"
+   "laatst": "2026-12-05 13:48",
+   "volgende": "2026-12-05 14:18"
   },
   "titels": {
    "aan": true,
@@ -2561,8 +2561,8 @@
   "geplande": 3,
   "runs": {
    "goed": 3,
-   "totaal": 20,
-   "procent": 15
+   "totaal": 21,
+   "procent": 14
   },
   "fouten": 3,
   "zelfcontrole": {
@@ -2589,12 +2589,24 @@
   "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [],
+  "taken": [
+   "stem inspreken (OmniVoice)",
+   "video samenvoegen (ffmpeg)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 24,
+  "bezig_procent": 25,
   "geheugen_mb": 770,
   "totaal_mb": 8192
  },
@@ -2682,12 +2694,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-05 05:08",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-05 05:09",
    "tekst": "bewaker: keten gestart voor londen-kerst-1843",
    "fout": false,
@@ -2764,33 +2770,33 @@
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-05 13:48",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-05 12:48",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "tijd": "2026-12-05 13:48",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)",
    "fout": true,
    "klaar": false
   },
   {
-   "tijd": "2026-12-05 13:33",
+   "tijd": "2026-12-05 14:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-05 13:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 13:18: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-05 14:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 13:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-04 07:50",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-04 08:04",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
@@ -2830,6 +2836,12 @@
   {
    "tijd": "2026-12-05 11:36",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-05 12:48",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
    "klaar": false
   }
@@ -4928,25 +4940,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-05 13:35",
+  "bijgewerkt": "2026-12-05 14:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 17201749,
-    "week": 319859656,
+    "5uur": 17326236,
+    "week": 319851134,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
-     "Sat 05-12": 29489004,
+     "Sat 05-12": 29902448,
      "Tue 01-12": 49307922,
      "Fri 04-12": 40783719,
-     "Sat 28-11": 14116460,
+     "Sat 28-11": 13694493,
      "Wed 02-12": 26478897,
      "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 42119,
+    "stap_kost": 41459,
     "naam": "hoofd",
     "week_reset": ""
    },
