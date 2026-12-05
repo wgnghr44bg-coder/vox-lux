@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05 14:03",
+ "bijgewerkt": "2026-12-05 14:33",
  "kanalen": {
   "weken": [
    {
@@ -154,6 +154,14 @@
         "titel": "Why Paying Everyone the Same Salary Fails",
         "stand": "gepland",
         "youtube": "X2XBgv2z2zY"
+       },
+       {
+        "kanaal": "Market Doodle",
+        "datum": "2026-12-05",
+        "tijd": "17:30",
+        "titel": "What If Prices Doubled Every Hour? 💸",
+        "stand": "gepland",
+        "youtube": "tZm4GxdZwgY"
        }
       ]
      },
@@ -2181,7 +2189,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "62 GB vrij"
+   "tekst": "51 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2196,7 +2204,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-05 14:03)"
+   "tekst": "draait nu (2026-12-05 14:33)"
   },
   {
    "naam": "Git",
@@ -2226,7 +2234,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 13:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 14:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2243,8 +2251,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-05 14:03",
-   "volgende": "2026-12-05 14:33"
+   "laatst": "2026-12-05 14:33",
+   "volgende": "2026-12-05 15:03"
   },
   "hype": {
    "aan": true,
@@ -2253,13 +2261,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-05 13:10",
-   "volgende": "2026-12-05 14:10"
+   "laatst": "2026-12-05 14:10",
+   "volgende": "2026-12-05 15:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-05 13:48",
-   "volgende": "2026-12-05 14:18"
+   "laatst": "2026-12-05 14:18",
+   "volgende": "2026-12-05 14:48"
   },
   "titels": {
    "aan": true,
@@ -2590,24 +2598,19 @@
   "voortgang": null,
   "detail": "",
   "taken": [
-   "stem inspreken (OmniVoice)",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
  "nu_bezig": [
   {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
-  },
-  {
    "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 770,
+  "bezig_procent": 23,
+  "geheugen_mb": 4841,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2647,7 +2650,7 @@
    "ok": true
   }
  ],
- "gpu_slot": false,
+ "gpu_slot": true,
  "week": [
   {
    "datum": "2026-12-05",
@@ -2786,13 +2789,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-05 14:03",
+   "tijd": "2026-12-05 14:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-05 14:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 13:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-05 14:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 14:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4940,16 +4943,16 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-05 14:05",
+  "bijgewerkt": "2026-12-05 14:35",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 17326236,
-    "week": 319851134,
+    "5uur": 22174940,
+    "week": 324810989,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
-     "Sat 05-12": 29902448,
+     "Sat 05-12": 34862304,
      "Tue 01-12": 49307922,
      "Fri 04-12": 40783719,
      "Sat 28-11": 13694493,
@@ -4958,7 +4961,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 41459,
+    "stap_kost": 40920,
     "naam": "hoofd",
     "week_reset": ""
    },
