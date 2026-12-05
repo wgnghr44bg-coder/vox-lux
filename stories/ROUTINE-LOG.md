@@ -616,3 +616,12 @@ ValueError: empty separator)
 - 2026-12-04 08:01 nieuwswacht: GROOT Bitcoin (2026-12-04) LANG: A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison -> BlackswanVault: Short + lange video? (eigenaar beslist)
 - 2026-12-04 08:03 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
 - 2026-12-04 08:04 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
+- 2026-12-04 09:18 sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
+- 2026-12-04 10:18 sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-04 20:00 nieuwswacht: GROOT Nvidia (2026-12-04): Odds that Jensen Huang departs Nvidia again rise after congressional testimony -> BlackswanVault: Short? (eigenaar beslist)
+- 2026-12-04 22:11 bewaker: keten gestart voor troje
+- 2026-12-04 22:11 routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)
+- 2026-12-04 22:18 sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
+- 2026-12-04 22:18 sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-04 22:19 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
+- 2026-12-05 04:53 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
