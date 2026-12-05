@@ -40,6 +40,8 @@ Wat hieruit volgt staat als vaste regel in `README.md` onder "Studio-regels".
 
 - **(Ask Studio 4 dec)** Buffett-Short 165 weergaven in 13 u (3x normaal), 75,1% bekeken, 31,5% bleef kijken, 0 reacties: de menselijke invalshoek werkt. Eindvraag moet een concrete keuze zijn ("Would you buy X, or is it too risky?"), niet een brede morele vraag.
 
+- **(Kijkerstest 5 dec, Huang-weer-weg-short mislukt 6/7/6)** Een Short draagt ÉÉN verhaallijn met één oorzaak en één gevolg. Wordt het nieuws pas begrijpelijk met voorgeschiedenis (waarom hij wegging, terugkeer, verhoor, gokmarkt) én een koersval met een andere oorzaak, kies dan één draad (bv. alleen: 'Wall Street bet $X he leaves again') of maak er een lange video van. Nooit twee getallen van hetzelfde soort vlak na elkaar (12 dagen / 11 dagen), geen feit zonder link met het verhaal (Denny's), en geen koersval noemen die niet door het verhaal komt.
+
 ## Volgende onderwerpen (Studio)
 De automaat kiest hier bovenaan als er geen groter nieuws is. Altijd eerst de feiten en bronnen nakijken (Studio kan fout zitten).
 **Nieuw uit de ronde van 30 nov (bovenaan = eerst):**
