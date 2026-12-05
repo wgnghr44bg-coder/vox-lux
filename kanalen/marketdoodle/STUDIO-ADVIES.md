@@ -58,7 +58,7 @@ Nieuw uit de ronde van 28 nov nacht (bovenaan = eerst):
    - Eerste zin: "Your date grabs the bill, and a glowing bank balance pops up over your head: twelve dollars and forty cents."
 2. **What If You Put $1,000 Into AI Five Years Ago** (vervolg op de NVIDIA-short, de best bekeken short)
    - Eerste zin: "You find your old trading app, log in, and the screen starts flashing green." Cijfers eerst nakijken (koersen van vandaag).
-3. **What If Shopping Was Free But Prices Doubled Every Hour** (Black Friday + 'steeds erger'-trend)
+3. ~~**What If Shopping Was Free But Prices Doubled Every Hour**~~ (gemaakt 5 dec: tZm4GxdZwgY) (Black Friday + 'steeds erger'-trend)
    - Eerste zin: "You walk out of the store with a free TV, and the price of a sandwich just hit two dollars."
 4. **What If Lying Made You Earn $1 Every Time** (geld-uitschieter in de niche, 1,3 mln weergaven)
    - Eerste zin: "Your boss says the meeting will be short, and a dollar bill drops out of thin air into your hand."
