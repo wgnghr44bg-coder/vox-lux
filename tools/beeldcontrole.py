@@ -29,6 +29,7 @@ VERHAAL = [   # eigenaar 5 dec 2026 over de zee-short: "wat er nu staat is raar"
     "V1. Regel EN gevolg staan samen in de eerste zin (binnen 3 s): wat mag niet/moet, en wat er dan gebeurt (\"if you look at the sea, the sea comes closer\"), niet alleen \"nobody may look at the sea\".",
     "V2. Een kijker die niets weet snapt na 3 s WAAROM de mensen doen wat ze doen; alles wat daarna gebeurt volgt logisch uit die regel.",
     "V3. Niets raars dat niet uitgelegd wordt (bord, teller, stijgend water...): elk ding in beeld heeft een reden die je hoort of ziet.",
+    "V4. KIJKERSTEST: een aparte helper (Agent-tool) kreeg ALLEEN de gesproken tekst en snapte regel + gevolg zoals bedoeld, niets onduidelijk, score >= 8. Zet zijn antwoord hieronder.",
 ]
 KOP = "| t (s) | blad | wat zie ik | uitslag |\n|---|---|---|---|\n"
 
