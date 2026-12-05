@@ -98,7 +98,7 @@ def bg(n):
     return BG[n]
 
 # ---------- blokken ----------
-START = {"Your brain surgeon": "open", "Day one.": "keuken", "Your dad's boss": "baas", "Day two.": "banen", "Day three.": "afval",
+START = {"Everyone now gets": "open", "Day one.": "keuken", "Your dad's boss": "baas", "Day two.": "banen", "Day three.": "afval",
          "Day four.": "ziekenhuis", "And this isn't just": "sovjet", "Day five.": "donker", "Day six.": "medaille", "And that's the moment": "pizza",
          "Week two.": "kantoor", "Now, some groups": "kibboets", "There is a modern": "gravity", "Week three.": "wc", "Month two.": "ziek",
          "Month three.": "stemming", "And the surgeon?": "slot"}
@@ -381,22 +381,22 @@ for B in BLOK:
                      F("zuster", 300, pad=[(tz - 0.6, -200), (tz + 0.4, 220)], zichtbaar=(tz - 0.6, Z[3][0] - 0.1), s=1.5),
                      F("you", 1500, pad=[(ty - 1.2, 2150), (ty - 0.1, 1500)], zichtbaar=(Z[5][0] - 0.2, 99999), s=1.5)]
         B["honden"] = 14
-        B["kop"] += [K(kw(0, "Fourteen"), "14 DOGS", 1480, 300, 90, "geel", Z[1][0]), K(kw(0, "paycheck"), "SAME PAYCHECK", 1480, 420, 70, "wit", Z[1][0]),
+        B["kop"] += [K(kw(0, "Fourteen"), "14 DOGS", 1480, 300, 90, "geel", Z[1][0]), K(0.0, "EVERY JOB = SAME PAYCHECK", 960, 110, 66, "wit", Z[1][0]),
                      K(kw(3, "power"), "POWER GRID EXPERT", 1350, 260, 64, "wit", Z[4][0]), K(kw(3, "lifeguard"), "= NOW A LIFEGUARD", 1350, 360, 64, "geel", Z[4][0]),
                      K(kw(4, "Everybody"), "NEW RULE:", 1350, 240, 64, "wit", Z[5][0]), K(kw(4, "same"), "EVERYONE GETS THE SAME PAY", 1250, 340, 60, "geel", Z[5][0]),
-                     K(kw(7, "Day", 0, 1), "DAY 1: PARTY", 1350, 250, 70, "groen"), K(kw(7, "thirty"), "DAY 30: ...?", 1350, 360, 70, "rood")]
+                     K(kw(7, "Day", 0, 1), "DAY 1: PARTY", 1350, 130, 70, "groen"), K(kw(7, "thirty"), "DAY 30: ...?", 1350, 230, 70, "rood")]
         B["sal"] = [("chirurg", kw(5, "Five"), "$5,000"), ("zuster", kw(5, "Five"), "$5,000"), ("you", Z[6][0] - 0.2, "$5,000")]
     elif k == "keuken":
         B["figs"] = [F("dad", 760), F("mom", 1120), F("sis", 1420, s=1.5), F("you", 420, s=1.5)]
         B["sal"] = [("dad", kw(8, "raise", -0.2), "$5,000", 1, kw(8, "little", -0.2), "$4,800"), ("mom", kw(10, "Same"), "$5,000")]
-        B["kop"] += [K(kw(10, "director"), "HOSPITAL DIRECTOR = $5,000", 960, 200, 60, "wit", Z[11][0]),
-                     K(kw(12, "kid"), "ICE CREAM KID: BIG RAISE", 960, 200, 64, "geel"), K(kw(12, "jet"), "BUYS A JET SKI. DAY ONE.", 960, 300, 60, "wit")]
+        B["kop"] += [K(kw(10, "director"), "HOSPITAL DIRECTOR = $5,000", 960, 100, 60, "wit", Z[11][0]),
+                     K(kw(12, "kid"), "ICE CREAM KID: BIG RAISE", 960, 95, 64, "geel"), K(kw(12, "jet"), "BUYS A JET SKI. DAY ONE.", 960, 180, 60, "wit")]
     elif k == "baas":
         B["figs"] = [F("boss", 1150, s=1.6), F("dad", 620)]
         B["sal"] = [("boss", kw(13, "fifty", -0.1), "$50,000", 0, None, None, kw(14, "Five", -0.1), "$5,000"), ("dad", Z[13][0] + 0.3, "$5,000")]
     elif k == "banen":
-        B["figs"] = [F("kassa", 700, geb="vast" if False else None), F("you", 1520, zichtbaar=(Z[21][0] - 0.2, 99999))]
-        for j in range(6): B["figs"].append(F(f"rij{j}", 120 + j * 95, s=1.05, y=860, zichtbaar=(kw(20, "four", -0.2), 99999)))
+        B["figs"] = [F("kassa", 780, geb="vast" if False else None), F("you", 1520, zichtbaar=(Z[21][0] - 0.2, 99999))]
+        for j in range(6): B["figs"].append(F(f"rij{j}", 70 + j * 78, s=1.05, y=860, zichtbaar=(kw(20, "four", -0.2), 99999)))
         B["kop"] += [K(kw(17, "why"), "WHY DO THE HARD ONE?", 960, 200, 70, "geel", Z[18][0]),
                      K(kw(18, "mattress"), "MATTRESS TESTER: $5,000", 1220, 180, 56, "wit", Z[19][0]),
                      K(kw(18, "cat"), "CAT CUDDLER: $5,000", 1220, 270, 56, "wit", Z[19][0]),
@@ -410,8 +410,8 @@ for B in BLOK:
         B["zakken"] = (Z[23][0], kw(25, "taller"))
     elif k == "ziekenhuis":
         tl = kw(32, "strolls", -0.3)
-        B["figs"] = [F("you", 520, s=1.5), F("mom", 330), F("zuster", 1560, y=980), F("oma", 1000, s=1.4, zichtbaar=(kw(29, "one", -0.2), 99999)),
-                     F("chirurg", 1300, s=0.62, y=760, pad=[(tl, 1420), (tl + 1.8, 1270)], zichtbaar=(tl, Z[33][0] + 1.5), gebt=[(tl + 1.8, 99999, "zwaai")])]
+        B["figs"] = [F("you", 520, s=1.5), F("mom", 330), F("zuster", 1560, y=980), F("oma", 980, s=1.4, zichtbaar=(kw(29, "one", -0.2), 99999)),
+                     F("chirurg", 1300, s=0.62, y=760, pad=[(tl, 1190), (tl + 1.8, 1120)], zichtbaar=(tl, Z[33][0] + 1.5), gebt=[(tl + 1.8, 99999, "zwaai")])]
         B["kop"] += [K(kw(29, "ninety"), "AGE 91", 1150, 470, 56, "wit", Z[30][0]), K(kw(30, "eleven"), "WAIT: 11 HOURS", 960, 200, 70, "rood", Z[31][0]),
                      K(kw(33, "fifteen"), "SURGEON: ±15 YEARS OF TRAINING", 960, 190, 56, "wit"), K(kw(33, "dog"), "SAME PAY AS A DOG WALKER", 960, 280, 56, "geel")]
         B["hondjes_zh"] = tl - 0.8
@@ -424,7 +424,7 @@ for B in BLOK:
                      K(kw(36, "paying"), "HARD JOBS PAID MORE AGAIN", 960, 200, 64, "groen")]
         B["bron"] = (Z[35][0], "Source: Stalin's speech of June 1931 against wage-leveling (\"uravnilovka\")")
     elif k == "donker":
-        B["figs"] = [F("dad", 520, y=1010), F("mom", 840, y=1010), F("sis", 1440, s=1.6, y=1010), F("you", 1720, s=1.5, y=1010)]
+        B["figs"] = [F("dad", 520, y=1010), F("mom", 840, y=1010), F("sis", 1400, s=1.6, y=1010), F("you", 1630, s=1.5, y=1010)]
         B["kop"] += [K(kw(37, "power"), "POWER: OFF", 960, 200, 80, "rood", Z[38][0]), K(kw(39, "pole"), "POWER LINE WORKERS: QUIT", 960, 200, 60, "wit", Z[40][0]),
                      K(kw(40, "cold"), "COLD SOUP. EVERY NIGHT.", 960, 200, 64, "geel")]
         B["donker"] = kw(37, "power", 0.2); B["soep"] = Z[40][0]
@@ -446,7 +446,7 @@ for B in BLOK:
         B["vlieg"] = tb; B["zakken"] = (-1, -1)
     elif k == "kantoor":
         tl = kw(56, "three", -0.2); tr = kw(57, "quits", -0.2)
-        B["figs"] = [F("dad", 760), F("boss", 1260, s=1.6, zichtbaar=(tr, 99999)),
+        B["figs"] = [F("dad", 760, houd_vast=True, gebt=[(kw(60, "straws", -0.2), 99999, "vast")]), F("boss", 1260, s=1.6, zichtbaar=(tr, 99999)),
                      F("collega", 1150, pad=[(tl + 0.3, 1150), (tl + 2.9, 2200)]), F("collega2", 1450, pad=[(tl, 1450), (tl + 2.0, 2250)])]
         B["kop"] += [K(kw(55, "Extra"), "EXTRA WORK = SAME MONEY", 960, 190, 62, "wit", Z[56][0]), K(tl, "3:00 PM", 960, 190, 80, "geel", kw(56, "oh", -0.1)),
                      K(kw(56, "oh", -0.1), "3:01 PM", 960, 190, 80, "geel", Z[57][0]), K(kw(57, "meetings"), "MORE STRESS = SAME MONEY", 960, 190, 60, "wit", Z[58][0]),
@@ -460,7 +460,7 @@ for B in BLOK:
         B["bron"] = (Z[63][0], "Kibbutz movement: from the 1990s most kibbutzim moved to differential salaries")
     elif k == "gravity":
         tq = kw(65, "quit", -0.3)
-        B["figs"] = [F("collega", 760, pad=[(tq, 760), (tq + 2.8, 2200)], houd_vast=True, geb=("hoek", -10, 60)), F("collega2", 1250)]
+        B["figs"] = [F("collega", 1230, pad=[(tq, 1230), (tq + 2.6, 2250)], houd_vast=True, gebt=[(tq, 99999, ("hoek", -10, 60))]), F("collega2", 690)]
         B["sal"] = [("collega", kw(64, "seventy", -0.1), "$70,000", 0, None, None, None, None, "MINIMUM"), ("collega2", kw(64, "seventy", -0.1), "$70,000", 0, None, None, None, None, "MINIMUM")]
         B["kop"] += [K(kw(64, "Gravity"), "GRAVITY PAYMENTS", 960, 190, 66, "wit", Z[65][0]), K(kw(65, "couple"), "2 EXPERIENCED EMPLOYEES QUIT", 960, 190, 58, "rood", Z[66][0]),
                      K(kw(66, "compared"), "PEOPLE COMPARE", 960, 190, 80, "geel")]
@@ -478,8 +478,8 @@ for B in BLOK:
                      K(kw(74, "tape"), "TOILET: TAPE", 960, 330, 54, "wit", Z[75][0]), K(kw(77, "vet"), "NO VET", 960, 190, 80, "rood")]
     elif k == "stemming":
         tv = kw(81, "hand", -0.2)
-        B["figs"] = [F("burg", 960, s=1.45, y=1000, gebt=[(Z[78][0] - 0.1, Z[78][1] + 0.3, "vast")]), F("chirurg", 360, y=1030), F("buur", 620, y=1040),
-                     F("sis", 1350, s=1.65, y=1040), F("dad", 1580, y=1030), F("mom", 1780, y=1040)]
+        B["figs"] = [F("burg", 870, s=1.45, y=1000, gebt=[(Z[78][0] - 0.1, Z[78][1] + 0.3, "vast")]), F("chirurg", 360, y=1030), F("buur", 600, y=1040),
+                     F("sis", 1250, s=1.65, y=1040), F("dad", 1420, y=1030), F("mom", 1580, y=1040)]
         B["stembus"] = (Z[78][0] - 0.1, Z[78][1] + 0.3)
         for f_ in B["figs"][1:]: f_["gebt"] = [(tv, kw(81, "Including", 0, 3) + 2.5, "juich")]
         B["kop"] += [K(kw(79, "minimum"), "A MINIMUM FOR EVERYONE", 960, 170, 56, "groen", Z[80][0]), K(kw(79, "hard"), "+ MORE PAY FOR HARD JOBS", 960, 260, 56, "geel", Z[80][0]),
@@ -487,8 +487,8 @@ for B in BLOK:
                      K(kw(82, "retire"), "DOCTOR (91): RETIRED", 960, 330, 56, "groen")]
         B["sal"] = [("chirurg", kw(82, "One", -0.1), "MORE"), ("buur", kw(82, "One", -0.1), "MORE")]
     elif k == "slot":
-        B["figs"] = [F("chirurg", 520, s=1.5, zichtbaar=(-1, Z[84][0] - 0.1)), F("dad", 1150), F("mom", 1420), F("you", 1680, s=1.45),
-                     F("sis", 900, s=1.5, pad=[(kw(85, "walks", -0.3), 900), (kw(85, "walks", 2.0), 160)], zichtbaar=(Z[84][0], 99999))]
+        B["figs"] = [F("chirurg", 520, s=1.5, zichtbaar=(-1, Z[84][0] - 0.1)), F("dad", 1120), F("mom", 1380), F("you", 1610, s=1.45),
+                     F("sis", 900, s=1.5, pad=[(kw(85, "walks", -0.3), 900), (kw(85, "walks", 2.0), 480)], zichtbaar=(Z[84][0], 99999))]
         B["kop"] += [K(kw(84, "signal"), "PAY = A SIGNAL", 960, 190, 80, "geel", Z[85][0]), K(kw(85, "easy"), "EVERYONE -> THE EASY JOBS", 960, 190, 60, "wit", Z[86][0]),
                      K(kw(89, "genius", -0.1), "GENIUS OR DISASTER?", 960, 170, 90, "geel"), K(kw(89, "which", -0.1), "WHAT JOB WOULD YOU PICK?", 960, 290, 64, "wit")]
         B["eenhond"] = True
@@ -513,8 +513,8 @@ def _maak_track():
     for i in range(int((EIND + 1) * FPS)):
         t = i / FPS; nu = nu_i(t); B = next(b for b in reversed(BLOK) if b["t"] <= t); k = (B["key"], nu)
         if k != vorige: t_shot = t
-        vorige = k; zm = 1.0 + min(0.08, (t - t_shot) * 0.04)
-        CAMTRACK.append((W / 2 + math.sin(t * 0.9) * 26, H / 2 + math.sin(t * 0.7) * 12, zm))
+        vorige = k; zm = 1.06 + min(0.05, (t - t_shot) * 0.03)  # 4 dec: poort vond beweging 1,3 -> basiszoom 1,06 zodat het deinen ruimte heeft
+        CAMTRACK.append((W / 2 + math.sin(t * 1.3) * 50, H / 2 + math.sin(t * 1.0) * 20, zm))
 _maak_track()
 def crop_bij(t):
     cx, cy, zm = CAMTRACK[min(len(CAMTRACK) - 1, int(t * FPS))]; bw, bh = W / zm, H / zm
@@ -541,7 +541,7 @@ def frame(t):
     if k == "ziekenhuis":
         c = kp("chirurg")
         if c: honden(img, rhand("chirurg", c[3], c[4], c[5], GEB.get("chirurg") if isinstance(GEB.get("chirurg"), tuple) else ("hoek", -10, 40)) if GEB.get("chirurg") != "rennen" else None,
-                     c[3] + 10, c[4], 14, t, sch=0.8, kwispel=t >= B["hondjes_zh"] + 2.6)
+                     c[3] + 10, c[4], 14, t, sch=0.55, kwispel=t >= B["hondjes_zh"] + 2.6)
         y_ = kp("you")
         if y_: verband(img, y_[3] - 8 * y_[2], y_[4], y_[2])
     if k == "ziek":
@@ -551,7 +551,7 @@ def frame(t):
         c = kp("chirurg")
         if c: hond(img, c[3] + 150, c[4], t, 2, 1.5, kwispel=True)
     if k == "donker" and t >= B["soep"]:
-        for x_ in (560, 880): soep(img, x_, 905)
+        for x_ in (1090, 1220): soep(img, x_, 712)  # 4 dec: op tafel, niet op de vloer
     if k == "medaille":
         m0, m1 = B["medaille"]
         if m0 <= t < m1: medaille(img, 1450, 420, t)
@@ -563,7 +563,7 @@ def frame(t):
             bx = bon(img, x, y, 1.1, hoek=f * 360); WACHT.plaats("pizzabon-vlieg", bx, op="beeld"); STAAT.add("pizzabon")
     if k == "kantoor":
         if t >= B["robot"]: robot(img, t, B["robot"])
-        if t >= B["riet"] and kp("dad"): d_ = kp("dad"); GEB["dad"] = GEB.get("dad"); rietjes(img, "dad", rhand("dad", d_[3], d_[4], d_[5], "vast"))
+        if B["riet"] <= t and kp("dad"): d_ = kp("dad"); GEB["dad"] = GEB.get("dad"); rietjes(img, "dad", rhand("dad", d_[3], d_[4], d_[5], "vast"))
     if k == "gravity" and kp("collega") and t >= B["doos"]:
         c = kp("collega"); doos(img, "collega", rhand("collega", c[3], c[4], c[5], ("hoek", -10, 60)), c[2])
     if k == "wc" and t >= B["tape"]: tape(img, 170, 790)
@@ -686,6 +686,30 @@ if __name__ == "__main__":
         print("platen", (len(ims) + 23) // 24); print("LAYOUT:", sorted(LAYOUT) or "alles past"); sys.exit()
     if "--luid" in sys.argv: luidheid_herstel(HIER / f"{NAAM_MP4}.mp4"); sys.exit()
     if "--momenten" in sys.argv: momenten(HIER / f"{NAAM_MP4}.mp4"); sys.exit()
+    if "--deel" in sys.argv:
+        # 4 dec: alleen genoemde scenes opnieuw tekenen en over het bestaande beeld leggen (geluid blijft gelijk)
+        keys = sys.argv[sys.argv.index("--deel") + 1].split(","); delen = []
+        for k_ in keys:
+            Bk = KB[k_]; a_ = Bk["t"]; b_ = Bk["eind"]; delen.append((a_, b_))
+        oud = HIER / f"{NAAM_MP4}.mp4"; bron = HIER / f"{NAAM_MP4}-oud.mp4"; oud.replace(bron); ins = []; flt = "[0:v]"; inp = ["-i", str(bron)]
+        for j, (a_, b_) in enumerate(delen):
+            f0, f1 = int(round(a_ * FPS)), int(round(b_ * FPS)); stuk = HIER / f"deel{j}.mp4"
+            q = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                                  "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", str(stuk)], stdin=subprocess.PIPE)
+            for i in range(f0, f1): q.stdin.write(frame(i / FPS).tobytes())
+            q.stdin.close(); q.wait(); print("deel", k_ if False else keys[j], f"{a_:.1f}-{b_:.1f} s", flush=True)
+            inp += ["-itsoffset", f"{f0 / FPS:.4f}", "-i", str(stuk)]
+            flt += f"[{j + 1}:v]overlay=eof_action=pass:enable='between(t,{f0 / FPS:.4f},{(f1 - 0.5) / FPS:.4f})'" + ("[o%d];[o%d]" % (j, j) if j < len(delen) - 1 else "[v]")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", *inp, "-filter_complex", flt, "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-crf", "20",
+                        "-pix_fmt", "yuv420p", "-c:a", "copy", str(oud)], check=True)
+        print("FIGUURWACHTER:", FW.schrijf(HIER / "FIGUURWACHTER.md"), "fouten (alleen nieuwe delen)")
+        print("SCENEWACHTER:", WACHT.schrijf(HIER / "SCENEWACHTER.md"), "fouten (alleen nieuwe delen)")
+        print("TEKSTWACHTER:", TW.schrijf(HIER / "TEKSTWACHTER.md"), "fouten"); print("MOMENTWACHTER:", MW.schrijf(HIER / "MOMENTWACHTER.md"), "fouten")
+        print("LAYOUT:", sorted(LAYOUT) or "alles past")
+        blad(oud, Z, HIER / "TEKSTCONTROLE.jpg", breed=400, hoog=225); momenten(oud)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(oud), "-vf", "scale=1280:720", "-c:v", "libx264", "-b:v", "1600k",
+                        "-c:a", "aac", "-b:a", "128k", str(HIER / f"{NAAM_MP4}-720.mp4")])
+        print("KLAAR deel"); sys.exit()
     tot = EIND; naam = f"{NAAM_MP4}.mp4"
     if "--proef" in sys.argv: tot = min(EIND, float(sys.argv[sys.argv.index("--proef") + 1])); naam = "proef.mp4"
     lr = langregels(); print("SHORTREGELS:", "alles goed (lange-video-regels: begin = gekste gevolg, eindvraag in beeld en stem)" if not lr else lr)
