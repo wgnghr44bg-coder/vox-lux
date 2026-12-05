@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05 20:33",
+ "bijgewerkt": "2026-12-05 21:03",
  "kanalen": {
   "weken": [
    {
@@ -2151,7 +2151,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "49 GB vrij"
+   "tekst": "48 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2166,7 +2166,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-05 20:33)"
+   "tekst": "draait nu (2026-12-05 21:03)"
   },
   {
    "naam": "Git",
@@ -2196,7 +2196,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2213,8 +2213,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-05 20:33",
-   "volgende": "2026-12-05 21:03"
+   "laatst": "2026-12-05 21:03",
+   "volgende": "2026-12-05 21:33"
   },
   "hype": {
    "aan": true,
@@ -2228,8 +2228,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-05 20:18",
-   "volgende": "2026-12-05 20:48"
+   "laatst": "2026-12-05 20:48",
+   "volgende": "2026-12-05 21:18"
   },
   "titels": {
    "aan": true,
@@ -2243,8 +2243,8 @@
   "views_totaal": 4632,
   "video_aantal": 19,
   "week": {
-   "views": 519,
-   "uren": 99,
+   "views": 550,
+   "uren": 115,
    "abonnees": 2
   },
   "vorige_week": {
@@ -2474,11 +2474,16 @@
     "dag": "2026-12-02",
     "views": 55,
     "abonnees": 1
+   },
+   {
+    "dag": "2026-12-03",
+    "views": 31,
+    "abonnees": 0
    }
   ],
   "maand": {
-   "views": 2421,
-   "uren": 510,
+   "views": 2452,
+   "uren": 526,
    "abonnees": 15
   },
   "vorige_maand": {
@@ -2487,8 +2492,8 @@
    "abonnees": 5
   },
   "jaar": {
-   "views": 5229,
-   "uren": 990,
+   "views": 5260,
+   "uren": 1006,
    "abonnees": 27
   },
   "top": [
@@ -2496,8 +2501,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1601,
-    "uren": 329
+    "views": 1618,
+    "uren": 335
    },
    {
     "id": "OC0WGLbKD8M",
@@ -2515,15 +2520,15 @@
    }
   ],
   "partner": {
-   "uren": 989,
+   "uren": 1005,
    "uren_doel": 4000,
    "abonnees": 27,
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 17.9,
+   "tempo_uren_per_dag": 18.4,
    "tempo_abonnees_per_dag": 0.54,
-   "datum_uren": "2027-05-23",
+   "datum_uren": "2027-05-17",
    "datum_abonnees": "2031-11-26"
   }
  },
@@ -2559,13 +2564,20 @@
   "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [],
+  "taken": [
+   "video samenvoegen (ffmpeg)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 6,
-  "geheugen_mb": 1744,
+  "bezig_procent": 36,
+  "geheugen_mb": 1020,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2738,13 +2750,13 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-05 20:33",
+   "tijd": "2026-12-05 21:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-05 20:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-05 21:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4892,14 +4904,14 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-05 20:35",
+  "bijgewerkt": "2026-12-05 21:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 9770998,
-    "week": 331462776,
+    "5uur": 7566393,
+    "week": 332225568,
     "per_dag": {
-     "Sat 05-12": 47092995,
+     "Sat 05-12": 47855786,
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
@@ -4910,7 +4922,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 37642,
+    "stap_kost": 37812,
     "naam": "hoofd",
     "week_reset": ""
    },
