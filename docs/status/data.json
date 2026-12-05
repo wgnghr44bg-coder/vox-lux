@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05 19:33",
+ "bijgewerkt": "2026-12-05 20:03",
  "kanalen": {
   "weken": [
    {
@@ -269,7 +269,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-05 15:45",
+  "bijgewerkt": "2026-12-05 20:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -357,7 +357,7 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": -5.3,
+    "pct": -4.1,
     "groot": false,
     "grens": 10
    },
@@ -377,21 +377,28 @@
   "onderwerpen": [
    {
     "onderwerp": "Nvidia",
-    "punten": 5,
+    "punten": 7,
     "bronnen": [
-     "BBC"
+     "BBC",
+     "CNBC"
     ],
     "wat": [
+     "CEO/top weg",
      "crash"
     ],
     "koppen": [
+     {
+      "titel": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
+     },
      {
       "titel": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "bron": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "groot": false
+    "groot": true
    },
    {
     "onderwerp": "Bitcoin",
@@ -412,8 +419,10 @@
     "groot": false
    }
   ],
-  "groot": [],
-  "aantal_koppen": 87
+  "groot": [
+   "Nvidia"
+  ],
+  "aantal_koppen": 86
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-05 15:55",
@@ -2157,7 +2166,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-05 19:33)"
+   "tekst": "draait nu (2026-12-05 20:03)"
   },
   {
    "naam": "Git",
@@ -2187,7 +2196,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2204,8 +2213,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-05 19:33",
-   "volgende": "2026-12-05 20:03"
+   "laatst": "2026-12-05 20:03",
+   "volgende": "2026-12-05 20:33"
   },
   "hype": {
    "aan": true,
@@ -2219,8 +2228,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-05 19:18",
-   "volgende": "2026-12-05 19:48"
+   "laatst": "2026-12-05 19:48",
+   "volgende": "2026-12-05 20:18"
   },
   "titels": {
    "aan": true,
@@ -2525,7 +2534,7 @@
    "totaal": 21,
    "procent": 14
   },
-  "fouten": 3,
+  "fouten": 2,
   "zelfcontrole": {
    "goed": 12,
    "totaal": 14
@@ -2644,12 +2653,6 @@
  "logboek": [
   {
    "tijd": "2026-12-05 05:09",
-   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-05 05:09",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
@@ -2725,33 +2728,27 @@
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-05 20:00",
+   "tekst": "nieuwswacht: GROOT Nvidia (2026-12-05): Odds that Jensen Huang departs Nvidia again rise after congressional testimony -> BlackswanVault: Short? (eigenaar beslist)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-05 13:48",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-05 19:33",
+   "tijd": "2026-12-05 20:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-05 19:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-05 20:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-04 08:04",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-04 09:18",
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
@@ -2791,6 +2788,12 @@
   {
    "tijd": "2026-12-05 12:48",
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-05 13:48",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)",
    "fout": true,
    "klaar": false
   }
@@ -4889,14 +4892,14 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-05 19:35",
+  "bijgewerkt": "2026-12-05 20:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 8967998,
-    "week": 328200083,
+    "5uur": 8550416,
+    "week": 329118087,
     "per_dag": {
-     "Sat 05-12": 43830302,
+     "Sat 05-12": 44748305,
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
@@ -4907,7 +4910,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 37927,
+    "stap_kost": 37710,
     "naam": "hoofd",
     "week_reset": ""
    },
