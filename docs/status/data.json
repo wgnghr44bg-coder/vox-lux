@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05 07:33",
+ "bijgewerkt": "2026-12-05 08:03",
  "kanalen": {
   "weken": [
    {
@@ -253,7 +253,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-04 20:00",
+  "bijgewerkt": "2026-12-05 08:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -269,49 +269,49 @@
    },
    {
     "naam": "Dow Jones",
-    "pct": -0.6,
+    "pct": -0.8,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": -7.7,
+    "pct": -7.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.2,
+    "pct": -0.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -4.1,
+    "pct": -3.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -2.1,
+    "pct": -2.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": -1.9,
+    "pct": -1.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 0.0,
+    "pct": -0.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": -3.0,
+    "pct": -3.3,
     "groot": false,
     "grens": 8
    },
@@ -323,26 +323,26 @@
    },
    {
     "naam": "Berkshire",
-    "pct": 0.9,
+    "pct": 1.3,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -0.8,
+    "pct": -1.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": 0.4,
+    "pct": 0.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": -7.2,
-    "groot": false,
+    "pct": -15.0,
+    "groot": true,
     "grens": 10
    },
    {
@@ -353,33 +353,44 @@
    },
    {
     "naam": "Goud",
-    "pct": 0.5,
+    "pct": 0.3,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Nvidia",
-    "punten": 7,
+    "onderwerp": "Bitcoin",
+    "punten": 10,
     "bronnen": [
      "BBC",
-     "CNBC"
+     "CNBC",
+     "NYT",
+     "koers"
     ],
     "wat": [
-     "CEO/top weg",
-     "crash"
+     "-15.0% op één dag"
     ],
     "koppen": [
      {
-      "titel": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "titel": "Bitcoin faces a race against time to prepare for quantum threat",
       "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
      },
      {
-      "titel": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "bron": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+      "titel": "How cryptography guards what matters most: Visualization",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html"
+     },
+     {
+      "titel": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+     },
+     {
+      "titel": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html"
      }
     ],
     "groot": true
@@ -409,30 +420,29 @@
     "groot": true
    },
    {
-    "onderwerp": "OpenAI",
-    "punten": 6,
+    "onderwerp": "Nvidia",
+    "punten": 5,
     "bronnen": [
-     "CNBC"
+     "BBC"
     ],
     "wat": [
-     "cijfers",
      "crash"
     ],
     "koppen": [
      {
-      "titel": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+      "titel": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "bron": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "groot": false
    }
   ],
   "groot": [
-   "Nvidia",
+   "Bitcoin",
    "Bitcoin"
   ],
-  "aantal_koppen": 112
+  "aantal_koppen": 95
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-04 15:55",
@@ -2256,7 +2266,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "68 GB vrij"
+   "tekst": "69 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2271,7 +2281,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-05 07:33)"
+   "tekst": "draait nu (2026-12-05 08:03)"
   },
   {
    "naam": "Git",
@@ -2301,7 +2311,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 07:18: alles klopt"
+   "tekst": "laatste ronde 07:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2318,8 +2328,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-05 07:33",
-   "volgende": "2026-12-05 08:03"
+   "laatst": "2026-12-05 08:03",
+   "volgende": "2026-12-05 08:33"
   },
   "hype": {
    "aan": true,
@@ -2333,8 +2343,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-05 07:18",
-   "volgende": "2026-12-05 07:48"
+   "laatst": "2026-12-05 07:48",
+   "volgende": "2026-12-05 08:18"
   },
   "titels": {
    "aan": true,
@@ -2667,7 +2677,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beelden en geluid samenvoegen",
+   "beweging en hoofdstuktitels",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2682,7 +2692,7 @@
    "stap": 4
   },
   {
-   "naam": "beelden en geluid samenvoegen",
+   "naam": "beweging en hoofdstuktitels",
    "stap": 4
   },
   {
@@ -2691,8 +2701,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 1,
-  "geheugen_mb": 566,
+  "bezig_procent": 0,
+  "geheugen_mb": 565,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2779,18 +2789,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-05 04:53",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-05 04:58",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-05 04:58",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
    "fout": false,
@@ -2861,11 +2859,23 @@
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-05 08:00",
+   "tekst": "nieuwswacht: GROOT Bitcoin (2026-12-05) LANG: Bitcoin faces a race against time to prepare for quantum threat -> BlackswanVault: Short + lange video? (eigenaar beslist)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-05 08:00",
+   "tekst": "nieuwswacht: GROOT Bitcoin (2026-12-05): Bitcoin sell-off tests Trump Media’s new $200 million loan -> BlackswanVault: Short? (eigenaar beslist)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-05 07:33",
+   "tijd": "2026-12-05 08:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -5024,12 +5034,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-05 07:35",
+  "bijgewerkt": "2026-12-05 08:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3720204,
-    "week": 317022385,
+    "5uur": 4140547,
+    "week": 317442729,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
@@ -5037,12 +5047,12 @@
      "Fri 04-12": 40783719,
      "Sat 28-11": 30373190,
      "Wed 02-12": 26478897,
-     "Sat 05-12": 10395003,
+     "Sat 05-12": 10815347,
      "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 37514,
+    "stap_kost": 37794,
     "naam": "hoofd",
     "week_reset": ""
    },
