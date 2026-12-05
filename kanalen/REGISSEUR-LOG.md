@@ -62,3 +62,12 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 - **Sleep Archives:** niets vandaag; Pearl Harbor zo 6 en Scott do 10 dec ingepland. Studio: planning sterk, niets ruilen; Ice Age CTR 1,5-1,7% en eerste 2 min te veel wetenschap.
 - **Controles:** alle uploads van 3-4 dec openbaar op het goede kanaal, thumbnail, korte beschrijving, geen # in titels, geen dubbele; Thin Ice is weg (eigenaar). AI-label niet leesbaar via de API (bekend). Hype-wacht 3 dec: nog steeds 404 op een oude playlist (bekend). Chrome: Studio werkt in Browser 1 (Browser 4 gaf "geen toegang").
 
+
+## 2026-12-05 07:43-08:00 (ochtendrun, account nieuw)
+- **Verbruik:** nieuw 5-uur 13%, week 90% (reset 11:00 NL); oud week 100% (reset zo 6 dec 22:00). Daarom geen Ask Studio-ronde en geen vergelijk_niche; Doodle- en How-run pas na 11:00. Niets geschrapt.
+- **Market Doodle:** short 17:30 "What If Prices Doubled Every Hour?" (Studio-lijst, kerstinkopen). Lange salaris-video X2XBgv2z2zY staat ingepland za 17:00 (API goed). Lie Detector 1.262 in 15 u. Zwak: Buffett-short 289 in 39 u (al les 12); niet hernoemd (geen Studio vandaag).
+- **BlackswanVault:** short 18:00 "Is Jensen Huang About to Leave Nvidia?" (nieuwswacht: Huang-vertrek-kans na Congres, Nvidia -7,7%). Musk-fusie = reserve. Zo 6 dec lang Buffett. Zwak: Congres-short nVI5Gx9H3bs 44 in 61 u; niet hernoemd (geen Studio).
+- **Odd Little Towns:** zee v1 aOR-H90xpGM privé zonder publishAt = bewust (eigenaar 01:40), NIET hersteld. zee2 klaar, wacht op "zet online". Oude TikTok-planning za 17:00 staat nog: taak voor automaat 13:00. Lange GTA-video 18:00 gepland. Crush 1.242.
+- **How Is That Possible?:** short 19:00 statische schok (nieuwe vorm). Sneeuwstorm 6 views/31 u, 3 AM 0/60 u: nog steeds bijna niets.
+- **Sleep Archives:** niets; Pearl Harbor zo 6 dec en Scott do 10 dec ingepland (API).
+- **Controles:** alle openbare uploads 2-4 dec op het goede kanaal, titels zonder #, korte beschrijving met hashtags, geen dubbele. AI-label niet leesbaar via de API (bekend).
