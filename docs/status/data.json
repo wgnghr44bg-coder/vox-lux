@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05 22:33",
+ "bijgewerkt": "2026-12-05 23:03",
  "kanalen": {
   "weken": [
    {
@@ -2151,7 +2151,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "61 GB vrij"
+   "tekst": "60 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2166,7 +2166,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-05 22:33)"
+   "tekst": "draait nu (2026-12-05 23:03)"
   },
   {
    "naam": "Git",
@@ -2196,7 +2196,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 22:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 22:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2213,8 +2213,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-05 22:33",
-   "volgende": "2026-12-05 23:03"
+   "laatst": "2026-12-05 23:03",
+   "volgende": "2026-12-05 23:33"
   },
   "hype": {
    "aan": true,
@@ -2228,8 +2228,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-05 22:18",
-   "volgende": "2026-12-05 22:48"
+   "laatst": "2026-12-05 22:48",
+   "volgende": "2026-12-05 23:18"
   },
   "titels": {
    "aan": true,
@@ -2743,13 +2743,13 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-05 22:33",
+   "tijd": "2026-12-05 23:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-05 22:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 22:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-05 23:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 22:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4897,25 +4897,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-05 22:33",
+  "bijgewerkt": "2026-12-05 23:03",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 13866104,
-    "week": 338204109,
+    "5uur": 13886964,
+    "week": 335798407,
     "per_dag": {
-     "Sat 05-12": 54504518,
+     "Sat 05-12": 54631501,
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
      "Fri 04-12": 40783719,
-     "Sat 28-11": 7445399,
+     "Sat 28-11": 4912714,
      "Wed 02-12": 26478897,
      "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 39158,
+    "stap_kost": 39875,
     "naam": "hoofd",
     "week_reset": ""
    },
