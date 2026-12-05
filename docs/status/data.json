@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05 15:33",
+ "bijgewerkt": "2026-12-05 16:03",
  "kanalen": {
   "weken": [
    {
@@ -162,6 +162,14 @@
         "titel": "What If Prices Doubled Every Hour? 💸",
         "stand": "gepland",
         "youtube": "tZm4GxdZwgY"
+       },
+       {
+        "kanaal": "NOIRTRACES",
+        "datum": "2026-12-05",
+        "tijd": "19:00",
+        "titel": "You Just Touched a Door Handle in Winter. Here Are the Next 2 Seconds",
+        "stand": "gepland",
+        "youtube": "MXMmCY9FX24"
        }
       ]
      },
@@ -261,7 +269,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-05 12:00",
+  "bijgewerkt": "2026-12-05 15:45",
   "markt": [
    {
     "naam": "S&P 500",
@@ -349,7 +357,7 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": -3.0,
+    "pct": -5.3,
     "groot": false,
     "grens": 10
    },
@@ -368,30 +376,6 @@
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Bitcoin",
-    "punten": 7,
-    "bronnen": [
-     "CNBC",
-     "NYT"
-    ],
-    "wat": [
-     "crash"
-    ],
-    "koppen": [
-     {
-      "titel": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html"
-     },
-     {
-      "titel": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
-      "bron": "NYT",
-      "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html"
-     }
-    ],
-    "groot": true
-   },
-   {
     "onderwerp": "Nvidia",
     "punten": 5,
     "bronnen": [
@@ -408,21 +392,50 @@
      }
     ],
     "groot": false
+   },
+   {
+    "onderwerp": "Bitcoin",
+    "punten": 5,
+    "bronnen": [
+     "NYT"
+    ],
+    "wat": [
+     "crash"
+    ],
+    "koppen": [
+     {
+      "titel": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+      "bron": "NYT",
+      "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html"
+     }
+    ],
+    "groot": false
    }
   ],
-  "groot": [
-   "Bitcoin"
-  ],
-  "aantal_koppen": 92
+  "groot": [],
+  "aantal_koppen": 87
  },
  "yt_swan": {
-  "bijgewerkt": "2026-12-05 08:10",
+  "bijgewerkt": "2026-12-05 15:55",
   "uren": 48,
-  "aantal_videos": 289,
+  "aantal_videos": 286,
   "onderwerpen": [
    {
+    "onderwerp": "rbi",
+    "views_per_uur": 198000,
+    "kanalen": 6,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "RBI ने रेपो रेट 5.50% से बढ़ाकर 6% किया| n18s (CNBC Awaaz., 5,492,529 views in 34 u)",
+     "RBI MPC | FY27 Real GDP Growth Projection Increased To 7.5% Vs 7.1% Earlier|Governor Sanjay Malhotra (CNBC-TV18, 597,332 views in 34 u)",
+     "🔴 First Trade Live Updates: Stock Market | RBI MPC Meeting | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 97,502 views in 30 u)"
+    ]
+   },
+   {
     "onderwerp": "bitcoin",
-    "views_per_uur": 282863,
+    "views_per_uur": 177226,
     "kanalen": 24,
     "in_nieuws": true,
     "sterk": true,
@@ -431,136 +444,123 @@
      "2026-11-28: Short: Bitcoin Fell Below $60,000. Here's Who Is Selling"
     ],
     "voorbeelden": [
-     "Bitcoin Crash, F-16 Shot Down near Iran, San Antonio ICE Shooting - LIVE Breaking News Coverage (Agenda-Free TV, 286,756 views in 2 u)",
-     "🚨BITCOIN LIVE TRADING: $7,100,000+ LONG TRADES!!! 🔥🔥🔥 (Crypto Claudius, 97,199 views in 6 u)",
-     "Bitcoin: Der Crash, auf den wir seit Monaten warten! (HKCM, 160,826 views in 14 u)"
-    ]
-   },
-   {
-    "onderwerp": "rbi",
-    "views_per_uur": 249744,
-    "kanalen": 5,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "RBI ने रेपो रेट 5.50% से बढ़ाकर 6% किया| n18s (CNBC Awaaz., 4,913,470 views in 27 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | RBI MPC Meeting | Repo Rate | 4th December 2026 (CNBC Awaaz., 746,848 views in 30 u)",
-     "RBI MPC | FY27 Real GDP Growth Projection Increased To 7.5% Vs 7.1% Earlier|Governor Sanjay Malhotra (CNBC-TV18, 425,041 views in 26 u)"
+     "Bitcoin Crash, F-16 Shot Down near Iran, San Antonio ICE Shooting - LIVE Breaking News Coverage (Agenda-Free TV, 297,963 views in 10 u)",
+     "Bitcoin 41,600 Par Crash! Quantum Computer Ka Asli Sach (Abhishek Kar, 136,521 views in 9 u)",
+     "Bitcoin Crashed Below $43,000 (Why Indian Exchange CEOs are Silent ? (CryptoWala, 167,716 views in 13 u)"
     ]
    },
    {
     "onderwerp": "billionaire",
-    "views_per_uur": 120328,
-    "kanalen": 17,
+    "views_per_uur": 98273,
+    "kanalen": 14,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Alone on Christmas, a Single Billionaire Dad Sees a Poor Mom Counting Coins — Everything Shifts (Heartbound Justice, 228,520 views in 17 u)",
-     "The Anti-Billionaire Lifestyle: A Tour of Warren Buffett’s Omaha | WSJ (WSJ News, 493,216 views in 39 u)",
-     "She Befriended a Poor Girl, Unaware She Was a Billionaire’s Daughter! (HELLOG, 412,656 views in 41 u)"
+     "😱💕She was his fake girlfriend!  But the billionaire’s ex was jealous #shorts #billionaireromance (Tales Never Told, 372,889 views in 29 u)",
+     "The Anti-Billionaire Lifestyle: A Tour of Warren Buffett’s Omaha | WSJ (WSJ News, 560,636 views in 47 u)",
+     "Alone on Christmas, a Single Billionaire Dad Sees a Poor Mom Counting Coins — Everything Shifts (Heartbound Justice, 291,035 views in 25 u)"
     ]
    },
    {
     "onderwerp": "trump",
-    "views_per_uur": 102889,
-    "kanalen": 8,
+    "views_per_uur": 87958,
+    "kanalen": 9,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [
      "2026-11-25: Jensen Huang Is Back. How Trump Brought Him Back to Nvidia"
     ],
     "voorbeelden": [
-     "What’s Really Happening With Trump’s Economy (Christmas Crisis) (Philip DeFranco, 581,199 views in 13 u)",
-     "‘Completely wrong’: Econ expert torches Trump’s economic lies after a 'shocking' jobs report (MS NOW, 69,475 views in 3 u)",
-     "BREAKING: Fox News PANICS as Trump economy COLLAPSES (Pondering Politics, 169,985 views in 16 u)"
+     "What’s Really Happening With Trump’s Economy (Christmas Crisis) (Philip DeFranco, 688,415 views in 21 u)",
+     "‘Completely wrong’: Econ expert torches Trump’s economic lies after a 'shocking' jobs report (MS NOW, 229,393 views in 10 u)",
+     "trump vs u s senate vs Nvidia's Huang!  📱 (BLACK MONEY CORP., 118,283 views in 14 u)"
+    ]
+   },
+   {
+    "onderwerp": "warren",
+    "views_per_uur": 69701,
+    "kanalen": 5,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Warren Buffett's Son Smiled After His Death—But Why? (Daybreak Radio, 1,241,153 views in 36 u)",
+     "Warren Buffett’s son issues call to action for other billionaires (ABC News, 375,949 views in 24 u)",
+     "The Anti-Billionaire Lifestyle: A Tour of Warren Buffett’s Omaha | WSJ (WSJ News, 560,636 views in 47 u)"
     ]
    },
    {
     "onderwerp": "updates",
-    "views_per_uur": 91586,
-    "kanalen": 2,
+    "views_per_uur": 63640,
+    "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 682,117 views in 21 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | RBI MPC Meeting | Repo Rate | 4th December 2026 (CNBC Awaaz., 746,848 views in 30 u)",
-     "First Trade 3rd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 618,306 views in 44 u)"
+     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 685,759 views in 28 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News & Expert Views | 4th December 2026 (CNBC Awaaz., 772,060 views in 38 u)",
+     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 219,110 views in 38 u)"
     ]
    },
    {
-    "onderwerp": "december",
-    "views_per_uur": 75175,
-    "kanalen": 2,
+    "onderwerp": "but",
+    "views_per_uur": 57149,
+    "kanalen": 5,
     "in_nieuws": false,
     "sterk": false,
-    "al_gedaan": [
-     "2026-12-07: SpaceX Stock Just Fell Below Its IPO Price. December 8 Could Make It Worse"
-    ],
+    "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 682,117 views in 21 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | RBI MPC Meeting | Repo Rate | 4th December 2026 (CNBC Awaaz., 746,848 views in 30 u)",
-     "First Trade 3rd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 618,306 views in 44 u)"
+     "Warren Buffett's Son Smiled After His Death—But Why? (Daybreak Radio, 1,241,153 views in 36 u)",
+     "😱💕She was his fake girlfriend!  But the billionaire’s ex was jealous #shorts #billionaireromance (Tales Never Told, 372,889 views in 29 u)",
+     "⚠️ EMERGENCY - सब खत्म !! BITCOIN $42K ! BIG CRYPTO MARKET CRASH - BUT WHY ? WHAT TO DO ? (Bitcoin Expert India, 49,101 views in 13 u)"
+    ]
+   },
+   {
+    "onderwerp": "billionaires",
+    "views_per_uur": 52869,
+    "kanalen": 7,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Warren Buffett’s son issues call to action for other billionaires (ABC News, 375,949 views in 24 u)",
+     "How Billionaires Turn Black Money Into White Through Casino Poker | Chip Dumping Explained #money (Urban Hydha, 292,285 views in 24 u)",
+     "What If Cash Flew Out of Dead Billionaires Like Sonic Rings? (updated) (Hank Green, 342,220 views in 41 u)"
     ]
    },
    {
     "onderwerp": "christmas",
-    "views_per_uur": 64139,
+    "views_per_uur": 50899,
     "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "What’s Really Happening With Trump’s Economy (Christmas Crisis) (Philip DeFranco, 581,199 views in 13 u)",
-     "Alone on Christmas, a Single Billionaire Dad Sees a Poor Mom Counting Coins — Everything Shifts (Heartbound Justice, 228,520 views in 17 u)",
-     "Billionaire Came to Village for Christmas and Fell in Love With a Village Girl (Borrowed Heart Stories, 268,098 views in 40 u)"
+     "What’s Really Happening With Trump’s Economy (Christmas Crisis) (Philip DeFranco, 688,415 views in 21 u)",
+     "Alone on Christmas, a Single Billionaire Dad Sees a Poor Mom Counting Coins — Everything Shifts (Heartbound Justice, 291,035 views in 25 u)",
+     "Billionaire Came to Village for Christmas and Fell in Love With a Village Girl (Borrowed Heart Stories, 301,921 views in 48 u)"
     ]
    },
    {
-    "onderwerp": "share",
-    "views_per_uur": 62581,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 682,117 views in 21 u)",
-     "First Trade 3rd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 618,306 views in 44 u)",
-     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 210,755 views in 30 u)"
-    ]
-   },
-   {
-    "onderwerp": "4th december",
-    "views_per_uur": 61090,
+    "onderwerp": "son",
+    "views_per_uur": 50051,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
-    "al_gedaan": [],
+    "al_gedaan": [
+     "2026-11-26: Black Friday Starts a $1 Trillion Season. Here's the Catch",
+     "2026-11-26: Short: Black Friday Season Hits $1 Trillion. Half the Growth Is Just Prices"
+    ],
     "voorbeelden": [
-     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 682,117 views in 21 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | RBI MPC Meeting | Repo Rate | 4th December 2026 (CNBC Awaaz., 746,848 views in 30 u)",
-     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | Anuj Singhal | Repo Rate |4th December 2026 (CNBC Awaaz., 59,361 views in 19 u)"
-    ]
-   },
-   {
-    "onderwerp": "trade",
-    "views_per_uur": 59915,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 682,117 views in 21 u)",
-     "First Trade 3rd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 618,306 views in 44 u)",
-     "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz (CNBC Awaaz., 78,933 views in 13 u)"
+     "Warren Buffett's Son Smiled After His Death—But Why? (Daybreak Radio, 1,241,153 views in 36 u)",
+     "Warren Buffett’s son issues call to action for other billionaires (ABC News, 375,949 views in 24 u)"
     ]
    },
    {
     "onderwerp": "nvidia",
-    "views_per_uur": 59712,
-    "kanalen": 10,
+    "views_per_uur": 45141,
+    "kanalen": 11,
     "in_nieuws": true,
     "sterk": true,
     "al_gedaan": [
@@ -570,129 +570,123 @@
      "2026-11-25: Short: Jensen Huang Is Back. Nvidia Added $1 Trillion in One Day"
     ],
     "voorbeelden": [
-     "Nvidia announces internal investigation into former executive over export control (NBC News, 142,343 views in 8 u)",
-     "【NVIDIAショック】時間外含め10％下落、OpenAI20%未達、大変なことになりました【NASDAQ100企業で20年、日米2拠点】(12月5日) (PAN米国株【NASDAQ100企業で20年、日米2拠点】, 55,847 views in 8 u)",
-     "Nvidia CEO, Jensen Huang's Trial, is underway #news #story #storytime (TheStockGuy, 197,902 views in 33 u)"
+     "Nvidia announces internal investigation into former executive over export control (NBC News, 150,886 views in 16 u)",
+     "Nvidia CEO, Jensen Huang's Trial, is underway #news #story #storytime (TheStockGuy, 221,006 views in 41 u)",
+     "NVIDIA - ₹7,000 CR./Day Profit | Case Study | CA Rahul Malodia (CA Rahul Malodia, 131,072 views in 25 u)"
     ]
    },
    {
-    "onderwerp": "rate",
-    "views_per_uur": 55130,
-    "kanalen": 6,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | RBI MPC Meeting | Repo Rate | 4th December 2026 (CNBC Awaaz., 746,848 views in 30 u)",
-     "Federal Reserve Interest Rate Impact on Gold | ఫెడ్ నిర్ణయంతో గోల్డ్‌లో మార్పులు! | 10TV (10TV News Telugu, 32,117 views in 5 u)",
-     "Stock Market LIVE: RBI Monetary Policy | Nifty & Sensex LIVE | RBI Governor | Repo Rate | CNBC TV18 (CNBC-TV18, 72,572 views in 17 u)"
-    ]
-   },
-   {
-    "onderwerp": "first",
-    "views_per_uur": 53595,
+    "onderwerp": "expert",
+    "views_per_uur": 44716,
     "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 682,117 views in 21 u)",
-     "First Trade 3rd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 618,306 views in 44 u)",
-     "🔴 First Trade Live Updates: Stock Market | RBI MPC Meeting | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 96,438 views in 23 u)"
+     "‘Completely wrong’: Econ expert torches Trump’s economic lies after a 'shocking' jobs report (MS NOW, 229,393 views in 10 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News & Expert Views | 4th December 2026 (CNBC Awaaz., 772,060 views in 38 u)",
+     "‘Australia’s economy is not growing’: News24 expert unleashes on weak government policy (News24, 85,042 views in 39 u)"
     ]
    },
    {
-    "onderwerp": "jobs",
-    "views_per_uur": 51875,
-    "kanalen": 6,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "‘Completely wrong’: Econ expert torches Trump’s economic lies after a 'shocking' jobs report (MS NOW, 69,475 views in 3 u)",
-     "BREAKING: US Economy Unexpectedly Loses Jobs | Receipts LIVE (The Bulwark, 173,617 views in 13 u)",
-     "🔥 Big News : Jobs Shock Sparks Gold, Silver & Bitcoin Surge Ahead of Dec 9 Fed Decision ! (Bitcoin Expert India, 52,247 views in 17 u)"
-    ]
-   },
-   {
-    "onderwerp": "first trade",
-    "views_per_uur": 51577,
+    "onderwerp": "4th december",
+    "views_per_uur": 44609,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 682,117 views in 21 u)",
-     "First Trade 3rd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 618,306 views in 44 u)",
-     "🔴 First Trade Live Updates: Stock Market | RBI MPC Meeting | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 96,438 views in 23 u)"
+     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 685,759 views in 28 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News & Expert Views | 4th December 2026 (CNBC Awaaz., 772,060 views in 38 u)"
     ]
    },
    {
-    "onderwerp": "rbi mpc",
-    "views_per_uur": 48165,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | RBI MPC Meeting | Repo Rate | 4th December 2026 (CNBC Awaaz., 746,848 views in 30 u)",
-     "RBI MPC | FY27 Real GDP Growth Projection Increased To 7.5% Vs 7.1% Earlier|Governor Sanjay Malhotra (CNBC-TV18, 425,041 views in 26 u)",
-     "🔴 First Trade Live Updates: Stock Market | RBI MPC Meeting | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 96,438 views in 23 u)"
-    ]
-   },
-   {
-    "onderwerp": "gold",
-    "views_per_uur": 47493,
-    "kanalen": 8,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Market Big News! Loan Vunte Must watch, Gold price Analysis, UPI Good News (DAY TRADER తెలుగు, 203,173 views in 17 u)",
-     "Tech Stocks Collapse On OpenAI Worry, Gold Rips, Bitcoin Breaks 50K, Game On! (Gareth Soloway, 106,340 views in 11 u)",
-     "Federal Reserve Interest Rate Impact on Gold | ఫెడ్ నిర్ణయంతో గోల్డ్‌లో మార్పులు! | 10TV (10TV News Telugu, 32,117 views in 5 u)"
-    ]
-   },
-   {
-    "onderwerp": "repo rate",
-    "views_per_uur": 43417,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | RBI MPC Meeting | Repo Rate | 4th December 2026 (CNBC Awaaz., 746,848 views in 30 u)",
-     "Stock Market LIVE: RBI Monetary Policy | Nifty & Sensex LIVE | RBI Governor | Repo Rate | CNBC TV18 (CNBC-TV18, 72,572 views in 17 u)",
-     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | Repo Rate Decision | RBI (CNBC Awaaz., 85,210 views in 20 u)"
-    ]
-   },
-   {
-    "onderwerp": "jensen",
-    "views_per_uur": 30969,
-    "kanalen": 5,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [
-     "2026-11-25: Jensen Huang Is Back. How Trump Brought Him Back to Nvidia",
-     "2026-11-25: Short: Jensen Huang Is Back. Nvidia Added $1 Trillion in One Day"
-    ],
-    "voorbeelden": [
-     "Both Sides Are Over Jensen Huang In the Senate (DeFranco News Clips, 425,316 views in 33 u)",
-     "Billionaire Jensen Huang COLLAPSES As Senators BARBECUE HIM (Secular Talk, 235,437 views in 34 u)",
-     "Nvidia CEO, Jensen Huang's Trial, is underway #news #story #storytime (TheStockGuy, 197,902 views in 33 u)"
-    ]
-   },
-   {
-    "onderwerp": "billionaires",
-    "views_per_uur": 30929,
+    "onderwerp": "jobs",
+    "views_per_uur": 42984,
     "kanalen": 6,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "What If Cash Flew Out of Dead Billionaires Like Sonic Rings? (updated) (Hank Green, 329,857 views in 33 u)",
-     "Billionaires Don't Negotiate Like Ordinary People (Inside Money, 200,413 views in 39 u)",
-     "Billionaires say majority of Trump accounts with over $1,000 for kids go unclaimed by upset liberals (Anton Daniels, 168,045 views in 34 u)"
+     "‘Completely wrong’: Econ expert torches Trump’s economic lies after a 'shocking' jobs report (MS NOW, 229,393 views in 10 u)",
+     "BREAKING: US Economy Unexpectedly Loses Jobs | Receipts LIVE (The Bulwark, 194,464 views in 21 u)",
+     "🔥 Big News : Jobs Shock Sparks Gold, Silver & Bitcoin Surge Ahead of Dec 9 Fed Decision ! (Bitcoin Expert India, 83,200 views in 25 u)"
+    ]
+   },
+   {
+    "onderwerp": "rahul",
+    "views_per_uur": 41450,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Big Breaking on Congress-RJD Alliance LIVE: बिहार में टूट गया बड़ा गठबंधन? | Tejashwi Yadav | Rahul (ABP NEWS, 1,360,820 views in 40 u)",
+     "NVIDIA - ₹7,000 CR./Day Profit | Case Study | CA Rahul Malodia (CA Rahul Malodia, 131,072 views in 25 u)",
+     "Sandeep Chaudhary | Delimitation Bill Voting: परिसीमन बिल पास होते ही Rahul Gandhi ने खोला मोर्चा! (ABP NEWS, 94,531 views in 46 u)"
+    ]
+   },
+   {
+    "onderwerp": "share",
+    "views_per_uur": 38641,
+    "kanalen": 4,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 685,759 views in 28 u)",
+     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 219,110 views in 38 u)",
+     "अमेरिका बाजार में भूकंप😱 MEGA CRASH ( अब सोमवार को बाजार में मजा)🔴Nasdaq OpenAi Results,Nvidia Share (Stock Market का Commando, 72,345 views in 21 u)"
+    ]
+   },
+   {
+    "onderwerp": "death",
+    "views_per_uur": 38081,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Warren Buffett's Son Smiled After His Death—But Why? (Daybreak Radio, 1,241,153 views in 36 u)",
+     "Billionaires React To Warren Buffet's Death (King Luxury, 148,176 views in 43 u)"
+    ]
+   },
+   {
+    "onderwerp": "gold",
+    "views_per_uur": 37235,
+    "kanalen": 7,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Federal Reserve Interest Rate Impact on Gold | ఫెడ్ నిర్ణయంతో గోల్డ్‌లో మార్పులు! | 10TV (10TV News Telugu, 129,833 views in 13 u)",
+     "Tech Stocks Collapse On OpenAI Worry, Gold Rips, Bitcoin Breaks 50K, Game On! (Gareth Soloway, 122,961 views in 19 u)",
+     "चमत्कार हो गया😱 (🔴 LIVE देखो )⚫ SUPER GOOD NEWS FROM US⚫GOLD⚫SILVER⚫BITCOIN⚫US NON FARM PAYROLL DATA (Stock Market का Commando, 112,156 views in 25 u)"
+    ]
+   },
+   {
+    "onderwerp": "congress",
+    "views_per_uur": 36777,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Big Breaking on Congress-RJD Alliance LIVE: बिहार में टूट गया बड़ा गठबंधन? | Tejashwi Yadav | Rahul (ABP NEWS, 1,360,820 views in 40 u)",
+     "Watch Nvidia’s stock price as Huang faces Congress (CNN, 98,365 views in 37 u)"
+    ]
+   },
+   {
+    "onderwerp": "trade",
+    "views_per_uur": 36222,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 685,759 views in 28 u)",
+     "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz (CNBC Awaaz., 80,704 views in 21 u)",
+     "🔴 First Trade Live Updates: Stock Market | RBI MPC Meeting | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 97,502 views in 30 u)"
     ]
    }
   ],
@@ -701,224 +695,224 @@
     "id": "mVIhb39NeVE",
     "titel": "RBI ने रेपो रेट 5.50% से बढ़ाकर 6% किया| n18s",
     "kanaal": "CNBC Awaaz.",
-    "views": 4913470,
-    "per_uur": 185217,
-    "uren_oud": 27,
+    "views": 5492529,
+    "per_uur": 160234,
+    "uren_oud": 34,
     "short": true
    },
    {
-    "id": "z1ZaQSCFMr4",
-    "titel": "Bitcoin Crash, F-16 Shot Down near Iran, San Antonio ICE Shooting - LIVE Breaking News Coverage",
-    "kanaal": "Agenda-Free TV",
-    "views": 286756,
-    "per_uur": 128419,
-    "uren_oud": 2,
+    "id": "QKsm_mu_tIQ",
+    "titel": "Warren Buffett's Son Smiled After His Death—But Why?",
+    "kanaal": "Daybreak Radio",
+    "views": 1241153,
+    "per_uur": 34668,
+    "uren_oud": 36,
+    "short": true
+   },
+   {
+    "id": "qjO-VRkPg9A",
+    "titel": "Big Breaking on Congress-RJD Alliance LIVE: बिहार में टूट गया बड़ा गठबंधन? | Tejashwi Yadav | Rahul",
+    "kanaal": "ABP NEWS",
+    "views": 1360820,
+    "per_uur": 34135,
+    "uren_oud": 40,
     "short": false
    },
    {
     "id": "8nkCXrqWz50",
     "titel": "What’s Really Happening With Trump’s Economy (Christmas Crisis)",
     "kanaal": "Philip DeFranco",
-    "views": 581199,
-    "per_uur": 44148,
-    "uren_oud": 13,
+    "views": 688415,
+    "per_uur": 32915,
+    "uren_oud": 21,
+    "short": false
+   },
+   {
+    "id": "z1ZaQSCFMr4",
+    "titel": "Bitcoin Crash, F-16 Shot Down near Iran, San Antonio ICE Shooting - LIVE Breaking News Coverage",
+    "kanaal": "Agenda-Free TV",
+    "views": 297963,
+    "per_uur": 29847,
+    "uren_oud": 10,
     "short": false
    },
    {
     "id": "pSGteX91PfA",
     "titel": "주식 나락간 영상 일본까지 수출된 스트리머",
     "kanaal": "우정잉",
-    "views": 151560,
-    "per_uur": 36419,
-    "uren_oud": 4,
+    "views": 312800,
+    "per_uur": 26260,
+    "uren_oud": 12,
     "short": false
    },
    {
     "id": "DcAUVSP78fQ",
     "titel": "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
     "kanaal": "Zee Business",
-    "views": 682117,
-    "per_uur": 33235,
-    "uren_oud": 21,
+    "views": 685759,
+    "per_uur": 24254,
+    "uren_oud": 28,
     "short": false
    },
    {
     "id": "8EMLBcLuPJk",
     "titel": "‘Completely wrong’: Econ expert torches Trump’s economic lies after a 'shocking' jobs report",
     "kanaal": "MS NOW",
-    "views": 69475,
-    "per_uur": 26877,
-    "uren_oud": 3,
+    "views": 229393,
+    "per_uur": 22196,
+    "uren_oud": 10,
     "short": false
    },
    {
     "id": "b2TsQL-z-yw",
-    "titel": "Stock Market Updates Live: आज कहां करें इन्वेस्ट | RBI MPC Meeting | Repo Rate | 4th December 2026",
+    "titel": "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News & Expert Views | 4th December 2026",
     "kanaal": "CNBC Awaaz.",
-    "views": 746848,
-    "per_uur": 24746,
-    "uren_oud": 30,
-    "short": false
-   },
-   {
-    "id": "X7CqYgqhM48",
-    "titel": "Nvidia announces internal investigation into former executive over export control",
-    "kanaal": "NBC News",
-    "views": 142343,
-    "per_uur": 17351,
-    "uren_oud": 8,
+    "views": 772060,
+    "per_uur": 20355,
+    "uren_oud": 38,
     "short": false
    },
    {
     "id": "4AvCrnH6td4",
     "titel": "RBI MPC | FY27 Real GDP Growth Projection Increased To 7.5% Vs 7.1% Earlier|Governor Sanjay Malhotra",
     "kanaal": "CNBC-TV18",
-    "views": 425041,
-    "per_uur": 16502,
-    "uren_oud": 26,
+    "views": 597332,
+    "per_uur": 17827,
+    "uren_oud": 34,
     "short": true
    },
    {
-    "id": "nijNFeydH9A",
-    "titel": "🚨BITCOIN LIVE TRADING: $7,100,000+ LONG TRADES!!! 🔥🔥🔥",
-    "kanaal": "Crypto Claudius",
-    "views": 97199,
-    "per_uur": 16349,
-    "uren_oud": 6,
+    "id": "FP3nNQ7A9uM",
+    "titel": "Warren Buffett’s son issues call to action for other billionaires",
+    "kanaal": "ABC News",
+    "views": 375949,
+    "per_uur": 15383,
+    "uren_oud": 24,
+    "short": true
+   },
+   {
+    "id": "MUkS7ggUVPg",
+    "titel": "Bitcoin 41,600 Par Crash! Quantum Computer Ka Asli Sach",
+    "kanaal": "Abhishek Kar",
+    "views": 136521,
+    "per_uur": 14810,
+    "uren_oud": 9,
     "short": false
    },
    {
-    "id": "B4HvLVK1Vzc",
-    "titel": "Delimitation Voting  : बिहार में टूटने की कगार पर महागठबंधन ?क्रॉस वोटिंग के विवाद ने बढ़ाई हलचल! |",
-    "kanaal": "ABP NEWS",
-    "views": 679682,
-    "per_uur": 16125,
-    "uren_oud": 42,
+    "id": "k_1vhcxeXqo",
+    "titel": "Bitcoin Crashed Below $43,000 (Why Indian Exchange CEOs are Silent ?",
+    "kanaal": "CryptoWala",
+    "views": 167716,
+    "per_uur": 13078,
+    "uren_oud": 13,
     "short": true
    },
    {
-    "id": "YUhL3o5ew9w",
-    "titel": "BILIONER PALING SETIA",
-    "kanaal": "Deenurf",
-    "views": 392359,
-    "per_uur": 15043,
-    "uren_oud": 26,
+    "id": "6daRUiwhQac",
+    "titel": "😱💕She was his fake girlfriend!  But the billionaire’s ex was jealous #shorts #billionaireromance",
+    "kanaal": "Tales Never Told",
+    "views": 372889,
+    "per_uur": 12898,
+    "uren_oud": 29,
     "short": true
    },
    {
     "id": "C59tz5BJ1d0",
     "titel": "Miliarder Adopsi Gadis Miskin, Kekuatan Rahasianya Mengubah Segalanya! 🤯 #shorts",
     "kanaal": "Ryacm Vos",
-    "views": 563425,
-    "per_uur": 14792,
-    "uren_oud": 38,
+    "views": 575962,
+    "per_uur": 12565,
+    "uren_oud": 46,
     "short": false
    },
    {
-    "id": "BnlstAkKX20",
-    "titel": "First Trade 3rd December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
-    "kanaal": "Zee Business",
-    "views": 618306,
-    "per_uur": 14085,
-    "uren_oud": 44,
-    "short": false
+    "id": "YUhL3o5ew9w",
+    "titel": "BILIONER PALING SETIA",
+    "kanaal": "Deenurf",
+    "views": 421975,
+    "per_uur": 12472,
+    "uren_oud": 34,
+    "short": true
    },
    {
-    "id": "XbDxTl_LuZM",
-    "titel": "BREAKING: US Economy Unexpectedly Loses Jobs | Receipts LIVE",
-    "kanaal": "The Bulwark",
-    "views": 173617,
-    "per_uur": 13521,
-    "uren_oud": 13,
-    "short": false
-   },
-   {
-    "id": "isv1O-E6eGg",
-    "titel": "Alone on Christmas, a Single Billionaire Dad Sees a Poor Mom Counting Coins — Everything Shifts",
-    "kanaal": "Heartbound Justice",
-    "views": 228520,
-    "per_uur": 13316,
-    "uren_oud": 17,
-    "short": false
-   },
-   {
-    "id": "NHQtu1Wm7Bw",
-    "titel": "Economy 'closer to 1920s' than we should be comfortable with, economist warns",
-    "kanaal": "PBS NewsHour",
-    "views": 100733,
-    "per_uur": 12837,
-    "uren_oud": 8,
-    "short": false
-   },
-   {
-    "id": "gd5XTztm0lY",
-    "titel": "Both Sides Are Over Jensen Huang In the Senate",
-    "kanaal": "DeFranco News Clips",
-    "views": 425316,
-    "per_uur": 12732,
-    "uren_oud": 33,
+    "id": "_hPm--wko0s",
+    "titel": "How Billionaires Turn Black Money Into White Through Casino Poker | Chip Dumping Explained #money",
+    "kanaal": "Urban Hydha",
+    "views": 292285,
+    "per_uur": 12304,
+    "uren_oud": 24,
     "short": true
    },
    {
     "id": "QIKx2pOr-X8",
     "titel": "The Anti-Billionaire Lifestyle: A Tour of Warren Buffett’s Omaha | WSJ",
     "kanaal": "WSJ News",
-    "views": 493216,
-    "per_uur": 12720,
-    "uren_oud": 39,
+    "views": 560636,
+    "per_uur": 12050,
+    "uren_oud": 47,
     "short": false
    },
    {
-    "id": "sYa66AeO_5k",
-    "titel": "Recession kiss just crashed markets",
-    "kanaal": "Chris Norlund",
-    "views": 100393,
-    "per_uur": 12654,
-    "uren_oud": 8,
+    "id": "isv1O-E6eGg",
+    "titel": "Alone on Christmas, a Single Billionaire Dad Sees a Poor Mom Counting Coins — Everything Shifts",
+    "kanaal": "Heartbound Justice",
+    "views": 291035,
+    "per_uur": 11683,
+    "uren_oud": 25,
     "short": false
    },
    {
-    "id": "Nyzm_vwnIqM",
-    "titel": "Market Big News! Loan Vunte Must watch, Gold price Analysis, UPI Good News",
-    "kanaal": "DAY TRADER తెలుగు",
-    "views": 203173,
-    "per_uur": 12117,
-    "uren_oud": 17,
-    "short": false
-   },
-   {
-    "id": "uqSpPcGrkpA",
-    "titel": "প্রয়াত বিধায়ক মদন মিত্র #TV9Cut #Shorts",
+    "id": "tyikvuh0vKE",
+    "titel": "'পার্টিকেও বলতে পারিনি...শেষ দিকটায় খুব যন্ত্রণায় ছিল' | #TV9Cut",
     "kanaal": "TV9 Bangla",
-    "views": 270155,
-    "per_uur": 11674,
-    "uren_oud": 23,
+    "views": 283928,
+    "per_uur": 11616,
+    "uren_oud": 24,
+    "short": true
+   },
+   {
+    "id": "3yycNHR28nM",
+    "titel": "Zero Se Billionaire Tak!  Sheru Ki Zindagi Ki Sabse Dardnaak Kahani",
+    "kanaal": "Ali Raza",
+    "views": 114455,
+    "per_uur": 11553,
+    "uren_oud": 10,
+    "short": false
+   },
+   {
+    "id": "gd5XTztm0lY",
+    "titel": "Both Sides Are Over Jensen Huang In the Senate",
+    "kanaal": "DeFranco News Clips",
+    "views": 433569,
+    "per_uur": 10535,
+    "uren_oud": 41,
     "short": true
    },
    {
     "id": "rKL8U1W0IBE",
     "titel": "Bitcoin: Der Crash, auf den wir seit Monaten warten!",
     "kanaal": "HKCM",
-    "views": 160826,
-    "per_uur": 11361,
-    "uren_oud": 14,
+    "views": 229415,
+    "per_uur": 10473,
+    "uren_oud": 22,
     "short": false
    },
    {
-    "id": "8HwIkVX5Li8",
-    "titel": "인터넷 보안 붕괴? 비트코인 폭락?",
-    "kanaal": "내일은 투자왕 - 김단테",
-    "views": 474812,
-    "per_uur": 10898,
-    "uren_oud": 44,
+    "id": "uMTaCQxWAAg",
+    "titel": "Federal Reserve Interest Rate Impact on Gold | ఫెడ్ నిర్ణయంతో గోల్డ్‌లో మార్పులు! | 10TV",
+    "kanaal": "10TV News Telugu",
+    "views": 129833,
+    "per_uur": 10202,
+    "uren_oud": 13,
     "short": false
    },
    {
-    "id": "FSwxjbQrgrs",
-    "titel": "BREAKING: Fox News PANICS as Trump economy COLLAPSES",
-    "kanaal": "Pondering Politics",
-    "views": 169985,
-    "per_uur": 10591,
+    "id": "NHQtu1Wm7Bw",
+    "titel": "Economy 'closer to 1920s' than we should be comfortable with, economist warns",
+    "kanaal": "PBS NewsHour",
+    "views": 158739,
+    "per_uur": 10178,
     "uren_oud": 16,
     "short": false
    }
@@ -928,89 +922,59 @@
     "id": "1oST4qkZCZQ",
     "titel": "When You Burn Through $2.7 Billion...The Collapse of CharacterAI",
     "kanaal": "Logically Answered",
-    "views": 78562,
-    "uren_oud": 11,
-    "per_uur": 7039,
-    "keer_gewoon": 20.2,
+    "views": 94762,
+    "uren_oud": 19,
+    "per_uur": 5011,
+    "keer_gewoon": 14.9,
     "uitschieter": true
    },
    {
     "id": "T0RtxzsT9j8",
     "titel": "Japan's $63 Billion Plan to Hide Inflation",
     "kanaal": "Economics Explained",
-    "views": 240522,
-    "uren_oud": 16,
-    "per_uur": 15235,
-    "keer_gewoon": 15.2,
+    "views": 293541,
+    "uren_oud": 24,
+    "per_uur": 12471,
+    "keer_gewoon": 12.5,
     "uitschieter": true
    },
    {
     "id": "HogW-SBsYE4",
     "titel": "Volkswagen is in Serious Crisis",
     "kanaal": "ColdFusion",
-    "views": 1224816,
-    "uren_oud": 113,
-    "per_uur": 10818,
-    "keer_gewoon": 8.3,
-    "uitschieter": true
-   },
-   {
-    "id": "qV-JDd4V41k",
-    "titel": "Why Xbox is Dying",
-    "kanaal": "ColdFusion",
-    "views": 1215464,
-    "uren_oud": 163,
-    "per_uur": 7479,
-    "keer_gewoon": 5.7,
+    "views": 1242452,
+    "uren_oud": 121,
+    "per_uur": 10271,
+    "keer_gewoon": 7.9,
     "uitschieter": true
    },
    {
     "id": "-3FrLOvXHY8",
     "titel": "The Only Economic Variable That Matters (to most people)",
     "kanaal": "How Money Works",
-    "views": 480467,
-    "uren_oud": 113,
-    "per_uur": 4239,
-    "keer_gewoon": 4.9,
-    "uitschieter": true
-   },
-   {
-    "id": "Zzcr9IICcc0",
-    "titel": "Firing the CEO of Nvidia Again | 10Q Scandal",
-    "kanaal": "Meet Kevin",
-    "views": 108618,
-    "uren_oud": 9,
-    "per_uur": 12259,
-    "keer_gewoon": 4.4,
+    "views": 482843,
+    "uren_oud": 121,
+    "per_uur": 3987,
+    "keer_gewoon": 4.6,
     "uitschieter": true
    },
    {
     "id": "Z-rVf-35xZA",
     "titel": "The World's Fastest-Growing Economy Is Really Weird",
     "kanaal": "Economics Explained",
-    "views": 472436,
-    "uren_oud": 134,
-    "per_uur": 3526,
-    "keer_gewoon": 3.5,
+    "views": 475449,
+    "uren_oud": 142,
+    "per_uur": 3354,
+    "keer_gewoon": 3.4,
     "uitschieter": true
    },
    {
     "id": "21c-okOvav8",
     "titel": "Airbnb Hosts Are (Finally) Getting What They Deserve...",
     "kanaal": "Logically Answered",
-    "views": 97042,
-    "uren_oud": 88,
-    "per_uur": 1107,
-    "keer_gewoon": 3.2,
-    "uitschieter": true
-   },
-   {
-    "id": "C5YY9jr2gv0",
-    "titel": "The Economy JUST Sh*t its Pants.",
-    "kanaal": "Meet Kevin",
-    "views": 146198,
-    "uren_oud": 17,
-    "per_uur": 8534,
+    "views": 98316,
+    "uren_oud": 95,
+    "per_uur": 1030,
     "keer_gewoon": 3.1,
     "uitschieter": true
    },
@@ -1018,29 +982,39 @@
     "id": "mEjs368IjXE",
     "titel": "I’m Selling My $3M House…What Happened",
     "kanaal": "Graham Stephan",
-    "views": 500494,
-    "uren_oud": 106,
-    "per_uur": 4714,
-    "keer_gewoon": 3.0,
+    "views": 506560,
+    "uren_oud": 114,
+    "per_uur": 4447,
+    "keer_gewoon": 2.9,
     "uitschieter": true
    },
    {
-    "id": "orstkXlS7dg",
-    "titel": "wtf is happening",
+    "id": "Zzcr9IICcc0",
+    "titel": "Firing the CEO of Nvidia Again | 10Q Scandal",
     "kanaal": "Meet Kevin",
-    "views": 67630,
-    "uren_oud": 10,
-    "per_uur": 6757,
-    "keer_gewoon": 2.4,
+    "views": 127737,
+    "uren_oud": 17,
+    "per_uur": 7690,
+    "keer_gewoon": 2.8,
+    "uitschieter": true
+   },
+   {
+    "id": "C5YY9jr2gv0",
+    "titel": "The Economy JUST Sh*t its Pants.",
+    "kanaal": "Meet Kevin",
+    "views": 150694,
+    "uren_oud": 25,
+    "per_uur": 6056,
+    "keer_gewoon": 2.2,
     "uitschieter": true
    },
    {
     "id": "W3SW67r-qgk",
     "titel": "How AI Data Centers Are Causing A Shortage Of Construction Workers And Raising Prices",
     "kanaal": "CNBC",
-    "views": 475392,
-    "uren_oud": 160,
-    "per_uur": 2968,
+    "views": 480029,
+    "uren_oud": 168,
+    "per_uur": 2859,
     "keer_gewoon": 1.8,
     "uitschieter": false
    },
@@ -1048,49 +1022,49 @@
     "id": "EkH78V3b4tU",
     "titel": "NSA *JUST* Warned: Banks & Crypto are Screwed [Cryptography Breach]",
     "kanaal": "Meet Kevin",
-    "views": 173982,
-    "uren_oud": 37,
-    "per_uur": 4766,
-    "keer_gewoon": 1.7,
+    "views": 179991,
+    "uren_oud": 44,
+    "per_uur": 4067,
+    "keer_gewoon": 1.5,
     "uitschieter": false
    },
    {
     "id": "ssUZt1-YgQY",
     "titel": "Why Russia Wants to Cut Kyiv in Two | WSJ",
     "kanaal": "The Wall Street Journal",
-    "views": 176697,
-    "uren_oud": 60,
-    "per_uur": 2959,
-    "keer_gewoon": 1.5,
+    "views": 183529,
+    "uren_oud": 67,
+    "per_uur": 2721,
+    "keer_gewoon": 1.4,
+    "uitschieter": false
+   },
+   {
+    "id": "orstkXlS7dg",
+    "titel": "wtf is happening",
+    "kanaal": "Meet Kevin",
+    "views": 69457,
+    "uren_oud": 18,
+    "per_uur": 3911,
+    "keer_gewoon": 1.4,
     "uitschieter": false
    },
    {
     "id": "zzBBWzF1LVs",
     "titel": "We need to Talk about Tesla (and SpaceX).",
     "kanaal": "Meet Kevin",
-    "views": 95023,
-    "uren_oud": 27,
-    "per_uur": 3499,
-    "keer_gewoon": 1.3,
+    "views": 96983,
+    "uren_oud": 35,
+    "per_uur": 2778,
+    "keer_gewoon": 1.0,
     "uitschieter": false
    },
    {
     "id": "KTWsGgTx93c",
     "titel": "I'm SHOCKED by the Jensen Congressional Hearing.",
     "kanaal": "Meet Kevin",
-    "views": 109965,
-    "uren_oud": 33,
-    "per_uur": 3377,
-    "keer_gewoon": 1.2,
-    "uitschieter": false
-   },
-   {
-    "id": "RofloZ7-vqM",
-    "titel": "Jensen Screwed Us.",
-    "kanaal": "Meet Kevin",
-    "views": 169915,
-    "uren_oud": 61,
-    "per_uur": 2775,
+    "views": 110967,
+    "uren_oud": 40,
+    "per_uur": 2753,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -1098,29 +1072,39 @@
     "id": "zzKlEGCLXvc",
     "titel": "The Crash Is The Plan",
     "kanaal": "Andrei Jikh",
-    "views": 1535326,
-    "uren_oud": 107,
-    "per_uur": 14327,
+    "views": 1563138,
+    "uren_oud": 115,
+    "per_uur": 13603,
     "keer_gewoon": 1.0,
+    "uitschieter": false
+   },
+   {
+    "id": "RofloZ7-vqM",
+    "titel": "Jensen Screwed Us.",
+    "kanaal": "Meet Kevin",
+    "views": 170166,
+    "uren_oud": 69,
+    "per_uur": 2467,
+    "keer_gewoon": 0.9,
     "uitschieter": false
    },
    {
     "id": "EEy0N9HwZgo",
     "titel": "Jensen Testifies.",
     "kanaal": "Meet Kevin",
-    "views": 83923,
-    "uren_oud": 36,
-    "per_uur": 2304,
-    "keer_gewoon": 0.8,
+    "views": 84125,
+    "uren_oud": 44,
+    "per_uur": 1904,
+    "keer_gewoon": 0.7,
     "uitschieter": false
    },
    {
     "id": "fEd-Zo4SooU",
     "titel": "The Cult $3K Hit That Upended Watchmaking’s Boldest Brand | WSJ Coveted",
     "kanaal": "The Wall Street Journal",
-    "views": 122801,
-    "uren_oud": 108,
-    "per_uur": 1141,
+    "views": 124270,
+    "uren_oud": 115,
+    "per_uur": 1077,
     "keer_gewoon": 0.6,
     "uitschieter": false
    },
@@ -1128,29 +1112,19 @@
     "id": "UCoZt1sCgjA",
     "titel": "The First Domino *JUST* Fell.",
     "kanaal": "Meet Kevin",
-    "views": 143832,
-    "uren_oud": 89,
-    "per_uur": 1608,
-    "keer_gewoon": 0.6,
+    "views": 143919,
+    "uren_oud": 97,
+    "per_uur": 1481,
+    "keer_gewoon": 0.5,
     "uitschieter": false
    },
    {
     "id": "wLjIgUSuHrI",
     "titel": "The Stock Market & Jensen.",
     "kanaal": "Meet Kevin",
-    "views": 52600,
-    "uren_oud": 63,
-    "per_uur": 839,
-    "keer_gewoon": 0.3,
-    "uitschieter": false
-   },
-   {
-    "id": "IlTHGU-zoj8",
-    "titel": "SELL STOCKS NOW or buy",
-    "kanaal": "Meet Kevin",
-    "views": 106460,
-    "uren_oud": 110,
-    "per_uur": 969,
+    "views": 52683,
+    "uren_oud": 70,
+    "per_uur": 748,
     "keer_gewoon": 0.3,
     "uitschieter": false
    },
@@ -1158,19 +1132,9 @@
     "id": "BWfcEVgggfc",
     "titel": "Santa Green & Marvell Earnings",
     "kanaal": "Meet Kevin",
-    "views": 49383,
-    "uren_oud": 82,
-    "per_uur": 605,
-    "keer_gewoon": 0.2,
-    "uitschieter": false
-   },
-   {
-    "id": "afc4zrgEee4",
-    "titel": "We're Back.",
-    "kanaal": "Meet Kevin",
-    "views": 61723,
-    "uren_oud": 111,
-    "per_uur": 556,
+    "views": 49421,
+    "uren_oud": 89,
+    "per_uur": 553,
     "keer_gewoon": 0.2,
     "uitschieter": false
    },
@@ -1178,9 +1142,9 @@
     "id": "T9tN5Pev0PA",
     "titel": "How the Office Became One of the Worst Places to Actually Do Work",
     "kanaal": "The Wall Street Journal",
-    "views": 14245,
-    "uren_oud": 108,
-    "per_uur": 132,
+    "views": 14347,
+    "uren_oud": 116,
+    "per_uur": 124,
     "keer_gewoon": 0.1,
     "uitschieter": false
    }
@@ -2189,7 +2153,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "61 GB vrij"
+   "tekst": "60 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2204,7 +2168,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-05 15:33)"
+   "tekst": "draait nu (2026-12-05 16:03)"
   },
   {
    "naam": "Git",
@@ -2234,7 +2198,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 15:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2251,8 +2215,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-05 15:33",
-   "volgende": "2026-12-05 16:03"
+   "laatst": "2026-12-05 16:03",
+   "volgende": "2026-12-05 16:33"
   },
   "hype": {
    "aan": true,
@@ -2266,8 +2230,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-05 15:18",
-   "volgende": "2026-12-05 15:48"
+   "laatst": "2026-12-05 15:48",
+   "volgende": "2026-12-05 16:18"
   },
   "titels": {
    "aan": true,
@@ -2603,7 +2567,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 834,
+  "geheugen_mb": 850,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2782,13 +2746,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-05 15:33",
+   "tijd": "2026-12-05 16:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-05 15:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-05 16:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4936,14 +4900,14 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-05 15:35",
+  "bijgewerkt": "2026-12-05 16:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 23389102,
-    "week": 324213098,
+    "5uur": 26043523,
+    "week": 327156636,
     "per_dag": {
-     "Sat 05-12": 37345855,
+     "Sat 05-12": 40289393,
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
      "Tue 01-12": 49307922,
@@ -4954,7 +4918,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 39528,
+    "stap_kost": 39134,
     "naam": "hoofd",
     "week_reset": ""
    },
