@@ -2,16 +2,15 @@
 # ladder foodtruck 12:00 ($8 broodje, papa) -> bushalte 15:00 ($64 kaartje, iedereen rent, baas) -> pizzeria 18:00 ($512 punt, zusje + mama)
 # -> wending pandjeshuis 21:00 (jouw tv van $1 is nu $4,096 waard) -> clou taxi 21:00 (rit naar huis kost precies $4,096) -> slot + loop (morgen 9:00 weer).
 N|markt|Every day at 9 a.m. everything costs one dollar, then every price doubles every hour, so you grab a giant TV.
-KASSA|markt|One dollar! Next!
 N|foodtruck|At noon, one sandwich is already eight dollars.
-DAD|foodtruck|Eight? I'll eat the napkin.
-N|bushalte|At 3 p.m., a bus ticket costs sixty-four dollars, so the whole city runs everywhere.
+DAD|foodtruck|Eight dollars? I'll eat the napkin.
+N|bushalte|At 3 p.m., a bus ticket is sixty-four dollars, so everyone runs.
 BOSS|bushalte|Cardio is free!
-N|pizza|At 6 p.m., one slice of pizza costs five hundred and twelve dollars.
+N|pizza|At 6 p.m., one pizza slice is five hundred and twelve dollars.
 SIS|pizza|Can I have one bite?
 MOM|pizza|That's a car payment!
-N|pandjeshuis|But your one-dollar TV? At 9 p.m., it's worth four thousand and ninety-six dollars.
+N|pandjeshuis|By 9 p.m., your one-dollar TV is worth four thousand and ninety-six dollars.
 YOU|pandjeshuis|I'm rich!
-N|taxi|Then the taxi home costs exactly four thousand and ninety-six dollars.
+N|taxi|But the taxi home costs exactly four thousand and ninety-six dollars.
 YOU|taxi|Of course it does.
-N|slot|TV or taxi? Tell me before 9 a.m. tomorrow, when every price starts doubling again.
+N|slot|TV or taxi? Tomorrow at 9, every price starts doubling again.

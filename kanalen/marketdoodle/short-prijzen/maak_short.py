@@ -98,9 +98,9 @@ def schaal(bgn, naam, y, f=0.92):
 
 # ---------- tijden ----------
 def zi(tekst): return next(i for i, z in enumerate(Z) if z[2].startswith(tekst))
-I_OPEN, I_KASSA, I_NOON, I_NAP = zi("Every day"), zi("One dollar"), zi("At noon"), zi("Eight?")
+I_OPEN, I_NOON, I_NAP = zi("Every day"), zi("At noon"), zi("Eight dollars?")
 I_BUS, I_CARDIO, I_PIZZA, I_BITE, I_CAR = zi("At 3"), zi("Cardio"), zi("At 6"), zi("Can I"), zi("That's a car")
-I_TV, I_RICH, I_TAXI, I_COURSE, I_SLOT = zi("But your"), zi("I'm rich"), zi("Then the taxi"), zi("Of course"), zi("TV or taxi")
+I_TV, I_RICH, I_TAXI, I_COURSE, I_SLOT = zi("By 9"), zi("I'm rich"), zi("But the taxi"), zi("Of course"), zi("TV or taxi")
 def Zs(i): return Z[i][0] - 0.1
 T_GRAB = kw(I_OPEN, "grab", -0.1); T_8 = kw(I_NOON, "eight", -0.1); T_64 = kw(I_BUS, "sixty", -0.1); T_RUN = kw(I_BUS, "runs", -0.2)
 T_512 = kw(I_PIZZA, "five", -0.1); T_4096 = kw(I_TV, "four", -0.1); T_TAXI = kw(I_TAXI, "exactly", -0.1)
@@ -116,7 +116,7 @@ PRIJS = {"markt": ("GIANT TV", 1, 1, None), "foodtruck": ("SANDWICH", 1, 8, T_8)
 def scene(t): return SC[max(i for i in range(len(SC)) if SC[i]["t"] <= t)]
 def nu_i(t): return max((i for i, z in enumerate(Z) if z[0] - 0.05 <= t <= z[1] + 0.25), default=None)
 BOOS = ("That's a car",)
-BLIJ = ("One dollar", "Cardio", "I'm rich")
+BLIJ = ("Cardio", "I'm rich")
 def emotie(t, nu):
     if nu is None: return None
     tekst = Z[nu][2]
@@ -209,8 +209,8 @@ STAAT = set()
 def gloed(img, cx, cy, r, kl=(255, 230, 90), sterk=0.55):
     yy, xx = np.mgrid[0:int(r * 2), 0:int(r * 2)]; a = (np.clip(1 - np.sqrt((xx - r) ** 2 + (yy - r) ** 2) / r, 0, 1) ** 2 * 255 * sterk).astype(np.uint8)
     L = Image.merge("RGBA", [Image.new("L", (int(r * 2), int(r * 2)), c) for c in kl] + [Image.fromarray(a)]); img.paste(L, (int(cx - r), int(cy - r)), L)
-TV2 = ("hoek", -62, 62)                                                      # reuzen-tv met twee handen voor je vast
-def tv_box(x, y, S): sch = y - 175 * S; return (x - 128 * S, sch - 4 * S, x + 128 * S, sch + 122 * S)
+TV2 = ("hoek", -38, 38)                                                      # reuzen-tv met twee handen voor je vast
+def tv_box(x, y, S): sch = y - 175 * S; return (x - 112 * S, y - 124 * S, x + 112 * S, y - 22 * S)       # 5 dec: laag voor de buik, gezicht vrij (scènewachter)
 def tv(img, naam, x, y, S, t, hand=True, box=None):
     """grote flatscreen-tv (zwarte rand, blauw scherm met glans); in de handen of op de vloer"""
     if box is None: box = tv_box(x, y, S)
@@ -218,10 +218,11 @@ def tv(img, naam, x, y, S, t, hand=True, box=None):
     d.rounded_rectangle((box[0] + 5, box[1] + 8, box[2] + 5, box[3] + 8), int(8 * S), fill=(0, 0, 0))
     d.rounded_rectangle(box, int(8 * S), fill=(30, 30, 38), outline=INK, width=lw)
     sc_ = (box[0] + 9 * S, box[1] + 9 * S, box[2] - 9 * S, box[3] - 9 * S)
-    d.rectangle(sc_, fill=(60, 140, 230))
+    d.rectangle(sc_, fill=(28, 36, 58))                                     # 5 dec: donker scherm (blauw leek op het shirt van you: figuurwachter)
     g = (t * 0.6) % 1.4 - 0.2; gx = sc_[0] + (sc_[2] - sc_[0]) * g
-    d.polygon([(gx, sc_[1]), (gx + 30 * S, sc_[1]), (gx - 10 * S, sc_[3]), (gx - 40 * S, sc_[3])], fill=(130, 190, 250))
-    d.rectangle((sc_[0], sc_[1], sc_[0] + 2, sc_[3]), fill=(60, 140, 230))
+    gl = Image.new("RGBA", (int(sc_[2] - sc_[0]), int(sc_[3] - sc_[1])), (0, 0, 0, 0)); gd = ImageDraw.Draw(gl); o = gx - sc_[0]; hh = gl.height
+    gd.polygon([(o, 0), (o + 30 * S, 0), (o - 10 * S, hh), (o - 40 * S, hh)], fill=(120, 230, 200, 255))   # 5 dec: glans blijft binnen het scherm
+    img.paste(gl, (int(sc_[0]), int(sc_[1])), gl); d = ImageDraw.Draw(img)
     if hand:
         WACHT.plaats("tv", box, op="hand:" + naam, punt=((box[0] + box[2]) / 2, box[1] + 45 * S), voor=True)
         hs = _handen(naam, x, y, S / ps.C[naam].get("groot", 1.0), TV2); FW.vast(naam, "tv", box, [h[:2] for h in hs], marge=40)
@@ -238,7 +239,7 @@ def pizza(img, naam, hx, hy, S, t):
     w, h = 58 * S, 70 * S; box = (hx - w / 2, hy - h, hx + w / 2, hy + 8 * S)
     WACHT.plaats("pizza", box, op="hand:" + naam, punt=(hx, hy), voor=True); FW.vast(naam, "pizza", box, [(hx, hy)])
     d = ImageDraw.Draw(img); top = (hx, box[1]); l, r = (box[0], hy), (box[2], hy)
-    d.polygon([top, r, l], fill=(250, 200, 70), outline=INK); d.rounded_rectangle((box[0] - 3 * S, hy - 6 * S, box[2] + 3 * S, hy + 8 * S), int(6 * S), fill=(200, 130, 60), outline=INK)
+    d.polygon([top, r, l], fill=(255, 238, 185), outline=INK)                # 5 dec: lichte kaas (geel leek op de jurk van sis); d.rounded_rectangle((box[0] - 3 * S, hy - 6 * S, box[2] + 3 * S, hy + 8 * S), int(6 * S), fill=(200, 130, 60), outline=INK)
     for px, py in ((0.0, 0.45), (-0.18, 0.72), (0.18, 0.7)):
         cx_, cy_ = hx + px * w, box[1] + py * h * 0.95; r_ = 6 * S
         d.ellipse((cx_ - r_, cy_ - r_, cx_ + r_, cy_ + r_), fill=(200, 50, 45), outline=INK)
@@ -291,18 +292,18 @@ def figuren(n, t):
     nu = nu_i(t)
     if n in ("markt", "slot"):
         x = 360 + (14 * math.sin(t * 1.6) if n == "markt" else 0)
-        kg = "zwaai" if nu == I_KASSA else "praat" if n == "markt" and t < Z[I_KASSA][0] else "duim"
+        kg = "zwaai" if n == "markt" and t >= T_GRAB else "praat" if n == "markt" else "duim"
         return [("you", x, 1480, schaal("markt", "you", 1480, 0.85), TV2, 0.4, None),
                 ("kassa", 780, 1460, schaal("markt", "kassa", 1460, 0.85), kg, -0.5, None)]
     if n == "foodtruck":
         dg = "vast" if t >= Z[I_NAP][0] else "wijs" if t >= T_8 else None
         return [("dad", 470, 1500, schaal("foodtruck", "dad", 1500, 0.85), dg, 0.4, None)]
     if n == "bushalte":
-        t0 = SC[2]["t"]; ren = (t - t0) * 2.6
-        return [("boss", 1000 - 190 * (t - t0), 1500, schaal("bushalte", "boss", 1500, 0.85), None, -0.6, ren),
-                ("friend", 700 - 190 * (t - t0), 1470, schaal("bushalte", "friend", 1470, 0.85), None, -0.6, ren + 0.5),
-                ("you", 1250 - 190 * (t - t0), 1490, schaal("bushalte", "you", 1490, 0.85), None, -0.6, ren + 0.25)] if t >= T_RUN - 0.6 else \
-               [("boss", 1000, 1500, schaal("bushalte", "boss", 1500, 0.85), "schrik" if t >= T_64 else None, -0.4, None)]
+        t0 = T_RUN - 0.6; ren = (t - t0) * 2.6; v = 110                         # 5 dec: langzamer, de baas blijft in beeld als hij praat
+        return [("boss", 760 - v * (t - t0), 1500, schaal("bushalte", "boss", 1500, 0.85), None, -0.6, ren),
+                ("friend", 470 - v * (t - t0), 1470, schaal("bushalte", "friend", 1470, 0.85), None, -0.6, ren + 0.5),
+                ("you", 1060 - v * (t - t0), 1490, schaal("bushalte", "you", 1490, 0.85), None, -0.6, ren + 0.25)] if t >= T_RUN - 0.6 else \
+               [("boss", 760, 1500, schaal("bushalte", "boss", 1500, 0.85), "schrik" if t >= T_64 else None, -0.4, None)]
     if n == "pizza":
         sg = "wijs" if nu == I_BITE else None
         mg = ("hoek", -16, 70)
@@ -310,13 +311,13 @@ def figuren(n, t):
                 ("mom", 720, 1500, schaal("pizza", "mom", 1500, 0.85), mg, -0.5, None)]
     if n == "pandjeshuis":
         yg = "juich" if t >= Z[I_RICH][0] else "schrik" if t >= T_4096 + 0.3 else "wijs"
-        fg = "duim" if t >= T_4096 else "denk"
+        fg = "wijslinks" if t >= T_4096 else "denk"                                # wijst naar jouw tv
         return [("you", 300, 1500, schaal("pandjeshuis", "you", 1500, 0.85), yg, 0.4, None),
-                ("fdad", 800, 1470, schaal("pandjeshuis", "fdad", 1470, 0.85), fg, -0.5, None)]
+                ("fdad", 850, 1470, schaal("pandjeshuis", "fdad", 1470, 0.85), fg, -0.5, None)]
     if n == "taxi":
         yg = "facepalm" if t >= Z[I_COURSE][0] else "hoofdhanden" if t >= T_TAXI + 0.3 else None
         return [("you", 330, 1510, schaal("taxi", "you", 1510, 0.85), yg, 0.4, None),
-                ("driver", 780, 1490, schaal("taxi", "driver", 1490, 0.85), "wijs" if t < Z[I_COURSE][0] else "schouders", -0.5, None)]
+                ("driver", 780, 1490, schaal("taxi", "driver", 1490, 0.85), "wijslinks" if t < Z[I_COURSE][0] else "schouders", -0.5, None)]
     return []
 
 # ---------- camera: wijd + langzaam inzoomen ----------
@@ -353,14 +354,14 @@ def _fade(x, f=0.04):
     k = min(len(x) // 3, int(f * GSR)); x = x.copy(); x[:k] *= np.linspace(0, 1, k); x[-k:] *= np.linspace(1, 0, k); return x
 ZIE = {"giant tv": ["tv"], "one dollar": ["tekst:$1"], "eight dollars": ["tekst:$8"], "napkin": ["servet"], "bus ticket": ["tekst:BUS TICKET"],
        "sixty-four": ["tekst:$64"], "pizza": ["pizza"], "five hundred": ["tekst:$512"], "one-dollar tv": ["tv"], "four thousand": ["tekst:$4,096"],
-       "taxi": ["tekst:TAXI HOME"], "9 p.m.": ["tekst:9:00 PM"], "3 p.m.": ["tekst:3:00 PM"], "6 p.m.": ["tekst:6:00 PM"], "noon": ["tekst:12:00 PM"]}
+       "taxi": ["tekst:TAXI HOME", "tekst:TV OR TAXI?"], "9 p.m.": ["tekst:9:00 PM"], "3 p.m.": ["tekst:3:00 PM"], "6 p.m.": ["tekst:6:00 PM"], "noon": ["tekst:12:00 PM"]}
 TW = Tekstwachter(Z, ZIE, lijf=LIJF)
 from momentwachter import Momentwachter
 MW = Momentwachter(SW, {"you grab a giant tv": ["tv"], "every price doubles every hour": ["tekst:PRICES x2 EVERY HOUR"],
-                        "one dollar next": ["kassa:zwaai"], "already eight dollars": ["tekst:$8"], "i'll eat the napkin": ["servet"],
-                        "sixty-four dollars": ["tekst:$64"], "the whole city runs everywhere": ["boss:rennen"], "cardio is free": ["boss:rennen"],
-                        "one slice of pizza": ["pizza"], "five hundred and twelve dollars": ["tekst:$512"], "can i have one bite": ["sis:wijs"],
-                        "that's a car payment": ["pizza"], "your": ["tv"], "four thousand and ninety-six dollars": ["tekst:$4,096"],
+                        "already eight dollars": ["tekst:$8"], "i'll eat the napkin": ["servet"],
+                        "sixty-four dollars": ["tekst:$64"], "so everyone runs": ["boss:rennen"], "cardio is free": ["boss:rennen"],
+                        "one pizza slice": ["pizza"], "five hundred and twelve dollars": ["tekst:$512"], "can i have one bite": ["sis:wijs"],
+                        "that's a car payment": ["pizza"], "your one-dollar tv": ["tv"], "four thousand and ninety-six dollars": ["tekst:$4,096"],
                         "i'm rich": ["you:juich"], "the taxi home costs exactly": ["tekst:TAXI HOME"], "of course it does": ["you:facepalm"],
                         "tv or taxi": ["tekst:TV OR TAXI?"]})
 EIND_VRAAG = "TV OR TAXI?"; EINDTEKSTEN = set()
@@ -377,7 +378,7 @@ def frame(t):
     img = bg(bgn).copy(); WACHT.begin("v-" + bgn, t_b); GEZ.clear(); GEB.clear(); SCHERM.clear(); STAAT.clear(); FW.begin(t)
     figs = figuren(n, t_b)
     if n == "pandjeshuis":                                                  # jouw tv staat op de vloer tussen jou en de opkoper
-        Sy = schaal("pandjeshuis", "you", 1500, 0.85); tv(img, "you", 0, 0, Sy, t_b, hand=False, box=(470, 1500 - 135 * Sy, 470 + 230 * Sy, 1500 - 18 * Sy))
+        Sy = schaal("pandjeshuis", "you", 1500, 0.85); tv(img, "you", 0, 0, Sy, t_b, hand=False, box=(430, 1500 - 105 * Sy, 430 + 160 * Sy, 1500 - 18 * Sy))
     koppen = teken(img, figs, t_b, nu)
     for naam, x, y, s, g, kijk_, loop in figs:
         S = s * ps.C[naam].get("groot", 1.0)

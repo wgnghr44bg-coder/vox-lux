@@ -89,3 +89,9 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 
 ## 2026-12-05 08:45 (automaat-2) - short "What If Prices Doubled Every Hour?"
 - Uitgesteld: weekverbruik nieuw 92% (reset 11:00 NL), oud 100%; dagplan zegt start pas na 11:00 NL. Nog niets gemaakt, niets op YouTube. Verbruik-wachter start hem na de reset (publicatie 17:30).
+
+## 2026-12-05 11:52-12:35 (automaat-2, overgenomen) - short "What If Prices Doubled Every Hour?"
+- YouTube gecheckt: nog geen short voor vandaag (alleen de lange video X2XBgv2z2zY voor 17:00). Gisteren (MmwBMajcbI8) openbaar op Market Doodle.
+- Klaar in `kanalen/marketdoodle/short-prijzen`: script (13 regels, 6 nieuwe decors via ComfyUI: markt, foodtruck, bushalte, pizzeria, pandjeshuis, taxi), VOORAF.md (toppers: product + prijs in seconde 0, elk uur een nieuw getal, twist), kijkerstest 2x 8/10 (regel + gevolg goed, eerste zin duidelijk), stem (OmniVoice; uitroepen baas/mama/jij en papa's "Eight dollars?" opnieuw met Chatterbox, gekozen met kies_stem.py), stemwachter tekst + audio GOED (STEMSCRIPT.md, getallen als cijfers), woordtijden, maak_short.py: tekst/moment/figuur/scène 0 fouten, LAYOUT past.
+- Hersteld na eigen controle: tv en pizza hadden de kleur van de kleren (figuurwachter), tv bedekte de kin, handen buiten beeld (baas, opkoper), glans van de tv stak buiten het scherm.
+- GESTOPT: 5-uurslimiet nieuw 98% -> overgedragen. NOG TE DOEN: volledige render (`<omnivoice-venv>/python maak_short.py`), gelijkwachter, beeldcontrole + BEELDCONTROLE.md (met kijkerstest onder "## Verhaal"), poort, upload 17:30 + TikTok, register, log.
