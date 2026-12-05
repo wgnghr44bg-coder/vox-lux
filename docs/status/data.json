@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05 03:33",
+ "bijgewerkt": "2026-12-05 04:03",
  "kanalen": {
   "weken": [
    {
@@ -2253,7 +2253,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "68 GB vrij"
+   "tekst": "72 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2268,7 +2268,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-05 03:33)"
+   "tekst": "draait nu (2026-12-05 04:03)"
   },
   {
    "naam": "Git",
@@ -2298,7 +2298,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 03:18: alles klopt"
+   "tekst": "laatste ronde 03:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2315,8 +2315,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-05 03:33",
-   "volgende": "2026-12-05 04:03"
+   "laatst": "2026-12-05 04:03",
+   "volgende": "2026-12-05 04:33"
   },
   "hype": {
    "aan": true,
@@ -2330,8 +2330,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-05 03:18",
-   "volgende": "2026-12-05 03:48"
+   "laatst": "2026-12-05 03:48",
+   "volgende": "2026-12-05 04:18"
   },
   "titels": {
    "aan": true,
@@ -2664,9 +2664,9 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beweging en hoofdstuktitels",
+   "stem inspreken (OmniVoice)",
    "video samenvoegen (ffmpeg)",
-   "stem inspreken (OmniVoice)"
+   "16mm-look"
   ],
   "eind": null
  },
@@ -2680,16 +2680,16 @@
    "stap": 4
   },
   {
-   "naam": "beweging en hoofdstuktitels",
-   "stap": 4
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
   },
   {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
+   "naam": "16mm-look",
+   "stap": 4
   }
  ],
  "videokaart": {
@@ -2867,7 +2867,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-05 03:33",
+   "tijd": "2026-12-05 04:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4458,10 +4458,10 @@
     true,
     true,
     true,
-    false,
+    true,
     false
    ],
-   "gereed": 60,
+   "gereed": 80,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -5026,12 +5026,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-05 03:34",
+  "bijgewerkt": "2026-12-05 04:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 17286564,
-    "week": 315335164,
+    "5uur": 14022847,
+    "week": 315370414,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
@@ -5039,12 +5039,12 @@
      "Fri 04-12": 40783719,
      "Sat 28-11": 30373190,
      "Wed 02-12": 26478897,
-     "Sat 05-12": 8707782,
+     "Sat 05-12": 8743032,
      "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 36677,
+    "stap_kost": 36676,
     "naam": "hoofd",
     "week_reset": ""
    },
