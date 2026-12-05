@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05 12:33",
+ "bijgewerkt": "2026-12-05 13:03",
  "kanalen": {
   "weken": [
    {
@@ -2181,7 +2181,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "60 GB vrij"
+   "tekst": "62 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2196,7 +2196,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-05 12:33)"
+   "tekst": "draait nu (2026-12-05 13:03)"
   },
   {
    "naam": "Git",
@@ -2225,8 +2225,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": true,
-   "tekst": "laatste ronde 12:19: alles klopt"
+   "ok": false,
+   "tekst": "laatste ronde 12:48: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2243,8 +2243,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-05 12:33",
-   "volgende": "2026-12-05 13:03"
+   "laatst": "2026-12-05 13:03",
+   "volgende": "2026-12-05 13:33"
   },
   "hype": {
    "aan": true,
@@ -2258,8 +2258,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-05 12:18",
-   "volgende": "2026-12-05 12:48"
+   "laatst": "2026-12-05 12:48",
+   "volgende": "2026-12-05 13:18"
   },
   "titels": {
    "aan": true,
@@ -2561,12 +2561,12 @@
   "geplande": 3,
   "runs": {
    "goed": 3,
-   "totaal": 19,
-   "procent": 16
+   "totaal": 20,
+   "procent": 15
   },
-  "fouten": 2,
+  "fouten": 3,
   "zelfcontrole": {
-   "goed": 13,
+   "goed": 12,
    "totaal": 14
   }
  },
@@ -2594,7 +2594,7 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 24,
+  "bezig_procent": 25,
   "geheugen_mb": 770,
   "totaal_mb": 8192
  },
@@ -2682,12 +2682,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-05 05:07",
-   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-05 05:08",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
    "fout": true,
@@ -2764,28 +2758,33 @@
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-05 12:48",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-05 11:36",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "tijd": "2026-12-05 12:48",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
    "klaar": false
   },
   {
-   "tijd": "2026-12-05 12:33",
+   "tijd": "2026-12-05 13:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-05 13:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 12:48: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-04 07:34",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-04 07:50",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
@@ -2825,6 +2824,12 @@
   {
    "tijd": "2026-12-05 05:23",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-05 11:36",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -4923,25 +4928,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-05 12:35",
+  "bijgewerkt": "2026-12-05 13:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 18795783,
-    "week": 322390601,
+    "5uur": 18486351,
+    "week": 321198153,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
-     "Sat 05-12": 29190786,
+     "Sat 05-12": 29301697,
      "Tue 01-12": 49307922,
      "Fri 04-12": 40783719,
-     "Sat 28-11": 16945622,
+     "Sat 28-11": 15642263,
      "Wed 02-12": 26478897,
      "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 43031,
+    "stap_kost": 42798,
     "naam": "hoofd",
     "week_reset": ""
    },
