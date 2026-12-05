@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05 01:33",
+ "bijgewerkt": "2026-12-05 02:03",
  "kanalen": {
   "weken": [
    {
@@ -2268,7 +2268,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-05 01:33)"
+   "tekst": "draait nu (2026-12-05 02:03)"
   },
   {
    "naam": "Git",
@@ -2298,7 +2298,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 01:18: alles klopt"
+   "tekst": "laatste ronde 01:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2315,8 +2315,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-05 01:33",
-   "volgende": "2026-12-05 02:03"
+   "laatst": "2026-12-05 02:03",
+   "volgende": "2026-12-05 02:33"
   },
   "hype": {
    "aan": true,
@@ -2330,8 +2330,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-05 01:18",
-   "volgende": "2026-12-05 01:48"
+   "laatst": "2026-12-05 01:48",
+   "volgende": "2026-12-05 02:18"
   },
   "titels": {
    "aan": true,
@@ -2664,9 +2664,8 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "stem inspreken (OmniVoice)",
-   "video samenvoegen (ffmpeg)",
-   "beweging en hoofdstuktitels"
+   "beweging en hoofdstuktitels",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2680,21 +2679,17 @@
    "stap": 4
   },
   {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
+   "naam": "beweging en hoofdstuktitels",
+   "stap": 4
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
-  },
-  {
-   "naam": "beweging en hoofdstuktitels",
-   "stap": 4
   }
  ],
  "videokaart": {
-  "bezig_procent": 19,
-  "geheugen_mb": 2152,
+  "bezig_procent": 1,
+  "geheugen_mb": 810,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2734,7 +2729,7 @@
    "ok": true
   }
  ],
- "gpu_slot": true,
+ "gpu_slot": false,
  "week": [
   {
    "datum": "2026-12-05",
@@ -2867,7 +2862,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-05 01:33",
+   "tijd": "2026-12-05 02:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -5026,12 +5021,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-05 01:35",
+  "bijgewerkt": "2026-12-05 02:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 16614205,
-    "week": 313377892,
+    "5uur": 17031362,
+    "week": 314614539,
     "per_dag": {
      "Thu 03-12": 39098058,
      "Sun 29-11": 51911589,
@@ -5039,12 +5034,12 @@
      "Fri 04-12": 40783719,
      "Sat 28-11": 31685547,
      "Wed 02-12": 26478897,
-     "Sat 05-12": 5438153,
+     "Sat 05-12": 6674799,
      "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 35727,
+    "stap_kost": 36199,
     "naam": "hoofd",
     "week_reset": ""
    },
