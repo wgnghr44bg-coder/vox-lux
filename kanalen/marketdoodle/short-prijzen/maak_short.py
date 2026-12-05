@@ -438,6 +438,11 @@ def luidheid_herstel(mp4):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-c:v", "copy", "-af", f"volume={g:.2f}dB,alimiter=limit=0.8:level=false",
                         "-ar", "48000", "-c:a", "aac", "-b:a", "160k", str(tmp)], check=True)
         os.replace(tmp, mp4); li, pk = luidheid(mp4); print(f"LUIDHEID na versterken: {li:.1f} LUFS, piek {pk:.1f} dB")
+    if pk > -0.9:                                          # 5 dec: AAC liet de piek na versterken weer stijgen (-0,3 dB): nog een keer strenger begrenzen
+        tmp = mp4.with_name(mp4.stem + "-tmp.mp4")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-c:v", "copy", "-af", "alimiter=limit=0.7:level=false",
+                        "-ar", "48000", "-c:a", "aac", "-b:a", "160k", str(tmp)], check=True)
+        os.replace(tmp, mp4); li, pk = luidheid(mp4); print(f"LUIDHEID na tweede limiter: {li:.1f} LUFS, piek {pk:.1f} dB")
 def momenten(mp4):
     """momenten.jpg: één beeld per gecontroleerd zinsdeel, precies op het spreekmoment (zelf nakijken)"""
     rs = sorted((r for r in MW.ramen if r["a"] is not None and not all(e.startswith("!") for e in r["eisen"])), key=lambda r: r["a"])
