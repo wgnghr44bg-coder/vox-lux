@@ -25,6 +25,11 @@ LIJST = [
     "9. Gezicht past bij de stem: juichen = blije wijd open lachmond, boos = boze wenkbrauwen, schrikken = open mond; geen rustig gezicht bij een enthousiaste stem (4 dec kermis).",
     "10. Mond en beeld lopen gelijk met de stem (mond open als iemand praat, dicht in de stilte); niet een halve seconde achter (Godot: eerste 15 opwarmbeelden overslaan).",
 ]
+VERHAAL = [   # eigenaar 5 dec 2026 over de zee-short: "wat er nu staat is raar" - de regel werd nergens uitgelegd
+    "V1. Regel EN gevolg staan samen in de eerste zin (binnen 3 s): wat mag niet/moet, en wat er dan gebeurt (\"if you look at the sea, the sea comes closer\"), niet alleen \"nobody may look at the sea\".",
+    "V2. Een kijker die niets weet snapt na 3 s WAAROM de mensen doen wat ze doen; alles wat daarna gebeurt volgt logisch uit die regel.",
+    "V3. Niets raars dat niet uitgelegd wordt (bord, teller, stijgend water...): elk ding in beeld heeft een reden die je hoort of ziet.",
+]
 KOP = "| t (s) | blad | wat zie ik | uitslag |\n|---|---|---|---|\n"
 
 
@@ -57,7 +62,8 @@ def maak(video, map_, elke=1.5):
         rijen += [f"| {t:.1f} | {naam} | ? | ? |" for t in groep]
     for p in d.glob("_t*.png"): p.unlink()
     md = (f"# BEELDCONTROLE {Path(video).name}\n\n**? fouten**\n\nLoop bij ELK beeld deze lijst af (per figuur, niet in één oogopslag):\n"
-          + "\n".join("- " + x for x in LIJST) + "\n\nUitslag per beeld: `OK` of `FOUT: <wat>`.\n\n" + KOP + "\n".join(rijen) + "\n")
+          + "\n".join("- " + x for x in LIJST) + "\n\n## Verhaal (lees het script als een kijker die NIETS weet)\n" + "\n".join("- " + x + " -> ?" for x in VERHAAL)
+          + "\nZijn alle drie JA: zet hier op een eigen regel `VERHAAL: GOED`. Anders: script herschrijven, stem en beeld opnieuw.\n\nUitslag per beeld: `OK` of `FOUT: <wat>`.\n\n" + KOP + "\n".join(rijen) + "\n")
     (m / "BEELDCONTROLE.md").write_text(md, encoding="utf-8")
     print(f"{len(tijden)} beelden op {(len(tijden) + 3) // 4} bladen in {d}; vul BEELDCONTROLE.md in")
 
@@ -72,6 +78,8 @@ def check(map_, video=None, log=None):
     r = re.search(r"\*\*(\d+) fout", tekst)
     if not r: fout.append("BEELDCONTROLE.md: bovenaan staat geen **0 fouten** (nog niet ingevuld?)")
     elif int(r.group(1)): fout.append(f"BEELDCONTROLE: {r.group(1)} fouten")
+    if "## Verhaal" in tekst and not re.search(r"^VERHAAL: GOED", tekst, re.M):
+        fout.append("VERHAAL: niet goedgekeurd (V1-V3: regel + gevolg in de eerste zin, logisch, niets onverklaard)")
     rij = [l for l in tekst.splitlines() if re.match(r"\|\s*[\d.]+\s*\|\s*blad_", l)]
     if not rij: fout.append("BEELDCONTROLE.md: geen beelden in de tabel")
     for l in rij:
