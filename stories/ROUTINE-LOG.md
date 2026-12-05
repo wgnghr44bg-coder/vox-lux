@@ -637,3 +637,9 @@ ValueError: empty separator)
 - 2026-12-05 05:14 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
 - 2026-12-05 05:22 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
 - 2026-12-05 05:23 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
+- 2026-12-05 05:24 bewaker: keten gestart voor troje
+- 2026-12-05 05:24 routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)
+- 2026-12-05 05:29 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
+- 2026-12-05 08:00 nieuwswacht: GROOT Bitcoin (2026-12-05) LANG: Bitcoin faces a race against time to prepare for quantum threat -> BlackswanVault: Short + lange video? (eigenaar beslist)
+- 2026-12-05 08:00 nieuwswacht: GROOT Bitcoin (2026-12-05): Bitcoin sell-off tests Trump Media’s new $200 million loan -> BlackswanVault: Short? (eigenaar beslist)
+- 2026-12-05 11:36 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
