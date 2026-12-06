@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06 06:03",
+ "bijgewerkt": "2026-12-06 06:33",
  "kanalen": {
   "weken": [
    {
@@ -1884,19 +1884,13 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "Video bouwen",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
+    "detail": "Controles",
     "soort": "nu"
    }
   ],
   "daarna": [
-   {
-    "wanneer": "na Blackbeard",
-    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-    "map": "troje",
-    "detail": "keten maakt de video voor do 17-12 21:00"
-   },
    {
     "wanneer": "na Troje",
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
@@ -2164,7 +2158,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "62 GB vrij"
+   "tekst": "59 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2179,7 +2173,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-06 06:03)"
+   "tekst": "draait nu (2026-12-06 06:33)"
   },
   {
    "naam": "Git",
@@ -2209,7 +2203,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 05:48: alles klopt"
+   "tekst": "laatste ronde 06:19: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2226,8 +2220,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-06 06:03",
-   "volgende": "2026-12-06 06:33"
+   "laatst": "2026-12-06 06:33",
+   "volgende": "2026-12-06 07:03"
   },
   "hype": {
    "aan": true,
@@ -2236,13 +2230,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-06 05:10",
-   "volgende": "2026-12-06 06:10"
+   "laatst": "2026-12-06 06:10",
+   "volgende": "2026-12-06 07:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-06 05:48",
-   "volgende": "2026-12-06 06:18"
+   "laatst": "2026-12-06 06:18",
+   "volgende": "2026-12-06 06:48"
   },
   "titels": {
    "aan": true,
@@ -2562,23 +2556,26 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": 5,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
+  "map": "troje",
+  "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+  "datum": "2026-12-17",
+  "thumb": "thumbs/troje.jpg",
+  "stap": 5,
+  "stapnaam": "Controles",
   "voortgang": null,
-  "detail": "bezig",
+  "detail": "",
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "16mm-look",
+   "kwaliteitscontrole",
    "video samenvoegen (ffmpeg)"
   ],
-  "eind": null
+  "eind": {
+   "klaar": "2026-12-06 06:40",
+   "youtube": "2026-12-06 07:00"
+  }
  },
  "nu_bezig": [
   {
@@ -2590,8 +2587,8 @@
    "stap": 4
   },
   {
-   "naam": "16mm-look",
-   "stap": 4
+   "naam": "kwaliteitscontrole",
+   "stap": 5
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
@@ -2773,7 +2770,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-06 06:03",
+   "tijd": "2026-12-06 06:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4910,7 +4907,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-06 06:07",
+  "bijgewerkt": "2026-12-06 06:35",
   "accounts": [
    {
     "account": "hoofd",
