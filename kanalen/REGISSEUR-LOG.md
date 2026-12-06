@@ -71,3 +71,14 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 - **How Is That Possible?:** short 19:00 statische schok (nieuwe vorm). Sneeuwstorm 6 views/31 u, 3 AM 0/60 u: nog steeds bijna niets.
 - **Sleep Archives:** niets; Pearl Harbor zo 6 dec en Scott do 10 dec ingepland (API).
 - **Controles:** alle openbare uploads 2-4 dec op het goede kanaal, titels zonder #, korte beschrijving met hashtags, geen dubbele. AI-label niet leesbaar via de API (bekend).
+
+
+## 2026-12-06 07:43-08:20 (ochtendrun, account nieuw)
+- **Verbruik:** nieuw 5-uur 3%, week 34% (reset za 12 dec 11:00 NL); oud week 100% (reset vandaag 22:00). Alles past, niets overgeslagen.
+- **Market Doodle:** short 14:00 "What If Your Phone Battery Was Your Life? 🔋". Ask Studio: nr. 1 "Every Store Free for 1 Hour", maar dat lijkt te veel op de prijzen-short van gisteren, dus Studio's nr. 2 gekozen. Prijzen-short 1.312 in 14 u, salaris-lang 4 in 15 u (jong). Zwak: Buffett-short Dep9ATUJTA0 358 in 63 u (Studio: 52,5% bleef kijken, "1965" = te ver weg, daling 0:05-0:16) → hernoemd. Geen fouten.
+- **BlackswanVault:** lang 17:00 Buffett/Berkshire (week: 2e lange = max; hype Buffett-zoon groeit hard) + short 18:00 Jensen (inhalen van 5 dec, eenvoudiger eerste zin; reserve Bitcoin/AI-encryptie). LET OP: 4 en 5 dec geen short online (Musk + Jensen mislukt). Studio niet bereikbaar.
+- **Odd Little Towns:** short 17:00 "In this town, I disappear when I stop moving" (winnaar-formule; hype "only visible when you move" 3,6 mln). Zee2 3 views in 15 u (jong). Lange GTA-video 5 dec mislukt, bewaard voor za 12 dec. Studio niet bereikbaar.
+- **How:** staat stil (eigenaar 5 dec), niets gepland.
+- **Sleep Archives:** Pearl Harbor 7v6ibNyBaRw vanavond 21:00 en Scott do 10 dec ingepland (API). Planning ongewijzigd.
+- **Ask Studio:** werkt alleen nog in Chrome "Browser 1" voor Market Doodle (authuser 0/2) en How (authuser 1). BlackswanVault, Sleep en Odd Towns geven "Je kunt deze pagina niet bekijken" op elk authuser-nummer; Browser 2-5 zijn niet ingelogd op YouTube. Eigenaar moet die accounts in Browser 1 opnieuw toevoegen.
+- **Controles:** alle uploads van 5-6 dec op het goede kanaal, openbaar op tijd, thumbnail, geen # in titels, korte beschrijving; geen dubbele (zee v1 privé = bewust). Oudere lange video's (Swan 28-30 nov, oude Sleep) hebben nog te lange beschrijvingen: niet aangepast (niet van gisteren/vandaag). AI-label niet leesbaar via de API (bekend).

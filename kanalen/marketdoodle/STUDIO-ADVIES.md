@@ -38,6 +38,7 @@ In Chrome: `https://studio.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw?authuser
 11. **Geen geld-short na geld-short: wissel af met games, krachten of gekke wetenschap; de "jij" doet iets (actie), niet alleen iets zien.** Bankrekening 62,9% bleef kijken maar 311 weergaven na 15 u; Card Never Declined 60,3% en 1.605. Geen harde zoemer (klacht bij $1/seconde) (Studio 2 dec, regisseur).
 
 12. **Short nooit openen met een jaartal of geschiedenis ("It's 1965..."); open met een herkenbare scène van nu met het getal/woord al in beeld.** Buffett-short: 81,4% bekeken (ver boven normaal) maar maar 50,5% bleef kijken en 126 weergaven in 15 u; de kijker denkt 'geschiedenisles' (Ask Studio 4 dec).
+13. **Studio kent onze vorige dagen niet: kies nooit twee dagen na elkaar hetzelfde soort onderwerp** (6 dec: Studio wilde "Every Store Free for 1 Hour" direct na "Prices Doubled Every Hour" (ook gratis om 9:00); regisseur nam Studio's nr. 2). Bij geld-shorts: bekende naam van NU (Nvidia) in plaats van een jaartal (Buffett 1965: 52,5% bleef kijken, daling 0:05-0:16).
 
 ## Volgende onderwerpen (Studio)
 De automaat kiest hier bovenaan en streept af wat gemaakt is. De eerste zin leest nooit letterlijk de titel voor, maar laat wél meteen de kern van het onderwerp zien (ronde 28 nov nacht).

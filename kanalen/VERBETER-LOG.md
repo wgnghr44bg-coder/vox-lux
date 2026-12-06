@@ -2,6 +2,9 @@
 
 De regisseur zet hier elke wissel (oud -> nieuw, reden, Studio-advies) en na 48 uur of het hielp. Nieuwste bovenaan.
 
+## 2026-12-06 (regisseur, Ask Studio Market Doodle)
+- **Market Doodle, short Dep9ATUJTA0** (358 weergaven na 63 u; andere shorts 1.100-1.600): "What If You Gave Warren Buffett $1,000 in 1965? 📈" → **"How $1,000 Became $55 Million Without Selling 📈"**. Reden (Studio): maar 52,5% bleef kijken (toppers 60-69%), "1965" en een textielfabriek = rekenen en geschiedenis vóór je iets voelt; gestage daling 0:05-0:16 bij het opnoemen van jaren. Feit: Berkshire per aandeel 1965-2024 ±5,5 mln % → $1.000 ≈ $55 mln. Na 48 u nakijken.
+
 ## 2026-12-04 (regisseur, Ask Studio + niche-toppers)
 - **How Is That Possible?, Short KUGaL5crLcE** (1 weergave na 60 u; gem. 5 s van 47 s): "Why Are Yellow Traffic Lights So Short?" → **"Why Yellow Lights Feel Too Short (It's On Purpose)"** (50 tekens, alleen titel). Studio: nieuw kanaal zonder kijkgeschiedenis + algemene "Why are..."-vraag; het sterke haakje (dilemma zone: niet kunnen stoppen én niet door kunnen rijden) staat niet in de titel. Studio-titel "The 3-Second Traffic Light Rule..." niet gebruikt: geel duurt 3-6 s, klopt niet. Toppers (`kanalen/geldverhaal/vergelijk/2026-12-04-KUGaL5crLcE`): "Why Are Yellow Lights So Short? #funfact" 577k (58 s, kanaal 1,44 mln, zelfde 1960-GM-verhaal als wij): onderwerp en lengte zijn dus niet het probleem; verschil = kanaalgrootte en onze eerste seconden (kijkers weg na 5 s). Les: zie How Vaste lessen 5.
 - **Na 48 u (van 2-3 dec):** $700B-Short _Te7gcc9RAs 4 → 13 (hielp een beetje); Plane Windows tX7_kA4F7IA 0 → 0 (hielp niet); Harvard lang T8SutKp3Ao8 0 → 0 (hielp niet); Santa 6zCv4d0bcdM 7 → 11 (hielp niet).
