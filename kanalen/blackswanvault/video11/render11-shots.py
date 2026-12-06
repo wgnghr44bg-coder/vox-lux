@@ -30,7 +30,7 @@ SHOTS = [
  # --- h2 ---
  (ZR(23) - 0.15, fasen(F("looms", (1.0, 1.12), 0.6, grijs=True), [(23, KAP(2, "The dumbest stock")), (24, ON("Early 1960s: a struggling textile company in New England"))])),
  (ZR(25) - 0.15, fasen(F("mill", (1.0, 1.1), 0.55), [(25, ON("Losing the fight against cheaper rivals (illustration: an old New Bedford mill)"))])),
- (ZR(26) - 0.15, fasen(F("certificaat", (1.0, 1.12), 0.55), [(26, GR("UNDER $8", "per share", ORANJE, 190)), (27, GR("1965", "Buffett takes control", WIT, 200)), (28, ON('Later: "the dumbest stock I ever bought"'))])),
+ (ZR(26) - 0.15, fasen(F("certificaat", (1.0, 1.12), 0.55), [(26, EN(GR("UNDER $8", "per share", ORANJE, 190), ST("ILLUSTRATION: AN OLD STOCK CERTIFICATE", DONKER))), (27, GR("1965", "Buffett takes control", WIT, 200)), (28, ON('Later: "the dumbest stock I ever bought"'))])),
  (ZR(29) - 0.15, fasen(F("geico", (1.0, 1.1), 0.55), [(29, ON("He turned it into something else")), (30, LT("INSURANCE", "premiums come in long before claims are paid"))])),
  (ZR(31) - 0.15, fasen(F("bnsf", (1.0, 1.12), 0.55), [(31, ON("Whole businesses, and big pieces of famous ones")), (32, LT("RAILROADS", "BNSF"))])),
  (ZR(32) + 1.0, fasen(F("sees", (1.0, 1.1), 0.55), [(32, LT("CANDY", "See's Candies"))])),
@@ -41,10 +41,10 @@ SHOTS = [
  (ZR(38) - 0.15, fasen(F("edmonton", (1.0, 1.1), 0.6), [(38, LT("EDMONTON, CANADA", "where Abel grew up")), (39, ON("He started as an accountant"))])),
  (ZR(40) - 0.15, fasen(F("omaha3", (1.08, 1.0), 0.55, pan=(0.6, 0.5, 0.4, 0.5)), [(40, LT("BERKSHIRE HATHAWAY ENERGY", "power plants and power lines")), (41, ON("Buffett picked him as successor years ago"))])),
  (ZR(42) - 0.15, koersgrafiek("brkb", "2025-12-31", "2026-12-04", "BERKSHIRE (CLASS B) IN 2026", "Daily close in US dollars, Dec. 31, 2025 to Dec. 4, 2026", YB,
-                              markers=[("2026-01-02", "Abel CEO")], labels=[("2026-12-04", 1700, 330, "+15.8%", GROEN)], teken=0.85, kleur=GROEN, eind_label=False)),
+                              markers=[("2026-01-02", "Abel CEO")], labels=[("2026-12-04", 1700, 800, "+15.8%", GROEN)], teken=0.85, kleur=GROEN, eind_label=False)),
  (ZR(43) + 2.5, balken([("Berkshire B", 15.8), ("S&P 500", 6.6)], "2026 SO FAR", "Change from Dec. 31, 2025 to Dec. 4, 2026, percent", YB,
                        lambda v: f"+{v:.1f}%", [43.6, 44], hl=0, kleur=GROEN, schaal=18)),
- (ZR(45) - 0.15, fasen(F("kuvisit", (1.0, 1.08), 0.55), [(45, ON("One difference nobody can change")), (46, ON("60 years of trust in one man"))])),
+ (ZR(45) - 0.15, fasen(portret("kuvisit", 0.7), [(45, ON("One difference nobody can change")), (46, ON("60 years of trust in one man"))])),
  (ZR(47) - 0.15, fasen(F("omaha2", (1.08, 1.0), 0.5, pan=(0.6, 0.5, 0.4, 0.5)), [(47, ON("Now they have to trust another one"))])),
  # --- h4 ---
  (ZR(48) - 0.15, fasen(F("geld2", (1.0, 1.1), 0.5), [(48, KAP(4, "The cash pile")), (49, GR("$350 BILLION+", "cash and short-term investments, Sept. 30", ORANJE, 150))])),
@@ -55,7 +55,7 @@ SHOTS = [
  # --- h5 ---
  (ZR(61) - 0.15, fasen(F("huis", (1.0, 1.1), 0.6), [(61, KAP(5, "Buffett's fortune")), (61.4, ON("Buffett's house in Omaha")), (62, GR("~$156 BILLION", "his Berkshire stock", ORANJE, 150))])),
  (ZR(63) - 0.15, fasen(F("westomaha", (1.0, 1.1), 0.5, pan=(0.5, 0.4, 0.5, 0.6)), [(63, GR("GIVEN AWAY", "almost all of it", WIT, 160)), (64, ON("July letter: to four family foundations")), (65, GR("BY END OF 2034", None, ORANJE, 150))])),
- (ZR(66) - 0.15, fasen(F("gatesbuffett", (1.0, 1.08), 0.55), [(66, ON("Foundations run by Susan, Howard and Peter")), (67, ON("They steer the money, they don't keep it"))])),
+ (ZR(66) - 0.15, fasen(F("omaha5", (1.0, 1.1), 0.55), [(66, ON("Foundations run by Susan, Howard and Peter")), (67, ON("They steer the money, they don't keep it"))])),
  (ZR(68) - 0.15, fasen(F("geld2", (1.08, 1.0), 0.5, pan=(0.6, 0.5, 0.4, 0.5)), [(68, ON("He started giving before he died")), (69, GR("~$5.5 BILLION", "in shares, mid-November", ORANJE, 150))])),
  (ZR(70) - 0.15, fasen(F("nyse2", (1.08, 1.0), 0.45, pan=(0.6, 0.5, 0.4, 0.5)), [(70, GR("VOTING POWER", None, WIT, 150)), (71, ON("Slowly spreads out as shares are given away"))])),
  # --- h6 ---
@@ -66,9 +66,9 @@ SHOTS = [
  # --- h7 ---
  (ZR(80) - 0.15, fasen(F("applepark", (1.0, 1.1), 0.55), [(80, KAP(7, "The famous stocks")), (81, ON("Abel's first shareholder letter: four names")), (82, LT("APPLE", "holding"))])),
  (ZR(82) + 0.9, fasen(F("coke", (1.0, 1.1), 0.55), [(82, LT("AMERICAN EXPRESS · COCA-COLA · MOODY'S", "holdings"))])),
- (ZR(83) - 0.15, fasen(F("nyse", (1.08, 1.0), 0.5, pan=(0.6, 0.5, 0.4, 0.5), grijs=True), [(83, GR("FOR DECADES", "little trading, Abel said", WIT, 150)), (84, ON("For now: Buffett's portfolio"))])),
+ (ZR(83) - 0.15, fasen(F("nyse", (1.08, 1.0), 0.5, pan=(0.6, 0.5, 0.4, 0.5), grijs=True), [(83, LAAG("FOR DECADES", "little trading, Abel said", WIT, 120)), (84, ON("For now: Buffett's portfolio"))])),
  # --- h8 ---
- (ZR(85) - 0.15, lijst("westomaha", "What to watch", [(86, "1. Annual report, end of February"), (88, "2. A big deal"), (90, "3. A dividend")])),
+ (ZR(85) - 0.15, lijst("westomaha", "What to watch", [(85.2, "1. Annual report, end of February"), (85.45, "2. A big deal"), (85.7, "3. A dividend")])),
  (ZR(87) - 0.15, fasen(F("kiewit", (1.08, 1.0), 0.5, pan=(0.5, 0.4, 0.5, 0.6)), [(87, ON("Buybacks? How much cash is still waiting?"))])),
  (ZR(89) - 0.15, fasen(F("bnsf", (1.08, 1.0), 0.5, pan=(0.6, 0.5, 0.4, 0.5)), [(89, ON("Spending the cash: the clearest sign of who he is"))])),
  (ZR(91) - 0.15, fasen(F("omaha3", (1.0, 1.08), 0.5, grijs=True), [(91, GR("END OF AN ERA?", "if Berkshire ever pays a dividend again", WIT, 140))])),
