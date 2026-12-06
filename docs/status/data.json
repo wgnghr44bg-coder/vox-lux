@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06 23:03",
+ "bijgewerkt": "2026-12-06 23:33",
  "kanalen": {
   "weken": [
    {
@@ -1731,7 +1731,7 @@
    {
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
-    "detail": "Beelden maken · 99%",
+    "detail": "Beelden maken · 63%",
     "soort": "nu"
    }
   ],
@@ -1995,8 +1995,8 @@
   },
   {
    "naam": "Schijfruimte C:",
-   "ok": true,
-   "tekst": "41 GB vrij"
+   "ok": false,
+   "tekst": "30 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2011,7 +2011,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-06 23:03)"
+   "tekst": "draait nu (2026-12-06 23:33)"
   },
   {
    "naam": "Git",
@@ -2041,7 +2041,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 22:48: alles klopt"
+   "tekst": "laatste ronde 23:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2058,8 +2058,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-06 23:03",
-   "volgende": "2026-12-06 23:33"
+   "laatst": "2026-12-06 23:33",
+   "volgende": "2026-12-07 00:03"
   },
   "hype": {
    "aan": true,
@@ -2068,18 +2068,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-06 22:10",
-   "volgende": "2026-12-06 23:10"
+   "laatst": "2026-12-06 23:10",
+   "volgende": "2026-12-07 00:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-06 22:48",
-   "volgende": "2026-12-06 23:18"
+   "laatst": "2026-12-06 23:18",
+   "volgende": "2026-12-06 23:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-06 21:25",
-   "volgende": "2026-12-06 23:25"
+   "laatst": "2026-12-06 23:25",
+   "volgende": "2026-12-07 01:25"
   }
  },
  "kanaal": {
@@ -2122,7 +2122,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 2,
+    "views": 4,
     "verwerkt": "processed"
    },
    {
@@ -2346,14 +2346,14 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1647,
+    "views": 1646,
     "uren": 343
    },
    {
     "id": "KU6eoe5vy-U",
     "titel": "The First Thanksgiving, Plymouth 1621 | History for Sleep",
     "duur": "2:06:10",
-    "views": 134,
+    "views": 133,
     "uren": 38
    },
    {
@@ -2384,9 +2384,9 @@
    "totaal": 19,
    "procent": 16
   },
-  "fouten": 2,
+  "fouten": 3,
   "zelfcontrole": {
-   "goed": 12,
+   "goed": 11,
    "totaal": 14
   }
  },
@@ -2407,12 +2407,13 @@
   "thumb": "",
   "stap": 2,
   "stapnaam": "Beelden maken",
-  "voortgang": 99,
-  "detail": "89 van 89 beelden",
+  "voortgang": 63,
+  "detail": "56 van 89 beelden",
   "taken": [
    "routine zonder Claude",
    "beeldcontrole (Qwen2.5-VL + CLIP)",
-   "stem inspreken (OmniVoice)"
+   "stem inspreken (OmniVoice)",
+   "beelden maken (ComfyUI)"
   ],
   "eind": null
  },
@@ -2428,11 +2429,15 @@
   {
    "naam": "stem inspreken (OmniVoice)",
    "stap": -1
+  },
+  {
+   "naam": "beelden maken (ComfyUI)",
+   "stap": 2
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 585,
+  "bezig_procent": 3,
+  "geheugen_mb": 4525,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2605,12 +2610,17 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-06 23:03",
+   "tijd": "2026-12-06 23:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 30 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-06 23:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-06 23:03",
+   "tijd": "2026-12-06 23:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -3464,11 +3474,11 @@
    "stappen": [
     true,
     false,
-    true,
+    false,
     false,
     false
    ],
-   "gereed": 40,
+   "gereed": 20,
    "thumb": ""
   },
   {
@@ -4573,7 +4583,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-06 21:25",
+  "bijgewerkt": "2026-12-06 23:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -4752,43 +4762,43 @@
     "bekeken": "2026-12-03"
    }
   ],
-  "model": "niet nodig"
+  "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-06 23:04",
+  "bijgewerkt": "2026-12-06 23:40",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 11145290,
-    "week": 321959711,
+    "5uur": 10064542,
+    "week": 320973686,
     "per_dag": {
      "Sat 05-12": 54871903,
-     "Sun 06-12": 38050508,
+     "Sun 06-12": 38152702,
      "Thu 03-12": 39098058,
      "Tue 01-12": 49307922,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
      "Mon 30-11": 68674008,
-     "Sun 29-11": 4694696
+     "Sun 29-11": 3606478
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27929,
+    "stap_kost": 27911,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 301035,
-    "week": 301035,
+    "5uur": 521540,
+    "week": 521540,
     "per_dag": {
      "Fri 04-12": 0,
      "Sat 05-12": 0,
-     "Sun 06-12": 301035
+     "Sun 06-12": 521540
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 6144,
+    "stap_kost": 8840,
     "naam": "oud",
     "week_reset": ""
    }
