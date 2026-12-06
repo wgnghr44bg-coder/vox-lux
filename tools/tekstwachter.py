@@ -99,7 +99,8 @@ class Tekstwachter:
             if any(w in laag for w in RIJDEN) and not any(g.startswith("in:") and "auto" in g.split("@")[1] for g in P["gezien"]):
                 uit.append((t, "rijden", f'"{tekst}": er rijdt iemand, maar niemand zit in een auto'))
             for woord, nodig in DOEN.items():
-                if woord in ("drops",) and re.search(r"\bdrops (down )?to\b", laag): continue   # 2 dec: "drops to twelve" = een getal zakt, niemand laat iets vallen
+                if woord in ("drops",) and re.search(r"\bdrops (down |\w+ )?to\b", laag): continue   # 2 dec: "drops to twelve" / 6 dec "drops Dad to 20%" = een getal zakt, niemand laat iets vallen
+                if woord in ("fall", "falls") and re.search(r"\bfalls? asleep\b", laag): continue   # 6 dec: "fall asleep" = inslapen, geen val (momentwachter eist dat de slaper in beeld is)
                 if re.search(r"\b" + re.escape(woord) + r"\b", laag) and not (nodig & P["alle"]):
                     uit.append((t, "doen", f'zegt "{woord}" maar niemand in beeld doet dat ({" / ".join(sorted(nodig))})'))
             for woord, nodig in self.regels.items():
