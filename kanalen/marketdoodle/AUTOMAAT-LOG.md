@@ -105,3 +105,17 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 - POORT: OPEN. YouTube tZm4GxdZwgY privé, publishAt 2026-12-05T16:30Z (17:30 NL), kanaal Market Doodle (API); AI-label meegestuurd (API geeft het bij lezen niet terug).
 - TikTok JA: Browser 1 = @marketdoodle (uniqueId gecontroleerd; 2 = @theoddlittletowns, 3 = @blackswanvault), 720p, ingepland 5 dec 17:30 (GMT+1) Amsterdam, AI-label aan, #whatif #funny #prices #animation. In de contentlijst gezien. Melding "automatische contentcontroles inschakelen" geweigerd (Annuleren). TikTok-lessen: nog leeg.
 - Register (youtube + tiktok) en beeldbank bijgewerkt. Gisteren (MmwBMajcbI8) openbaar op Market Doodle.
+
+## 2026-12-06 08:43-10:40 (automaat-2, account nieuw) - short "What If Your Phone Battery Was Your Life? 🔋"
+- Claim DOEN (account nieuw, 5 uur 20%, week 36%; advies START: ja). API-check: niets ingepland voor vandaag; gisteren tZm4GxdZwgY + X2XBgv2z2zY openbaar op Market Doodle.
+- Onderwerp uit het dagplan (regisseur). Vooraf: API-zoekquota op (429), daarom via Chrome: veel kleine kanalen met deze titel (1-4,5K); overgenomen: batterij met % boven elk hoofd vanaf frame 1.
+- Opbouw = Black Friday: 13 regels, 6 NIEUWE decors via ComfyUI (metro, sportschool, vliegveld, bruiloft, disco, bieb), 5 sprekers, 40,9 s. Haak: buurman op 0% slaapt staand. Wending: mama met klaptelefoon 100%. Clou: verkeerde kabel, jij valt in slaap. Eindvraag "FLIP PHONE OR SMARTPHONE?" in beeld + stem, laatste zin loopt terug naar zin 1.
+- Kijkerstest 3x: 8 (low power mode vaag) -> 7 (waarom/wie/eindvraag) -> 8/10, eerste zin ja -> VERHAAL: GOED. Nieuwe vaste les 14 in STUDIO-ADVIES.
+- Stem: OmniVoice; uitroepen opnieuw met Chatterbox (baas met whatif-agent als voorbeeld: whatif-baas gaf geen toonhoogte), kies_stem; stemwachter tekst + audio GOED; tempowachter 3 fouten -> 3 regels atempo (0,94/0,94/1,10) -> 0. Nieuw hulpje bouw_stem.py (knip/bouw per regel).
+- Wachters: tekstwachter leerde "fall asleep" (geen val) en "drops Dad to 20%" (getal zakt); mama danst met hoek-gebaar (juich botste met "never"); figuurwachter: kassa-kleur en handen buiten beeld hersteld. Alles 0, SHORTREGELS alles goed, gelijkwachter GOED, -15,2 LUFS / -2,6 dB.
+- Eigen beeldcontrole (27 beelden, 2 rondes): camera van zus half buiten beeld, eindvraag-icoontjes zoomden mee onder de tekst (nu schermlaag), inslapen te laat -> hersteld. BEELDCONTROLE 0 fouten. Hoedwachter: geen hoofddeksels. Richting gecontroleerd: drops (50->20 omlaag), sprint to (naar rechts naar de laadpaal).
+- POORT: OPEN, BEELD: GOED. YouTube wfX42-2utAM privé, publishAt 2026-12-06T13:00Z (14:00 NL), kanaal Market Doodle (API), AI-label meegestuurd.
+- TikTok JA: Browser 5 = @marketdoodle (Browser 1 stond op @theoddlittletowns, Browser 3 uitgelogd), 720p, ingepland 6 dec 14:00 (GMT+1) Amsterdam, AI-label aan, #whatif #funny #phone #battery #animation; in de contentlijst gezien. TikTok-lessen: nog leeg.
+- Gerelateerde video: hulpje koos GTA lang (fqN3ZBbJ_tM, score 3); Studio gaf "Er is iets misgegaan" in Browser 5 (authuser 0-3) -> niet gezet, Studio-ronde haalt het in. Geen lange video over hetzelfde onderwerp, dus geen link.
+- Lessen toegepast: 1 (kern in zin 1), 7+10 (keuzevraag 2 woorden), 11+13 (geen geld/prijzen na gisteren). Experiment deze week: blok niet aanwezig.
+- Register (youtube + tiktok) en beeldbank bijgewerkt.
