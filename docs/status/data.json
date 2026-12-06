@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06 01:03",
+ "bijgewerkt": "2026-12-06 01:33",
  "kanalen": {
   "weken": [
    {
@@ -2179,7 +2179,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-06 01:03)"
+   "tekst": "draait nu (2026-12-06 01:33)"
   },
   {
    "naam": "Git",
@@ -2209,7 +2209,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 00:48: alles klopt"
+   "tekst": "laatste ronde 01:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2226,8 +2226,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-06 01:03",
-   "volgende": "2026-12-06 01:33"
+   "laatst": "2026-12-06 01:33",
+   "volgende": "2026-12-06 02:03"
   },
   "hype": {
    "aan": true,
@@ -2236,18 +2236,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-06 00:10",
-   "volgende": "2026-12-06 01:10"
+   "laatst": "2026-12-06 01:10",
+   "volgende": "2026-12-06 02:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-06 00:48",
-   "volgende": "2026-12-06 01:18"
+   "laatst": "2026-12-06 01:18",
+   "volgende": "2026-12-06 01:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-05 23:25",
-   "volgende": "2026-12-06 01:25"
+   "laatst": "2026-12-06 01:25",
+   "volgende": "2026-12-06 03:25"
   }
  },
  "kanaal": {
@@ -2599,7 +2599,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
+  "bezig_procent": 24,
   "geheugen_mb": 668,
   "totaal_mb": 8192
  },
@@ -2773,7 +2773,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-06 01:03",
+   "tijd": "2026-12-06 01:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4728,20 +4728,8 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-05 23:25",
+  "bijgewerkt": "2026-12-06 01:25",
   "titels": [
-   {
-    "map": "thanksgiving-1621",
-    "datum": "2026-11-21",
-    "titel": "The First Thanksgiving, Plymouth 1621 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [],
-    "bekeken": ""
-   },
    {
     "map": "ijstijd-20000-vc",
     "datum": "2026-11-28",
@@ -4922,11 +4910,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-06 01:04",
+  "bijgewerkt": "2026-12-06 01:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 10123598,
+    "5uur": 7778908,
     "week": 330140390,
     "per_dag": {
      "Sat 05-12": 54871903,
@@ -4939,7 +4927,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 40394,
+    "stap_kost": 39963,
     "naam": "hoofd",
     "week_reset": ""
    },
