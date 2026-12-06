@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06 00:33",
+ "bijgewerkt": "2026-12-06 01:03",
  "kanalen": {
   "weken": [
    {
@@ -1882,10 +1882,111 @@
   ]
  },
  "werkplanning": {
-  "nu": [],
-  "daarna": [],
-  "publicaties": [],
-  "fout": "Command '['powershell', '-NoProfile', '-Command', \"Get-CimInstance Win32_Process | ? { $_.CommandLine } | % { $_.Creatio"
+  "nu": [
+   {
+    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+    "map": "blackbeard-1718",
+    "detail": "Video bouwen",
+    "soort": "nu"
+   }
+  ],
+  "daarna": [
+   {
+    "wanneer": "na Blackbeard",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
+    "detail": "keten maakt de video voor do 17-12 21:00"
+   },
+   {
+    "wanneer": "na Troje",
+    "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
+    "map": "kerst-loopgraven-1914",
+    "detail": "keten maakt de video voor zo 20-12 21:00"
+   }
+  ],
+  "publicaties": [
+   {
+    "datum": "2026-12-06",
+    "dag": "zo",
+    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
+    "map": "pearl-harbor-1941",
+    "stand": "online",
+    "kleur": "goed"
+   },
+   {
+    "datum": "2026-12-10",
+    "dag": "do",
+    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "map": "scott-antarctica-1912",
+    "stand": "staat klaar op YouTube",
+    "kleur": "goed"
+   },
+   {
+    "datum": "2026-12-12",
+    "dag": "za",
+    "titel": "—",
+    "map": "",
+    "stand": "vrije plek: de routine kiest een onderwerp",
+    "kleur": "zacht"
+   },
+   {
+    "datum": "2026-12-13",
+    "dag": "zo",
+    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "stand": "wordt nu gemaakt",
+    "kleur": "nu"
+   },
+   {
+    "datum": "2026-12-17",
+    "dag": "do",
+    "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
+    "stand": "wordt nu gemaakt",
+    "kleur": "nu"
+   },
+   {
+    "datum": "2026-12-19",
+    "dag": "za",
+    "titel": "—",
+    "map": "",
+    "stand": "vrije plek: de routine kiest een onderwerp",
+    "kleur": "zacht"
+   },
+   {
+    "datum": "2026-12-20",
+    "dag": "zo",
+    "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
+    "map": "kerst-loopgraven-1914",
+    "stand": "script klaar, video volgt",
+    "kleur": "zacht"
+   },
+   {
+    "datum": "2026-12-24",
+    "dag": "do",
+    "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
+    "map": "bethlehem",
+    "stand": "script klaar, video volgt",
+    "kleur": "zacht"
+   },
+   {
+    "datum": "2026-12-26",
+    "dag": "za",
+    "titel": "—",
+    "map": "",
+    "stand": "vrije plek: de routine kiest een onderwerp",
+    "kleur": "zacht"
+   },
+   {
+    "datum": "2026-12-27",
+    "dag": "zo",
+    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "map": "dansplaag-1518",
+    "stand": "script klaar, video volgt",
+    "kleur": "zacht"
+   }
+  ],
+  "routine_aan": false
  },
  "scripts": {
   "klaar_tot": "2027-01-07",
@@ -2078,7 +2179,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-06 00:33)"
+   "tekst": "draait nu (2026-12-06 01:03)"
   },
   {
    "naam": "Git",
@@ -2108,7 +2209,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 00:18: alles klopt"
+   "tekst": "laatste ronde 00:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2125,8 +2226,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-06 00:33",
-   "volgende": "2026-12-06 01:03"
+   "laatst": "2026-12-06 01:03",
+   "volgende": "2026-12-06 01:33"
   },
   "hype": {
    "aan": true,
@@ -2140,8 +2241,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-06 00:18",
-   "volgende": "2026-12-06 00:48"
+   "laatst": "2026-12-06 00:48",
+   "volgende": "2026-12-06 01:18"
   },
   "titels": {
    "aan": true,
@@ -2461,18 +2562,21 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 0,
+ "stap": 4,
  "huidig": {
   "map": "blackbeard-1718",
   "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
   "datum": "2027-08-14",
   "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 0,
-  "stapnaam": "Onderwerp & planning",
+  "stap": 4,
+  "stapnaam": "Video bouwen",
   "voortgang": null,
-  "detail": "",
+  "detail": "bezig",
   "taken": [
-   "routine zonder Claude"
+   "routine zonder Claude",
+   "video bouwen",
+   "beelden en geluid samenvoegen",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2480,11 +2584,23 @@
   {
    "naam": "routine zonder Claude",
    "stap": 0
+  },
+  {
+   "naam": "video bouwen",
+   "stap": 4
+  },
+  {
+   "naam": "beelden en geluid samenvoegen",
+   "stap": 4
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 35,
-  "geheugen_mb": 4924,
+  "bezig_procent": 25,
+  "geheugen_mb": 668,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2571,36 +2687,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-05 22:10",
-   "tekst": "bewaker: SEINTJE troje (2026-12-17) is vandaag 2x gestopt, morgen opnieuw",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-06 00:10",
-   "tekst": "beelden-wachter: SEINTJE dansplaag-1518: geen kenmerken voor 'cathedral' (beeld 002, 006, 008, 015, 016…)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-06 00:10",
-   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-06 00:10",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-06 00:17",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-06 00:17",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
    "fout": false,
@@ -2653,22 +2739,46 @@
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-06 00:39",
+   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-06 00:41",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-06 00:41",
+   "tekst": "bewaker: keten gestart voor troje",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-06 00:41",
+   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-06 00:46",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-06 00:33",
+   "tijd": "2026-12-06 01:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-04 10:18",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-05 04:53",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
@@ -2707,6 +2817,12 @@
   },
   {
    "tijd": "2026-12-06 00:26",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-06 00:41",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
    "fout": true,
    "klaar": false
@@ -4239,7 +4355,7 @@
    "datum": "2026-12-17",
    "reserve": false,
    "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-   "status": "bezig (2026-12-05, routine-lokaal)",
+   "status": "bezig (2026-12-06, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "oudheid",
@@ -4248,10 +4364,10 @@
     true,
     true,
     true,
-    true,
+    false,
     false
    ],
-   "gereed": 80,
+   "gereed": 60,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -4806,11 +4922,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-06 00:41",
+  "bijgewerkt": "2026-12-06 01:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 11041601,
+    "5uur": 10123598,
     "week": 330140390,
     "per_dag": {
      "Sat 05-12": 54871903,
@@ -4823,7 +4939,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 39946,
+    "stap_kost": 40394,
     "naam": "hoofd",
     "week_reset": ""
    },
