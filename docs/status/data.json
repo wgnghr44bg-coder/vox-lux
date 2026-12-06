@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06 11:03",
+ "bijgewerkt": "2026-12-06 11:33",
  "kanalen": {
   "weken": [
    {
@@ -2060,7 +2060,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-06 11:03)"
+   "tekst": "draait nu (2026-12-06 11:33)"
   },
   {
    "naam": "Git",
@@ -2090,7 +2090,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 10:48: alles klopt"
+   "tekst": "laatste ronde 11:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2107,8 +2107,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-06 11:03",
-   "volgende": "2026-12-06 11:33"
+   "laatst": "2026-12-06 11:33",
+   "volgende": "2026-12-06 12:03"
   },
   "hype": {
    "aan": true,
@@ -2117,18 +2117,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-06 10:10",
-   "volgende": "2026-12-06 11:10"
+   "laatst": "2026-12-06 11:10",
+   "volgende": "2026-12-06 12:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-06 10:48",
-   "volgende": "2026-12-06 11:18"
+   "laatst": "2026-12-06 11:18",
+   "volgende": "2026-12-06 11:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-06 09:25",
-   "volgende": "2026-12-06 11:25"
+   "laatst": "2026-12-06 11:25",
+   "volgende": "2026-12-06 13:25"
   }
  },
  "kanaal": {
@@ -2234,7 +2234,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 219,
+    "views": 220,
     "verwerkt": "processed"
    }
   ],
@@ -2481,7 +2481,7 @@
  ],
  "videokaart": {
   "bezig_procent": 26,
-  "geheugen_mb": 868,
+  "geheugen_mb": 883,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2654,7 +2654,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-06 11:03",
+   "tijd": "2026-12-06 11:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4617,7 +4617,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-06 09:25",
+  "bijgewerkt": "2026-12-06 11:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -4799,25 +4799,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-06 11:05",
+  "bijgewerkt": "2026-12-06 11:35",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 9123007,
-    "week": 329478273,
+    "5uur": 9263325,
+    "week": 329314595,
     "per_dag": {
      "Sat 05-12": 54871903,
      "Thu 03-12": 39098058,
      "Tue 01-12": 49307922,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Sun 06-12": 9123007,
+     "Sun 06-12": 9263325,
      "Mon 30-11": 68674008,
-     "Sun 29-11": 41140760
+     "Sun 29-11": 40836764
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 34572,
+    "stap_kost": 32005,
     "naam": "hoofd",
     "week_reset": ""
    },
