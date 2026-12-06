@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06 20:33",
+ "bijgewerkt": "2026-12-06 21:03",
  "kanalen": {
   "weken": [
    {
@@ -2018,7 +2018,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-06 20:33)"
+   "tekst": "draait nu (2026-12-06 21:03)"
   },
   {
    "naam": "Git",
@@ -2048,7 +2048,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2065,8 +2065,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-06 20:33",
-   "volgende": "2026-12-06 21:03"
+   "laatst": "2026-12-06 21:03",
+   "volgende": "2026-12-06 21:33"
   },
   "hype": {
    "aan": true,
@@ -2080,8 +2080,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-06 20:18",
-   "volgende": "2026-12-06 20:48"
+   "laatst": "2026-12-06 20:48",
+   "volgende": "2026-12-06 21:18"
   },
   "titels": {
    "aan": true,
@@ -2093,10 +2093,10 @@
   "naam": "Sleep Archives",
   "abonnees": 27,
   "views_totaal": 4646,
-  "video_aantal": 19,
+  "video_aantal": 20,
   "week": {
-   "views": 419,
-   "uren": 86,
+   "views": 474,
+   "uren": 101,
    "abonnees": 2
   },
   "vorige_week": {
@@ -2127,8 +2127,8 @@
     "id": "7v6ibNyBaRw",
     "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
     "duur": "2:07:05",
-    "privacy": "private",
-    "publiceer": "2026-12-06T20:00:00Z",
+    "privacy": "public",
+    "publiceer": "2026-12-06T20:00:16Z",
     "views": 0,
     "verwerkt": "processed"
    },
@@ -2326,11 +2326,16 @@
     "dag": "2026-12-03",
     "views": 31,
     "abonnees": 0
+   },
+   {
+    "dag": "2026-12-04",
+    "views": 55,
+    "abonnees": 0
    }
   ],
   "maand": {
-   "views": 2378,
-   "uren": 516,
+   "views": 2433,
+   "uren": 531,
    "abonnees": 15
   },
   "vorige_maand": {
@@ -2339,8 +2344,8 @@
    "abonnees": 6
   },
   "jaar": {
-   "views": 5254,
-   "uren": 1000,
+   "views": 5309,
+   "uren": 1015,
    "abonnees": 27
   },
   "top": [
@@ -2348,8 +2353,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1605,
-    "uren": 333
+    "views": 1647,
+    "uren": 343
    },
    {
     "id": "KU6eoe5vy-U",
@@ -2367,15 +2372,15 @@
    }
   ],
   "partner": {
-   "uren": 999,
+   "uren": 1014,
    "uren_doel": 4000,
    "abonnees": 27,
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 18.2,
+   "tempo_uren_per_dag": 18.7,
    "tempo_abonnees_per_dag": 0.54,
-   "datum_uren": "2027-05-20",
+   "datum_uren": "2027-05-15",
    "datum_abonnees": "2031-11-27"
   }
  },
@@ -2416,8 +2421,8 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 26,
-  "geheugen_mb": 4547,
+  "bezig_procent": 29,
+  "geheugen_mb": 4578,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2596,13 +2601,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-06 20:33",
+   "tijd": "2026-12-06 21:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-06 20:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-06 21:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4746,25 +4751,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-06 20:35",
+  "bijgewerkt": "2026-12-06 21:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 10976422,
-    "week": 324114847,
+    "5uur": 10974820,
+    "week": 321680588,
     "per_dag": {
      "Sat 05-12": 54871903,
-     "Sun 06-12": 32732046,
+     "Sun 06-12": 33432598,
      "Thu 03-12": 39098058,
      "Tue 01-12": 49307922,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
      "Mon 30-11": 68674008,
-     "Sun 29-11": 12168295
+     "Sun 29-11": 9033484
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 30210,
+    "stap_kost": 30141,
     "naam": "hoofd",
     "week_reset": ""
    },
