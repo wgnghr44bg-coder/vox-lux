@@ -102,7 +102,7 @@ I_SPRINT, I_COME, I_WRONG, I_SLOT = zi("At one percent"), zi("Come on"), zi("But
 def Zs(i): return Z[i][0] - 0.1
 T_20 = kw(I_CAT, "twenty", -0.1); T_WORTH = Z[I_WORTH][0] - 0.05; T_BOSS = Z[I_BOSS][0] - 0.05
 T_FOTO = kw(I_SMILE, "photo", -0.1); T_FLIP = kw(I_MOM, "flip", -0.1); T_KOM = Z[I_COME][0] + 0.2
-T_FOUT = kw(I_WRONG, "wrong", -0.1); T_SLAAP = kw(I_WRONG, "asleep", -0.2); T_VRAAG = kw(I_SLOT, "Flip", -0.1)
+T_FOUT = kw(I_WRONG, "wrong", -0.1); T_SLAAP = kw(I_WRONG, "fall", -0.1); T_VRAAG = kw(I_SLOT, "Flip", -0.1)
 SC = [dict(t=0, naam="metro"), dict(t=Zs(I_CAT), naam="sportschool"), dict(t=Zs(I_AIR), naam="vliegveld"), dict(t=Zs(I_WED), naam="bruiloft"),
       dict(t=Zs(I_MOM), naam="disco"), dict(t=Zs(I_SPRINT), naam="bieb"), dict(t=Zs(I_SLOT), naam="slot")]
 BGN = {"metro": "metro", "sportschool": "sportschool", "vliegveld": "vliegveld", "bruiloft": "bruiloft", "disco": "disco", "bieb": "bieb", "slot": "metro"}
@@ -331,7 +331,7 @@ def figuren(n, t):
                 ("boss", 720 + j(4), 1520, schaal("vliegveld", "boss", 1520, 0.85), bg_, -0.6, None)]
     if n == "bruiloft":
         return [("you", 330, 1500, schaal("bruiloft", "you", 1500, 0.85), None, 0.4, None),
-                ("sis", 720, 1510, schaal("bruiloft", "sis", 1510, 0.85), "vast", -0.5, None)]
+                ("sis", 670, 1510, schaal("bruiloft", "sis", 1510, 0.85), "vast", -0.5, None)]
     if n == "disco":
         return [("mom", 450 + 30 * math.sin(t * 3), 1500, schaal("disco", "mom", 1500, 0.85), DANS, 0.3, None),
                 ("friend", 810, 1470, schaal("disco", "friend", 1470, 0.85), None, -0.4, None)]
@@ -416,10 +416,6 @@ def frame(t):
         if loop is not None: ky -= abs(math.sin(loop * math.pi)) * 6 * S
         if p_ is not None: batterij(img, naam, kx, ky, S, p_)
         if slaapt(n, naam, t_b): zzz(img, kx, ky, S, t_b)
-    if n == "slot" and t_b >= T_VRAAG:
-        klaptelefoon(img, None, 290, 640, 4.6, t_b)
-        d = ImageDraw.Draw(img); box = (790 - 70, 470, 790 + 70, 720); d.rounded_rectangle(box, 14, fill=(30, 30, 38), outline=INK, width=6)
-        d.rectangle((box[0] + 12, box[1] + 20, box[2] - 12, box[3] - 20), fill=(150, 230, 255)); WACHT.plaats("smartphone", box, op="beeld"); STAAT.add("telefoon")
     voor_camera = img
     img = cam(img, t); FW.einde(voor_camera, CROP[0], bg(bgn))
     LABELS.clear(); cx0, cy0, cx1, cy1 = CROP[0]; zm_ = W / (cx1 - cx0)
@@ -427,6 +423,10 @@ def frame(t):
     if TEKST_AAN:
         if not (n == "slot" and t_b >= T_VRAAG): hud(img, n, t_b, sc["t"])
         for s, x, y, m, kl, sch in koppen_nu(t_b): kop(img, s, x, y, m, kl, sch)
+        if n == "slot" and t_b >= T_VRAAG:                                     # 6 dec: icoontjes in de schermlaag (zoomden mee onder de tekst)
+            klaptelefoon(img, None, 300, 640, 3.4, t_b)
+            d = ImageDraw.Draw(img); box = (780 - 58, 480, 780 + 58, 680); d.rounded_rectangle(box, 14, fill=(30, 30, 38), outline=INK, width=6)
+            d.rectangle((box[0] + 12, box[1] + 20, box[2] - 12, box[3] - 20), fill=(150, 230, 255)); WACHT.plaats("smartphone", box, op="beeld"); STAAT.add("telefoon")
         if t_b >= T_VRAAG: EINDTEKSTEN.add(EIND_VRAAG); SCHERM.append(EIND_VRAAG)
         if t <= Z[-1][1] + 0.3: ondertitel(img, t)
     WACHT.einde(gezichten={k_: (v[0], v[1] + 60 * v[2], 60 * v[2]) for k_, v in GEZ.items()})
