@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06 12:33",
+ "bijgewerkt": "2026-12-06 14:33",
  "kanalen": {
   "weken": [
    {
@@ -181,8 +181,16 @@
         "datum": "2026-12-06",
         "tijd": "14:00",
         "titel": "What If Your Phone Battery Was Your Life? 🔋",
-        "stand": "gepland",
+        "stand": "online",
         "youtube": "wfX42-2utAM"
+       },
+       {
+        "kanaal": "BlackswanVault",
+        "datum": "2026-12-06",
+        "tijd": "17:00",
+        "titel": "Buffett's Gone. One Man Now Controls $350 Billion",
+        "stand": "gepland",
+        "youtube": "hWJ2GWivBrA"
        },
        {
         "kanaal": "Sleep Archives",
@@ -1752,19 +1760,13 @@
    {
     "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
     "map": "blackbeard-1718",
-    "detail": "Video bouwen",
+    "detail": "",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
     "wanneer": "na Blackbeard",
-    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-    "map": "troje",
-    "detail": "keten maakt de video voor do 17-12 21:00"
-   },
-   {
-    "wanneer": "na Troje",
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
     "detail": "keten maakt de video voor zo 20-12 21:00"
@@ -2030,7 +2032,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "65 GB vrij"
+   "tekst": "58 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2045,7 +2047,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-06 12:33)"
+   "tekst": "draait nu (2026-12-06 14:33)"
   },
   {
    "naam": "Git",
@@ -2074,8 +2076,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": true,
-   "tekst": "laatste ronde 12:18: alles klopt"
+   "ok": false,
+   "tekst": "laatste ronde 14:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2092,8 +2094,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-06 12:33",
-   "volgende": "2026-12-06 13:03"
+   "laatst": "2026-12-06 14:33",
+   "volgende": "2026-12-06 15:03"
   },
   "hype": {
    "aan": true,
@@ -2102,18 +2104,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-06 12:10",
-   "volgende": "2026-12-06 13:10"
+   "laatst": "2026-12-06 14:10",
+   "volgende": "2026-12-06 15:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-06 12:18",
-   "volgende": "2026-12-06 12:48"
+   "laatst": "2026-12-06 14:18",
+   "volgende": "2026-12-06 14:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-06 11:25",
-   "volgende": "2026-12-06 13:25"
+   "laatst": "2026-12-06 13:25",
+   "volgende": "2026-12-06 15:25"
   }
  },
  "kanaal": {
@@ -2410,12 +2412,12 @@
   "geplande": 3,
   "runs": {
    "goed": 3,
-   "totaal": 18,
-   "procent": 17
+   "totaal": 20,
+   "procent": 15
   },
-  "fouten": 1,
+  "fouten": 3,
   "zelfcontrole": {
-   "goed": 13,
+   "goed": 12,
    "totaal": 14
   }
  },
@@ -2428,45 +2430,23 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": -1,
  "huidig": {
   "map": "blackbeard-1718",
   "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
   "datum": "2027-08-14",
   "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
+  "stap": -1,
+  "stapnaam": "",
   "voortgang": null,
-  "detail": "bezig",
-  "taken": [
-   "routine zonder Claude",
-   "video bouwen",
-   "16mm-look",
-   "video samenvoegen (ffmpeg)"
-  ],
+  "detail": "",
+  "taken": [],
   "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "routine zonder Claude",
-   "stap": 0
-  },
-  {
-   "naam": "video bouwen",
-   "stap": 4
-  },
-  {
-   "naam": "16mm-look",
-   "stap": 4
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
-   "stap": -1
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 23,
-  "geheugen_mb": 1001,
+  "bezig_procent": 26,
+  "geheugen_mb": 954,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2553,18 +2533,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-06 00:27",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-06 00:31",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-06 00:31",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
    "fout": false,
@@ -2635,22 +2603,39 @@
    "tekst": "hype-wachter: SEINTJE Valentijnsdag -> KANS: nog niets van ons over dit onderwerp (beste plek 2027-02-13)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-06 13:41",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-06 14:18",
+   "tekst": "sitecontrole: NIET GOED: website is sinds 2026-12-06 12:33 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-06 12:33",
+   "tijd": "2026-12-06 14:18",
+   "tekst": "sitecontrole: NIET GOED: website is sinds 2026-12-06 12:33 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-06 14:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-06 14:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 14:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-05 05:08",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-05 05:23",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
@@ -2689,6 +2674,12 @@
   },
   {
    "tijd": "2026-12-06 06:38",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-06 13:41",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
@@ -4602,7 +4593,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-06 11:25",
+  "bijgewerkt": "2026-12-06 13:31",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -4784,25 +4775,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-06 12:37",
+  "bijgewerkt": "2026-12-06 14:35",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 10909851,
-    "week": 325603382,
+    "5uur": 12443790,
+    "week": 325093391,
     "per_dag": {
      "Sat 05-12": 54871903,
      "Thu 03-12": 39098058,
      "Tue 01-12": 49307922,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Sun 06-12": 11036794,
+     "Sun 06-12": 18578150,
      "Mon 30-11": 68674008,
-     "Sun 29-11": 35352082
+     "Sun 29-11": 27300735
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29731,
+    "stap_kost": 30076,
     "naam": "hoofd",
     "week_reset": ""
    },

@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06T12:37:00+01:00",
+ "bijgewerkt": "2026-12-06T14:35:26+01:00",
  "kanalen": [
   {
    "id": "doodle",
@@ -8,37 +8,32 @@
    "kleur": "#4fc3f7",
    "url": "https://www.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw",
    "maakt": "elke dag 08:30",
-   "abonnees": 21,
+   "abonnees": 23,
    "weergaven": 20457,
-   "videos": 19,
+   "videos": 20,
    "laatste": [
+    {
+     "titel": "What If Your Phone Battery Was Your Life? 🔋",
+     "tijd": "2026-12-06T13:00:21Z",
+     "id": "wfX42-2utAM",
+     "views": 224
+    },
     {
      "titel": "What If Prices Doubled Every Hour? 💸",
      "tijd": "2026-12-05T16:30:19Z",
      "id": "tZm4GxdZwgY",
-     "views": 1315
+     "views": 1317
     },
     {
      "titel": "Why Paying Everyone the Same Salary Fails",
      "tijd": "2026-12-05T16:00:25Z",
      "id": "X2XBgv2z2zY",
-     "views": 6
-    },
-    {
-     "titel": "What If Everyone Had a Lie Detector? 🤥",
-     "tijd": "2026-12-04T15:30:11Z",
-     "id": "MmwBMajcbI8",
-     "views": 1259
+     "views": 7
     }
    ],
-   "volgende": [
-    {
-     "titel": "What If Your Phone Battery Was Your Life? 🔋",
-     "tijd": "2026-12-06T13:00:00Z"
-    }
-   ],
+   "volgende": [],
    "stap": "wacht",
-   "tekst": "Phone Battery-short staat klaar voor 14:00",
+   "tekst": "Rust. Maakt elke dag 08:30",
    "sinds": "2026-12-06T10:26:40"
   },
   {
@@ -71,10 +66,15 @@
      "views": 12
     }
    ],
-   "volgende": [],
-   "stap": "script",
-   "tekst": "schrijft het script en laat het testen",
-   "sinds": "2026-12-06T12:34:50"
+   "volgende": [
+    {
+     "titel": "Buffett's Gone. One Man Now Controls $350 Billion",
+     "tijd": "2026-12-06T16:00:00Z"
+    }
+   ],
+   "stap": "wacht",
+   "tekst": "Buffett's Gone staat klaar voor 17:00",
+   "sinds": "2026-12-06T13:56:02"
   },
   {
    "id": "sleep",
@@ -120,9 +120,9 @@
      "tijd": "2027-07-03T19:00:00Z"
     }
    ],
-   "stap": "video",
-   "tekst": "Slaapvideo wordt gemaakt",
-   "sinds": "2026-12-06T12:37:00"
+   "stap": "wacht",
+   "tekst": "Rust. Maakt 's nachts 22:00-08:00",
+   "sinds": null
   },
   {
    "id": "towns",
@@ -154,10 +154,15 @@
      "views": 15
     }
    ],
-   "volgende": [],
+   "volgende": [
+    {
+     "titel": "In this town, I disappear when I stop moving",
+     "tijd": "2026-12-06T16:00:00Z"
+    }
+   ],
    "stap": "wacht",
-   "tekst": "Rust. Maakt elke dag 13:00",
-   "sinds": "2026-12-06T07:49:02"
+   "tekst": "In this town, I disappear when I stop moving staat klaar voor 17:00",
+   "sinds": "2026-12-06T14:07:30"
   },
   {
    "id": "uitleg",
