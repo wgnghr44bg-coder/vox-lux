@@ -6,6 +6,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 kanaal = sys.argv[1]; doe = "--doe" in sys.argv
 alles = g.video_s(kanaal); lang = g.lange(alles); lang_ids = {v["id"] for v in lang}
 tk = g.token(kanaal); kop = {"Authorization": f"Bearer {tk}"}
+if not lang: sys.exit(f"{kanaal}: nog geen openbare/ingeplande lange video, niets te linken")
 print("lange:", [(v["id"], v["titel"], v["views"]) for v in lang])
 shorts = [v for v in alles if v["lengte"] <= 180 and v["id"] not in lang_ids and (v["openbaar"] or v["ingepland"])]
 for s in shorts:

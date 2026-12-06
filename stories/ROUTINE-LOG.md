@@ -672,3 +672,4 @@ ValueError: empty separator)
 - 2026-12-06 08:00 nieuwswacht: GROOT Nvidia (2026-12-06): Odds that Jensen Huang departs Nvidia again rise after congressional testimony -> BlackswanVault: Short? (eigenaar beslist)
 - 2026-12-06 08:31 hype-wachter: SEINTJE Valentijnsdag -> KANS: nog niets van ons over dit onderwerp (beste plek 2027-02-13)
 - 2026-12-06 13:41 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
+- 2026-12-06 14:18 sitecontrole: NIET GOED: website is sinds 2026-12-06 12:33 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)
