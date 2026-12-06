@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06 11:33",
+ "bijgewerkt": "2026-12-06 12:03",
  "kanalen": {
   "weken": [
    {
@@ -277,7 +277,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-06 08:00",
+  "bijgewerkt": "2026-12-06 12:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -365,7 +365,7 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": -3.9,
+    "pct": 4.4,
     "groot": false,
     "grens": 10
    },
@@ -385,40 +385,25 @@
   "onderwerpen": [
    {
     "onderwerp": "Nvidia",
-    "punten": 7,
+    "punten": 3,
     "bronnen": [
-     "BBC",
      "CNBC"
     ],
     "wat": [
-     "CEO/top weg",
-     "crash",
      "record"
     ],
     "koppen": [
      {
-      "titel": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
-     },
-     {
       "titel": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
       "bron": "CNBC",
       "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
-     },
-     {
-      "titel": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "bron": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "groot": true
+    "groot": false
    }
   ],
-  "groot": [
-   "Nvidia"
-  ],
-  "aantal_koppen": 62
+  "groot": [],
+  "aantal_koppen": 60
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-06 08:10",
@@ -2045,7 +2030,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "67 GB vrij"
+   "tekst": "71 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2060,7 +2045,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-06 11:33)"
+   "tekst": "draait nu (2026-12-06 12:03)"
   },
   {
    "naam": "Git",
@@ -2090,7 +2075,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 11:18: alles klopt"
+   "tekst": "laatste ronde 11:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2107,8 +2092,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-06 11:33",
-   "volgende": "2026-12-06 12:03"
+   "laatst": "2026-12-06 12:03",
+   "volgende": "2026-12-06 12:33"
   },
   "hype": {
    "aan": true,
@@ -2122,8 +2107,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-06 11:18",
-   "volgende": "2026-12-06 11:48"
+   "laatst": "2026-12-06 11:48",
+   "volgende": "2026-12-06 12:18"
   },
   "titels": {
    "aan": true,
@@ -2234,7 +2219,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 220,
+    "views": 221,
     "verwerkt": "processed"
    }
   ],
@@ -2456,7 +2441,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beweging en hoofdstuktitels",
+   "16mm-look",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2471,7 +2456,7 @@
    "stap": 4
   },
   {
-   "naam": "beweging en hoofdstuktitels",
+   "naam": "16mm-look",
    "stap": 4
   },
   {
@@ -2480,8 +2465,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 26,
-  "geheugen_mb": 883,
+  "bezig_procent": 25,
+  "geheugen_mb": 840,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2654,7 +2639,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-06 11:33",
+   "tijd": "2026-12-06 12:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4245,10 +4230,10 @@
     true,
     true,
     true,
-    false,
+    true,
     false
    ],
-   "gereed": 60,
+   "gereed": 80,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -4799,25 +4784,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-06 11:35",
+  "bijgewerkt": "2026-12-06 12:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 9263325,
-    "week": 329314595,
+    "5uur": 9391307,
+    "week": 327190918,
     "per_dag": {
      "Sat 05-12": 54871903,
      "Thu 03-12": 39098058,
      "Tue 01-12": 49307922,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Sun 06-12": 9263325,
+     "Sun 06-12": 9391307,
      "Mon 30-11": 68674008,
-     "Sun 29-11": 40836764
+     "Sun 29-11": 38585105
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 32005,
+    "stap_kost": 29939,
     "naam": "hoofd",
     "week_reset": ""
    },
