@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06 07:33",
+ "bijgewerkt": "2026-12-06 08:03",
  "kanalen": {
   "weken": [
    {
@@ -109,7 +109,7 @@
         "kanaal": "Market Doodle",
         "datum": "2026-12-03",
         "tijd": "16:30",
-        "titel": "What If You Gave Warren Buffett $1,000 in 1965? 📈",
+        "titel": "How $1,000 Became $55 Million Without Selling 📈",
         "stand": "online",
         "youtube": "Dep9ATUJTA0"
        },
@@ -269,7 +269,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-05 20:00",
+  "bijgewerkt": "2026-12-06 08:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -357,7 +357,7 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": -4.1,
+    "pct": -3.9,
     "groot": false,
     "grens": 10
    },
@@ -384,7 +384,8 @@
     ],
     "wat": [
      "CEO/top weg",
-     "crash"
+     "crash",
+     "record"
     ],
     "koppen": [
      {
@@ -393,36 +394,23 @@
       "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
      },
      {
+      "titel": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
+     },
+     {
       "titel": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "bron": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "groot": true
-   },
-   {
-    "onderwerp": "Bitcoin",
-    "punten": 5,
-    "bronnen": [
-     "NYT"
-    ],
-    "wat": [
-     "crash"
-    ],
-    "koppen": [
-     {
-      "titel": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
-      "bron": "NYT",
-      "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html"
-     }
-    ],
-    "groot": false
    }
   ],
   "groot": [
    "Nvidia"
   ],
-  "aantal_koppen": 86
+  "aantal_koppen": 62
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-05 15:55",
@@ -2179,7 +2167,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-06 07:33)"
+   "tekst": "draait nu (2026-12-06 08:03)"
   },
   {
    "naam": "Git",
@@ -2209,7 +2197,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 07:18: alles klopt"
+   "tekst": "laatste ronde 07:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2226,8 +2214,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-06 07:33",
-   "volgende": "2026-12-06 08:03"
+   "laatst": "2026-12-06 08:03",
+   "volgende": "2026-12-06 08:33"
   },
   "hype": {
    "aan": true,
@@ -2241,8 +2229,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-06 07:18",
-   "volgende": "2026-12-06 07:48"
+   "laatst": "2026-12-06 07:48",
+   "volgende": "2026-12-06 08:18"
   },
   "titels": {
    "aan": true,
@@ -2600,7 +2588,7 @@
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 672,
+  "geheugen_mb": 949,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2687,12 +2675,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-06 00:26",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-06 00:27",
    "tekst": "bewaker: keten gestart voor londen-kerst-1843",
    "fout": false,
@@ -2769,11 +2751,17 @@
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-06 08:00",
+   "tekst": "nieuwswacht: GROOT Nvidia (2026-12-06): Odds that Jensen Huang departs Nvidia again rise after congressional testimony -> BlackswanVault: Short? (eigenaar beslist)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-06 07:33",
+   "tijd": "2026-12-06 08:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4910,25 +4898,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-06 07:34",
+  "bijgewerkt": "2026-12-06 08:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 126943,
-    "week": 330267333,
+    "5uur": 2233169,
+    "week": 331196032,
     "per_dag": {
      "Sat 05-12": 54871903,
      "Thu 03-12": 39098058,
-     "Sun 29-11": 50925883,
      "Tue 01-12": 49307922,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Mon 30-11": 68674008,
-     "Sun 06-12": 126943
+     "Sun 06-12": 2233169,
+     "Sun 29-11": 49748357,
+     "Mon 30-11": 68674008
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 38518,
+    "stap_kost": 37451,
     "naam": "hoofd",
     "week_reset": ""
    },
