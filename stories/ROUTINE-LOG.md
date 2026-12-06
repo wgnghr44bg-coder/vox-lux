@@ -666,3 +666,9 @@ ValueError: empty separator)
 - 2026-12-06 00:41 routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)
 - 2026-12-06 00:46 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
 - 2026-12-06 06:38 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
+- 2026-12-06 06:38 bewaker: keten gestart voor troje
+- 2026-12-06 06:38 routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)
+- 2026-12-06 06:44 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
+- 2026-12-06 08:00 nieuwswacht: GROOT Nvidia (2026-12-06): Odds that Jensen Huang departs Nvidia again rise after congressional testimony -> BlackswanVault: Short? (eigenaar beslist)
+- 2026-12-06 08:31 hype-wachter: SEINTJE Valentijnsdag -> KANS: nog niets van ons over dit onderwerp (beste plek 2027-02-13)
+- 2026-12-06 13:41 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
