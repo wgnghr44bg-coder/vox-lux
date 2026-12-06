@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06 04:33",
+ "bijgewerkt": "2026-12-06 05:03",
  "kanalen": {
   "weken": [
    {
@@ -2164,7 +2164,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "61 GB vrij"
+   "tekst": "60 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2179,7 +2179,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-06 04:33)"
+   "tekst": "draait nu (2026-12-06 05:03)"
   },
   {
    "naam": "Git",
@@ -2209,7 +2209,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:18: alles klopt"
+   "tekst": "laatste ronde 04:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2226,8 +2226,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-06 04:33",
-   "volgende": "2026-12-06 05:03"
+   "laatst": "2026-12-06 05:03",
+   "volgende": "2026-12-06 05:33"
   },
   "hype": {
    "aan": true,
@@ -2241,8 +2241,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-06 04:18",
-   "volgende": "2026-12-06 04:48"
+   "laatst": "2026-12-06 04:48",
+   "volgende": "2026-12-06 05:18"
   },
   "titels": {
    "aan": true,
@@ -2253,7 +2253,7 @@
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 27,
-  "views_totaal": 4632,
+  "views_totaal": 4641,
   "video_aantal": 19,
   "week": {
    "views": 422,
@@ -2773,7 +2773,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-06 04:33",
+   "tijd": "2026-12-06 05:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4910,11 +4910,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-06 04:34",
+  "bijgewerkt": "2026-12-06 05:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 112614,
+    "5uur": 0,
     "week": 330140390,
     "per_dag": {
      "Sat 05-12": 54871903,
