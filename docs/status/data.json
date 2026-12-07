@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-07 15:33",
+ "bijgewerkt": "2026-12-07 16:03",
  "kanalen": {
   "weken": [
    {
@@ -145,373 +145,479 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-07 12:00",
+  "bijgewerkt": "2026-12-07 15:45",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": -1.5,
-    "groot": false,
-    "grens": 2.5
-   },
-   {
-    "naam": "Nasdaq",
-    "pct": -2.4,
-    "groot": false,
-    "grens": 2.5
-   },
-   {
-    "naam": "Dow Jones",
     "pct": -0.8,
     "groot": false,
     "grens": 2.5
    },
    {
+    "naam": "Nasdaq",
+    "pct": -1.3,
+    "groot": false,
+    "grens": 2.5
+   },
+   {
+    "naam": "Dow Jones",
+    "pct": 0.0,
+    "groot": false,
+    "grens": 2.5
+   },
+   {
     "naam": "Nvidia",
-    "pct": -7.8,
+    "pct": -7.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.3,
+    "pct": 1.5,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -3.7,
+    "pct": 2.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -2.2,
+    "pct": 1.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": -1.6,
+    "pct": 0.5,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": -0.3,
+    "pct": 3.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": -3.3,
-    "groot": false,
+    "pct": -11.5,
+    "groot": true,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": -7.8,
+    "pct": -3.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 1.3,
+    "pct": 0.3,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -1.0,
+    "pct": -0.3,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": 0.6,
-    "groot": false,
-    "grens": 7
-   },
-   {
-    "naam": "Bitcoin",
-    "pct": 2.5,
-    "groot": false,
-    "grens": 10
-   },
-   {
-    "naam": "Olie",
     "pct": 0.7,
     "groot": false,
     "grens": 7
    },
    {
-    "naam": "Goud",
+    "naam": "Bitcoin",
+    "pct": 0.4,
+    "groot": false,
+    "grens": 10
+   },
+   {
+    "naam": "Olie",
     "pct": 0.3,
+    "groot": false,
+    "grens": 7
+   },
+   {
+    "naam": "Goud",
+    "pct": 0.1,
     "groot": false,
     "grens": 4
    }
   ],
-  "onderwerpen": [],
-  "groot": [],
-  "aantal_koppen": 64
+  "onderwerpen": [
+   {
+    "onderwerp": "Tesla",
+    "punten": 10,
+    "bronnen": [
+     "BBC",
+     "CNBC",
+     "MarketWatch",
+     "NYT",
+     "koers"
+    ],
+    "wat": [
+     "-11.5% op één dag"
+    ],
+    "koppen": [
+     {
+      "titel": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+     },
+     {
+      "titel": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories"
+     },
+     {
+      "titel": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "bron": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "titel": "Gaming Out the Fates of SpaceX and Tesla",
+      "bron": "NYT",
+      "link": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html"
+     }
+    ],
+    "groot": true
+   },
+   {
+    "onderwerp": "Tesla",
+    "punten": 10,
+    "bronnen": [
+     "BBC",
+     "CNBC",
+     "MarketWatch",
+     "NYT"
+    ],
+    "wat": [
+     "overname/deal"
+    ],
+    "koppen": [
+     {
+      "titel": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+     },
+     {
+      "titel": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories"
+     },
+     {
+      "titel": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "bron": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "titel": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+      "bron": "NYT",
+      "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
+     }
+    ],
+    "groot": true
+   },
+   {
+    "onderwerp": "Musk",
+    "punten": 4,
+    "bronnen": [
+     "BBC"
+    ],
+    "wat": [
+     "overname/deal"
+    ],
+    "koppen": [
+     {
+      "titel": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "bron": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "groot": false
+   }
+  ],
+  "groot": [
+   "Tesla",
+   "Tesla"
+  ],
+  "aantal_koppen": 76
  },
  "yt_swan": {
-  "bijgewerkt": "2026-12-07 08:14",
+  "bijgewerkt": "2026-12-07 15:55",
   "uren": 48,
-  "aantal_videos": 104,
+  "aantal_videos": 289,
   "onderwerpen": [
    {
     "onderwerp": "december",
-    "views_per_uur": 166056,
-    "kanalen": 4,
+    "views_per_uur": 268547,
+    "kanalen": 8,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [
      "2026-12-07: SpaceX Stock Just Fell Below Its IPO Price. December 8 Could Make It Worse"
     ],
     "voorbeelden": [
-     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 451,537 views in 6 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News & Expert Views | 12th December 2026 (CNBC Awaaz., 398,767 views in 6 u)",
-     "Stock Market Live Today | 07 December 2026: Nifty, Bank Nifty & Sensex Analysis | By Ankit Sir (Baaten Bazar Ki (BBK), 93,674 views in 3 u)"
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 654,474 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News & Expert Views | 12th December 2026 (CNBC Awaaz., 631,453 views in 14 u)",
+     "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 7 December | Breaking (ABP NEWS, 367,892 views in 15 u)"
     ]
    },
    {
     "onderwerp": "updates",
-    "views_per_uur": 154675,
+    "views_per_uur": 245471,
     "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 451,537 views in 6 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News & Expert Views | 12th December 2026 (CNBC Awaaz., 398,767 views in 6 u)",
-     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 62,952 views in 6 u)"
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 654,474 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News & Expert Views | 12th December 2026 (CNBC Awaaz., 631,453 views in 14 u)",
+     "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz (CNBC Awaaz., 77,796 views in 7 u)"
+    ]
+   },
+   {
+    "onderwerp": "share",
+    "views_per_uur": 211331,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 654,474 views in 4 u)",
+     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision (CNBC Awaaz., 81,054 views in 3 u)",
+     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 102,498 views in 14 u)"
+    ]
+   },
+   {
+    "onderwerp": "trade",
+    "views_per_uur": 211081,
+    "kanalen": 4,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 654,474 views in 4 u)",
+     "Final Trade 7th Dec 2026 | बनाएं आखिरी डेढ़ घंटे में कमाई की स्ट्रैटेजी #AnilSinghvi के साथ... (Zee Business, 96,847 views in 4 u)",
+     "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz (CNBC Awaaz., 77,796 views in 7 u)"
+    ]
+   },
+   {
+    "onderwerp": "share updates",
+    "views_per_uur": 177008,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 654,474 views in 4 u)",
+     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 102,498 views in 14 u)",
+     "🔴 Stock Market LIVE: Watch CNBC Awaaz for Real-Time Share Market Updates | Anuj Singhal | RBI (CNBC Awaaz., 49,490 views in 10 u)"
+    ]
+   },
+   {
+    "onderwerp": "zee",
+    "views_per_uur": 175407,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 654,474 views in 4 u)",
+     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 102,498 views in 14 u)",
+     "NSE TRADING RULES CHANGE | INCRED ₹1,494 CR IPO | ZEE ₹600 CR BUYBACK - DEC 7, MARKET NEWS (Aism India, 27,950 views in 8 u)"
+    ]
+   },
+   {
+    "onderwerp": "first",
+    "views_per_uur": 173925,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 654,474 views in 4 u)",
+     "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | RBI | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 57,278 views in 6 u)"
+    ]
+   },
+   {
+    "onderwerp": "first trade",
+    "views_per_uur": 173925,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 654,474 views in 4 u)",
+     "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | RBI | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 57,278 views in 6 u)"
+    ]
+   },
+   {
+    "onderwerp": "billionaire",
+    "views_per_uur": 169948,
+    "kanalen": 18,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "How fast billionaire earn 1 crore❤️ #BusinessFacts #ViralReels #factsinhindi #trendingnow #factofix (The Facto Fix, 1,097,868 views in 26 u)",
+     "A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie (Fate Comes Back, 1,491,160 views in 47 u)",
+     "little girl appeared out of nowhere and called the billionaire CEO 'uh daddy. wait for twist #shorts (Story & Tales , 852,626 views in 47 u)"
     ]
    },
    {
     "onderwerp": "bitcoin",
-    "views_per_uur": 140679,
-    "kanalen": 7,
-    "in_nieuws": true,
-    "sterk": true,
+    "views_per_uur": 126979,
+    "kanalen": 15,
+    "in_nieuws": false,
+    "sterk": false,
     "al_gedaan": [
      "2026-11-28: Bitcoin Just Lost Half Its Value. Here's Who Is Selling",
      "2026-11-28: Short: Bitcoin Fell Below $60,000. Here's Who Is Selling"
     ],
     "voorbeelden": [
-     "Bitcoin Crash: क्या Quantum Computing से खतरे में है आपका Bitcoin? (Pushkar Raj Thakur: Stock Market Educator 📈, 290,060 views in 39 u)",
-     "Why is Crypto Crashing? | Bitcoin Crash Reasons (Pushkar Raj Thakur: Stock Market Educator 📈, 192,450 views in 39 u)",
-     "ITURRALDE avisa tras el desplome cripto y bursátil: \"A Bitcoin le queda mucho más por caer\" (Negocios TV, 98,724 views in 24 u)"
+     "EMERGENCY UPLOAD: Bitcoin Going To \"Zero\" (Graham Stephan, 695,391 views in 23 u)",
+     "Fear of AI, Quantum Computing: Bitcoin crashes below $50,000 | Ankit Agrawal Study IQ (StudyIQ IAS, 733,242 views in 31 u)",
+     "JD Vance & the GOP Civil War, Layoffs Surge 71% & Bitcoin Crashes | PBD #902 (PBD Podcast, 15,129 views in 2 u)"
     ]
    },
    {
-    "onderwerp": "share",
-    "views_per_uur": 97805,
-    "kanalen": 4,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 451,537 views in 6 u)",
-     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision (CNBC Awaaz., 59,192 views in 6 u)",
-     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 62,952 views in 6 u)"
-    ]
-   },
-   {
-    "onderwerp": "first",
-    "views_per_uur": 78269,
+    "onderwerp": "bjp",
+    "views_per_uur": 103761,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 451,537 views in 6 u)",
-     "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | RBI | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 39,835 views in 6 u)"
+     "Ladakh Election Results : 95 सीटों में से कांग्रेस को मिलीं 50 सीटें #shorts #bjp #ladakh (ABP NEWS, 876,035 views in 21 u)",
+     "Ladakh Election Results : Ladakh में कांग्रेस ने जीती 51 सीटें और BJP को सिर्फ 20 सीटें मिली #shorts (ABP NEWS, 687,243 views in 22 u)",
+     "Ladakh Election Results : Congress के सामने BJP तीसरे नंबर पर आई #shorts #ladakh #sonamwangchuk (ABP NEWS, 399,305 views in 21 u)"
     ]
    },
    {
-    "onderwerp": "trade",
-    "views_per_uur": 78269,
+    "onderwerp": "modi",
+    "views_per_uur": 96353,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 451,537 views in 6 u)",
-     "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | RBI | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 39,835 views in 6 u)"
+     "Rashtra Ki Baat: Rahul नहीं, 'PM' Akhilesh बढ़ गया क्लेश ? Manak Gupta | Tejashwi | Supriya | PM Modi (News 24, 213,051 views in 2 u)",
+     "ദക്ഷിണേന്ത്യയുടെ അയോധ്യയാകുമോ തിരുപ്പരങ്കുണ്ഡ്രം? | Super Prime Time | PM Modi | BJP | NDA (Mathrubhumi News, 214,011 views in 24 u)"
     ]
    },
    {
-    "onderwerp": "first trade",
-    "views_per_uur": 78269,
+    "onderwerp": "akhilesh",
+    "views_per_uur": 91670,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 451,537 views in 6 u)",
-     "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | RBI | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 39,835 views in 6 u)"
+     "Rashtra Ki Baat: Rahul नहीं, 'PM' Akhilesh बढ़ गया क्लेश ? Manak Gupta | Tejashwi | Supriya | PM Modi (News 24, 213,051 views in 2 u)",
+     "INDIA Bloc Controversy | Breaking News: कांग्रेस की PC में प्रतापगढ़ी का रौद्र रूप! | Akhilesh Yadav (ABP NEWS, 121,939 views in 29 u)"
     ]
    },
    {
-    "onderwerp": "7th december",
-    "views_per_uur": 72351,
-    "kanalen": 2,
+    "onderwerp": "rbi",
+    "views_per_uur": 69181,
+    "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 451,537 views in 6 u)",
-     "Nifty Prediction & Sensex Analysis for Monday & market news | 7th December 2026 | Saste Options 📈🚀 (Marketguide Trading Academy, 56,717 views in 43 u)"
+     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision (CNBC Awaaz., 81,054 views in 3 u)",
+     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | Anuj Singhal | RBI | 12th December 2026 (CNBC Awaaz., 36,447 views in 3 u)",
+     "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | RBI | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 57,278 views in 6 u)"
     ]
    },
    {
     "onderwerp": "bank",
-    "views_per_uur": 56845,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Live Today | 07 December 2026: Nifty, Bank Nifty & Sensex Analysis | By Ankit Sir (Baaten Bazar Ki (BBK), 93,674 views in 3 u)",
-     "'MASSIVE COLLAPSE': Major bank failure could be HUGE warning of what's to come (Fox Business, 729,890 views in 38 u)",
-     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision (CNBC Awaaz., 59,192 views in 6 u)"
-    ]
-   },
-   {
-    "onderwerp": "trading",
-    "views_per_uur": 42004,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "LIVE TRADING #livetrading (Karol SEBI Registered IITian, 116,059 views in 4 u)",
-     "Wall Street Moves to 23-Hour Trading (Bloomberg Television, 159,884 views in 15 u)"
-    ]
-   },
-   {
-    "onderwerp": "crisis",
-    "views_per_uur": 39841,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Hegseth successors, Iran threatens economic crisis & more | Anderson Cooper 360 this week (CNN, 583,586 views in 41 u)",
-     "दुनिया में तबाही का बड़ा खतरा! #WAR, FOOD CRISIS & STOCK MARKET CRASH #Astrology | PVR Narasimha Rao (Ishkaran Singh Bhandari, 35,604 views in 44 u)",
-     "Volkswagen is in Serious Crisis (ColdFusion, 1,335,791 views in 161 u)"
-    ]
-   },
-   {
-    "onderwerp": "nifty",
-    "views_per_uur": 39037,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Live Today | 07 December 2026: Nifty, Bank Nifty & Sensex Analysis | By Ankit Sir (Baaten Bazar Ki (BBK), 93,674 views in 3 u)",
-     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision (CNBC Awaaz., 59,192 views in 6 u)",
-     "Nifty Prediction & Sensex Analysis for Monday & market news | 7th December 2026 | Saste Options 📈🚀 (Marketguide Trading Academy, 56,717 views in 43 u)"
-    ]
-   },
-   {
-    "onderwerp": "sensex",
-    "views_per_uur": 39037,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Live Today | 07 December 2026: Nifty, Bank Nifty & Sensex Analysis | By Ankit Sir (Baaten Bazar Ki (BBK), 93,674 views in 3 u)",
-     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision (CNBC Awaaz., 59,192 views in 6 u)",
-     "Nifty Prediction & Sensex Analysis for Monday & market news | 7th December 2026 | Saste Options 📈🚀 (Marketguide Trading Academy, 56,717 views in 43 u)"
-    ]
-   },
-   {
-    "onderwerp": "nifty sensex",
-    "views_per_uur": 37716,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Live Today | 07 December 2026: Nifty, Bank Nifty & Sensex Analysis | By Ankit Sir (Baaten Bazar Ki (BBK), 93,674 views in 3 u)",
-     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision (CNBC Awaaz., 59,192 views in 6 u)"
-    ]
-   },
-   {
-    "onderwerp": "bank nifty",
-    "views_per_uur": 37716,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Live Today | 07 December 2026: Nifty, Bank Nifty & Sensex Analysis | By Ankit Sir (Baaten Bazar Ki (BBK), 93,674 views in 3 u)",
-     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision (CNBC Awaaz., 59,192 views in 6 u)"
-    ]
-   },
-   {
-    "onderwerp": "analysis",
-    "views_per_uur": 33916,
+    "views_per_uur": 66003,
     "kanalen": 4,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Stock Market Live Today | 07 December 2026: Nifty, Bank Nifty & Sensex Analysis | By Ankit Sir (Baaten Bazar Ki (BBK), 93,674 views in 3 u)",
-     "Terrible News for Nvidia Stock Investors! | NVDA Stock Analysis (Parkev Tatevosian, CFA, 88,652 views in 34 u)",
-     "Gold & Silver Urgent Update – Gold Price Analysis | What Trump Told Kevin Warsh #gold (Click & Learn, 95,535 views in 42 u)"
-    ]
-   },
-   {
-    "onderwerp": "plan",
-    "views_per_uur": 32667,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "DeSantis gives BLUNT response to Jeffries' amnesty plan (Fox News Clips, 449,280 views in 35 u)",
-     "Japan's $63 Billion Plan to Hide Inflation (Economics Explained, 418,949 views in 64 u)"
-    ]
-   },
-   {
-    "onderwerp": "sensex analysis",
-    "views_per_uur": 29030,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Live Today | 07 December 2026: Nifty, Bank Nifty & Sensex Analysis | By Ankit Sir (Baaten Bazar Ki (BBK), 93,674 views in 3 u)",
-     "Nifty Prediction & Sensex Analysis for Monday & market news | 7th December 2026 | Saste Options 📈🚀 (Marketguide Trading Academy, 56,717 views in 43 u)"
+     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision (CNBC Awaaz., 81,054 views in 3 u)",
+     "'MASSIVE COLLAPSE': Major bank failure could be HUGE warning of what's to come (Fox Business, 796,428 views in 46 u)",
+     "Stock Market Live Today | 07 December 2026: Nifty, Bank Nifty & Sensex Analysis | By Ankit Sir (Baaten Bazar Ki (BBK), 124,081 views in 11 u)"
     ]
    },
    {
     "onderwerp": "rate",
-    "views_per_uur": 25737,
-    "kanalen": 3,
+    "views_per_uur": 59634,
+    "kanalen": 4,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision (CNBC Awaaz., 59,192 views in 6 u)",
-     "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | RBI | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 39,835 views in 6 u)",
-     "உலக நாடுகளின் அடுத்த குறி தங்கமா? | Gold Rate Today | Central Banks | World Economy | Latest News | (Sathiyam News, 143,470 views in 21 u)"
+     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision (CNBC Awaaz., 81,054 views in 3 u)",
+     "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | RBI | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 57,278 views in 6 u)",
+     "RBI Repo Rate Hike: FD Rates Rise, Loan EMIs Increase & Stock Market Reacts | Explained by Ankit Sir (Ankit Avasthi Insights, 77,121 views in 10 u)"
     ]
    },
    {
-    "onderwerp": "again",
-    "views_per_uur": 25082,
+    "onderwerp": "nvidia",
+    "views_per_uur": 56172,
+    "kanalen": 11,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [
+     "2026-11-19: The Man Who Built NVIDIA Just Walked Away",
+     "2026-11-19: Short: Nvidia Lost $1 Trillion While Making Record Money",
+     "2026-11-25: Jensen Huang Is Back. How Trump Brought Him Back to Nvidia",
+     "2026-11-25: Short: Jensen Huang Is Back. Nvidia Added $1 Trillion in One Day"
+    ],
+    "voorbeelden": [
+     "Nvidia Delays 10-Q Filing - What They’re Hiding (Neal K. Shah, 1,097,592 views in 37 u)",
+     "Chamath: Nvidia May Never Be the Same, Even With Jensen Back (All-In Podcast, 182,707 views in 44 u)",
+     "Hiệu ứng dây chuyền từ cú lao dốc của cổ phiếu Nvidia | VTV24 (VTV24, 24,085 views in 6 u)"
+    ]
+   },
+   {
+    "onderwerp": "repo",
+    "views_per_uur": 48576,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Why the Yen is Crashing (Again) (TLDR News Global, 745,112 views in 45 u)",
-     "Firing the CEO of Nvidia Again | 10Q Scandal (Meet Kevin, 159,173 views in 57 u)"
+     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision (CNBC Awaaz., 81,054 views in 3 u)",
+     "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | RBI | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 57,278 views in 6 u)",
+     "RBI Repo Rate Hike: FD Rates Rise, Loan EMIs Increase & Stock Market Reacts | Explained by Ankit Sir (Ankit Avasthi Insights, 77,121 views in 10 u)"
+    ]
+   },
+   {
+    "onderwerp": "rbi repo",
+    "views_per_uur": 48576,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision (CNBC Awaaz., 81,054 views in 3 u)",
+     "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | RBI | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 57,278 views in 6 u)",
+     "RBI Repo Rate Hike: FD Rates Rise, Loan EMIs Increase & Stock Market Reacts | Explained by Ankit Sir (Ankit Avasthi Insights, 77,121 views in 10 u)"
+    ]
+   },
+   {
+    "onderwerp": "repo rate",
+    "views_per_uur": 48576,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision (CNBC Awaaz., 81,054 views in 3 u)",
+     "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | RBI | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 57,278 views in 6 u)",
+     "RBI Repo Rate Hike: FD Rates Rise, Loan EMIs Increase & Stock Market Reacts | Explained by Ankit Sir (Ankit Avasthi Insights, 77,121 views in 10 u)"
     ]
    }
   ],
@@ -520,226 +626,226 @@
     "id": "HsnovJlj0rQ",
     "titel": "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
     "kanaal": "Zee Business",
-    "views": 451537,
-    "per_uur": 71030,
-    "uren_oud": 6,
+    "views": 654474,
+    "per_uur": 164797,
+    "uren_oud": 4,
+    "short": false
+   },
+   {
+    "id": "Fp7vAM8XVgA",
+    "titel": "Rashtra Ki Baat: Rahul नहीं, 'PM' Akhilesh बढ़ गया क्लेश ? Manak Gupta | Tejashwi | Supriya | PM Modi",
+    "kanaal": "News 24",
+    "views": 213051,
+    "per_uur": 87515,
+    "uren_oud": 2,
     "short": false
    },
    {
     "id": "hYVfzXVSm9E",
     "titel": "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News & Expert Views | 12th December 2026",
     "kanaal": "CNBC Awaaz.",
-    "views": 398767,
-    "per_uur": 65996,
-    "uren_oud": 6,
+    "views": 631453,
+    "per_uur": 45783,
+    "uren_oud": 14,
     "short": false
    },
    {
-    "id": "nQ3V2ElmqeE",
-    "titel": "LIVE TRADING #livetrading",
-    "kanaal": "Karol SEBI Registered IITian",
-    "views": 116059,
-    "per_uur": 31599,
+    "id": "GAWd6vMgx5g",
+    "titel": "How fast billionaire earn 1 crore❤️ #BusinessFacts #ViralReels #factsinhindi #trendingnow #factofix",
+    "kanaal": "The Facto Fix",
+    "views": 1097868,
+    "per_uur": 43003,
+    "uren_oud": 26,
+    "short": true
+   },
+   {
+    "id": "Wvf_6d6wSV0",
+    "titel": "Ladakh Election Results : 95 सीटों में से कांग्रेस को मिलीं 50 सीटें #shorts #bjp #ladakh",
+    "kanaal": "ABP NEWS",
+    "views": 876035,
+    "per_uur": 40818,
+    "uren_oud": 21,
+    "short": true
+   },
+   {
+    "id": "FPDFZ5tVTDY",
+    "titel": "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision",
+    "kanaal": "CNBC Awaaz.",
+    "views": 81054,
+    "per_uur": 32037,
+    "uren_oud": 3,
+    "short": false
+   },
+   {
+    "id": "4xM0u0HeYxw",
+    "titel": "A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie",
+    "kanaal": "Fate Comes Back",
+    "views": 1491160,
+    "per_uur": 31616,
+    "uren_oud": 47,
+    "short": false
+   },
+   {
+    "id": "tuHKGjPh1hg",
+    "titel": "Ladakh Election Results : Ladakh में कांग्रेस ने जीती 51 सीटें और BJP को सिर्फ 20 सीटें मिली #shorts",
+    "kanaal": "ABP NEWS",
+    "views": 687243,
+    "per_uur": 31047,
+    "uren_oud": 22,
+    "short": true
+   },
+   {
+    "id": "Z2zbs_j1z_g",
+    "titel": "EMERGENCY UPLOAD: Bitcoin Going To \"Zero\"",
+    "kanaal": "Graham Stephan",
+    "views": 695391,
+    "per_uur": 30724,
+    "uren_oud": 23,
+    "short": false
+   },
+   {
+    "id": "iK_NNVyL3HI",
+    "titel": "Nvidia Delays 10-Q Filing - What They’re Hiding",
+    "kanaal": "Neal K. Shah",
+    "views": 1097592,
+    "per_uur": 29369,
+    "uren_oud": 37,
+    "short": false
+   },
+   {
+    "id": "LXbqwGYWlhQ",
+    "titel": "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 7 December | Breaking",
+    "kanaal": "ABP NEWS",
+    "views": 367892,
+    "per_uur": 24120,
+    "uren_oud": 15,
+    "short": false
+   },
+   {
+    "id": "03PcE1IwK9w",
+    "titel": "They're Sacrificing Everything for the AI Bubble",
+    "kanaal": "Casual Finance",
+    "views": 548695,
+    "per_uur": 23953,
+    "uren_oud": 23,
+    "short": false
+   },
+   {
+    "id": "5jah2VtDn0k",
+    "titel": "Fear of AI, Quantum Computing: Bitcoin crashes below $50,000 | Ankit Agrawal Study IQ",
+    "kanaal": "StudyIQ IAS",
+    "views": 733242,
+    "per_uur": 23808,
+    "uren_oud": 31,
+    "short": false
+   },
+   {
+    "id": "3nyBW3VyQ70",
+    "titel": "Final Trade 7th Dec 2026 | बनाएं आखिरी डेढ़ घंटे में कमाई की स्ट्रैटेजी #AnilSinghvi के साथ...",
+    "kanaal": "Zee Business",
+    "views": 96847,
+    "per_uur": 21620,
     "uren_oud": 4,
     "short": false
    },
    {
-    "id": "zOGRLQCH6Cg",
-    "titel": "Stock Market Live Today | 07 December 2026: Nifty, Bank Nifty & Sensex Analysis | By Ankit Sir",
-    "kanaal": "Baaten Bazar Ki (BBK)",
-    "views": 93674,
-    "per_uur": 27709,
-    "uren_oud": 3,
-    "short": false
+    "id": "aggT9xD18t8",
+    "titel": "Ladakh Election Results : Congress के सामने BJP तीसरे नंबर पर आई #shorts #ladakh #sonamwangchuk",
+    "kanaal": "ABP NEWS",
+    "views": 399305,
+    "per_uur": 19049,
+    "uren_oud": 21,
+    "short": true
+   },
+   {
+    "id": "gZqC1FHxEfM",
+    "titel": "little girl appeared out of nowhere and called the billionaire CEO 'uh daddy. wait for twist #shorts",
+    "kanaal": "Story & Tales ",
+    "views": 852626,
+    "per_uur": 18299,
+    "uren_oud": 47,
+    "short": true
    },
    {
     "id": "DgNRusub0AY",
     "titel": "'MASSIVE COLLAPSE': Major bank failure could be HUGE warning of what's to come",
     "kanaal": "Fox Business",
-    "views": 729890,
-    "per_uur": 19129,
-    "uren_oud": 38,
+    "views": 796428,
+    "per_uur": 17349,
+    "uren_oud": 46,
     "short": false
    },
    {
-    "id": "KCmjoIyuhKw",
-    "titel": "Why the Yen is Crashing (Again)",
-    "kanaal": "TLDR News Global",
-    "views": 745112,
-    "per_uur": 16685,
-    "uren_oud": 45,
+    "id": "JBDQjkjsf2o",
+    "titel": "കള്ളിയെന്നും പൈസ അടിച്ചുമാറ്റിയെന്നും 2016 മുതൽ കേൾക്കുന്നു #dhanyamaryvarghese #actress #malayalam",
+    "kanaal": "BLACK CAT",
+    "views": 161507,
+    "per_uur": 14158,
+    "uren_oud": 11,
+    "short": true
+   },
+   {
+    "id": "ZPfgfh_XrrY",
+    "titel": "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | Anuj Singhal | RBI | 12th December 2026",
+    "kanaal": "CNBC Awaaz.",
+    "views": 36447,
+    "per_uur": 13883,
+    "uren_oud": 3,
     "short": false
    },
    {
-    "id": "1S24Mm-xbWQ",
-    "titel": "Hegseth successors, Iran threatens economic crisis & more | Anderson Cooper 360 this week",
-    "kanaal": "CNN",
-    "views": 583586,
-    "per_uur": 14177,
-    "uren_oud": 41,
+    "id": "3xqAzEFQKbU",
+    "titel": "72 HOURS में EMERGENCY Declared: Gulf Sheikhs Buying Indian BANKS, Govt Selling Delhi's Prime Land",
+    "kanaal": "Coffee With Sumeet Jain",
+    "views": 142624,
+    "per_uur": 13746,
+    "uren_oud": 10,
+    "short": false
+   },
+   {
+    "id": "Zrz7CBE4SXs",
+    "titel": "DON'T QUIT Your Job! Layoffs Are Getting WORSE in 2026",
+    "kanaal": "Zac Rios",
+    "views": 259953,
+    "per_uur": 13066,
+    "uren_oud": 20,
+    "short": false
+   },
+   {
+    "id": "p-hWrIVsguM",
+    "titel": "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz",
+    "kanaal": "CNBC Awaaz.",
+    "views": 77796,
+    "per_uur": 11834,
+    "uren_oud": 7,
     "short": false
    },
    {
     "id": "VT0Rdf0t2Eo",
     "titel": "DeSantis gives BLUNT response to Jeffries' amnesty plan",
     "kanaal": "Fox News Clips",
-    "views": 449280,
-    "per_uur": 12963,
-    "uren_oud": 35,
-    "short": false
-   },
-   {
-    "id": "2JUgYtvTFCk",
-    "titel": "[지식뉴스] \"미국 말고는 대체할 국가 없다\"...심상찮은 유로존 붕괴 위기, 한국 경제의 운명은 과연 다를까 / 교양이를 부탁해",
-    "kanaal": "교양이를 부탁해",
-    "views": 243045,
-    "per_uur": 12724,
-    "uren_oud": 19,
-    "short": false
-   },
-   {
-    "id": "qsZ5559AoNw",
-    "titel": "How Germany Destroyed Its Own Economy | Germany's Economic Collapse Reason Explained | The Blueprint",
-    "kanaal": "Firstpost",
-    "views": 438249,
-    "per_uur": 10510,
+    "views": 483434,
+    "per_uur": 11400,
     "uren_oud": 42,
     "short": false
    },
    {
-    "id": "YxFwkUw7pmo",
-    "titel": "Wall Street Moves to 23-Hour Trading",
-    "kanaal": "Bloomberg Television",
-    "views": 159884,
-    "per_uur": 10405,
-    "uren_oud": 15,
+    "id": "zOGRLQCH6Cg",
+    "titel": "Stock Market Live Today | 07 December 2026: Nifty, Bank Nifty & Sensex Analysis | By Ankit Sir",
+    "kanaal": "Baaten Bazar Ki (BBK)",
+    "views": 124081,
+    "per_uur": 11148,
+    "uren_oud": 11,
     "short": false
    },
    {
-    "id": "FPDFZ5tVTDY",
-    "titel": "Share Bazaar Today LIVE: Anuj Singhal Decodes Nifty, Sensex & Bank Nifty | RBI Repo Rate Decision",
-    "kanaal": "CNBC Awaaz.",
-    "views": 59192,
-    "per_uur": 10007,
-    "uren_oud": 6,
-    "short": false
-   },
-   {
-    "id": "9JPIDHq5f7I",
-    "titel": "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz",
-    "kanaal": "Zee Business",
-    "views": 62952,
-    "per_uur": 9843,
-    "uren_oud": 6,
-    "short": false
-   },
-   {
-    "id": "jBuCyYPZcm0",
-    "titel": "Gold Trap Coming? 🚨 A Big Crash Ahead!",
-    "kanaal": "Pushkar Raj Thakur: Stock Market Educator 📈",
-    "views": 180924,
-    "per_uur": 8817,
-    "uren_oud": 21,
-    "short": false
-   },
-   {
-    "id": "70rgNnVmfrw",
-    "titel": "موازين القوة في العالم تتغير، ونفوذ الغرب يتراجع أمام صعود قوى جديدة.. | #بزنس_مع_لبنى",
-    "kanaal": "سكاي نيوز عربية",
-    "views": 319245,
-    "per_uur": 8591,
-    "uren_oud": 37,
+    "id": "JXlpqkisYOY",
+    "titel": "India la ipo itha trending ahm😂❤️ #beingsrivarshan #love #dancevideo #dance #gayusri #dhilruba",
+    "kanaal": "Sri",
+    "views": 270608,
+    "per_uur": 10759,
+    "uren_oud": 25,
     "short": true
-   },
-   {
-    "id": "GVd6Idy-wOs",
-    "titel": "Nga đang lấp đầy kho vũ khí của mình rất nhanh chóng. Ông Zelensky đến Anh #news",
-    "kanaal": "Quân Bắt Sóng",
-    "views": 36049,
-    "per_uur": 7789,
-    "uren_oud": 5,
-    "short": true
-   },
-   {
-    "id": "qWfV1qrob1E",
-    "titel": "Bitcoin Crash: क्या Quantum Computing से खतरे में है आपका Bitcoin?",
-    "kanaal": "Pushkar Raj Thakur: Stock Market Educator 📈",
-    "views": 290060,
-    "per_uur": 7406,
-    "uren_oud": 39,
-    "short": true
-   },
-   {
-    "id": "amMQ3Ql-2_g",
-    "titel": "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | RBI | Repo Rate | Brent Crude | CNBC Awaaz",
-    "kanaal": "CNBC Awaaz.",
-    "views": 39835,
-    "per_uur": 7239,
-    "uren_oud": 6,
-    "short": false
-   },
-   {
-    "id": "8og6JjrR01A",
-    "titel": "💸대환장의 2026년 주식시장, 꼭 배우고 기억해야 할 투자 교훈과 전략들",
-    "kanaal": "미키피디아",
-    "views": 203456,
-    "per_uur": 7225,
-    "uren_oud": 28,
-    "short": false
-   },
-   {
-    "id": "fnnd0T07QNY",
-    "titel": "உலக நாடுகளின் அடுத்த குறி தங்கமா? | Gold Rate Today | Central Banks | World Economy | Latest News |",
-    "kanaal": "Sathiyam News",
-    "views": 143470,
-    "per_uur": 6945,
-    "uren_oud": 21,
-    "short": true
-   },
-   {
-    "id": "G35iFo0-B0U",
-    "titel": "Nirmala Sitharaman Exclusive: Finance Minister On Economy | Delimitation | Nari Shakti | N18V",
-    "kanaal": "CNBC-TV18",
-    "views": 292401,
-    "per_uur": 6867,
-    "uren_oud": 43,
-    "short": false
-   },
-   {
-    "id": "HIbnBUeCtFc",
-    "titel": "新闻茶座：中国经济漫长黄昏中的惊雷/王剑每日观察/20261205",
-    "kanaal": "王剑每日观察Kim's Observation",
-    "views": 201952,
-    "per_uur": 5485,
-    "uren_oud": 37,
-    "short": false
-   },
-   {
-    "id": "JAJMENmqeIo",
-    "titel": "[#찐시황]  미국 반도체주 폭락의 진짜 이유! 삼성전자·SK하이닉스 또 무너질까? 급락장에도 선물 3만 계약 사들인 외인에 주목하는 이유! | 미래에셋자산운용 최창규 이사",
-    "kanaal": "815머니톡",
-    "views": 102380,
-    "per_uur": 5077,
-    "uren_oud": 20,
-    "short": false
-   },
-   {
-    "id": "xP_ewFa3GL0",
-    "titel": "Why is Crypto Crashing? | Bitcoin Crash Reasons",
-    "kanaal": "Pushkar Raj Thakur: Stock Market Educator 📈",
-    "views": 192450,
-    "per_uur": 4985,
-    "uren_oud": 39,
-    "short": false
-   },
-   {
-    "id": "1ouCoMIwxME",
-    "titel": "Economy, Women's Reservation, & Growth पर FM Nirmala Sitharaman से Rahul Joshi की खास चर्चा!",
-    "kanaal": "CNBC Awaaz.",
-    "views": 203183,
-    "per_uur": 4792,
-    "uren_oud": 42,
-    "short": false
    }
   ],
   "kanalen_zoals_wij": [
@@ -747,99 +853,89 @@
     "id": "Z2zbs_j1z_g",
     "titel": "EMERGENCY UPLOAD: Bitcoin Going To \"Zero\"",
     "kanaal": "Graham Stephan",
-    "views": 564502,
-    "uren_oud": 15,
-    "per_uur": 37928,
-    "keer_gewoon": 28.1,
+    "views": 695391,
+    "uren_oud": 23,
+    "per_uur": 30724,
+    "keer_gewoon": 23.3,
     "uitschieter": true
    },
    {
     "id": "7jWv2pUEPwU",
     "titel": "I Bought A $12K Home Near Hiroshima, Japan",
     "kanaal": "CNBC Make It",
-    "views": 808586,
-    "uren_oud": 40,
-    "per_uur": 20135,
-    "keer_gewoon": 11.9,
+    "views": 866854,
+    "uren_oud": 48,
+    "per_uur": 18094,
+    "keer_gewoon": 11.0,
     "uitschieter": true
    },
    {
     "id": "1oST4qkZCZQ",
     "titel": "When You Burn Through $2.7 Billion...The Collapse of CharacterAI",
     "kanaal": "Logically Answered",
-    "views": 140092,
-    "uren_oud": 59,
-    "per_uur": 2368,
-    "keer_gewoon": 8.4,
+    "views": 144671,
+    "uren_oud": 67,
+    "per_uur": 2162,
+    "keer_gewoon": 7.9,
     "uitschieter": true
    },
    {
     "id": "T0RtxzsT9j8",
     "titel": "Japan's $63 Billion Plan to Hide Inflation",
     "kanaal": "Economics Explained",
-    "views": 418949,
-    "uren_oud": 64,
-    "per_uur": 6568,
-    "keer_gewoon": 6.8,
-    "uitschieter": true
-   },
-   {
-    "id": "HogW-SBsYE4",
-    "titel": "Volkswagen is in Serious Crisis",
-    "kanaal": "ColdFusion",
-    "views": 1335791,
-    "uren_oud": 161,
-    "per_uur": 8286,
-    "keer_gewoon": 6.6,
-    "uitschieter": true
-   },
-   {
-    "id": "-3FrLOvXHY8",
-    "titel": "The Only Economic Variable That Matters (to most people)",
-    "kanaal": "How Money Works",
-    "views": 496044,
-    "uren_oud": 161,
-    "per_uur": 3074,
-    "keer_gewoon": 3.7,
+    "views": 436073,
+    "uren_oud": 72,
+    "per_uur": 6096,
+    "keer_gewoon": 6.4,
     "uitschieter": true
    },
    {
     "id": "21c-okOvav8",
     "titel": "Airbnb Hosts Are (Finally) Getting What They Deserve...",
     "kanaal": "Logically Answered",
-    "views": 106101,
-    "uren_oud": 136,
-    "per_uur": 782,
-    "keer_gewoon": 2.8,
+    "views": 107430,
+    "uren_oud": 143,
+    "per_uur": 749,
+    "keer_gewoon": 2.7,
     "uitschieter": true
    },
    {
     "id": "mEjs368IjXE",
     "titel": "I’m Selling My $3M House…What Happened",
     "kanaal": "Graham Stephan",
-    "views": 554366,
-    "uren_oud": 154,
-    "per_uur": 3596,
-    "keer_gewoon": 2.7,
+    "views": 561410,
+    "uren_oud": 162,
+    "per_uur": 3467,
+    "keer_gewoon": 2.6,
+    "uitschieter": true
+   },
+   {
+    "id": "ssUZt1-YgQY",
+    "titel": "Why Russia Wants to Cut Kyiv in Two | WSJ",
+    "kanaal": "The Wall Street Journal",
+    "views": 213960,
+    "uren_oud": 115,
+    "per_uur": 1853,
+    "keer_gewoon": 2.3,
     "uitschieter": true
    },
    {
     "id": "Zzcr9IICcc0",
     "titel": "Firing the CEO of Nvidia Again | 10Q Scandal",
     "kanaal": "Meet Kevin",
-    "views": 159173,
-    "uren_oud": 57,
-    "per_uur": 2799,
-    "keer_gewoon": 2.0,
-    "uitschieter": true
+    "views": 161036,
+    "uren_oud": 65,
+    "per_uur": 2492,
+    "keer_gewoon": 1.9,
+    "uitschieter": false
    },
    {
     "id": "C5YY9jr2gv0",
     "titel": "The Economy JUST Sh*t its Pants.",
     "kanaal": "Meet Kevin",
-    "views": 162021,
-    "uren_oud": 65,
-    "per_uur": 2488,
+    "views": 162693,
+    "uren_oud": 73,
+    "per_uur": 2232,
     "keer_gewoon": 1.7,
     "uitschieter": false
    },
@@ -847,19 +943,29 @@
     "id": "EkH78V3b4tU",
     "titel": "NSA *JUST* Warned: Banks & Crypto are Screwed [Cryptography Breach]",
     "kanaal": "Meet Kevin",
-    "views": 200639,
-    "uren_oud": 85,
-    "per_uur": 2374,
+    "views": 201462,
+    "uren_oud": 92,
+    "per_uur": 2184,
     "keer_gewoon": 1.7,
+    "uitschieter": false
+   },
+   {
+    "id": "eL4JATet7x4",
+    "titel": "The Autism-Therapy Company That Billed $30K for 3 Hours | WSJ",
+    "kanaal": "The Wall Street Journal",
+    "views": 1800,
+    "uren_oud": 2,
+    "per_uur": 942,
+    "keer_gewoon": 1.2,
     "uitschieter": false
    },
    {
     "id": "RofloZ7-vqM",
     "titel": "Jensen Screwed Us.",
     "kanaal": "Meet Kevin",
-    "views": 170858,
-    "uren_oud": 109,
-    "per_uur": 1564,
+    "views": 170984,
+    "uren_oud": 117,
+    "per_uur": 1462,
     "keer_gewoon": 1.1,
     "uitschieter": false
    },
@@ -867,19 +973,19 @@
     "id": "TGFUb6w1hCo",
     "titel": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most?",
     "kanaal": "CNBC",
-    "views": 58084,
-    "uren_oud": 40,
-    "per_uur": 1446,
+    "views": 61835,
+    "uren_oud": 48,
+    "per_uur": 1291,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
    {
-    "id": "ssUZt1-YgQY",
-    "titel": "Why Russia Wants to Cut Kyiv in Two | WSJ",
+    "id": "fEd-Zo4SooU",
+    "titel": "The Cult $3K Hit That Upended Watchmaking’s Boldest Brand | WSJ Coveted",
     "kanaal": "The Wall Street Journal",
-    "views": 209867,
-    "uren_oud": 108,
-    "per_uur": 1948,
+    "views": 132366,
+    "uren_oud": 163,
+    "per_uur": 810,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -887,9 +993,9 @@
     "id": "zzBBWzF1LVs",
     "titel": "We need to Talk about Tesla (and SpaceX).",
     "kanaal": "Meet Kevin",
-    "views": 107056,
-    "uren_oud": 75,
-    "per_uur": 1424,
+    "views": 107963,
+    "uren_oud": 83,
+    "per_uur": 1302,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -897,9 +1003,9 @@
     "id": "KTWsGgTx93c",
     "titel": "I'm SHOCKED by the Jensen Congressional Hearing.",
     "kanaal": "Meet Kevin",
-    "views": 114994,
-    "uren_oud": 81,
-    "per_uur": 1427,
+    "views": 115242,
+    "uren_oud": 88,
+    "per_uur": 1305,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -907,9 +1013,9 @@
     "id": "zzKlEGCLXvc",
     "titel": "The Crash Is The Plan",
     "kanaal": "Andrei Jikh",
-    "views": 1726961,
-    "uren_oud": 155,
-    "per_uur": 11130,
+    "views": 1742151,
+    "uren_oud": 163,
+    "per_uur": 10694,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -917,49 +1023,39 @@
     "id": "orstkXlS7dg",
     "titel": "wtf is happening",
     "kanaal": "Meet Kevin",
-    "views": 73092,
-    "uren_oud": 58,
-    "per_uur": 1260,
+    "views": 73339,
+    "uren_oud": 66,
+    "per_uur": 1115,
     "keer_gewoon": 0.9,
-    "uitschieter": false
-   },
-   {
-    "id": "EEy0N9HwZgo",
-    "titel": "Jensen Testifies.",
-    "kanaal": "Meet Kevin",
-    "views": 84843,
-    "uren_oud": 84,
-    "per_uur": 1005,
-    "keer_gewoon": 0.7,
     "uitschieter": false
    },
    {
     "id": "UCoZt1sCgjA",
     "titel": "The First Domino *JUST* Fell.",
     "kanaal": "Meet Kevin",
-    "views": 144742,
-    "uren_oud": 137,
-    "per_uur": 1053,
-    "keer_gewoon": 0.7,
+    "views": 144786,
+    "uren_oud": 145,
+    "per_uur": 997,
+    "keer_gewoon": 0.8,
     "uitschieter": false
    },
    {
-    "id": "fEd-Zo4SooU",
-    "titel": "The Cult $3K Hit That Upended Watchmaking’s Boldest Brand | WSJ Coveted",
-    "kanaal": "The Wall Street Journal",
-    "views": 131585,
-    "uren_oud": 156,
-    "per_uur": 845,
-    "keer_gewoon": 0.4,
+    "id": "EEy0N9HwZgo",
+    "titel": "Jensen Testifies.",
+    "kanaal": "Meet Kevin",
+    "views": 84912,
+    "uren_oud": 92,
+    "per_uur": 921,
+    "keer_gewoon": 0.7,
     "uitschieter": false
    },
    {
     "id": "wLjIgUSuHrI",
     "titel": "The Stock Market & Jensen.",
     "kanaal": "Meet Kevin",
-    "views": 53234,
-    "uren_oud": 111,
-    "per_uur": 481,
+    "views": 53292,
+    "uren_oud": 118,
+    "per_uur": 450,
     "keer_gewoon": 0.3,
     "uitschieter": false
    },
@@ -967,9 +1063,9 @@
     "id": "BWfcEVgggfc",
     "titel": "Santa Green & Marvell Earnings",
     "kanaal": "Meet Kevin",
-    "views": 49621,
-    "uren_oud": 130,
-    "per_uur": 383,
+    "views": 49649,
+    "uren_oud": 137,
+    "per_uur": 361,
     "keer_gewoon": 0.3,
     "uitschieter": false
    },
@@ -977,9 +1073,19 @@
     "id": "T9tN5Pev0PA",
     "titel": "How the Office Became One of the Worst Places to Actually Do Work",
     "kanaal": "The Wall Street Journal",
-    "views": 15138,
-    "uren_oud": 156,
-    "per_uur": 97,
+    "views": 15207,
+    "uren_oud": 164,
+    "per_uur": 93,
+    "keer_gewoon": 0.1,
+    "uitschieter": false
+   },
+   {
+    "id": "rhFseaMGK5k",
+    "titel": "What I Saw Inside Warren Buffett’s World in Omaha",
+    "kanaal": "The Wall Street Journal",
+    "views": 16,
+    "uren_oud": 1,
+    "per_uur": 16,
     "keer_gewoon": 0.0,
     "uitschieter": false
    }
@@ -1684,7 +1790,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-07 15:33)"
+   "tekst": "draait nu (2026-12-07 16:03)"
   },
   {
    "naam": "Git",
@@ -1709,7 +1815,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 15:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1726,8 +1832,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-07 15:33",
-   "volgende": "2026-12-07 16:03"
+   "laatst": "2026-12-07 16:03",
+   "volgende": "2026-12-07 16:33"
   },
   "hype": {
    "aan": true,
@@ -1741,8 +1847,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-07 15:18",
-   "volgende": "2026-12-07 15:48"
+   "laatst": "2026-12-07 15:48",
+   "volgende": "2026-12-07 16:18"
   },
   "titels": {
    "aan": true,
@@ -1790,7 +1896,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 41,
+    "views": 42,
     "verwerkt": "processed"
    },
    {
@@ -1853,7 +1959,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 221,
+    "views": 222,
     "verwerkt": "processed"
    }
   ],
@@ -2047,7 +2153,7 @@
    "totaal": 20,
    "procent": 15
   },
-  "fouten": 4,
+  "fouten": 3,
   "zelfcontrole": {
    "goed": 10,
    "totaal": 13
@@ -2078,7 +2184,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 679,
+  "geheugen_mb": 686,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2165,18 +2271,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-07 02:26",
-   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-07 02:28",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-07 02:28",
    "tekst": "bewaker: keten gestart voor troje",
    "fout": false,
@@ -2247,38 +2341,38 @@
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arc",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 15:45",
+   "tekst": "nieuwswacht: GROOT Tesla (2026-12-07) LANG: SpaceX and Tesla terminate merger talks after valuation clash -> BlackswanVault: Short + lange video? (eigenaar beslist)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 15:45",
+   "tekst": "nieuwswacht: GROOT Tesla (2026-12-07) LANG: SpaceX and Tesla terminate merger talks after valuation clash -> BlackswanVault: Short + lange video? (eigenaar beslist)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-07 13:18",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arc",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-07 15:33",
+   "tijd": "2026-12-07 16:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-07 15:33",
+   "tijd": "2026-12-07 16:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-07 15:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-07 16:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-06 06:38",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-06 13:41",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
@@ -2318,6 +2412,12 @@
   {
    "tijd": "2026-12-07 12:18",
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 13:18",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arc",
    "fout": true,
    "klaar": false
   }
@@ -4746,41 +4846,41 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-07 15:35",
+  "bijgewerkt": "2026-12-07 16:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 7145508,
-    "week": 304442795,
+    "5uur": 6899624,
+    "week": 301660766,
     "per_dag": {
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 03-12": 39098058,
-     "Mon 07-12": 19609530,
+     "Mon 07-12": 20173265,
      "Tue 01-12": 49307922,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Mon 30-11": 36031461
+     "Mon 30-11": 32685697
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28823,
+    "stap_kost": 28690,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 5703690,
-    "week": 10826341,
+    "5uur": 3495884,
+    "week": 10965586,
     "per_dag": {
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Sun 06-12": 590994,
-     "Mon 07-12": 10235347
+     "Mon 07-12": 10374592
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25236,
+    "stap_kost": 25325,
     "naam": "oud",
     "week_reset": ""
    }
