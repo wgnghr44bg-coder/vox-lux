@@ -675,3 +675,9 @@ ValueError: empty separator)
 - 2026-12-06 14:18 sitecontrole: NIET GOED: website is sinds 2026-12-06 12:33 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)
 - 2026-12-07 00:39 routine-lokaal: kerst-loopgraven-1914: 25 beelden fout; 25 beschrijvingen terug naar het origineel, nog één beeldcontrole
 - 2026-12-07 01:52 routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (beeldcontrole: BEELDEN FOUT: 72/89 goedgekeurd, fout: ['004', '009', '014', '017', '021', '027', '030', '040', '042', '046', '049', '055', '062', '068', '070', '076', '084']); de oude versie blijft staan
+- 2026-12-07 01:52 bewaker: keten gestart voor londen-kerst-1843
+- 2026-12-07 01:52 routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)
+- 2026-12-07 01:58 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)
+- 2026-12-07 01:58 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
+- 2026-12-07 02:07 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
+- 2026-12-07 02:08 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
