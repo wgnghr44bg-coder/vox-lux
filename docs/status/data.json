@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-07 07:33",
+ "bijgewerkt": "2026-12-07 08:03",
  "kanalen": {
   "weken": [
    {
@@ -137,7 +137,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-06 12:00",
+  "bijgewerkt": "2026-12-07 08:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -225,45 +225,53 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": 4.4,
-    "groot": false,
+    "pct": 11.8,
+    "groot": true,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": -1.4,
+    "pct": 1.2,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.3,
+    "pct": 0.2,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Nvidia",
-    "punten": 3,
+    "onderwerp": "Bitcoin",
+    "punten": 10,
     "bronnen": [
-     "CNBC"
+     "CNBC",
+     "koers"
     ],
     "wat": [
-     "record"
+     "+11.8% op één dag"
     ],
     "koppen": [
      {
-      "titel": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "titel": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
       "bron": "CNBC",
-      "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
+      "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
+     },
+     {
+      "titel": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
      }
     ],
-    "groot": false
+    "groot": true
    }
   ],
-  "groot": [],
-  "aantal_koppen": 60
+  "groot": [
+   "Bitcoin"
+  ],
+  "aantal_koppen": 62
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-06 08:10",
@@ -1869,7 +1877,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "39 GB vrij"
+   "tekst": "42 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1884,7 +1892,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-07 07:33)"
+   "tekst": "draait nu (2026-12-07 08:03)"
   },
   {
    "naam": "Git",
@@ -1909,7 +1917,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 07:18: alles klopt"
+   "tekst": "laatste ronde 07:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1926,8 +1934,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-07 07:33",
-   "volgende": "2026-12-07 08:03"
+   "laatst": "2026-12-07 08:03",
+   "volgende": "2026-12-07 08:33"
   },
   "hype": {
    "aan": true,
@@ -1941,8 +1949,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-07 07:18",
-   "volgende": "2026-12-07 07:48"
+   "laatst": "2026-12-07 07:48",
+   "volgende": "2026-12-07 08:18"
   },
   "titels": {
    "aan": true,
@@ -2244,8 +2252,8 @@
   "geplande": 2,
   "runs": {
    "goed": 3,
-   "totaal": 19,
-   "procent": 16
+   "totaal": 18,
+   "procent": 17
   },
   "fouten": 2,
   "zelfcontrole": {
@@ -2275,8 +2283,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "tekstcontrole (Whisper)",
-   "stem inspreken (OmniVoice)",
+   "16mm-look",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2291,12 +2298,8 @@
    "stap": 4
   },
   {
-   "naam": "tekstcontrole (Whisper)",
-   "stap": 3
-  },
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
+   "naam": "16mm-look",
+   "stap": 4
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
@@ -2304,8 +2307,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 55,
-  "geheugen_mb": 2589,
+  "bezig_procent": 25,
+  "geheugen_mb": 648,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2392,12 +2395,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-07 01:52",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-07 01:58",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
    "fout": false,
@@ -2474,16 +2471,22 @@
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 08:00",
+   "tekst": "nieuwswacht: GROOT Bitcoin (2026-12-07) LANG: Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead -> BlackswanVault: Short + lange video? (eigenaar beslist)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-07 07:33",
+   "tijd": "2026-12-07 08:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-07 07:33",
+   "tijd": "2026-12-07 08:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4065,10 +4068,10 @@
     true,
     true,
     true,
-    false,
+    true,
     false
    ],
-   "gereed": 60,
+   "gereed": 80,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -4619,12 +4622,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-07 07:35",
+  "bijgewerkt": "2026-12-07 08:07",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 5698902,
-    "week": 317150034,
+    "5uur": 6261389,
+    "week": 315602376,
     "per_dag": {
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
@@ -4632,28 +4635,28 @@
      "Tue 01-12": 49307922,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Mon 07-12": 8900885,
-     "Mon 30-11": 59447345
+     "Mon 07-12": 9463372,
+     "Mon 30-11": 57337200
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29052,
+    "stap_kost": 29444,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 78195,
-    "week": 759634,
+    "5uur": 156240,
+    "week": 837679,
     "per_dag": {
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Sun 06-12": 590994,
-     "Mon 07-12": 168640
+     "Mon 07-12": 246685
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 11009,
+    "stap_kost": 11634,
     "naam": "oud",
     "week_reset": ""
    }
