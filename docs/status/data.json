@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-07 02:03",
+ "bijgewerkt": "2026-12-07 02:33",
  "kanalen": {
   "weken": [
    {
@@ -1610,19 +1610,13 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-    "map": "londen-kerst-1843",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
     "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
   "daarna": [
-   {
-    "wanneer": "na Londen",
-    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-    "map": "troje",
-    "detail": "keten maakt de video voor do 17-12 21:00"
-   },
    {
     "wanneer": "na Troje",
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
@@ -1869,7 +1863,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "35 GB vrij"
+   "tekst": "34 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1884,7 +1878,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-07 02:03)"
+   "tekst": "draait nu (2026-12-07 02:33)"
   },
   {
    "naam": "Git",
@@ -1909,7 +1903,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 01:48: alles klopt"
+   "tekst": "laatste ronde 02:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1926,8 +1920,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-07 02:03",
-   "volgende": "2026-12-07 02:33"
+   "laatst": "2026-12-07 02:33",
+   "volgende": "2026-12-07 03:03"
   },
   "hype": {
    "aan": true,
@@ -1936,13 +1930,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-07 01:10",
-   "volgende": "2026-12-07 02:10"
+   "laatst": "2026-12-07 02:10",
+   "volgende": "2026-12-07 03:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-07 01:48",
-   "volgende": "2026-12-07 02:18"
+   "laatst": "2026-12-07 02:18",
+   "volgende": "2026-12-07 02:48"
   },
   "titels": {
    "aan": true,
@@ -2244,10 +2238,10 @@
   "geplande": 2,
   "runs": {
    "goed": 3,
-   "totaal": 18,
-   "procent": 17
+   "totaal": 19,
+   "procent": 16
   },
-  "fouten": 2,
+  "fouten": 3,
   "zelfcontrole": {
    "goed": 11,
    "totaal": 13
@@ -2264,19 +2258,18 @@
  ],
  "stap": 2,
  "huidig": {
-  "map": "londen-kerst-1843",
-  "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-  "datum": "2026-12-13",
-  "thumb": "",
+  "map": "troje",
+  "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+  "datum": "2026-12-17",
+  "thumb": "thumbs/troje.jpg",
   "stap": 2,
   "stapnaam": "Beelden maken",
   "voortgang": 99,
-  "detail": "86 van 86 beelden",
+  "detail": "83 van 83 beelden",
   "taken": [
    "routine zonder Claude",
-   "stem inspreken (OmniVoice)",
-   "beelden maken (ComfyUI)",
-   "video samenvoegen (ffmpeg)"
+   "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2286,21 +2279,17 @@
    "stap": 0
   },
   {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
-  },
-  {
-   "naam": "beelden maken (ComfyUI)",
+   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
    "stap": 2
   },
   {
-   "naam": "video samenvoegen (ffmpeg)",
+   "naam": "stem inspreken (OmniVoice)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 100,
-  "geheugen_mb": 7880,
+  "bezig_procent": 25,
+  "geheugen_mb": 548,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2387,66 +2376,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-06 06:38",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-06 06:38",
-   "tekst": "bewaker: keten gestart voor troje",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-06 06:38",
-   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-06 06:44",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-06 08:00",
-   "tekst": "nieuwswacht: GROOT Nvidia (2026-12-06): Odds that Jensen Huang departs Nvidia again rise after congressional testimony -> BlackswanVault: Short? (eigenaar beslist)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-06 08:31",
-   "tekst": "hype-wachter: SEINTJE Valentijnsdag -> KANS: nog niets van ons over dit onderwerp (beste plek 2027-02-13)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-06 13:41",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-06 14:18",
-   "tekst": "sitecontrole: NIET GOED: website is sinds 2026-12-06 12:33 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-07 00:39",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: 25 beelden fout; 25 beschrijvingen terug naar het origineel, nog één beeldcontrole",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-07 01:52",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (beeldcontrole: BEELDEN FOUT: 72/89 goedgekeurd, fout: ['004', '009', '014', '017', '021', '027', '030', '040', '042', '046', '049', '055',",
-   "fout": true,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-07 01:52",
    "tekst": "bewaker: keten gestart voor londen-kerst-1843",
    "fout": false,
@@ -2469,27 +2398,87 @@
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 02:07",
+   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 02:08",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 02:09",
+   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 02:09",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 02:18",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 02:18",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 02:26",
+   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 02:28",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 02:28",
+   "tekst": "bewaker: keten gestart voor troje",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 02:28",
+   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-07 02:03",
+   "tijd": "2026-12-07 02:28",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 02:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-07 02:03",
+   "tijd": "2026-12-07 02:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-05 12:48",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-05 13:48",
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)",
@@ -2529,6 +2518,12 @@
   {
    "tijd": "2026-12-07 01:52",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (beeldcontrole: BEELDEN FOUT: 72/89 goedgekeurd, fout: ['004', '009', '014', '017', '021', '027', '030', '040', '042', '046', '049', '055',",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-07 02:08",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -4051,7 +4046,7 @@
    "datum": "2026-12-17",
    "reserve": false,
    "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-   "status": "bezig (2026-12-06, routine-lokaal)",
+   "status": "bezig (2026-12-07, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "oudheid",
@@ -4614,12 +4609,12 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-07 02:10",
+  "bijgewerkt": "2026-12-07 02:36",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6431010,
-    "week": 311008737,
+    "5uur": 6751227,
+    "week": 312473360,
     "per_dag": {
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
@@ -4627,12 +4622,12 @@
      "Tue 01-12": 49307922,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Mon 07-12": 1737360,
+     "Mon 07-12": 3201983,
      "Mon 30-11": 60469573
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28368,
+    "stap_kost": 28794,
     "naam": "hoofd",
     "week_reset": ""
    },
