@@ -35,10 +35,32 @@ In Chrome: `https://studio.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw?authuser
 
 **Beste nu:** What if (animatie) (short), daarna What if de wereld (short). **Zwakst:** What if (lang). Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
-**Plan nu:** Onderwerp in de eerste 3 seconden; geld, game-regels in het echt en geheimen; elke short nieuwe plekken (gelijkwachter).
+**Plan nu:** What If met een persoonlijk geld- of meter-dilemma, beeld 1 = de verrassing (geen uitleg), 35-42 s, geen historie/beurs; lange video krijgt een What If-titel met één contrast op de thumbnail.
 (één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
 
+## Experiment deze week (2026-12-07)
+- **Wat:** de lange video van za 12 dec krijgt een persoonlijke **What If-titel** (bv. "What If Everyone Made the Exact Same Salary?") en een thumbnail met **één visueel contrast + max 2 woorden** (bv. chirurg met bezem vs. iemand op de bank, "SAME PAY?!"); nooit dezelfde info 2x op de thumbnail.
+- **Waarom:** Ask Studio 7 dec ("one change"): Shorts = 99,9% van de views en alle +8 abonnees; lange video "Why Paying Everyone the Same Salary Fails" 6 views, CTR 1,83%, terwijl wie klikt 27,9% kijkt. "Why ... Fails" klinkt als een economieles.
+- **Hoe:** de automaat kiest de titel van de zaterdagvideo in de vorm "What If ...?" (<50 tekens) en maakt de thumbnail volgens bovenstaande regel. Shorts blijven zoals ze zijn.
+- **Meten op ma 14 dec:** CTR en views (m7d) van de nieuwe lange video tegen gemiddeld 2,13% CTR / 56 views (4 lange video's nov). Beter = Vaste les.
+- Vorige experiment: geen (eerste week met experimenten).
+
+## Black Friday-test uitslag (2026-12-07, Ask Studio, 48 u)
+Rustige shorts met één doorlopende verhaallijn: Card Never Declined 1.632 views / 60,4% bleef kijken / 73,9% bekeken / 0 abo; $1 Every Second 1.053 / 60,9% / 77,9% / +2. Ladder met 5+ plekken: Bank Account 1.119 / 62,4% / 71,2% / +2; Health Bar 1.303 / 54,9% / 59,9% / +2; Lie Detector 1.263 / 68,8% / 61,0% / 0; Buffett 357 / 52,7% / 63,0% / +1.
+**Conclusie:** de ladder hookt even goed, maar rustig houdt beter vast tot het eind (gem. 75,9% vs 63,8% bekeken); kijkers swipen bij de ladder rond 20-30 s weg. Onderwerp/titel beslist of YouTube hem verspreidt. **Voorstel (niet doorgevoerd):** OPBOUW-eis in `tools/poort.py` lichter (10 zinnen i.p.v. 12, 3 plekken i.p.v. 5; BEWEGING blijft streng). De automatische wijziging werd tegengehouden omdat het een harde controle versoepelt: de eigenaar beslist.
+
+## 2026-12-07 (wekelijkse ronde, automatisch via Ask Studio, account nieuw)
+- **7 d vs 4 wk:** Shorts 9.219 views uit 7 uploads (4 wk: 12.405 uit 10) = meer per Short; gem. kijkduur 32 -> 26 s; bleef kijken 59,7 -> 60,8%. Lang: nieuwste 6 views, CTR 1,83%.
+- **Werkte:** What If + herkenbare spanning in seconde 1 (Card Never Declined 1.607 in 19 u; Lie Detector 68,9% bleef kijken); 34-42 s houdt >70% bekeken.
+- **Werkte niet:** historie/beurs: "How $1,000 Became $55 Million" -26,5 punt in 0-5 s ("It's 1965, Warren Buffett, textile mill"); Health Bar -16 punt (begint rustig met koffie +5 HP). 28 nov: 3 shorts + 1 lang binnen 15 u = aandacht verdeeld.
+- **Top 5:** 1) CTR lange video's omhoog: thumbnail 1 conflict, minder tekst; 2) bij What If blijven (geld, status, alledaagse regels); 3) max 1 short per dag, lange video 24 u ruimte; 4) shorts 35-42 s; 5) eerste 2 s een visuele verrassing, geen uitleg ("In this world...").
+- **Groeit:** persoonlijk geld & koopkracht (Card, Prices Doubled) en zichtbare meters (Lie Detector, Battery, Health Bar).
+- **Tijden:** 16:30-18:30 CET, vooral vr/za/ma; nooit 's nachts (Shark 03:00). Huidige 16:30 klopt: blijft.
+- **Titels/thumbnails:** lange video persoonlijk ("What If Everyone Made the Exact Same Salary?"); thumbnail "Same Salary" toonde 4x "$5,000" -> één groot contrast.
+
 ## Vaste lessen
+- **(Studio 7 dec) Geen historie/beurs met jaartal in de eerste zin.** "How $1,000 Became $55 Million" (Buffett 1965): -26,5 punt in 0-5 s, 52,7% bleef kijken, 357 views (andere shorts 1.050-1.630). Beeld 1 = de verrassing van het dilemma.
+- **(Studio 7 dec) Rustige, doorlopende verhaallijn houdt beter vast dan 5+ losse plekken.** Gem. 75,9% vs 63,8% bekeken na 48 u (Black Friday-test); beweging in beeld blijft wel nodig.
 (bijgehouden door de Studio-ronde op maandag; de automaat past ze bij ELKE run toe en schrijft in het log welke les hij gebruikte)
 1. **Onderwerp in de eerste zin/3 s.** NVIDIA (kernvraag meteen) 82,6% bekeken; cyborg (vraag pas op 15 s) 53,8% na 15 s (Studio 28 + 30 nov).
 2. **Geld, game-regels in het echt en sociale geheimen winnen.** Black Friday 1.531 / 62,7% bleef kijken, GTA 1.417 / 65,4%, NVIDIA 1.261 / 62% (Studio 30 nov, 13 uur na publicatie).

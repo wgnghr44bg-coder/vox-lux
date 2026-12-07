@@ -22,3 +22,23 @@ Taak `youtube-studio-ronde` (maandag 07:00): Ask Studio voor alle drie de kanale
 - 2026-11-30 BlackswanVault: gelukt (authuser=1). Vaste lessen (9); geen datum-intro, eigen titel/thumbnail voor lang, thumbnailtekst = schok + gezicht; Short ±24 u na de lange video (automaat aangepast); onderwerpen Anthropic vs Nvidia, "shovels", ASML. Tijden blijven.
 - 2026-11-30 Sleep Archives: gelukt (authuser=3). Vaste lessen (7); titelformule "Life in [plaats], [jaartal]", thumbnails met mensen + warm licht; zo 21:00 nu ook in AFSPRAKEN/PLANNING (keten deed al zondag); 3 nieuwe onderwerpen (kasteel-winter, Via Appia, Klondike).
 - 2026-11-30 Odd Little Towns: gelukt (authuser=4). 1 Short, 4 weergaven, 0% bleef kijken: 3 nieuwe lessen (regel+gevolg in 3 s, geen los woord in beeld, dilemma als eindvraag); 3 onderwerpen (straatlantaarns, zee, sneeuw). Tijden en stijl (RECEPT) ongewijzigd.
+
+## 2026-12-07 (account nieuw; groeicijfers uit groeibericht.py, "views erbij" = sinds 3 dec)
+
+| Datum | Kanaal | Abonnees (± nulmeting 29 nov) | Views erbij sinds 3 dec | Video's 7 d | Groei t.o.v. vorige week |
+|---|---|---|---|---|---|
+| 2026-12-07 | Market Doodle | 25 (+9) | +6.308 | 8 | ja: Shorts 9.219 views in 7 d (meer per Short dan in nov) |
+| 2026-12-07 | BlackswanVault | 36 (+3) | +408 | 5 | nee: 442 views in 7 d (4 wk ervoor ±950/week), bleef kijken 45,8 -> 37,5% |
+| 2026-12-07 | Sleep Archives | 27 (+1) | +180 | 1 | gemengd: views -34%, kijkuren +54% (81,9 u), CTR 3,43 -> 2,91% |
+| 2026-12-07 | Odd Little Towns | 21 (+21) | +8.685 | 5 | ja: 14.308 views in 7 d (GTA 6-uitschieter) |
+| 2026-12-07 | How | 4 | +6 | 5 | nee: 8 views (kanaal staat stil sinds 5 dec) |
+
+- 2026-12-07 Market Doodle: gelukt (Browser 2, authuser=1). Black Friday-test: rustig houdt beter vast (75,9% vs 63,8% bekeken), ladder hookt even goed; voorstel poort-OPBOUW lichter (10 zinnen / 3 plekken) NIET doorgevoerd (harde controle versoepelen werd tegengehouden, eigenaar beslist). Experiment: What If-titel + één-contrast-thumbnail voor de lange video. Tijden blijven 16:30.
+- 2026-12-07 BlackswanVault: gelukt (Browser 4, authuser=0). Experiment: elke video rond één bekend gezicht, gezicht groot op de thumbnail. Studio wil 20:00-00:00 CET (botst met "nooit na 20:00"): volgende week als experiment.
+- 2026-12-07 Sleep Archives: gelukt (Browser 3, authuser=0). Experiment: kortere titel zonder "Life in", thumbnail met één warm lichtpunt (CTR 2,91% -> doel 3,5%). Ritme do + zo 21:00 blijft.
+- 2026-12-07 Odd Little Towns: gelukt (Browser 6, authuser=0). Experiment: ik-vorm, verteller is zelf het slachtoffer, regel + gevolg in zin 1. Studio-tijd di/do 20:00 staat klaar als volgend experiment.
+- 2026-12-07 How: gelukt (Browser 6, authuser=1); kanaal staat stil, geen experiment. TikTok deed het beter (969 views 7 d vs 8 op YouTube).
+- Abonnees per 1.000 views (m7d, register): Sleep 5,5; Doodle 1,6; Swan 0,4 (Towns/How te weinig data). Top voor kanaalgroei: Sleep (lange slaapvideo's).
+- TikTok (views 7 d, uit tiktok-cijfers 09:35; volgers niet uitgelezen): @marketdoodle 1.878 (beste: Card APPROVED 978), @blackswanvault 417 (Nvidia -$1T 747 totaal), @theoddlittletowns 626 (crush 254), @howisthatpossible_hq 969 (sneeuw 464).
+- Gerelateerde video: doodle en swan niets open; towns en how hebben nog geen lange video.
+- Niet gedaan deze run (verbruik sparen, weeklimiet 75%): opbouw-vergelijking met screenshots van toppers en de TikTok-Inspiratie-ronde.

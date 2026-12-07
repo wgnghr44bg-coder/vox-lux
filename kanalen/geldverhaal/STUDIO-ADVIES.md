@@ -1,6 +1,6 @@
 # How Is That Possible? – Studio-advies
 
-**Plan nu:** Om de dag een short: meteen spanning in beeld 1, geen kopregel, 30-35 s, einde loopt terug naar het begin.
+**Plan nu:** kanaal staat stil (5 dec). Gaat hij weer aan: gevaar of gevolg in de eerste 3 s, geen historische aanloop, 30-40 s, titel <50 tekens, één vast tijdstip 18:00-19:00.
 (één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
 
 
@@ -18,6 +18,16 @@
 | short | Alledaagse mysteries | 5 | 1 | 0 | Kosu Kadicha Yen ARRIKUDHU? SHOCKING INFO / Tamil Explainer  (172k) |
 
 **Beste nu:** How does ... work (short), daarna Wetenschap kort (short). **Zwakst:** Alledaagse mysteries. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
+
+## Experiment deze week (2026-12-07)
+- Geen: How staat stil sinds 5 dec (eigenaar). Klaar voor als hij weer aangaat: **historie/jaartallen schrappen, gevaar/twist in seconde 0-3** (Ask Studio 7 dec "one change").
+
+## 2026-12-07 (wekelijkse ronde, automatisch via Ask Studio, account nieuw)
+- **7 d:** 5 shorts, 8 views, 0 abo; bleef kijken 33%; gem. 20 s (48%). Sneeuwstorm (41 s): 25% bleef kijken, wie bleef keek 69%. Yellow Lights: weg na 5 s bij de sprong naar het onderzoek uit 1960.
+- **Top 5:** zin 1 = het gevaar/gevolg; geen jaartallen/onderzoekers; 30-40 s met elke 3-4 s een nieuw detail; één vast tijdstip (17-19 uur NL), niet 's nachts; slot = korte doorverwijzing naar het volgende mysterie.
+- **Groeit:** "Here Are the Next [tijd]" + herkenbare winterse situatie (sneeuwstorm, statische schok).
+- **Titels/thumbnails:** <50 tekens, spannendste vooraan ("The Next 2 Seconds After a Static Shock"); geen ingebrande halve ondertitels; het poppetje doet de actie.
+- **TikTok** deed het hier veel beter dan YouTube: 969 views in 7 d (sneeuw 464) tegen 8 op YouTube.
 
 ## Vaste lessen
 - (Ask Studio 2 dec 2026 avond, eigenaar vroeg waarom bijna 0 views) Begin in beeld 1 met de spanning of de verrassing, niet met een titelkaart of rustige opbouw (3 AM: 3 s stille slaapkamer; Plane Windows: 5 s vliegend vliegtuig, begin liever op de barstende vierkante ruit). Haal de vaste kopregel bovenin weg, zodat het geen dia lijkt. Shorts 30-35 s (nu 44-62 s). Geen teaser naar een ander onderwerp aan het eind ("that's another story"): eindig op de clou en loop naadloos terug naar beeld 1. Studio raadt ook 1 Short per 2-3 dagen aan; het ritme blijft wat de eigenaar zei, tenzij de eigenaar het verandert.

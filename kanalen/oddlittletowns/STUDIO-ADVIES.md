@@ -33,10 +33,25 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 
 **Beste nu:** In this town gekke regel (short), daarna In this town game-hype (short). **Zwakst:** Blokverhaal lang. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
-**Plan nu:** elke short begint met een EIGEN probleem van Leo ("iedereen kreeg X, behalve ik"), met het gekste beeld/rekwisiet in frame 1 (nooit Leo die stilstaat op de stoep); 3 snelle acties die precies bij het onderwerp horen; wending rond 0:30; nieuwe figuren en een nieuw trucje (geen vervolg/remix van GTA).
+**Plan nu:** IK-verteller is zelf het slachtoffer van de regel (geen "Leo" in de derde persoon), regel + gevolg in de eerste 3 s over iets herkenbaars (game, school, geheim, telefoon), tweede wending rond 0:30-0:35, 50-55 s.
 (één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
 
+## Experiment deze week (2026-12-07)
+- **Wat:** elke short in de **ik-vorm, de verteller is zelf het slachtoffer** van een herkenbare regel (popcultuur of sociale spanning), regel + gevolg in zin 1. Geen derde-persoonsverhaal over "Leo".
+- **Waarom:** Ask Studio 7 dec ("one change"): GTA 6 except for me (ik, 13.016 views, 83% bleef kijken, +20 abo) en crush (ik, 1.253) tegen de weekendshorts over Leo in de derde persoon (zee, "disappear when I stop moving": 2-3 views). Voorbeeld-eerste zin van Studio: "In this town, if your phone battery hits 1%, you turn into whatever's on your screen, and mine is stuck on a horror game with no charger in sight."
+- **Hoe:** de automaat schrijft het script vanaf zin 1 in de ik-vorm (wel dezelfde blokfiguur in beeld), regel + gevolg in de eerste zin (V1), persoonlijke uitleg pas daarna.
+- **Meten op ma 14 dec:** gem. views (m7d) en % bleef kijken van de shorts van deze week tegen de 4 shorts zonder GTA (gem. ±300 views, crush 66%).
+- Vorige experiment: geen (eerste week met experimenten).
+
+## 2026-12-07 (wekelijkse ronde, automatisch via Ask Studio, account nieuw)
+- **7 d vs 4 wk:** 14.308 views (4 wk: 4), bijna alles door GTA 6 except for me (13.016; 83,2% bleef kijken; gem. 50 s = 92,6%; +20 abo; 475 views via zoeken "GTA 6"). Crush 1.253 (66,4%). Zee en "I disappear when I stop moving": 2-3 views.
+- **Top 5:** 1) publiceren di/do 20:00 CET (beste twee shorts), weekend 17:00 kreeg bijna geen bereik; 2) regel koppelen aan popcultuur/sociale spanning (games, school, geheimen); 3) regel in de eerste 3 s, persoonlijke uitleg erna; 4) tweede wending rond 0:30-0:35, 50-55 s; 5) thumbnail = bewust frame zonder losse ondertitelwoorden ("it", "contest").
+- **Regel onduidelijk (verhaalwachter):** crush-short: -22 punt in 0-5 s, opende met "I haven't slept in 3 days" i.p.v. de regel.
+- **Titels:** "In this town," houden; tweede deel met persoonlijk gevolg ("In this town, I accidentally flooded everything").
+- **Tijd:** advies di/do 20:00 staat klaar als volgend experiment (nu één ding tegelijk).
+
 ## Vaste lessen
+- **(Studio 7 dec) Ik-vorm wint, derde persoon "Leo" verliest.** GTA/crush (ik): 13.016 / 1.253 views; zee en stilstaan (Leo, 3e persoon, weekend 17:00): 2-3 views.
 - (Ask Studio 3 dec 2026, eigenaar: "alleen een gaat hard") Eerste uren: GTA 'except me' 80,7% bleef kijken / 85% bekeken; vervolg 'everyone lives inside GTA 6' 33% / 52% (YouTube stopte na 6 vertoningen); Santa 0%. Oorzaken: (1) hook legt een wereldregel uit i.p.v. een persoonlijk probleem; (2) frame 1 = Leo stil op een stoep bij daglicht i.p.v. een duidelijk beeld (bij de winnaar: nacht, vuurwerk, tv met '6' op 99%); (3) vervolg voelde als remix: zelfde figuren (Max, postbode, bakker, oma) en zelfde teller-trucje; (4) voorbeelden in het midden pasten niet strak bij het onderwerp (salto van de steiger). Recept: hook 0-4 s = 'iedereen kreeg/kan X, behalve ik' of 'ik ben de enige die...'; frame 1 = het gekste rekwisiet/actie; 3 snelle acties die onmiskenbaar bij het onderwerp horen (0:09-0:24); wending 'er klopt iets niet met mij' rond 0:28-0:35; geen vervolg op een hit met dezelfde figuren, wel hetzelfde recept met een nieuw onderwerp.
 - (2 dec 2026, 26 u na publicatie, screenshot eigenaar) MAATSTAF = 'GTA 6 came out… except for me' (c-Z9Kd_eiY8): 9.930 views, +24 abonnees, 80,7% bleef kijken, gem. 0:46 van 0:55 (85%), 67% kijkt tot het eind, groei nog rechtlijnig. Elke nieuwe short hiermee vergelijken; wat hij anders doet (hype-onderwerp, eigen probleem van de ik-figuur, teller boven ieders hoofd, raadsel 'spot the clue') is het recept.
 (bijgehouden door de Studio-ronde; de automaat past ze bij elke run toe)

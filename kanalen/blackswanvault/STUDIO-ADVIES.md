@@ -29,10 +29,26 @@ Wat hieruit volgt staat als vaste regel in `README.md` onder "Studio-regels".
 
 **Beste nu:** Nvidia (short), daarna Beursnieuws (short). **Zwakst:** AI-bubbel. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
-**Plan nu:** grote naam + MENSELIJK verhaal (drama, comeback, geheim, familie, van weinig naar fortuin) i.p.v. een zakelijke samenvatting; elke 1,5-2 s een nieuw beeld met beweging (nooit 6 s dezelfde foto); binnen 24 uur na het nieuws.
+**Plan nu:** elke video draait om één bekend gezicht (Huang, Buffett, Altman, Musk) met dat gezicht groot op de thumbnail, het bedrag/conflict uit de titel in de eerste 5 s, Shorts onder 40 s met loop.
 (één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
 
+## Experiment deze week (2026-12-07)
+- **Wat:** elke video én Short van deze week draait om **één bekende CEO/miljardair** en de thumbnail van elke lange video toont **dat gezicht groot** (emotie) + max 3 woorden; geen grafiek- of tekst-only thumbnails.
+- **Waarom:** Ask Studio 7 dec ("one change"): Jensen Huang/Nvidia en Buffett trekken de views en abonnees (Huang Is Back 551 in 3 d, 46,4% bleef kijken; Buffett 342 + 3 abo; Man Who Built NVIDIA 4,51% CTR), gezichtloze onderwerpen (AI Writes 44% More Code, Bitcoin Hidden Sellers) blijven op een paar views.
+- **Hoe:** de automaat kiest alleen nieuws met een bekend gezicht in de titel; thumbnail = gezicht + rode pijl/bedrag; eerste zin = het bedrag of conflict uit de titel (geen datums vooraf).
+- **Meten op ma 14 dec:** gem. views (m7d) en CTR lang tegen deze week (shorts 7 d: 432 views, bleef kijken 37,5%; lang CTR 3,88%).
+- Vorige experiment: geen (eerste week met experimenten).
+
+## 2026-12-07 (wekelijkse ronde, automatisch via Ask Studio, account nieuw)
+- **7 d vs 4 wk:** 442 views (Shorts 432 / lang 9), +3 abo; 4 wk ervoor 3.802 (2.415 / 1.387), +6. Lang -99%. CTR lang 3,88% (was 3,59%), gem. kijkduur lang 2:15 (was 2:29), bleef kijken Shorts 37,5% (was 45,8%).
+- **Werkte:** grote namen + schokcijfer (Huang Is Back 37 s, 128% bekeken; Buffett Left $160B 40 s; Man Who Built NVIDIA nog 65% na 19 s).
+- **Werkte niet:** zonder gezicht (AI-code-grafiek, Bitcoin); Congress Grilled 24,4% en Black Friday $1T 28,6% bleef kijken; Anthropic $81B zakt in 15 s naar 58% (te veel datums vooraf).
+- **Top 5:** 1) elk onderwerp aan een bekend gezicht/merk; 2) altijd een gezicht op de thumbnail van lang; 3) eerste 15 s meteen conflict/bedrag; 4) Shorts <40 s met loop; 5) publiceren 20:00-00:00 CET (VS-middag), di-do.
+- **Titels/thumbnails:** "Buffett's Gone. One Man Now Controls $350 Billion" -> Buffett (z/w) naast Greg Abel, "BUFFETT'S HEIR"; titel "The Unknown Man Who Just Inherited Buffett's $350B Empire". AI-code: gezicht + rode pijl "AI LIE?"; titel "Harvard Proved AI Isn't Making Workers Faster". (Niet zelf veranderd; voor de regisseur/VERBETER-LOG.)
+- **Tijd:** Studio raadt 20:00-00:00 CET aan; vaste les "nooit na 20:00" (28 nov) botst hiermee -> volgende week als experiment overwegen (nu één ding tegelijk).
+
 ## Vaste lessen
+- **(Studio 7 dec) Gezicht + bedrag wint, gezichtloos verliest.** Huang/Buffett: 342-551 views in 3 d, 4,51% CTR; grafiek-thumbnail "AI Writes 44% More Code" en "Bitcoin Hidden Sellers": een paar views.
 - (Toppers-vergelijking 3 dec 2026, eigenaar: "vergelijk blackswan met video's die goed scoren") In de laatste 2 weken winnen KLEINE kanalen met een menselijke invalshoek op het grote nieuws: 'Less than 24 hours after Jensen Huang returned to NVIDIA, three underd…' 1,08 mln (kanaal 41k); 'Did you know Warren Buffett's three children lead completely different…' 428k (kanaal 2,2k); 'Warren Buffett turned $114 into the biggest fortune' 417k (kanaal 2,9k). Grote zenders winnen met echte beelden van de persoon (die mogen wij niet gebruiken). Onze eigen beste: 'Jensen Huang Is Back' 556 views (drama/comeback), onze zwakste zijn zakelijke samenvattingen ('Congress questioned…', 'Big Tech spending'). Onze vorm = fotoslideshow met ondertitels; in Huang-congres stond dezelfde foto (kroonluchter) ±6 s en het Capitool 2x ±3 s: te stil. REGELS: (1) invalshoek = de mens achter het nieuws: wat er met HEM/HAAR of zijn familie/geld gebeurt, een tegenstelling of een verrassend feit ('Did you know…', 'Less than 24 hours after…'), niet 'wat betekent dit voor het bedrijf'; (2) elke 1,5-2 s een nieuw beeld of een duidelijke beweging (zoom, schuif, getal dat optelt), nooit langer dan 3 s hetzelfde stilstaande beeld; (3) bij groot nieuws binnen 24 uur online; (4) groot getal of naam in frame 1.
 - (Ask Studio 2 dec 2026 avond, eigenaar vroeg waarom zo weinig views) Shorts gaan pas breder bij ≥ 40-45% "bleef kijken". Jensen Is Back haalde 46,5% (556 views), Congress Grilled 20,6%. Begin met het schokkendste gevolg of conflict van een bekende naam ("Jensen Huang is back. 11 days after he resigned..."), nooit met een nieuwssamenvatting ("Congress just questioned..."). Shorts 30-40 s. Brede macro-onderwerpen (Big Tech-uitgaven, Black Friday) doen het slecht; bekende naam + concreet getal wel.
 - (idem) Lange video's: het knelpunt is de klik (CTR), niet de kijkduur (26-31% is goed). Titel = bekende naam + tegenstrijdigheid of verborgen gevaar (Take-Two na GTA 6: 3,93% CTR; Nvidia-oprichter: 4,83%), geen algemene nieuwstitel (Jensen/Trump: 0,5%). Zet een lange video en een Short over hetzelfde onderwerp niet vlak na elkaar online; laat de lange eerst staan of koppel de Short via "Gerelateerde video".

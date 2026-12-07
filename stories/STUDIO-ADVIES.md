@@ -31,8 +31,22 @@ In Chrome: `https://studio.youtube.com/channel/UCpZH0qpHIzdjZTJLeO47mvA` (28 nov
 
 **Beste nu:** History for sleep (lang), daarna Slaapverhalen geschiedenis (lang). **Zwakst:** Middeleeuwen voor het slapen. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
-**Plan nu:** Titels "Life in [plaats], [jaartal]", thumbnail met mensen en warm licht, eerste 1-2 minuten heel zacht.
+**Plan nu:** thumbnail met één warm lichtpunt (lantaarn, maan, kampvuur) dat op een klein scherm opvalt, titel korter met de sfeer vooraan (geen "Life in"), do + zo 21:00.
 (één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
+
+## Experiment deze week (2026-12-07)
+- **Wat:** de volgende slaapvideo('s) krijgen een **kortere titel met de sfeer/het moment vooraan zonder "Life in"** (bv. "Before the Morning of Pearl Harbor (1941) | Sleep History", <50 tekens voor de |) en een thumbnail met **één centraal warm lichtpunt** en hoog contrast (geen donkerbruine, volle compositie).
+- **Waarom:** Ask Studio 7 dec ("one change"): kijkduur is uitstekend (gem. 26:03, +40%; kijkuren 81,9 u/week, +54%) maar CTR zakt (3,43% -> 2,91%; Hawaii 2,09%). Een CTR van 3,5-4% is de snelste hefboom voor kijkuren.
+- **Hoe:** `routine_lokaal`/keten maakt titel en thumbnail volgens dit blok (alleen titel/thumbnail, werking ongewijzigd). Ritme blijft do + zo 21:00.
+- **Meten op ma 14 dec:** CTR van de nieuwe video('s) na 7 d tegen 2,91% (gem. deze week) en 3,43% (4 wk ervoor).
+- Let op: dit wijkt af van de Vaste les "Life in [plaats], [jaartal]" (30 nov). Werkt het niet, dan terug naar die formule.
+
+## 2026-12-07 (wekelijkse ronde, automatisch via Ask Studio, account nieuw; Chrome-profiel met Sleep, authuser 0)
+- **7 d vs gem. week 4 wk:** views 378 vs 576 (-34%, maar 1 video i.p.v. 1,5-2); kijkuren 81,9 vs 53,2 (+54%); gem. kijkduur 26:03 vs 18:40; CTR 2,91% vs 3,43%; vertoningen 4.023 (+7%).
+- **Top 5:** 1) thumbnail met één warm lichtpunt, hoog contrast; 2) titels korter (45-50 tekens zichtbaar), haak vooraan; 3) vast ritme min. 2 avonden/week; 4) eerste 60 s audio zacht en constant; 5) afspeellijsten per tijdperk + eindschermen.
+- **Groeit:** 20e-eeuws dagelijks leven vlak vóór een kantelpunt (Pearl Harbor 1941, interbellum); winter/overleving (Ice Age hield lang vast).
+- **Tijden:** zo + do avond 20-21 uur (klopt met do + zo 21:00).
+- **Hawaii:** titel -> "Before the Morning of Pearl Harbor (1941) | Sleep History"; thumbnail warm schemerlandschap Oahu met havenlichten. (Niet zelf veranderd; na 72 u nog CTR < 2,5%: regisseur past titel aan via de API.)
 
 ## Vaste lessen
 (bijgehouden door de Studio-ronde op maandag; de keten past ze toe bij onderwerp, titel, thumbnail en begin)
