@@ -5,6 +5,21 @@ In Chrome: `https://studio.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw?authuser
 
 
 ## Niche-scan (automatisch)
+### Scan 2026-12-07 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
+
+| Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
+|---|---|---|---|---|---|
+| short | What if (animatie) | 58k | 25 | 2 | Punjabi Is Easy Right? 🎶🐦 (Until The Dhol Drops!) #shorts #w (2560k) |
+| short | What if de wereld | 53k | 12 | 7 | 《Dandy's World Animation》 #dandysworld (406k) |
+| lang | What if scenario lang | 21k | 16 | 6 | What If LUCIA Gets to Jason’s House in the PROLOGUE? GTA 6 (1023k) |
+| short | What if superkracht | 3k | 1 | 1 | What If Your Country's Shape Was Its Superpower? (506k) |
+| short | What if met geld | 1k | 1 | 1 | If You Were Him: Money or Gift? 🎁  #roblox    #animation     (133k) |
+| short | What if game in het echt | 208 | 2 | 1 | The most painful game of Hikaru's life 😭 #chess #hikarunakam (1274k) |
+| short | What if dieren | 353 | 0 | 0 | What If a Pet Dog Had to Survive 🦮 #dog #animals #learning # (59k) |
+| lang | What if (lang) | 3 | 1 | 0 | Your Organs When You Have Diarrhea During a Race (275k) |
+
+**Beste nu:** What if (animatie) (short), daarna What if de wereld (short). **Zwakst:** What if (lang). Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
+
 ### Scan 2026-11-30 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
 
 | Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |

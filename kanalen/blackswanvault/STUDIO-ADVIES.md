@@ -5,6 +5,18 @@ Wat hieruit volgt staat als vaste regel in `README.md` onder "Studio-regels".
 
 
 ## Niche-scan (automatisch)
+### Scan 2026-12-07 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
+
+| Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
+|---|---|---|---|---|---|
+| short | Elon Musk geld | 30k | 11 | 2 | Top 3 Richest men in World #shorts (1062k) |
+| short | Beursnieuws | 50k | 16 | 20 | Japan’s Can Trigger Global Crash ! For years, investors borr (355k) |
+| short | Nvidia | 22k | 5 | 26 | Jon Stewart ROASTS Trump as Even FOX NEWS Sounds the ALARM O (264k) |
+| short | Bitcoin | 24k | 1 | 14 | Bitcoin Is Repeating the 2023 Bottom Almost Perfectly (125k) |
+| short | AI-bubbel | 2k | 0 | 4 | China's $480 Billion AI Reality Check #ChinaAI #AIBubble #St (198k) |
+
+**Beste nu:** Elon Musk geld (short), daarna Beursnieuws (short). **Zwakst:** AI-bubbel. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
+
 ### Scan 2026-11-30 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
 
 | Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |

@@ -3,6 +3,22 @@
 **Plan nu:** Om de dag een short: meteen spanning in beeld 1, geen kopregel, 30-35 s, einde loopt terug naar het begin.
 (één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
 
+
+## Niche-scan (automatisch)
+### Scan 2026-12-07 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
+
+| Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
+|---|---|---|---|---|---|
+| short | How does ... work | 184k | 30 | 7 | The Sperm Journey to the Egg: More Complicated Than You Thin (8884k) |
+| short | Wetenschap kort | 60k | 31 | 1 | From a Barrel to a Nuclear Submarine #howitworks #submarine  (2587k) |
+| short | Why are ... (uitleg) | 20k | 8 | 0 | Why does school feel so much like prison? 🏫 #school #animati (3324k) |
+| short | Vliegtuig-weetjes | 6k | 2 | 3 | Why Is There an H on Every Helipad? (122k) |
+| lang | Uitleg lang | 39 | 0 | 1 | Grand Theft Auto VI is Full of Things You’d Never Notice (5227k) |
+| lang | How it works lang | 7 | 1 | 0 | Salman Khan का Maatrubhumi के पीछे छिपा बिज़नेस सीक्रेट / An (512k) |
+| short | Alledaagse mysteries | 5 | 1 | 0 | Kosu Kadicha Yen ARRIKUDHU? SHOCKING INFO / Tamil Explainer  (172k) |
+
+**Beste nu:** How does ... work (short), daarna Wetenschap kort (short). **Zwakst:** Alledaagse mysteries. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
+
 ## Vaste lessen
 - (Ask Studio 2 dec 2026 avond, eigenaar vroeg waarom bijna 0 views) Begin in beeld 1 met de spanning of de verrassing, niet met een titelkaart of rustige opbouw (3 AM: 3 s stille slaapkamer; Plane Windows: 5 s vliegend vliegtuig, begin liever op de barstende vierkante ruit). Haal de vaste kopregel bovenin weg, zodat het geen dia lijkt. Shorts 30-35 s (nu 44-62 s). Geen teaser naar een ander onderwerp aan het eind ("that's another story"): eindig op de clou en loop naadloos terug naar beeld 1. Studio raadt ook 1 Short per 2-3 dagen aan; het ritme blijft wat de eigenaar zei, tenzij de eigenaar het verandert.
 1. Lengte 50-65 s, niet 30-45 s (1 dec, vergelijk_niche 'why are plane windows round': de 5 toppers zijn 53-78 s, met 28k-3,4M weergaven; onze 44 s). Meer stappen in het verhaal, niet trager praten.

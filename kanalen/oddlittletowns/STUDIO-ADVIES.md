@@ -5,6 +5,20 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 
 
 ## Niche-scan (automatisch)
+### Scan 2026-12-07 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
+
+| Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
+|---|---|---|---|---|---|
+| short | In this town gekke regel | 276k | 13 | 0 | Saying HUSS HUSS HUSS Is FORBIDDEN! 💀😱 #Shorts (2328k) |
+| short | In this town, everyone | 196k | 25 | 6 | Di Kota Ini Semua Orang Jadi BATU😱 (5687k) |
+| short | In this town game-hype | 148k | 20 | 5 | 🌍 GTA 6 IS AVAILABLE WORLDWIDE?! 🔥 / UAE 🇦🇪 MEXICO 🇲🇽 UK 🇬🇧  (1421k) |
+| short | In this town ... except me | 95k | 17 | 7 | In this town, every kid looks like their dad….except me😭🥀💔 (1680k) |
+| lang | In this town (lang) | 11k | 15 | 6 | BAWAL MAGWALIS SA PASIYAM NI LOLA. ANG NAGWALIS, NAWALA / Ta (656k) |
+| short | In this town geld | 11k | 4 | 1 | In This Town, Every Time Someone Says Your Name, You Get $1 (485k) |
+| lang | Blokverhaal lang | 1k | 3 | 4 | How to Make Viral “In This Town” Roblox Animations With Clau (173k) |
+
+**Beste nu:** In this town gekke regel (short), daarna In this town, everyone (short). **Zwakst:** Blokverhaal lang. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
+
 ### Scan 2026-11-30 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
 
 | Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |

@@ -5,6 +5,19 @@ In Chrome: `https://studio.youtube.com/channel/UCpZH0qpHIzdjZTJLeO47mvA` (28 nov
 
 
 ## Niche-scan (automatisch)
+### Scan 2026-12-07 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
+
+| Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
+|---|---|---|---|---|---|
+| lang | History for sleep | 3k | 5 | 0 | The Biggest Problem With Himalayas (Sleep Special) (223k) |
+| lang | Kerst-geschiedenis | 999 | 0 | 0 | The Best Christmas Ever 🎄 🎁 Magical Bedtime Story for Kids 💤 (102k) |
+| lang | Boring history | 906 | 0 | 0 | The Medieval Sky Kingdom That Inspired Modern UFOs / Boring  (5k) |
+| lang | Slaapverhalen geschiedenis | 310 | 1 | 1 | 满城尽带黄金甲 黄巢 ：私盐起兵，杀光了世家大族，打穿大唐半壁江山无人能挡 / 睡前历史故事 (56k) |
+| lang | Oudheid voor het slapen | 188 | 0 | 0 | 10,000 Ancient Caves Carved Where No One Could Climb (79k) |
+| lang | Middeleeuwen voor het slapen | 84 | 0 | 0 | Where Could You Sleep If You Were Stranded at Night in Medie (29k) |
+
+**Beste nu:** History for sleep (lang), daarna Kerst-geschiedenis (lang). **Zwakst:** Middeleeuwen voor het slapen. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
+
 ### Scan 2026-11-30 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
 
 | Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
