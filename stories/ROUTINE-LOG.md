@@ -687,3 +687,13 @@ ValueError: empty separator)
 - 2026-12-07 02:18 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
 - 2026-12-07 02:26 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
 - 2026-12-07 02:28 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
+- 2026-12-07 02:28 bewaker: keten gestart voor troje
+- 2026-12-07 02:28 routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)
+- 2026-12-07 02:33 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
+- 2026-12-07 08:00 nieuwswacht: GROOT Bitcoin (2026-12-07) LANG: Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead -> BlackswanVault: Short + lange video? (eigenaar beslist)
+- 2026-12-07 08:30 hype-wachter: SEINTJE 4 Hours of True Sea Stories for Sleep | No Ad Breaks -> KANS: nog niets van ons over dit onderwerp
+- 2026-12-07 08:30 hype-wachter: SEINTJE Tales from English Folklore | Human Voiced, No Ads -> KANS: nog niets van ons over dit onderwerp
+- 2026-12-07 08:30 hype-wachter: SEINTJE The REAL Grim Reaper Story is Weirder Than you think -> KANS: nog niets van ons over dit onderwerp
+- 2026-12-07 08:30 hype-wachter: SEINTJE The Biggest Problem With Himalayas (Sleep Special) -> KANS: nog niets van ons over dit onderwerp
+- 2026-12-07 08:30 hype-wachter: SEINTJE 10 Hours of Cozy Night Train Journeys: A Soothing Sleep Story Collection -> KANS: nog niets van ons over dit onderwerp
+- 2026-12-07 10:54 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
