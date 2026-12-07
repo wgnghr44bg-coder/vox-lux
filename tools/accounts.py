@@ -16,6 +16,7 @@ De verbruik-wachter van het andere account ziet dat (open) en maakt de taak af. 
   python tools/accounts.py advies <oud|nieuw> <prio 1-6> [loopt]   mag ik nu starten? (exit 0 ja / 3 nee) - mikt op precies 100% bij de reset
   python tools/accounts.py open                        taken die iemand moet afmaken (overgedragen, vastgelopen, blijven liggen)
   python tools/accounts.py overzicht                   beide accounts + claims van vandaag
+  python tools/accounts.py voorrang <oud|nieuw|uit>    één account doet ALLE planning (het andere is vrij voor de eigenaar)
 
 <taak> = de naam zonder '-2', eventueel met een dagdeel erachter (bv. tiktok-cijfers-studio-avond). De datum komt er zelf bij.
 
@@ -33,6 +34,7 @@ from pathlib import Path
 D = Path.home() / ".vox-accounts"
 CLAIMS = D / "claims"
 STAND = D / "stand.json"
+VOORRANG = D / "voorrang.json"         # eigenaar 7 dec 2026: "dat het andere account doorgaat met de planning", zodat hij dit account zelf kan gebruiken
 ACCOUNTS = ("oud", "nieuw")
 GEEN_HARTSLAG = timedelta(minutes=40)   # actief, maar 40 min geen hartslag = de run is gestopt (bv. limiet midden in het werk)
 LIGT_TE_LANG = timedelta(minutes=30)    # laten liggen voor het andere account, maar na 30 min nog niet gepakt = open voor iedereen
@@ -98,9 +100,15 @@ def toestand(i):
     return "actief" if nu() - hart < GEEN_HARTSLAG else "vastgelopen"
 
 
+def voorrang():
+    """account dat nu ALLE planning doet (of None = eerlijk verdelen)"""
+    i = lees(VOORRANG) if VOORRANG.exists() else None
+    return i.get("account") if i and i.get("account") in ACCOUNTS else None
+
+
 def beter_bij_ander(acc):
     """Heeft het andere account duidelijk meer ruimte? Alleen OUD (draait eerst) laat dan liggen."""
-    if acc != "oud":
+    if acc != "oud" or voorrang() == acc:
         return None
     s = lees_stand()
     mij, hij = s.get(acc), s.get(ander(acc))
@@ -151,6 +159,10 @@ def nieuwe_claim(p, data):
 
 def claim(acc, taak):
     CLAIMS.mkdir(parents=True, exist_ok=True)
+    vr = voorrang()
+    if vr and vr != acc:
+        print(f"NIET DOEN: voorrang voor account {vr} - de eigenaar gebruikt account {acc} zelf; account {vr} doet alle planning "
+              f"(ook overgedragen/vastgelopen taken). Stop meteen."); return 3
     p = claimpad(taak)
     i = lees(p) if p.exists() else None
     st = toestand(i)
@@ -282,6 +294,8 @@ def overzicht():
         sv, _ = schema_van(i)
         sch = "" if sv is None else f", schema {sv}% ({'achter' if sv >= i['week'] else 'voor'} {abs(sv - i['week'])})"
         print(f"  {a:5}: 5 uur {i['vijfuur']}%, week {i['week']}%{sch}{r}  (gemeten {i['tijd'][:16].replace('T', ' ')}){leeftijd}")
+    vr = voorrang()
+    print(f"VOORRANG: account {vr} doet alle planning; account {ander(vr)} is vrij voor de eigenaar" if vr else "VOORRANG: uit (eerlijk verdelen)")
     print(f"TAKEN {nu():%Y-%m-%d}:")
     for p in sorted(CLAIMS.glob(f"{nu():%Y-%m-%d}_*.json")) if CLAIMS.exists() else []:
         i = lees(p) or {}
@@ -306,5 +320,10 @@ if __name__ == "__main__":
     if c == "klaar" and len(a) == 2: sys.exit(klaar(a[1]))
     if c == "open": sys.exit(open_taken())
     if c == "advies" and len(a) >= 3 and a[1] in ACCOUNTS: sys.exit(advies(a[1], int(a[2]), "loopt" in a[3:]))
+    if c == "voorrang" and len(a) == 2 and a[1] in ACCOUNTS + ("uit",):
+        if a[1] == "uit":
+            VOORRANG.unlink(missing_ok=True); print("voorrang uit: de accounts verdelen weer eerlijk"); sys.exit(0)
+        schrijf(VOORRANG, {"account": a[1], "sinds": nu().isoformat(timespec="seconds")})
+        print(f"voorrang: account {a[1]} doet alle planning, account {ander(a[1])} pakt niets meer"); sys.exit(0)
     if c == "overzicht": sys.exit(overzicht())
     sys.exit(__doc__)

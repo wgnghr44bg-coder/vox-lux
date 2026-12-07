@@ -31,7 +31,7 @@ Je bent account OUD (ACC = oud). Je draait in de terminal (Claude Code), niet in
 
 Verschillen omdat je in de terminal draait:
 - mcp__ccd_session_mgmt__get_usage, list_sessions en mcp__scheduled-tasks__* heb je hier NIET. Sla 'stand' over (je eigen verbruik kun je niet lezen); 'python tools/accounts.py advies oud <prio>' geeft dan START: ja. Raakt je verbruik op, dan stopt de terminal vanzelf; door je hartslag ('bezig'/'hart') ziet account NIEUW dat en neemt het over. Commit daarom na elke stap (gitveilig) en schrijf in het log waar je bent.
-- Is dit de verbruik-wachter: een taak starten kan hier niet met run_scheduled_task. Start in plaats daarvan: powershell -NoProfile -File C:\Users\rane\Documents\vox-lux-routine\tools\oud_account.ps1 <taaknaam zonder -2> (in de achtergrond, één tegelijk).
+- Is dit de verbruik-wachter: claim de wachter ZELF nooit en zet hem nooit op klaar (geen 'claim/klaar verbruik-wachter-oud'): hij moet ELK half uur opnieuw kijken of er iets open of uitgesteld is (eigenaar 7 dec 2026: account OUD doet nu alle planning). Een taak starten kan hier niet met run_scheduled_task. Start in plaats daarvan: powershell -NoProfile -File C:\Users\rane\Documents\vox-lux-routine\tools\oud_account.ps1 <taaknaam zonder -2> (in de achtergrond, één tegelijk).
 - Chrome (TikTok, Ask Studio, toppers bekijken): probeer de Claude in Chrome-tools. Lukt Chrome niet, doe dan al het andere (YouTube gaat via de API en lukt wel). Voor TikTok: 'python tools/accounts.py overdragen oud tiktok-<kanaal> "<pad naar de mp4>, titel, tekst, hashtags, tijd"' - account NIEUW plaatst hem dan. Toppers zonder Chrome: WebSearch/WebFetch of de YouTube API.
 "@
 Set-Location $repo
