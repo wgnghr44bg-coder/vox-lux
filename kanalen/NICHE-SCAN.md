@@ -1,6 +1,6 @@
 # Niche-scan NICHE-SCAN (Engels, VS)
 
-Gemaakt: 30-11-2026 10:30, video's van de laatste 30 dagen, alleen lange video's (4 min of langer).
+Gemaakt: 07-12-2026 10:30, video's van de laatste 30 dagen, alleen lange video's (4 min of langer).
 
 - **Vraag** = mediaan weergaven per dag van de best bekeken video's
 - **Grote kanalen** = hoeveel van de best bekeken video's van kanalen met meer dan 1 miljoen abonnees komen (concurrentie)
@@ -11,80 +11,84 @@ Gemaakt: 30-11-2026 10:30, video's van de laatste 30 dagen, alleen lange video's
 
 | # | Onderwerp | Score | Vraag (views/dag) | Trend | Grote kanalen | Kleine winnaars |
 |---|---|---|---|---|---|---|
-| 1 | Goud en zilver | 100 | 178,111 | +111% | 0 | 0 |
-| 2 | AI-bubbel | 45 | 53,416 | -36% | 10 | 4 |
-| 3 | Persoonlijke financien | 41 | 36,560 | +587% | 0 | 1 |
-| 4 | Hoe verdient bedrijf X geld | 31 | 27,260 | +9% | 5 | 4 |
-| 5 | Huizenmarkt | 30 | 10,663 | -25% | 8 | 14 |
-| 6 | Bedrijfsgeschiedenis | 25 | 7,598 | -19% | 4 | 12 |
-| 7 | Beurscrash | 23 | 49,256 | -34% | 5 | 1 |
-| 8 | Crypto / bitcoin | 22 | 35,890 | +10% | 12 | 3 |
-| 9 | Rente / Fed | 17 | 10,591 | +5% | 5 | 6 |
-| 10 | Beursgangen (IPO) | 12 | 29,220 | -37% | 6 | 1 |
-| 11 | Economie van landen | 12 | 11,178 | +22% | 6 | 4 |
-| 12 | Dividend beleggen | 11 | 2,783 | +36% | 0 | 6 |
-| 13 | Geld in de gaming-industrie | 9 | 9,339 | +451% | 4 | 3 |
-| 14 | Miljardairs (echte) | 9 | 5,412 | +39% | 1 | 3 |
-| 15 | Tarieven / handelsoorlog | 8 | 11,800 | +16% | 15 | 4 |
-| 16 | Kwartaalcijfers uitgelegd | 7 | 3,717 | -57% | 4 | 6 |
-| 17 | Schulden / creditcard | 6 | 2,950 | -57% | 5 | 8 |
-| 18 | Bedrijf in problemen | 6 | 2,606 | -62% | 2 | 6 |
-| 19 | Inflatie | 6 | 13,540 | +34% | 6 | 1 |
-| 20 | Beleggen voor beginners | 5 | 6,858 | -31% | 1 | 1 |
-| 21 | Waar gaat je geld heen (bonnetje) | 3 | 992 | +28% | 0 | 4 |
-| 22 | Fraude en schandalen | 2 | 1,429 | -36% | 3 | 4 |
-| 23 | Alles wordt duurder | 1 | 556 | -49% | 2 | 7 |
-| 24 | Belastingen | 1 | 1,255 | -47% | 5 | 4 |
-| 25 | Pensioen / 401k | 1 | 1,226 | -44% | 0 | 1 |
+| 1 | Crypto / bitcoin | 100 | 86,270 | +140% | 18 | 3 |
+| 2 | Goud en zilver | 96 | 75,887 | -57% | 0 | 0 |
+| 3 | Bedrijfsgeschiedenis | 72 | 6,676 | -12% | 3 | 16 |
+| 4 | Geld in de gaming-industrie | 69 | 22,388 | +140% | 5 | 5 |
+| 5 | AI-bubbel | 62 | 42,283 | -21% | 11 | 3 |
+| 6 | Persoonlijke financien | 55 | 20,623 | -44% | 1 | 2 |
+| 7 | Miljardairs (echte) | 53 | 6,634 | +23% | 2 | 10 |
+| 8 | Rente / Fed | 43 | 13,938 | +32% | 5 | 5 |
+| 9 | Huizenmarkt | 38 | 13,183 | +24% | 11 | 7 |
+| 10 | Pensioen / 401k | 37 | 7,331 | +498% | 0 | 3 |
+| 11 | Beurscrash | 34 | 32,829 | -33% | 5 | 1 |
+| 12 | Hoe verdient bedrijf X geld | 33 | 13,797 | -49% | 6 | 4 |
+| 13 | Schulden / creditcard | 32 | 3,850 | +30% | 3 | 12 |
+| 14 | Bedrijf in problemen | 30 | 4,711 | +81% | 0 | 4 |
+| 15 | Economie van landen | 25 | 9,665 | -14% | 5 | 4 |
+| 16 | Dividend beleggen | 21 | 2,056 | -26% | 0 | 7 |
+| 17 | Tarieven / handelsoorlog | 18 | 10,903 | -8% | 14 | 4 |
+| 18 | Kwartaalcijfers uitgelegd | 16 | 3,506 | -6% | 4 | 7 |
+| 19 | Beleggen voor beginners | 14 | 9,613 | +40% | 2 | 1 |
+| 20 | Fraude en schandalen | 13 | 2,865 | +101% | 2 | 5 |
+| 21 | Waar gaat je geld heen (bonnetje) | 7 | 701 | -29% | 1 | 10 |
+| 22 | Beursgangen (IPO) | 5 | 13,805 | -53% | 10 | 0 |
+| 23 | Belastingen | 5 | 2,920 | +133% | 4 | 2 |
+| 24 | Inflatie | 4 | 9,027 | -33% | 7 | 0 |
+| 25 | Alles wordt duurder | 2 | 482 | -13% | 2 | 5 |
 
 ## Top 5 in detail
+
+### Crypto / bitcoin
+
+Best bekeken:
+- Trump family’s crypto firm rocked by token meltdown (CNN, 20,100,000 abo) - 1,384,611 views
+- How Crypto Scammers Infiltrated the U.S. Government - 5CAST (#27) Ft. Ben McKenzie (Channel 5 with Andrew Callaghan, 3,780,000 abo) - 1,110,113 views
+- Live Crypto & Gold Analysis || 24 Nov || The Trade Room - Mayank Raj (The Trade Room, 2,360,000 abo) - 833,900 views
+
+Kleine kanalen die het goed doen:
+- Kevin O'Leary: Now We Know Why Bitcoin Is Crashing (Re Ta, 2,560 abo) - 512,770 views
+- Sell a Kidney for Bitcoin: The Downfall of Michael Saylor (Paper Thin, 1,660 abo) - 336,264 views
+- Gold & Bitcoin Are SCREAMING At Us to Prepare Now (Kevin Ting, 15,300 abo) - 320,529 views
 
 ### Goud en zilver
 
 Best bekeken:
-- They Crashed Gold on Purpose (Here's the Real 2027 Plan) (Felix Nikolas Prehn, 839,000 abo) - 2,103,922 views
+- They Crashed Gold on Purpose (Here's the Real 2027 Plan) (Felix Nikolas Prehn, 840,000 abo) - 2,142,954 views
+- Gold ‘could hit’ US$18,000 in a debt crisis: Gromen (BNN Bloomberg, 192,000 abo) - 889,794 views
+
+### Bedrijfsgeschiedenis
+
+Best bekeken:
+- The Rise and Reckoning of Jensen Huang | The Circuit with Emily Chang (Bloomberg Originals, 5,240,000 abo) - 6,674,167 views
+- The Rise and Fall of Barbeque Nation : What Really Happened | Business Case Study (Garvit Goyal, 25,100 abo) - 1,013,115 views
+- The Rise and Fall of Perplexity : What Really Happened | Business Case Study (Garvit Goyal, 25,100 abo) - 617,786 views
+
+Kleine kanalen die het goed doen:
+- The Rise and Fall of Barbeque Nation : What Really Happened | Business Case Study (Garvit Goyal, 25,100 abo) - 1,013,115 views
+- The Rise and Fall of Perplexity : What Really Happened | Business Case Study (Garvit Goyal, 25,100 abo) - 617,786 views
+- Who Kill**ed PerPlexity? The Rise & Fall? Corporate WAR | Nvidia Vs Microsoft | Arvind Srinivas | (HD Ravi - Stand by, 46,000 abo) - 292,625 views
+
+### Geld in de gaming-industrie
+
+Best bekeken:
+- Why the Stakes for GTA VI Are So High (Bloomberg Originals, 5,240,000 abo) - 2,189,558 views
+- GTA 6 Has Exposed a BIG Problem With AAA Games (gameranx, 8,670,000 abo) - 2,048,241 views
+- What’s the Point of Making Money in GTA 6? (Hyxx Gaming, 33,200 abo) - 1,762,038 views
+
+Kleine kanalen die het goed doen:
+- What’s the Point of Making Money in GTA 6? (Hyxx Gaming, 33,200 abo) - 1,762,038 views
+- GTA 6 - How the businesses are Built - How can you Earn through Financial knowledge - Tariq Pathan (Tariq Pathan Academy, 63,900 abo) - 90,604 views
+- How Is Gaming Industry Bigger Than Hollywood? | Story of the GTA VI and $1B+ Cost. (Money Question, 3,680 abo) - 24,742 views
 
 ### AI-bubbel
 
 Best bekeken:
-- Billionaire's WARNING: The AI Bubble Is A Massive Lie! | Steve Eisman (The Diary Of A CEO, 22,300,000 abo) - 5,154,276 views
-- Why China's AI Bubble Popped... And Ours Hasn't... (How Money Works, 1,770,000 abo) - 2,747,501 views
-- Why Hasn't The AI Bubble Popped (Yet)? (MonkeyExplains, 265,000 abo) - 2,716,413 views
+- Billionaire's WARNING: The AI Bubble Is A Massive Lie! | Steve Eisman (The Diary Of A CEO, 22,400,000 abo) - 6,070,298 views
+- Why China's AI Bubble Popped... And Ours Hasn't... (How Money Works, 1,770,000 abo) - 2,784,097 views
+- ACCOUNTANT WARNS: Do This NOW Before the Nvidia Crash (Nischa, 2,290,000 abo) - 1,710,541 views
 
 Kleine kanalen die het goed doen:
-- Is the AI Bubble Finally Popping? (Big A Bonus, 85,800 abo) - 756,523 views
-- OpenAI is F*cked And Sam Altman is Panicking (Finance Stack, 16,000 abo) - 753,428 views
-- The AI Bubble Lesson Is Coming | NYU Professor Aswath Damodaran (Disruptor Confessions, 5,390 abo) - 518,535 views
-
-### Persoonlijke financien
-
-Best bekeken:
-- The Chudification of Personal Finance (marc insco, 251,000 abo) - 295,426 views
-- Anthropic Just Dropped Claude Personal Finance (Full Breakdown) (Zinho Automates, 89,100 abo) - 116,947 views
-
-Kleine kanalen die het goed doen:
-- Anthropic Just Dropped Claude Personal Finance (Full Breakdown) (Zinho Automates, 89,100 abo) - 116,947 views
-
-### Hoe verdient bedrijf X geld
-
-Best bekeken:
-- How All Inclusive Resorts Make Money When It's All Free (Economics Decoded, 2,260 abo) - 1,578,921 views
-- Why is Anthropic's Business Model So... Strange? (How Money Works, 1,770,000 abo) - 1,228,070 views
-- I Tried The “Easiest” Ways To Make Money With AI (Codie Sanchez, 2,280,000 abo) - 942,375 views
-
-Kleine kanalen die het goed doen:
-- How All Inclusive Resorts Make Money When It's All Free (Economics Decoded, 2,260 abo) - 1,578,921 views
-- How Credit Card Companies Make Money From You (Even If You Pay in Full) (Mogulnomics, 623 abo) - 369,071 views
-- How Credit Cards Make Money Even If You Pay in Full (Pocket Change, 488 abo) - 165,572 views
-
-### Huizenmarkt
-
-Best bekeken:
-- Nobody Wants To Admit the Real Estate Crisis That's Already Here (Casual Finance, 447,000 abo) - 765,603 views
-- Something REALLY Strange Is Happening To The Housing Market... (The Graham Stephan Show, 1,240,000 abo) - 497,376 views
-- Housing Market Hits DISASTROUS New Low (The Young Turks, 6,780,000 abo) - 412,791 views
-
-Kleine kanalen die het goed doen:
-- The Unthinkable Is Happening To UK House Prices (British Home Group, 27,000 abo) - 366,605 views
-- 2027 State of the Housing Market (Real Estate The Ramsey Way, 39,400 abo) - 366,462 views
-- The Man Who Called the Last Two Crashes Says Your House Price Won’t Recover After This One (Fred Harrison, 15,600 abo) - 321,061 views
+- OpenAI is F*cked And Sam Altman is Panicking (Finance Stack, 19,300 abo) - 763,694 views
+- Is the AI Bubble Finally Popping? (Big A Bonus, 86,300 abo) - 760,597 views
+- Why the AI Bubble Is Designed to Pop | Whitney Webb & Mark Goodwin (What Bitcoin Did, 43,500 abo) - 527,515 views
