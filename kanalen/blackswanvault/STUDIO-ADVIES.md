@@ -70,6 +70,8 @@ Wat hieruit volgt staat als vaste regel in `README.md` onder "Studio-regels".
 
 - **(Kijkerstest 5 dec, Huang-weer-weg-short mislukt 6/7/6)** Een Short draagt ÉÉN verhaallijn met één oorzaak en één gevolg. Wordt het nieuws pas begrijpelijk met voorgeschiedenis (waarom hij wegging, terugkeer, verhoor, gokmarkt) én een koersval met een andere oorzaak, kies dan één draad (bv. alleen: 'Wall Street bet $X he leaves again') of maak er een lange video van. Nooit twee getallen van hetzelfde soort vlak na elkaar (12 dagen / 11 dagen), geen feit zonder link met het verhaal (Denny's), en geen koersval noemen die niet door het verhaal komt.
 
+- **(Kijkerstest 7 dec, Nvidia-10-Q-short mislukt 6/7/7)** Een lopend onderzoek naar een CEO werkt niet als Short zolang we niet concreet en zakelijk kunnen zeggen WAT er onderzocht wordt ('business ties' is te vaag; privédetails mogen niet). Kies dan een feit dat al vaststaat (bedrag, datum, besluit) of wacht tot de uitkomst er is (bv. de 10-Q op wo 9 dec: getekend of niet). Zet het risico/de inzet al in zin 1, niet pas in zin 6.
+
 ## Volgende onderwerpen (Studio)
 De automaat kiest hier bovenaan als er geen groter nieuws is. Altijd eerst de feiten en bronnen nakijken (Studio kan fout zitten).
 **Nieuw uit de ronde van 30 nov (bovenaan = eerst):**
