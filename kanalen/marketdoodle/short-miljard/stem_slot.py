@@ -10,8 +10,9 @@ from voice.batch_generator import edge_fade, trim
 from voice.voice_config import VoiceConfig
 H = Path(__file__).parent; inst = b1.standaard(); SR = ov.SR
 NR = int(sys.argv[1]) if len(sys.argv) > 1 else 11
-zinnen = {11: ["Quick, spend the new billion: volcano or submarine?", "Or you lose it all!"], 0: ["At midnight, you get a billion dollars.", "One cent left by next midnight, and you lose everything you bought."]}[NR]
-cfg = VoiceConfig(voice="eigen-stem-swan", speed=1.05, seed=23, num_step=inst["model"]["num_step"], guidance_scale=inst["model"]["guidance_scale"], denoise=inst["model"]["denoise"])
+zinnen = {11: ["Quick, spend the new billion: volcano or submarine?", "Or you lose it all!"], 8: ["At eleven p.m., a rocket.", "Only three dollars left."], 0: ["At midnight, you get a billion dollars.", "One cent left by next midnight, and you lose everything you bought."]}[NR]
+SPD = {8: 0.9}.get(NR, 1.05)
+cfg = VoiceConfig(voice="eigen-stem-swan", speed=SPD, seed=23, num_step=inst["model"]["num_step"], guidance_scale=inst["model"]["guidance_scale"], denoise=inst["model"]["denoise"])
 import numpy as np
 (H / "voice/kand").mkdir(parents=True, exist_ok=True)
 for p in range(8):

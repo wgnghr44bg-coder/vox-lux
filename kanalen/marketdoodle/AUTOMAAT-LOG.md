@@ -119,3 +119,19 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 - Gerelateerde video: hulpje koos GTA lang (fqN3ZBbJ_tM, score 3); Studio gaf "Er is iets misgegaan" in Browser 5 (authuser 0-3) -> niet gezet, Studio-ronde haalt het in. Geen lange video over hetzelfde onderwerp, dus geen link.
 - Lessen toegepast: 1 (kern in zin 1), 7+10 (keuzevraag 2 woorden), 11+13 (geen geld/prijzen na gisteren). Experiment deze week: blok niet aanwezig.
 - Register (youtube + tiktok) en beeldbank bijgewerkt.
+
+## 2026-12-07 08:40-11:20 (automaat, account OUD, terminal) - short "What If You Had to Spend $1 Billion in 24 Hours? 💸"
+- Claim DOEN (account oud; get_usage niet beschikbaar in de terminal, advies START: ja). API-check: niets ingepland voor vandaag; gisteren wfX42-2utAM openbaar op Market Doodle. Sleep-keten (troje) bevroren met keten_pauze, aan het eind hervat.
+- Onderwerp uit het dagplan (regisseur). Vooraf: vergelijk_niche.py gaf een lege tabel (quota), via Chrome: veel kleine kanalen met dezelfde titel (1-2K). Overgenomen: bedrag + aftelklok vanaf frame 1, straf in zin 1, uur-sprongen als ladder.
+- Hook: soort actie (beste bij ons, n=3); alternatieven vraag/stelling in het register.
+- Opbouw = Black Friday: 12 regels, 6 nieuwe decors via ComfyUI (balkon, veiling, landingsbaan-eiland, stadion, raketbasis, kiosk) + 2 eigen kaarten (regelkaart, slot), 4 sprekers (papa, veilingmeester, mama, jij), 41,4 s. Vaste balk bovenaan: klok + geldteller ($1,000,000,000 -> 990M -> 600M -> 300M -> $3 -> $0 -> $1B). Wending: $3-kraslot wint weer een miljard. Eindvraag "VOLCANO OR SUBMARINE?" in beeld + stem, slot loopt terug naar zin 1 ("you lose it all").
+- Kijkerstest 6 rondes: 7 ("lose it all" vaag, slot) -> 7 (eindvraag over spullen die je al hebt) -> 7 -> 8 -> 7 (na inkorten: loterij niet meteen uitbetaald) -> 8/10, eerste zin ja -> VERHAAL: GOED. Nieuwe vaste les 15.
+- Stem: OmniVoice (verteller), uitroepen met Chatterbox (papa, veilingmeester met whatif-agent als voorbeeld, jij), kies_stem met Whisper + toonbereik; zin 1 ingekort (shortregel max 22 woorden) en regel 8 rustiger opnieuw (tempowachter 250 -> 0 fouten). STEM: GOED, TEMPOWACHTER 0.
+- Wachters: tekst/moment/figuur/scène 0, SHORTREGELS alles goed, geluidcheck goed, gelijkwachter GOED (27 scènes, 0 te gelijk), BEWEGING GOED, -14,6 LUFS / -1,5 dB.
+- Eigen beeldcontrole (28 beelden, 3 rondes): jet verstopt achter de mensen (nu boven de zee), $1B al op het lot bij "scratch card" (nu bij "wins"), mama's fles half uit beeld (mama naar links), figuren half uit beeld bij inzoomen (veiling/raket verplaatst, raket: wijslinks). BEELDCONTROLE 0 fouten. Hoedwachter: geen hoofddeksels. Richting gecontroleerd: raket stijgt (omhoog), teller daalt bij kopen en stijgt bij de winst, jet daalt naar het eiland.
+- Let op: `beeldcontrole.py maak` overschrijft een ingevulde BEELDCONTROLE.md met een leeg sjabloon; daarom `short-miljard/vul_beeldcontrole.py`.
+- POORT: OPEN, BEELD: GOED. YouTube 4RqOmDMXfKo privé, publishAt 2026-12-07T15:30Z (16:30 NL), kanaal Market Doodle (API), AI-label meegestuurd (niet geweigerd).
+- Gerelateerde video GEZET: yP2Rbw88ibI ("What If Everyone Got $1 Million?", zelfde geld-onderwerp) via Browser 1, authuser=2 (0 en 1 gaven "Er is iets misgegaan"); na herladen gecontroleerd. Link "Watch next" in de beschrijving.
+- TikTok JA: Browser 1 = @marketdoodle (uniqueId gecontroleerd), 720p, ingepland 7 dec 16:30 (GMT+1) Amsterdam, AI-label aan, #whatif #funny #money #billionaire #animation; in de contentlijst gezien (7716495257323490582). TikTok-lessen: nog leeg.
+- Lessen toegepast: 1 (kern in zin 1), 2 (geld), 7+10 (keuzevraag 2 woorden), 14 (waarom: kraslot = meteen uitbetaald). Let op les 11/13 (geen geld na geld): gisteren batterij, dus mocht. Experiment deze week geldt alleen voor de lange video van za 12 dec (niet van toepassing).
+- Register (youtube + tiktok) en beeldbank bijgewerkt.

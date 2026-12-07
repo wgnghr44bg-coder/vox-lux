@@ -77,9 +77,11 @@ Rustige shorts met één doorlopende verhaallijn: Card Never Declined 1.632 view
 12. **Short nooit openen met een jaartal of geschiedenis ("It's 1965..."); open met een herkenbare scène van nu met het getal/woord al in beeld.** Buffett-short: 81,4% bekeken (ver boven normaal) maar maar 50,5% bleef kijken en 126 weergaven in 15 u; de kijker denkt 'geschiedenisles' (Ask Studio 4 dec).
 13. **Studio kent onze vorige dagen niet: kies nooit twee dagen na elkaar hetzelfde soort onderwerp** (6 dec: Studio wilde "Every Store Free for 1 Hour" direct na "Prices Doubled Every Hour" (ook gratis om 9:00); regisseur nam Studio's nr. 2). Bij geld-shorts: bekende naam van NU (Nvidia) in plaats van een jaartal (Buffett 1965: 52,5% bleef kijken, daling 0:05-0:16).
 14. **Kijkerstest (6 dec): leg in een zin uit WAAROM iets gebeurt als het niet vanzelf spreekt, en houd de eindvraag concreet.** Batterij-short: "one cat video drops Dad to 20%" was onduidelijk tot "Using your phone drains you" erbij kwam; "Charge or sleep?" was vaag -> "Flip phone or smartphone?" (score 7 -> 8).
+15. **Kijkerstest (7 dec, 6 rondes nodig): zeg concreet WAT je verliest ("the money and everything you bought", niet "lose it all"), laat een wending meteen kunnen (kraslot i.p.v. loterij) en stel de eindvraag over iets NIEUWS, niet over wat de held al heeft.** Billion-short: "Island or football club?" na het kopen van allebei = onduidelijk (7/10) -> "spend the new billion: volcano or submarine?" (8/10).
 
 ## Volgende onderwerpen (Studio)
 - ~~What If Your Phone Battery Was Your Life?~~ (gemaakt 6 dec 2026, wfX42-2utAM, regisseur-keus)
+- ~~What If You Had to Spend $1 Billion in 24 Hours?~~ (gemaakt 7 dec 2026, 4RqOmDMXfKo, regisseur-keus)
 De automaat kiest hier bovenaan en streept af wat gemaakt is. De eerste zin leest nooit letterlijk de titel voor, maar laat wél meteen de kern van het onderwerp zien (ronde 28 nov nacht).
 **Nieuw uit de ronde van 30 nov (bovenaan = eerst; feiten en cijfers altijd eerst nakijken):**
 1. ~~**What If Your Bank Card Never Declined for 24 Hours**~~ gemaakt 30 nov (short-kaart, VUBnhKl4LPw) (geld + consument, zoals Black Friday/NVIDIA; niche-uitschieter 13,8x)
