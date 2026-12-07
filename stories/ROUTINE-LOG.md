@@ -673,3 +673,5 @@ ValueError: empty separator)
 - 2026-12-06 08:31 hype-wachter: SEINTJE Valentijnsdag -> KANS: nog niets van ons over dit onderwerp (beste plek 2027-02-13)
 - 2026-12-06 13:41 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
 - 2026-12-06 14:18 sitecontrole: NIET GOED: website is sinds 2026-12-06 12:33 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)
+- 2026-12-07 00:39 routine-lokaal: kerst-loopgraven-1914: 25 beelden fout; 25 beschrijvingen terug naar het origineel, nog één beeldcontrole
+- 2026-12-07 01:52 routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (beeldcontrole: BEELDEN FOUT: 72/89 goedgekeurd, fout: ['004', '009', '014', '017', '021', '027', '030', '040', '042', '046', '049', '055', '062', '068', '070', '076', '084']); de oude versie blijft staan
