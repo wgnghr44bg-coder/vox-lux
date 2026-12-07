@@ -3,6 +3,13 @@
 Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan in PLANNING-AUTOMAAT.md, controle van de uploads.
 
 
+
+## 2026-12-07 (account nieuw, regisseur-2)
+- **Market Doodle:** short 16:30 "What If You Had to Spend $1 Billion in 24 Hours?" (billionaire-hype). Batterij-short (wfX42-2utAM) 1.284 weergaven, openbaar, goed kanaal. Ask Studio niet gevraagd (verbruik: 5 uur 40%, week 73%).
+- **BlackswanVault:** short 18:00 Jensen Huang/Nvidia (inhalen van 5+6 dec), reserve Bitcoin. Buffett lang (hWJ2GWivBrA) openbaar, 5 weergaven na ±14 u: in de gaten houden. Lang deze week = zo 13 dec.
+- **Odd Little Towns:** short 20:00 streetlamp-naam (oude stijl). 'disappear' (8d0QB3S6gzA) 1 en zee2 (_Y2Zvp2-91E) 3 weergaven: zwak; titel-check morgen bij 48 u.
+- **Sleep Archives:** niets vandaag; Pearl Harbor openbaar, Scott ingepland 10 dec. Geen fouten gevonden.
+
 ## 2026-11-28 23:20 (eerste run, laat gestart; dagplan voor zo 29 nov)
 - **Market Doodle:** short 17:30 "Infinite IQ For 10 Minutes". Studio: dit past het best (sluit aan bij NVIDIA 66% en $1M); Santa-CEO is tweede keus; zwembad en Mario passen niet bij het publiek. Gisteren: GTA-short 64,8% bleef kijken (beste), superkrachten 56,2%, 3D-haai 57,3%; GTA lang 2 weergaven. 17:30 houden. Controle: 4 uploads op 28 nov (3 shorts + 1 lang), alle openbaar op Market Doodle, met thumbnail/titel/beschrijving, geen dubbel onderwerp. 3 shorts op één dag is tegen de regel (max 1), maar ze staan al online en lopen goed: niets veranderd. De 3D-haai ging om 03:09 NL online (bekend).
 - **BlackswanVault:** lang 17:00 + short 18:30 over CoreWeave (~70% kans op wanbetaling, CDS boven Lehman 2008). Studio koos dit boven Binance-hack, Nvidia-China en S&P-correctie; titel-idee "The AI Bubble Just Found Its Lehman Brothers" (ik nam een vraagvorm). Gisteren: Bitcoin-short 33 weergaven, 38,5% bleef kijken, 124% bekeken; Bitcoin lang nog 0 vertoningen. Tijd goed (zondag piek 19-20 u). Controle: Bitcoin lang (17:00 NL) + short (19:00 NL, niet 18:30) openbaar op BlackswanVault, thumbnail/titel/beschrijving ok; ingepland: 30 nov 17:00/19:00 (AI-uitgaven, Harvard) en 7 dec (SpaceX). Geen fouten.
