@@ -4,7 +4,7 @@ en hoe hij daarna LIEP. Dit is het geheugen van de learning engine: lessen worde
 Bestand: kanalen/VIDEOREGISTER.jsonl (één JSON-object per regel; sleutel = platform + id).
 
 Velden (vooraf, door de automaat na de upload):
-  kanaal (doodle|swan|sleep|towns|how), platform (youtube|tiktok), id, datum (publicatie, ISO), titel, onderwerp, soort (short|lang),
+  kanaal (doodle|swan|sleep|towns|how|history), platform (youtube|tiktok), id, datum (publicatie, ISO), titel, onderwerp, soort (short|lang),
   lengte_s, hook (eerste zin), hooksoort (vraag|stelling|actie|cijfer|verhaal|anders), hook_alternatieven [..], opbouw (korte omschrijving),
   lessen (welke vaste lessen/TikTok-lessen toegepast), vooraf (wat van de toppers overgenomen), poort (OPEN/...), script (pad naar timings:
   zinnen.json of script.txt met tijden), verwachting (laag|normaal|hoog, eigen inschatting vooraf)

@@ -30,6 +30,8 @@ KANALEN = {
               "url": "https://www.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ", "maakt": "elke dag 13:00"},
     "uitleg": {"naam": "How Is That Possible?", "soort": "Uitleg-shorts", "kleur": "#81c784", "token": "file:.yt-altena.json",
                "url": "https://www.youtube.com/channel/UC_6p9gp5aBf-eHY5VmJEw4w", "maakt": "di/do/za 10:00"},
+    "history": {"naam": "History Was Rough", "soort": "Grappige geschiedenis", "kleur": "#c0392b", "token": "file:.yt-glowtunnel.json",
+                "url": "https://www.youtube.com/channel/UCJEbD33W5d_599WUlYeb00g", "maakt": "elke dag 15:00 + za lang"},
 }
 # processen die laten zien welk kanaal bezig is als een automaat zelf niets meldde
 HERKEN = [("routine_lokaal", "sleep", "video", "Slaapvideo wordt gemaakt"), ("make_voice_local", "sleep", "stem", "Stem wordt ingesproken"),

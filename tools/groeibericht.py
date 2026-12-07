@@ -14,7 +14,8 @@ import online_melder
 
 KANALEN = [("Market Doodle", "YT_REFRESH_TOKEN_ALTERAQON"), ("BlackswanVault", "YT_WHATIF_REFRESH_TOKEN"),
            ("Sleep Archives", "YT_REFRESH_TOKEN"), ("Odd Little Towns", "file:.yt-oddtowns.json"),
-           ("How Is That Possible?", "file:.yt-altena.json")]
+           ("How Is That Possible?", "file:.yt-altena.json"),
+           ("History Was Rough", "file:.yt-glowtunnel.json")]
 STAAT = Path.home() / ".groeibericht.json"
 
 
@@ -53,9 +54,10 @@ def monetisatie(bron):
 
 
 ADVIES = {"Market Doodle": "kanalen/marketdoodle", "BlackswanVault": "kanalen/blackswanvault", "Sleep Archives": "stories",
-          "Odd Little Towns": "kanalen/oddlittletowns", "How Is That Possible?": "kanalen/geldverhaal"}
+          "Odd Little Towns": "kanalen/oddlittletowns", "How Is That Possible?": "kanalen/geldverhaal",
+          "History Was Rough": "kanalen/historywasrough"}
 KORT = {"Market Doodle": "Market Doodle", "BlackswanVault": "BlackswanVault", "Sleep Archives": "Sleep Archives",
-        "Odd Little Towns": "Odd Little Towns", "How Is That Possible?": "How"}
+        "Odd Little Towns": "Odd Little Towns", "How Is That Possible?": "How", "History Was Rough": "History Was Rough"}
 
 
 def plan(naam):

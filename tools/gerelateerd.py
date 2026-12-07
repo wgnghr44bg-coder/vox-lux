@@ -25,7 +25,7 @@ STOP = set("what when where which with from that this your have will would could
 
 def token(kanaal):
     env = {"doodle": "YT_REFRESH_TOKEN_ALTERAQON", "swan": "YT_WHATIF_REFRESH_TOKEN", "sleep": "YT_REFRESH_TOKEN"}
-    bestand = {"towns": ".yt-oddtowns.json", "how": ".yt-altena.json"}
+    bestand = {"towns": ".yt-oddtowns.json", "how": ".yt-altena.json", "history": ".yt-glowtunnel.json"}
     if kanaal in env:
         refresh = os.environ.get(env[kanaal])
     elif kanaal in bestand:

@@ -37,6 +37,7 @@ Ritme 2 dec (eigenaar): elk kanaal behalve Sleep elke dag een Short en 1 lange v
 | Sleep Archives | | | | **slaapvideo 21:00** | | | **slaapvideo 21:00** |
 | Odd Little Towns | short 20:00 | short 20:00 | short 20:00 | short 20:00 | short 20:00 | short 17:00 + **lang 18:00** | short 17:00 |
 | How Is That Possible? (YouTube + TikTok @howisthatpossible_hq) | short 19:00 | short 19:00 | short 19:00 | short 19:00 | short 19:00 | short 19:00 | short 19:00 |
+| History Was Rough (YouTube + TikTok @glowtunnelasmr; sinds 7 dec, maakt 15:00 via account oud) | short 19:00 | short 19:00 | short 19:00 | short 19:00 | short 19:00 | **lang 17:00** + short 19:00 | short 19:00 |
 
 Studio of de regisseur passen dit aan als de cijfers iets anders zeggen, en schrijven dan hieronder waarom.
 

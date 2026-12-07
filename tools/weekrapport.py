@@ -19,10 +19,12 @@ KAN = [("doodle", "Market Doodle", "YT_REFRESH_TOKEN_ALTERAQON", "#4cc9f0", "mar
        ("swan", "BlackswanVault", "YT_WHATIF_REFRESH_TOKEN", "#ef5350", "blackswan-vault"),
        ("sleep", "Sleep Archives", "YT_REFRESH_TOKEN", "#9575cd", None),
        ("towns", "Odd Little Towns", "file:.yt-oddtowns.json", "#ffb74d", "oddlittletowns"),
-       ("how", "How Is That Possible?", "file:.yt-altena.json", "#81c784", "geldverhaal")]
+       ("how", "How Is That Possible?", "file:.yt-altena.json", "#81c784", "geldverhaal"),
+       ("history", "History Was Rough", "file:.yt-glowtunnel.json", "#c0392b", "historywasrough")]
 ADVIES = {"doodle": "kanalen/marketdoodle/STUDIO-ADVIES.md", "swan": "kanalen/blackswanvault/STUDIO-ADVIES.md", "sleep": "stories/STUDIO-ADVIES.md",
-          "towns": "kanalen/oddlittletowns/STUDIO-ADVIES.md", "how": "kanalen/geldverhaal/STUDIO-ADVIES.md"}
-TT = {"doodle": "@marketdoodle", "swan": "@blackswanvault", "towns": "@theoddlittletowns", "uitleg": "@howisthatpossible_hq"}
+          "towns": "kanalen/oddlittletowns/STUDIO-ADVIES.md", "how": "kanalen/geldverhaal/STUDIO-ADVIES.md",
+          "history": "kanalen/historywasrough/STUDIO-ADVIES.md"}
+TT = {"doodle": "@marketdoodle", "swan": "@blackswanvault", "towns": "@theoddlittletowns", "uitleg": "@howisthatpossible_hq", "history": "@glowtunnelasmr"}
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 e = html.escape
 

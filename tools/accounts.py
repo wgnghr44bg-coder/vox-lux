@@ -257,7 +257,7 @@ OVERDRAGEN_WEEK = 97
 def advies(acc, prio, loopt=False):
     """Eigenaar 4 dec 2026: "als je helemaal kan uitkomen op 100% en daarna weer verder kan gaan is dat perfect".
     Zegt of een run NU mag starten (exit 0) of moet wachten (exit 3), en of er ruimte is om vooruit te werken.
-    prio: 1 lange video, 2 Market Doodle, 3 Odd Little Towns, 4 BlackswanVault, 5 How Is That Possible?, 6 extra/vooruit."""
+    prio: 1 lange video, 2 Market Doodle, 3 Odd Little Towns, 4 BlackswanVault, 4 History Was Rough, 5 How Is That Possible?, 6 extra/vooruit."""
     i = lees_stand().get(acc)
     if not i or not vers(i):
         print("START: ja (geen verse stand; schrijf eerst 'stand')"); return 0

@@ -5,7 +5,7 @@ Vergelijkt de beelden van een NIEUWE video met de beeldbank van alle eerdere vid
 lokaal op de pc). Per scène (shot) één beeld; lijkt een scène te veel op een scène uit een eerdere video, dan staat hij in
 GELIJKWACHTER.md met de video en het tijdstip waar hij op lijkt, plus een vel gelijk.jpg (links nieuw, rechts oud).
 
-Kanalen: doodle, blackswan, how, oddtowns, sleep. Beeldbank: kanalen/beeldbank/<kanaal>/<naam>.npz (+ <naam>.jpg met kleine
+Kanalen: doodle, blackswan, how, oddtowns, sleep, history. Beeldbank: kanalen/beeldbank/<kanaal>/<naam>.npz (+ <naam>.jpg met kleine
 plaatjes voor het vel). Invoer: een .mp4 of een map met beelden (Sleep: stories/<map>/afbeeldingen).
 
   python tools/gelijkwachter.py check  <kanaal> <mp4|beeldmap> --map <videomap> [--naam <naam>]
@@ -25,7 +25,7 @@ import numpy as np
 
 HIER = Path(__file__).resolve().parent
 BANK = HIER.parent / "kanalen" / "beeldbank"
-KANALEN = ("doodle", "blackswan", "how", "oddtowns", "sleep")
+KANALEN = ("doodle", "blackswan", "how", "oddtowns", "sleep", "history")
 # per kanaal: (scène telt als 'te gelijk' vanaf deze CLIP-gelijkenis, max. aandeel te gelijke scènes, 'kopie'-grens)
 DREMPELS = json.loads((BANK / "drempels.json").read_text(encoding="utf-8")) if (BANK / "drempels.json").exists() else {}
 STANDAARD = {"scene": 0.93, "max_aandeel": 0.20, "kopie": 0.975}

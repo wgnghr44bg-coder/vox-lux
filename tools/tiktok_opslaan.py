@@ -16,7 +16,7 @@ import requests
 HIER = Path(__file__).resolve().parent
 TT = HIER.parent / "docs" / "studio" / "tiktok.json"
 ACCOUNT_KANAAL = {"marketdoodle": "doodle", "theoddlittletowns": "towns", "howisthatpossible_hq": "uitleg",
-                  "blackswanvault": "swan", "sleeparchives": "sleep"}
+                  "blackswanvault": "swan", "sleeparchives": "sleep", "glowtunnelasmr": "history", "historywasrough": "history"}
 
 
 def opslaan(ruw):
