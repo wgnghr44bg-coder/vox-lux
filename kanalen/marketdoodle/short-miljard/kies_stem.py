@@ -4,8 +4,8 @@ import re, glob, shutil, numpy as np, soundfile as sf, librosa
 from pathlib import Path
 from faster_whisper import WhisperModel
 H = Path(__file__).parent; m = WhisperModel("small.en", device="cpu", compute_type="int8")
-DOEL = {1: "then start shopping now", 3: "sold to you young man", 7: "im the coach now", 10: "oh no", 11: "quick spend the new billion volcano or submarine or you lose it all"}
-MAXLEN = {11: 5.2}
+DOEL = {0: "at midnight you get a billion dollars one cent left by next midnight and you lose everything you bought", 1: "then start shopping now", 3: "sold to you young man", 7: "im the coach now", 10: "oh no", 11: "quick spend the new billion volcano or submarine or you lose it all"}
+MAXLEN = {11: 5.2, 0: 6.6}
 def norm(s): return re.sub(r"[^a-z0-9 ]", "", s.lower().replace("-", " ").replace("$", "").replace("eight", "8").replace("fifty", "50").replace("i'm", "im")).split()
 import sys
 for i, doel in DOEL.items():

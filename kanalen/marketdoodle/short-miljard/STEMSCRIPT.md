@@ -1,5 +1,5 @@
 # Stemwachter-regels (7 dec): i WIE | zin  (getallen als cijfers, zoals Whisper ze schrijft)
-0 N | At midnight, you get a billion dollars, but if one cent is left by the next midnight, you lose it and everything you bought.
+0 N | At midnight, you get a billion dollars. One cent left by next midnight, and you lose everything you bought.
 1 DAD | Then start shopping, now!
 2 N | At 9 a.m., you buy a castle. 990 million left.
 3 BOSS | Sold, to you, young man!
