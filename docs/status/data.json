@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-07 09:33",
+ "bijgewerkt": "2026-12-07 10:03",
  "kanalen": {
   "weken": [
    {
@@ -1687,8 +1687,8 @@
   },
   {
    "naam": "Schijfruimte C:",
-   "ok": true,
-   "tekst": "38 GB vrij"
+   "ok": false,
+   "tekst": "25 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1703,7 +1703,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-07 09:33)"
+   "tekst": "draait nu (2026-12-07 10:03)"
   },
   {
    "naam": "Git",
@@ -1728,7 +1728,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 09:18: alles klopt"
+   "tekst": "laatste ronde 09:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1745,8 +1745,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-07 09:33",
-   "volgende": "2026-12-07 10:03"
+   "laatst": "2026-12-07 10:03",
+   "volgende": "2026-12-07 10:33"
   },
   "hype": {
    "aan": true,
@@ -1760,8 +1760,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-07 09:18",
-   "volgende": "2026-12-07 09:48"
+   "laatst": "2026-12-07 09:48",
+   "volgende": "2026-12-07 10:18"
   },
   "titels": {
    "aan": true,
@@ -2066,9 +2066,9 @@
    "totaal": 18,
    "procent": 17
   },
-  "fouten": 2,
+  "fouten": 3,
   "zelfcontrole": {
-   "goed": 11,
+   "goed": 10,
    "totaal": 13
   }
  },
@@ -2123,8 +2123,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 694,
+  "bezig_procent": 9,
+  "geheugen_mb": 666,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2297,12 +2297,17 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-07 09:33",
+   "tijd": "2026-12-07 10:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 25 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-07 10:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-07 09:33",
+   "tijd": "2026-12-07 10:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4781,41 +4786,41 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-07 09:37",
+  "bijgewerkt": "2026-12-07 10:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6536118,
-    "week": 311131635,
+    "5uur": 5509526,
+    "week": 311843437,
     "per_dag": {
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 03-12": 39098058,
-     "Mon 07-12": 10527026,
+     "Mon 07-12": 12326328,
      "Tue 01-12": 49307922,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Mon 30-11": 51802806
+     "Mon 30-11": 50715305
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29669,
+    "stap_kost": 29074,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 3345366,
-    "week": 4026805,
+    "5uur": 3965578,
+    "week": 4647017,
     "per_dag": {
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Sun 06-12": 590994,
-     "Mon 07-12": 3435811
+     "Mon 07-12": 4056022
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 20757,
+    "stap_kost": 21920,
     "naam": "oud",
     "week_reset": ""
    }
