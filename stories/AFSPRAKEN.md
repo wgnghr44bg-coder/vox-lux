@@ -29,6 +29,13 @@ dit; `tools/routine_lokaal.py` draait die controle vóór elke video en begint n
   stijlzin: die overstemt de beschrijving en dan wordt een diner, kantoor of woonkamer steeds dezelfde straat.
   `tools/bouw_feiten.py` kort de stijlzin daarom zelf in. Beschrijf binnen-scènes als binnen, en wissel af in plek,
   afstand (wijd, half, dichtbij) en licht (ochtend, middag, avond, lamplicht).
+- **Echte archieffoto's waar ze bestaan (7 dec 2026, eigenaar: "probeer er rekening mee te houden"; kijker bij Pearl Harbor:
+  "where are you getting all of these GOOFY pictures?", "I wouldn't post a video until you have the real pics"):** bij
+  onderwerpen vanaf ±1850 (fotografie) eerst echte publiek-domeinfoto's zoeken: Library of Congress, National Archives (NARA),
+  US Navy / NHHC, Wikimedia Commons (alleen "public domain" of CC0, licentie per foto noteren in `src-feiten/bronnen.txt`).
+  Echte foto's voor bekende plekken, schepen, gebouwen en gebeurtenissen; AI-beelden alleen voor wat er niet op foto staat
+  (sfeer, binnen-scènes, overgangen), in dezelfde look (zachte zwart-wit/sepia-toon) zodat het één geheel blijft. Langzame
+  Ken Burns-beweging over de foto's. Geen foto's met watermerk of onduidelijke rechten.
 
 ## Titel
 - Concreet met plaats en/of jaartal, **geen vraag**, altijd `| History for Sleep` erachter, geen uren.
