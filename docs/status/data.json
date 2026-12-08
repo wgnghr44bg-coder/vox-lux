@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 03:03",
+ "bijgewerkt": "2026-12-08 03:33",
  "kanalen": {
   "weken": [
    {
@@ -2125,7 +2125,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "35 GB vrij"
+   "tekst": "38 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2140,7 +2140,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 03:03)"
+   "tekst": "draait nu (2026-12-08 03:33)"
   },
   {
    "naam": "Git",
@@ -2170,7 +2170,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 02:48: alles klopt"
+   "tekst": "laatste ronde 03:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2187,8 +2187,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 03:03",
-   "volgende": "2026-12-08 03:33"
+   "laatst": "2026-12-08 03:33",
+   "volgende": "2026-12-08 04:03"
   },
   "hype": {
    "aan": true,
@@ -2197,18 +2197,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-08 02:10",
-   "volgende": "2026-12-08 03:10"
+   "laatst": "2026-12-08 03:10",
+   "volgende": "2026-12-08 04:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 02:48",
-   "volgende": "2026-12-08 03:18"
+   "laatst": "2026-12-08 03:18",
+   "volgende": "2026-12-08 03:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-08 01:25",
-   "volgende": "2026-12-08 03:25"
+   "laatst": "2026-12-08 03:25",
+   "volgende": "2026-12-08 05:25"
   }
  },
  "kanaal": {
@@ -2536,8 +2536,8 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "tekstcontrole (Whisper)",
-   "stem inspreken (OmniVoice)"
+   "16mm-look",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2551,17 +2551,17 @@
    "stap": 4
   },
   {
-   "naam": "tekstcontrole (Whisper)",
-   "stap": 3
+   "naam": "16mm-look",
+   "stap": 4
   },
   {
-   "naam": "stem inspreken (OmniVoice)",
+   "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 51,
-  "geheugen_mb": 2752,
+  "bezig_procent": 24,
+  "geheugen_mb": 838,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2734,12 +2734,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 03:03",
+   "tijd": "2026-12-08 03:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 03:03",
+   "tijd": "2026-12-08 03:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4321,10 +4321,10 @@
     true,
     true,
     true,
-    false,
+    true,
     false
    ],
-   "gereed": 60,
+   "gereed": 80,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -4989,7 +4989,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-08 01:25",
+  "bijgewerkt": "2026-12-08 03:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -5218,18 +5218,18 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 03:04",
+  "bijgewerkt": "2026-12-08 03:36",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1880601,
-    "week": 281323993,
+    "5uur": 1779454,
+    "week": 280947177,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 03-12": 39098058,
-     "Tue 01-12": 42923208,
+     "Tue 01-12": 42546392,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897
     },
@@ -5241,7 +5241,7 @@
    },
    {
     "account": "oud",
-    "5uur": 776309,
+    "5uur": 613632,
     "week": 16732661,
     "per_dag": {
      "Mon 07-12": 16141666,
