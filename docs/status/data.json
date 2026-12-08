@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 01:03",
+ "bijgewerkt": "2026-12-08 01:33",
  "kanalen": {
   "weken": [
    {
@@ -2140,7 +2140,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 01:03)"
+   "tekst": "draait nu (2026-12-08 01:33)"
   },
   {
    "naam": "Git",
@@ -2170,7 +2170,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 00:48: alles klopt"
+   "tekst": "laatste ronde 01:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2187,8 +2187,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 01:03",
-   "volgende": "2026-12-08 01:33"
+   "laatst": "2026-12-08 01:33",
+   "volgende": "2026-12-08 02:03"
   },
   "hype": {
    "aan": true,
@@ -2197,18 +2197,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-08 00:10",
-   "volgende": "2026-12-08 01:10"
+   "laatst": "2026-12-08 01:10",
+   "volgende": "2026-12-08 02:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 00:48",
-   "volgende": "2026-12-08 01:18"
+   "laatst": "2026-12-08 01:18",
+   "volgende": "2026-12-08 01:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-07 23:25",
-   "volgende": "2026-12-08 01:25"
+   "laatst": "2026-12-08 01:25",
+   "volgende": "2026-12-08 03:25"
   }
  },
  "kanaal": {
@@ -2233,7 +2233,7 @@
     "duur": "2:17:38",
     "privacy": "private",
     "publiceer": "2027-07-03T19:00:00Z",
-    "views": 1,
+    "views": 0,
     "verwerkt": "processed"
    },
    {
@@ -2251,7 +2251,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 71,
+    "views": 88,
     "verwerkt": "processed"
    },
    {
@@ -2734,12 +2734,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 01:03",
+   "tijd": "2026-12-08 01:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 01:03",
+   "tijd": "2026-12-08 01:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4989,7 +4989,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-07 23:25",
+  "bijgewerkt": "2026-12-08 01:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -5218,30 +5218,30 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 01:04",
+  "bijgewerkt": "2026-12-08 01:35",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 8607436,
-    "week": 282785471,
+    "5uur": 7015927,
+    "week": 282482807,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 03-12": 39098058,
-     "Tue 01-12": 44384687,
+     "Tue 01-12": 44082022,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29275,
+    "stap_kost": 29032,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 979767,
+    "5uur": 837304,
     "week": 16732661,
     "per_dag": {
      "Mon 07-12": 16141666,
