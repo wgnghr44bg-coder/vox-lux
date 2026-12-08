@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 22:33",
+ "bijgewerkt": "2026-12-08 23:03",
  "kanalen": {
   "weken": [
    {
@@ -1837,7 +1837,7 @@
    {
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
-    "detail": "Beelden maken · 92%",
+    "detail": "Beelden maken · 87%",
     "soort": "nu"
    }
   ],
@@ -2094,7 +2094,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "18 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "17 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2109,7 +2109,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 22:33)"
+   "tekst": "draait nu (2026-12-08 23:03)"
   },
   {
    "naam": "Git",
@@ -2139,7 +2139,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 22:18: alles klopt"
+   "tekst": "laatste ronde 22:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2156,8 +2156,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 22:33",
-   "volgende": "2026-12-08 23:03"
+   "laatst": "2026-12-08 23:03",
+   "volgende": "2026-12-08 23:33"
   },
   "hype": {
    "aan": true,
@@ -2171,8 +2171,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 22:18",
-   "volgende": "2026-12-08 22:48"
+   "laatst": "2026-12-08 22:48",
+   "volgende": "2026-12-08 23:18"
   },
   "titels": {
    "aan": true,
@@ -2505,8 +2505,8 @@
   "thumb": "",
   "stap": 2,
   "stapnaam": "Beelden maken",
-  "voortgang": 92,
-  "detail": "82 van 89 beelden",
+  "voortgang": 87,
+  "detail": "77 van 89 beelden",
   "taken": [
    "routine zonder Claude",
    "beeldcontrole (Qwen2.5-VL + CLIP)",
@@ -2534,8 +2534,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 3,
-  "geheugen_mb": 4056,
+  "bezig_procent": 76,
+  "geheugen_mb": 7032,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2708,17 +2708,17 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 22:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 18 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-08 23:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 17 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 22:33",
+   "tijd": "2026-12-08 23:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 22:33",
+   "tijd": "2026-12-08 23:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4903,12 +4903,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 22:38",
+  "bijgewerkt": "2026-12-08 23:09",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1962484,
-    "week": 248934051,
+    "5uur": 2554215,
+    "week": 249525782,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
@@ -4916,29 +4916,29 @@
      "Thu 03-12": 39098058,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Tue 08-12": 6230081,
+     "Tue 08-12": 6821811,
      "Tue 01-12": 4303186
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23082,
+    "stap_kost": 22776,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 3312620,
-    "week": 32677401,
+    "5uur": 3318148,
+    "week": 32910207,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
-     "Tue 08-12": 15944740,
+     "Tue 08-12": 16177547,
      "Sun 06-12": 590994
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24244,
+    "stap_kost": 24055,
     "naam": "oud",
     "week_reset": ""
    }
