@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08T18:04:20+01:00",
+ "bijgewerkt": "2026-12-08T18:36:32+01:00",
  "kanalen": [
   {
    "id": "doodle",
@@ -22,7 +22,7 @@
      "titel": "What If You Had to Spend $1 Billion in 24 Hours? 💸",
      "tijd": "2026-12-07T15:30:01Z",
      "id": "4RqOmDMXfKo",
-     "views": 1287
+     "views": 1293
     },
     {
      "titel": "What If Your Phone Battery Was Your Life? 🔋",
@@ -51,7 +51,7 @@
      "titel": "The Tesla-SpaceX Merger Is Dead. Tesla Fell 10%",
      "tijd": "2026-12-08T17:00:10Z",
      "id": "z2_qpC1VIRo",
-     "views": 0
+     "views": 1
     },
     {
      "titel": "Buffett Left a $350 Billion Cash Pile. Now What?",
@@ -111,9 +111,9 @@
      "tijd": "2026-12-27T20:00:00Z"
     }
    ],
-   "stap": "wacht",
-   "tekst": "Rust. Maakt 's nachts 22:00-08:00",
-   "sinds": null
+   "stap": "stem",
+   "tekst": "Stem wordt ingesproken",
+   "sinds": "2026-12-08T18:36:32"
   },
   {
    "id": "towns",
@@ -136,7 +136,7 @@
      "titel": "In this town, I disappear when I stop moving",
      "tijd": "2026-12-06T16:00:31Z",
      "id": "8d0QB3S6gzA",
-     "views": 822
+     "views": 981
     },
     {
      "titel": "Why nobody in this town looks at the sea",
@@ -151,9 +151,9 @@
      "tijd": "2026-12-08T19:00:00Z"
     }
    ],
-   "stap": "wacht",
-   "tekst": "Rust. Maakt elke dag 13:00",
-   "sinds": "2026-12-08T13:31:02"
+   "stap": "stem",
+   "tekst": "Stem wordt nagemaakt",
+   "sinds": "2026-12-08T18:36:32"
   },
   {
    "id": "uitleg",
@@ -209,9 +209,9 @@
     }
    ],
    "volgende": [],
-   "stap": "wacht",
-   "tekst": "Rust. Maakt elke dag 15:00 + za lang",
-   "sinds": null
+   "stap": "stem",
+   "tekst": "eigen stem inspreken",
+   "sinds": "2026-12-08T18:33:10"
   }
  ]
 }
