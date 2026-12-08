@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 23:03",
+ "bijgewerkt": "2026-12-09 00:03",
  "kanalen": {
   "weken": [
    {
@@ -1837,11 +1837,24 @@
    {
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
-    "detail": "Beelden maken · 87%",
+    "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
-  "daarna": [],
+  "daarna": [
+   {
+    "wanneer": "na Kerst",
+    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "detail": "keten maakt de video voor zo 13-12 21:00"
+   },
+   {
+    "wanneer": "na Londen",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
+    "detail": "keten maakt de video voor do 17-12 21:00"
+   }
+  ],
   "publicaties": [
    {
     "datum": "2026-12-10",
@@ -2094,7 +2107,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "17 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "27 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2109,7 +2122,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 23:03)"
+   "tekst": "draait nu (2026-12-09 00:03)"
   },
   {
    "naam": "Git",
@@ -2139,7 +2152,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 22:48: alles klopt"
+   "tekst": "laatste ronde 23:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2156,8 +2169,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 23:03",
-   "volgende": "2026-12-08 23:33"
+   "laatst": "2026-12-09 00:03",
+   "volgende": "2026-12-09 00:33"
   },
   "hype": {
    "aan": true,
@@ -2166,18 +2179,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-08 22:10",
-   "volgende": "2026-12-08 23:10"
+   "laatst": "2026-12-08 23:10",
+   "volgende": "2026-12-09 00:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 22:48",
-   "volgende": "2026-12-08 23:18"
+   "laatst": "2026-12-08 23:48",
+   "volgende": "2026-12-09 00:18"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-08 21:25",
-   "volgende": "2026-12-08 23:25"
+   "laatst": "2026-12-08 23:25",
+   "volgende": "2026-12-09 01:25"
   }
  },
  "kanaal": {
@@ -2186,14 +2199,14 @@
   "views_totaal": 4806,
   "video_aantal": 20,
   "week": {
-   "views": 295,
-   "uren": 67,
+   "views": 204,
+   "uren": 49,
    "abonnees": 1
   },
   "vorige_week": {
-   "views": 997,
-   "uren": 188,
-   "abonnees": 3
+   "views": 902,
+   "uren": 172,
+   "abonnees": 4
   },
   "recent": [
    {
@@ -2288,11 +2301,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-10",
-    "views": 77,
-    "abonnees": 0
-   },
    {
     "dag": "2026-11-11",
     "views": 118,
@@ -2425,14 +2433,14 @@
    }
   ],
   "maand": {
-   "views": 2376,
-   "uren": 537,
+   "views": 2299,
+   "uren": 508,
    "abonnees": 14
   },
   "vorige_maand": {
-   "views": 2064,
-   "uren": 455,
-   "abonnees": 6
+   "views": 2163,
+   "uren": 499,
+   "abonnees": 7
   },
   "jaar": {
    "views": 5375,
@@ -2444,8 +2452,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1650,
-    "uren": 345
+    "views": 1595,
+    "uren": 321
    },
    {
     "id": "KU6eoe5vy-U",
@@ -2469,18 +2477,18 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 18.2,
+   "tempo_uren_per_dag": 16.5,
    "tempo_abonnees_per_dag": 0.5,
-   "datum_uren": "2027-05-21",
-   "datum_abonnees": "2032-04-07"
+   "datum_uren": "2027-06-08",
+   "datum_abonnees": "2032-04-08"
   }
  },
  "kpi": {
   "geplande": 2,
   "runs": {
    "goed": 3,
-   "totaal": 18,
-   "procent": 17
+   "totaal": 16,
+   "procent": 19
   },
   "fouten": 3,
   "zelfcontrole": {
@@ -2505,13 +2513,12 @@
   "thumb": "",
   "stap": 2,
   "stapnaam": "Beelden maken",
-  "voortgang": 87,
-  "detail": "77 van 89 beelden",
+  "voortgang": 99,
+  "detail": "89 van 89 beelden",
   "taken": [
    "routine zonder Claude",
    "beeldcontrole (Qwen2.5-VL + CLIP)",
-   "stem inspreken (OmniVoice)",
-   "beelden maken (ComfyUI)"
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2527,15 +2534,11 @@
   {
    "naam": "stem inspreken (OmniVoice)",
    "stap": -1
-  },
-  {
-   "naam": "beelden maken (ComfyUI)",
-   "stap": 2
   }
  ],
  "videokaart": {
-  "bezig_procent": 76,
-  "geheugen_mb": 7032,
+  "bezig_procent": 24,
+  "geheugen_mb": 645,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2578,12 +2581,6 @@
  "gpu_slot": false,
  "week": [
   {
-   "datum": "2026-12-08",
-   "plek": false,
-   "video": "",
-   "soort": ""
-  },
-  {
    "datum": "2026-12-09",
    "plek": false,
    "video": "",
@@ -2618,15 +2615,15 @@
    "plek": false,
    "video": "",
    "soort": ""
+  },
+  {
+   "datum": "2026-12-15",
+   "plek": false,
+   "video": "",
+   "soort": ""
   }
  ],
  "logboek": [
-  {
-   "tijd": "2026-12-08 04:37",
-   "tekst": "bewaker: keten gestart voor troje",
-   "fout": false,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-08 04:37",
    "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
@@ -2704,21 +2701,27 @@
    "tekst": "sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arch",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-08 23:09",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: 16 beelden fout; 16 beschrijvingen terug naar het origineel, nog één beeldcontrole",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 23:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 17 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-09 00:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 27 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 23:03",
+   "tijd": "2026-12-09 00:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 23:03",
+   "tijd": "2026-12-09 00:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -3572,11 +3575,11 @@
    "stappen": [
     true,
     false,
-    false,
+    true,
     false,
     false
    ],
-   "gereed": 20,
+   "gereed": 40,
    "thumb": ""
   },
   {
@@ -4662,7 +4665,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-08 21:25",
+  "bijgewerkt": "2026-12-08 23:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -4900,15 +4903,15 @@
     "bekeken": "2026-12-03"
    }
   ],
-  "model": "niet nodig"
+  "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 23:09",
+  "bijgewerkt": "2026-12-09 00:07",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2554215,
-    "week": 249525782,
+    "5uur": 3166919,
+    "week": 246493289,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
@@ -4916,29 +4919,28 @@
      "Thu 03-12": 39098058,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Tue 08-12": 6821811,
-     "Tue 01-12": 4303186
+     "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 22776,
+    "stap_kost": 21580,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 3318148,
-    "week": 32910207,
+    "5uur": 1847383,
+    "week": 33181469,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
-     "Tue 08-12": 16177547,
+     "Tue 08-12": 16448808,
      "Sun 06-12": 590994
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24055,
+    "stap_kost": 23943,
     "naam": "oud",
     "week_reset": ""
    }
