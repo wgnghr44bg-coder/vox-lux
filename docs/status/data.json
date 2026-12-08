@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 17:33",
+ "bijgewerkt": "2026-12-08 18:03",
  "kanalen": {
   "weken": [
    {
@@ -53,7 +53,7 @@
         "datum": "2026-12-08",
         "tijd": "18:00",
         "titel": "The Tesla-SpaceX Merger Is Dead. Tesla Fell 10%",
-        "stand": "gepland",
+        "stand": "online",
         "youtube": "z2_qpC1VIRo"
        }
       ]
@@ -2092,7 +2092,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 17:33)"
+   "tekst": "draait nu (2026-12-08 18:03)"
   },
   {
    "naam": "Git",
@@ -2122,7 +2122,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 17:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 17:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2139,8 +2139,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 17:33",
-   "volgende": "2026-12-08 18:03"
+   "laatst": "2026-12-08 18:03",
+   "volgende": "2026-12-08 18:33"
   },
   "hype": {
    "aan": true,
@@ -2154,8 +2154,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 17:18",
-   "volgende": "2026-12-08 17:48"
+   "laatst": "2026-12-08 17:48",
+   "volgende": "2026-12-08 18:18"
   },
   "titels": {
    "aan": true,
@@ -2460,7 +2460,7 @@
    "totaal": 20,
    "procent": 15
   },
-  "fouten": 4,
+  "fouten": 3,
   "zelfcontrole": {
    "goed": 11,
    "totaal": 14
@@ -2491,7 +2491,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 848,
+  "geheugen_mb": 813,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2578,12 +2578,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-08 04:22",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-08 04:27",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
    "fout": false,
@@ -2660,38 +2654,32 @@
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arc",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-08 18:00",
+   "tekst": "(verbruik-wachter, account oud, terminal): niets uitgesteld vandaag. Open: tiktok-blackswan + tiktok-towns; Chrome van OUD = 1 browser (@marketdoodle), account NIEUW week 100% -> niet geplaatst, 1 ntf",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 17:18",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arc",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-08 17:33",
+   "tijd": "2026-12-08 18:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 17:33",
+   "tijd": "2026-12-08 18:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 17:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 17:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-08 18:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 17:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-07 10:54",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-07 12:18",
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
@@ -2731,6 +2719,12 @@
   {
    "tijd": "2026-12-08 16:18",
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-08 17:18",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arc",
    "fout": true,
    "klaar": false
   }
@@ -4865,12 +4859,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 17:34",
+  "bijgewerkt": "2026-12-08 18:04",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 421091,
-    "week": 255169838,
+    "week": 254780599,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
@@ -4878,29 +4872,29 @@
      "Thu 03-12": 39098058,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Tue 01-12": 12501456,
+     "Tue 01-12": 12112218,
      "Tue 08-12": 4267596
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26806,
+    "stap_kost": 26681,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 6560171,
-    "week": 29364781,
+    "5uur": 4938175,
+    "week": 29592060,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
-     "Tue 08-12": 12632120,
+     "Tue 08-12": 12859399,
      "Sun 06-12": 590994
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26488,
+    "stap_kost": 26458,
     "naam": "oud",
     "week_reset": ""
    }
