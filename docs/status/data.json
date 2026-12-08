@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 16:03",
+ "bijgewerkt": "2026-12-08 16:33",
  "kanalen": {
   "weken": [
    {
@@ -45,7 +45,7 @@
         "datum": "2026-12-08",
         "tijd": "16:30",
         "titel": "What If You Respawned Every Time You Died? 🎮",
-        "stand": "gepland",
+        "stand": "online",
         "youtube": "qTNbQnMl2Mk"
        },
        {
@@ -1050,196 +1050,184 @@
   ]
  },
  "nl_hype": {
-  "bijgewerkt": "2026-12-08 08:20",
+  "bijgewerkt": "2026-12-08 16:05",
   "markt": [
    {
     "naam": "AEX",
-    "pct": 0.4,
+    "pct": 0.3,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "ASML",
-    "pct": -2.3,
+    "pct": 1.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Shell",
-    "pct": -0.4,
+    "pct": 0.2,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "ING",
-    "pct": -1.5,
+    "pct": 0.5,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Adyen",
-    "pct": 0.5,
+    "pct": 1.0,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Prosus",
-    "pct": 0.1,
+    "pct": 1.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Unilever",
-    "pct": 1.4,
+    "pct": -0.4,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "Ahold Delhaize",
-    "pct": 1.7,
+    "pct": -0.3,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "Heineken",
-    "pct": 1.0,
+    "pct": -1.2,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Philips",
-    "pct": 1.7,
+    "pct": -2.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "ABN AMRO",
-    "pct": -2.7,
+    "pct": 0.2,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "BESI",
-    "pct": -2.9,
+    "pct": 0.5,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Bitcoin",
-    "pct": -0.1,
+    "pct": -1.0,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "S&P 500",
-    "pct": -1.0,
+    "pct": 0.2,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": -1.5,
+    "pct": 0.4,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": -0.7,
+    "pct": 0.2,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": -5.7,
+    "pct": 0.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": 1.0,
+    "pct": 0.5,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": 1.9,
+    "pct": 2.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": 0.8,
+    "pct": -0.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": 0.3,
+    "pct": 1.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 4.0,
+    "pct": 1.5,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": -10.4,
-    "groot": true,
+    "pct": -2.9,
+    "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": -2.2,
+    "pct": -0.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": -1.0,
+    "pct": -0.0,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -1.0,
+    "pct": -0.7,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -0.8,
+    "pct": 0.2,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Olie",
-    "pct": -0.6,
+    "pct": 0.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.7,
+    "pct": 0.6,
     "groot": false,
     "grens": 4
    }
   ],
   "nieuws": [
-   {
-    "onderwerp": "Tesla",
-    "punten": 10,
-    "bronnen": [
-     "koers"
-    ],
-    "wat": [
-     "-10.4% op één dag"
-    ],
-    "koppen": [],
-    "groot": true
-   },
    {
     "onderwerp": "SpaceX",
     "punten": 6,
@@ -1289,19 +1277,19 @@
     "groot": false
    },
    {
-    "onderwerp": "Chips",
-    "punten": 4,
+    "onderwerp": "Energie",
+    "punten": 5,
     "bronnen": [
-     "FD"
+     "nu.nl"
     ],
     "wat": [
-     "overname/deal"
+     "daling"
     ],
     "koppen": [
      {
-      "titel": "Chipfabrikanten en een mislukt fusieplan: beleggers zijn huiverig",
-      "bron": "FD",
-      "link": "https://fd.nl/financiele-markten/1621892/chipfabrikanten-en-een-mislukt-fusieplan-beleggers-zijn-huiverig"
+      "titel": "Dieselprijs zakt naar 2,35 euro, terwijl gasprijs weer oploopt",
+      "bron": "nu.nl",
+      "link": "https://www.nu.nl/economie/6419174/dieselprijs-zakt-naar-235-euro-terwijl-gasprijs-weer-oploopt.html"
      }
     ],
     "groot": false
@@ -1327,123 +1315,153 @@
   ],
   "kanalen_zoals_wij": [
    {
+    "id": "jDQjLtbt0eA",
+    "titel": "BELEGGERS HOUDEN HUN ADEM IN...",
+    "kanaal": "Focuss Op Financiën",
+    "views": 1383,
+    "uren_oud": 3,
+    "per_uur": 448,
+    "keer_gewoon": 11.2,
+    "uitschieter": true
+   },
+   {
     "id": "eVrYK07wVuY",
     "titel": "TOP 3 AANDELEN OM TE KOPEN - DECEMBER 2026",
     "kanaal": "Geld op Geld",
-    "views": 7139,
-    "uren_oud": 38,
-    "per_uur": 190,
-    "keer_gewoon": 11.9,
+    "views": 7500,
+    "uren_oud": 45,
+    "per_uur": 165,
+    "keer_gewoon": 11.0,
     "uitschieter": true
    },
    {
     "id": "Zib22N6vdEY",
     "titel": "MIJN AANDELEN PORTFOLIO STRATEGIE - VAN €0 NAAR €40K ging met BELEGGEN IN AANDELEN",
     "kanaal": "Investeren doe je zo",
-    "views": 1727,
-    "uren_oud": 46,
-    "per_uur": 38,
-    "keer_gewoon": 9.5,
-    "uitschieter": true
-   },
-   {
-    "id": "iZo19PPLg3k",
-    "titel": "Kerst Special Kick Off! DoopieCash X Spieren Voor Spieren!",
-    "kanaal": "DoopieCash",
-    "views": 16160,
-    "uren_oud": 11,
-    "per_uur": 1451,
+    "views": 1772,
+    "uren_oud": 54,
+    "per_uur": 33,
     "keer_gewoon": 8.2,
-    "uitschieter": true
-   },
-   {
-    "id": "oGZTA_mHM1Q",
-    "titel": "BITCOIN $40.000: VANAF DIT PUNT GA IK VERKOPEN",
-    "kanaal": "Focuss Op Financiën",
-    "views": 11990,
-    "uren_oud": 43,
-    "per_uur": 277,
-    "keer_gewoon": 7.7,
     "uitschieter": true
    },
    {
     "id": "G40qFoABUcw",
     "titel": "Waarom maakte Oekraïne operatie Whale nu bekend?",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 60408,
-    "uren_oud": 45,
-    "per_uur": 1332,
-    "keer_gewoon": 6.7,
+    "views": 61874,
+    "uren_oud": 53,
+    "per_uur": 1165,
+    "keer_gewoon": 7.5,
+    "uitschieter": true
+   },
+   {
+    "id": "oGZTA_mHM1Q",
+    "titel": "BITCOIN $40.000: VANAF DIT PUNT GA IK VERKOPEN",
+    "kanaal": "Focuss Op Financiën",
+    "views": 12542,
+    "uren_oud": 51,
+    "per_uur": 245,
+    "keer_gewoon": 6.1,
+    "uitschieter": true
+   },
+   {
+    "id": "iZo19PPLg3k",
+    "titel": "Kerst Special Kick Off! DoopieCash X Spieren Voor Spieren!",
+    "kanaal": "DoopieCash",
+    "views": 18766,
+    "uren_oud": 19,
+    "per_uur": 993,
+    "keer_gewoon": 5.7,
     "uitschieter": true
    },
    {
     "id": "iGEJ8uBKUZQ",
     "titel": "De situatie in Noord-Oekraïne, rond Sumy",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 62842,
-    "uren_oud": 69,
-    "per_uur": 904,
-    "keer_gewoon": 4.6,
-    "uitschieter": true
-   },
-   {
-    "id": "OBdt03XGVBo",
-    "titel": "BITCOIN BLIJFT VERDER CRASHEN",
-    "kanaal": "Focuss Op Financiën",
-    "views": 14055,
-    "uren_oud": 91,
-    "per_uur": 154,
-    "keer_gewoon": 4.3,
+    "views": 63163,
+    "uren_oud": 77,
+    "per_uur": 818,
+    "keer_gewoon": 5.3,
     "uitschieter": true
    },
    {
     "id": "J8hbO2qmaRc",
     "titel": "Oekraïne operatie Whale is eindelijk openbaar gemaakt",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 63726,
-    "uren_oud": 87,
-    "per_uur": 732,
-    "keer_gewoon": 3.7,
+    "views": 64455,
+    "uren_oud": 95,
+    "per_uur": 680,
+    "keer_gewoon": 4.4,
+    "uitschieter": true
+   },
+   {
+    "id": "OBdt03XGVBo",
+    "titel": "BITCOIN BLIJFT VERDER CRASHEN",
+    "kanaal": "Focuss Op Financiën",
+    "views": 14081,
+    "uren_oud": 99,
+    "per_uur": 142,
+    "keer_gewoon": 3.5,
     "uitschieter": true
    },
    {
     "id": "o158TTAunYs",
     "titel": "Bitcoin Crasht 40K.... Totale Paniek Of Een Sinterklaas Cadeautje?",
     "kanaal": "DoopieCash",
-    "views": 39037,
-    "uren_oud": 68,
-    "per_uur": 574,
-    "keer_gewoon": 3.2,
+    "views": 39254,
+    "uren_oud": 76,
+    "per_uur": 518,
+    "keer_gewoon": 3.0,
     "uitschieter": true
    },
    {
     "id": "P5tpAutd8YQ",
     "titel": "MARKT IS GEVAARLIJKER DAN OOIT!",
     "kanaal": "DoopieCash",
-    "views": 46881,
-    "uren_oud": 85,
-    "per_uur": 549,
-    "keer_gewoon": 3.1,
+    "views": 47829,
+    "uren_oud": 93,
+    "per_uur": 514,
+    "keer_gewoon": 3.0,
+    "uitschieter": true
+   },
+   {
+    "id": "qp8hUHLGAc8",
+    "titel": "De reden voor een tweede inkomensstroom",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 1149,
+    "uren_oud": 3,
+    "per_uur": 431,
+    "keer_gewoon": 2.8,
     "uitschieter": true
    },
    {
     "id": "lGGb0FCv3dI",
     "titel": "DIT GAAT RICHTING BEPALEN VOOR AANDELEN!",
     "kanaal": "Geld op Geld",
-    "views": 7006,
-    "uren_oud": 158,
-    "per_uur": 44,
+    "views": 7013,
+    "uren_oud": 166,
+    "per_uur": 42,
     "keer_gewoon": 2.8,
+    "uitschieter": true
+   },
+   {
+    "id": "BDt3DuwZ92c",
+    "titel": "De verliescijfers van Rusland zijn schokkend te noemen",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 39084,
+    "uren_oud": 102,
+    "per_uur": 383,
+    "keer_gewoon": 2.5,
     "uitschieter": true
    },
    {
     "id": "vokyUiUBS6o",
     "titel": "WAT IK VAN WARREN BUFFETT HEB GELEERD (RIP 1930-2026)",
     "kanaal": "Geld op Geld",
-    "views": 4659,
-    "uren_oud": 132,
-    "per_uur": 35,
-    "keer_gewoon": 2.2,
+    "views": 4671,
+    "uren_oud": 139,
+    "per_uur": 34,
+    "keer_gewoon": 2.3,
     "uitschieter": true
    },
    {
@@ -1451,48 +1469,28 @@
     "titel": "TOP 5 WAARDEVOLLE LESSEN VAN WARREN BUFFETT DIE IK VOOR ALTIJD ZAL ONTHOUDEN",
     "kanaal": "Investeren doe je zo",
     "views": 1193,
-    "uren_oud": 133,
-    "per_uur": 9,
-    "keer_gewoon": 2.2,
+    "uren_oud": 141,
+    "per_uur": 8,
+    "keer_gewoon": 2.0,
     "uitschieter": true
-   },
-   {
-    "id": "BDt3DuwZ92c",
-    "titel": "De verliescijfers van Rusland zijn schokkend te noemen",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 38823,
-    "uren_oud": 94,
-    "per_uur": 412,
-    "keer_gewoon": 2.1,
-    "uitschieter": true
-   },
-   {
-    "id": "_OjqEriNWww",
-    "titel": "De situatie aan het front in Oekraïne",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 61175,
-    "uren_oud": 165,
-    "per_uur": 371,
-    "keer_gewoon": 1.9,
-    "uitschieter": false
    },
    {
     "id": "idEaQqQNRmM",
     "titel": "HET KAN NIET! De politiek heeft GEFAALD | DoopieCash Podcast",
     "kanaal": "DoopieCash",
-    "views": 14476,
-    "uren_oud": 45,
-    "per_uur": 319,
-    "keer_gewoon": 1.8,
+    "views": 14967,
+    "uren_oud": 53,
+    "per_uur": 282,
+    "keer_gewoon": 1.6,
     "uitschieter": false
    },
    {
     "id": "RJMZ72GW80o",
     "titel": "BITCOIN DOOMSDAY! AI Kraakt Versleuteling.... Extra Live Update!",
     "kanaal": "DoopieCash",
-    "views": 31452,
-    "uren_oud": 116,
-    "per_uur": 270,
+    "views": 31513,
+    "uren_oud": 124,
+    "per_uur": 254,
     "keer_gewoon": 1.5,
     "uitschieter": false
    },
@@ -1500,9 +1498,9 @@
     "id": "iJVzNXzCwlw",
     "titel": "Sentiment Van De Dag.... \"Einde Verhaal Voor Bitcoin\"",
     "kanaal": "DoopieCash",
-    "views": 24896,
-    "uren_oud": 107,
-    "per_uur": 233,
+    "views": 24926,
+    "uren_oud": 115,
+    "per_uur": 217,
     "keer_gewoon": 1.3,
     "uitschieter": false
    },
@@ -1510,29 +1508,305 @@
     "id": "lg_-W1o8kaE",
     "titel": "BITCOIN NIET DE JUISTE ASSET voor onze DDCA SERIE? (zwaar onder water)",
     "kanaal": "DoopieCash",
-    "views": 28904,
-    "uren_oud": 133,
-    "per_uur": 217,
-    "keer_gewoon": 1.2,
-    "uitschieter": false
-   },
-   {
-    "id": "OXTqx2OQgZU",
-    "titel": "WARREN BUFFETT OVERLEDEN: DE BESTE BELEGGER ALLER TIJDEN",
-    "kanaal": "Focuss Op Financiën",
-    "views": 6067,
-    "uren_oud": 139,
-    "per_uur": 44,
+    "views": 29089,
+    "uren_oud": 141,
+    "per_uur": 206,
     "keer_gewoon": 1.2,
     "uitschieter": false
    }
   ],
-  "groot": [
-   "Tesla"
+  "groot": [],
+  "aantal_koppen": 65,
+  "youtube": [
+   {
+    "onderwerp": "bitcoin",
+    "views_per_uur": 525,
+    "kanalen": 5,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "BITCOIN $40.000: VANAF DIT PUNT GA IK VERKOPEN (Focuss Op Financiën, 12,542 views)",
+     "Alles staat rood: Bitcoin verkopen of bijkopen? Hier investeren wij nu in | Mind to Invest EP89 (Mind to Invest, 7,373 views)",
+     "Bitcoin, goud, zilver en aandelen dalen hard. Nu kopen of wachten? (Tineke Zwart, 164 views)"
+    ]
+   },
+   {
+    "onderwerp": "staat",
+    "views_per_uur": 429,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Alles staat rood: Bitcoin verkopen of bijkopen? Hier investeren wij nu in | Mind to Invest EP89 (Mind to Invest, 7,373 views)",
+     "Dit aandeel staat op een record terwijl chips crashen (StockWatch, 5,642 views)"
+    ]
+   },
+   {
+    "onderwerp": "december",
+    "views_per_uur": 320,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "TOP 3 AANDELEN OM TE KOPEN - DECEMBER 2026 (Geld op Geld, 7,500 views)",
+     "De energiemarkt in de eerste week van december 2026 (Tom Lassing - Beursbox, 4,466 views)"
+    ]
+   },
+   {
+    "onderwerp": "investeren",
+    "views_per_uur": 243,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Alles staat rood: Bitcoin verkopen of bijkopen? Hier investeren wij nu in | Mind to Invest EP89 (Mind to Invest, 7,373 views)",
+     "Mijn portfolio update! In deze wilde markt📈📉✅ #beleggen #aandelenmarkt #aandelen #investeren #amd (Stijn Bynens, 739 views)"
+    ]
+   },
+   {
+    "onderwerp": "later",
+    "views_per_uur": 197,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Van €0 naar €10.000 | 6 maanden later (LangzaamRijker, 10,328 views)",
+     "Wat ontdekken mensen te laat over later? #scildon #laterbegintvandaag #beleggen #financieletips (Scildon - ORV, Vermogen en Aanvullend Pensioen, 176 views)"
+    ]
+   },
+   {
+    "onderwerp": "portfolio",
+    "views_per_uur": 50,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "MIJN AANDELEN PORTFOLIO STRATEGIE - VAN €0 NAAR €40K ging met BELEGGEN IN AANDELEN (Investeren doe je zo, 1,772 views)",
+     "Mijn portfolio update! In deze wilde markt📈📉✅ #beleggen #aandelenmarkt #aandelen #investeren #amd (Stijn Bynens, 739 views)"
+    ]
+   },
+   {
+    "onderwerp": "jou",
+    "views_per_uur": 22,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Hoe belangrijk is geld voor jou? #scildon #laterbegintvandaag #beleggen #financieletips (Scildon - ORV, Vermogen en Aanvullend Pensioen, 1,156 views)",
+     "ETF of losse aandelen: wat past het best bij jou? (uitleg voor beginners) (Beleggenbeginthier, 1 views)"
+    ]
+   },
+   {
+    "onderwerp": "rendement",
+    "views_per_uur": 14,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "\"Box 3 is de box van Pandora\" 📦 Betaal jij ook belasting over rendement dat je niet maakt? (Podcast en Radio momenten, 388 views)",
+     "Wat ik als pokerdealer over beleggen weet #poker #beleggen #rendement (BeleggenmetMartijn, 335 views)"
+    ]
+   },
+   {
+    "onderwerp": "maakt",
+    "views_per_uur": 13,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "\"Box 3 is de box van Pandora\" 📦 Betaal jij ook belasting over rendement dat je niet maakt? (Podcast en Radio momenten, 388 views)",
+     "Waarom beleggen op lange termijn u minder afhankelijk maakt van nieuws #shorts (Gini Capital, 147 views)"
+    ]
+   },
+   {
+    "onderwerp": "betaal",
+    "views_per_uur": 10,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "\"Box 3 is de box van Pandora\" 📦 Betaal jij ook belasting over rendement dat je niet maakt? (Podcast en Radio momenten, 388 views)",
+     "Betaal jezelf eerst: zo bouw je vermogen op #sparen #beleggen #inflatie #persoonlijkefinanciën (Cash & Kin, 119 views)"
+    ]
+   },
+   {
+    "onderwerp": "box",
+    "views_per_uur": 9,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "\"Box 3 is de box van Pandora\" 📦 Betaal jij ook belasting over rendement dat je niet maakt? (Podcast en Radio momenten, 388 views)",
+     "Tweede pand privé? € 7.358 box 3 per jaar (Financieel Scherp, 30 views)"
+    ]
+   },
+   {
+    "onderwerp": "huizenmarkt",
+    "views_per_uur": 8,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Waarom zijn huizen zo duur? Huizenmarkt uitgelegd (+ crash in 2027?) (Geld Uitgelegd, 10 views)",
+     "Amerikaanse huizenmarkt op kantelpunt... is dit hét moment om vastgoed te kopen? (Vastgoed Buddies - Investeren in Amerika, 1 views)"
+    ]
+   },
+   {
+    "onderwerp": "huizen",
+    "views_per_uur": 7,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Waarom zijn huizen zo duur? Huizenmarkt uitgelegd (+ crash in 2027?) (Geld Uitgelegd, 10 views)",
+     "Waarom zijn huizen in Nederland zo extreem duur? (Geld Verhaal, 6 views)"
+    ]
+   },
+   {
+    "onderwerp": "uitgelegd",
+    "views_per_uur": 7,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Waarom zijn huizen zo duur? Huizenmarkt uitgelegd (+ crash in 2027?) (Geld Uitgelegd, 10 views)",
+     "Wat doet ASML eigenlijk? Uitgelegd in 1 minuut #shorts (Beleggenbeginthier, 2 views)"
+    ]
+   },
+   {
+    "onderwerp": "duur",
+    "views_per_uur": 7,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Waarom zijn huizen zo duur? Huizenmarkt uitgelegd (+ crash in 2027?) (Geld Uitgelegd, 10 views)",
+     "Waarom zijn huizen in Nederland zo extreem duur? (Geld Verhaal, 6 views)"
+    ]
+   }
   ],
-  "aantal_koppen": 49,
-  "youtube": [],
-  "top_videos": []
+  "top_videos": [
+   {
+    "id": "oGZTA_mHM1Q",
+    "titel": "BITCOIN $40.000: VANAF DIT PUNT GA IK VERKOPEN",
+    "kanaal": "Focuss Op Financiën",
+    "views": 12542,
+    "per_uur": 246,
+    "uren_oud": 51
+   },
+   {
+    "id": "QevB3Baz0MQ",
+    "titel": "Alles staat rood: Bitcoin verkopen of bijkopen? Hier investeren wij nu in | Mind to Invest EP89",
+    "kanaal": "Mind to Invest",
+    "views": 7373,
+    "per_uur": 226,
+    "uren_oud": 33
+   },
+   {
+    "id": "lEUREjKRejc",
+    "titel": "Dit aandeel staat op een record terwijl chips crashen",
+    "kanaal": "StockWatch",
+    "views": 5642,
+    "per_uur": 203,
+    "uren_oud": 28
+   },
+   {
+    "id": "PtJ1EgEqA5I",
+    "titel": "Van €0 naar €10.000 | 6 maanden later",
+    "kanaal": "LangzaamRijker",
+    "views": 10328,
+    "per_uur": 191,
+    "uren_oud": 54
+   },
+   {
+    "id": "eVrYK07wVuY",
+    "titel": "TOP 3 AANDELEN OM TE KOPEN - DECEMBER 2026",
+    "kanaal": "Geld op Geld",
+    "views": 7500,
+    "per_uur": 165,
+    "uren_oud": 45
+   },
+   {
+    "id": "JDpSRBnM9ow",
+    "titel": "De energiemarkt in de eerste week van december 2026",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 4466,
+    "per_uur": 155,
+    "uren_oud": 29
+   },
+   {
+    "id": "knshGwMkGzU",
+    "titel": "Geld verdienen vs. geld behouden: mijn verhaal #financieel #ondernemen #beleggen",
+    "kanaal": "The Struggle is Real",
+    "views": 1107,
+    "per_uur": 52,
+    "uren_oud": 21
+   },
+   {
+    "id": "Zib22N6vdEY",
+    "titel": "MIJN AANDELEN PORTFOLIO STRATEGIE - VAN €0 NAAR €40K ging met BELEGGEN IN AANDELEN",
+    "kanaal": "Investeren doe je zo",
+    "views": 1772,
+    "per_uur": 33,
+    "uren_oud": 54
+   },
+   {
+    "id": "6awinjokPCg",
+    "titel": "Bitcoin, goud, zilver en aandelen dalen hard. Nu kopen of wachten?",
+    "kanaal": "Tineke Zwart",
+    "views": 164,
+    "per_uur": 27,
+    "uren_oud": 6
+   },
+   {
+    "id": "_bUBSrvygNo",
+    "titel": "waarschuwing Bitcoin holders: de valstrik is aanstaande...",
+    "kanaal": "Benjamin | Crypto Universiteit",
+    "views": 471,
+    "per_uur": 24,
+    "uren_oud": 20
+   },
+   {
+    "id": "dg9UzNngSuo",
+    "titel": "Hoe belangrijk is geld voor jou? #scildon #laterbegintvandaag #beleggen #financieletips",
+    "kanaal": "Scildon - ORV, Vermogen en Aanvullend Pensioen",
+    "views": 1156,
+    "per_uur": 22,
+    "uren_oud": 54
+   },
+   {
+    "id": "v81hsrfgEA4",
+    "titel": "Trends Beleggen Podcast #286 | 10 favorieten voor 2027: nummers 4,5 en 6 | maandag 07/12/26",
+    "kanaal": "Trends Podcasts",
+    "views": 647,
+    "per_uur": 19,
+    "uren_oud": 34
+   },
+   {
+    "id": "sErH_V_6SE8",
+    "titel": "Mijn portfolio update! In deze wilde markt📈📉✅ #beleggen #aandelenmarkt #aandelen #investeren #amd",
+    "kanaal": "Stijn Bynens",
+    "views": 739,
+    "per_uur": 17,
+    "uren_oud": 44
+   },
+   {
+    "id": "vNCAk4yjI2A",
+    "titel": "Hoe kan je slim Beleggen in onrustige tijden?",
+    "kanaal": "Holland Gold",
+    "views": 813,
+    "per_uur": 15,
+    "uren_oud": 54
+   },
+   {
+    "id": "PifPEO-U_S8",
+    "titel": "Waarom stromen senioren niet door?",
+    "kanaal": "De Hypotheekshop",
+    "views": 302,
+    "per_uur": 12,
+    "uren_oud": 24
+   }
+  ]
  },
  "werkplanning": {
   "nu": [
@@ -1818,7 +2092,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 16:03)"
+   "tekst": "draait nu (2026-12-08 16:33)"
   },
   {
    "naam": "Git",
@@ -1847,8 +2121,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": true,
-   "tekst": "laatste ronde 15:48: alles klopt"
+   "ok": false,
+   "tekst": "laatste ronde 16:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1865,8 +2139,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 16:03",
-   "volgende": "2026-12-08 16:33"
+   "laatst": "2026-12-08 16:33",
+   "volgende": "2026-12-08 17:03"
   },
   "hype": {
    "aan": true,
@@ -1875,13 +2149,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-08 15:10",
-   "volgende": "2026-12-08 16:10"
+   "laatst": "2026-12-08 16:10",
+   "volgende": "2026-12-08 17:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 15:48",
-   "volgende": "2026-12-08 16:18"
+   "laatst": "2026-12-08 16:18",
+   "volgende": "2026-12-08 16:48"
   },
   "titels": {
    "aan": true,
@@ -1929,7 +2203,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 133,
+    "views": 138,
     "verwerkt": "processed"
    },
    {
@@ -2183,12 +2457,12 @@
   "geplande": 2,
   "runs": {
    "goed": 3,
-   "totaal": 18,
-   "procent": 17
+   "totaal": 19,
+   "procent": 16
   },
-  "fouten": 3,
+  "fouten": 4,
   "zelfcontrole": {
-   "goed": 12,
+   "goed": 11,
    "totaal": 14
   }
  },
@@ -2217,7 +2491,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 773,
+  "geheugen_mb": 784,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2305,12 +2579,6 @@
  "logboek": [
   {
    "tijd": "2026-12-08 04:22",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-08 04:22",
    "tekst": "bewaker: keten gestart voor londen-kerst-1843",
    "fout": false,
    "klaar": false
@@ -2386,33 +2654,38 @@
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-08 16:18",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 14:56",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "tijd": "2026-12-08 16:18",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
    "klaar": false
   },
   {
-   "tijd": "2026-12-08 16:03",
+   "tijd": "2026-12-08 16:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 16:03",
+   "tijd": "2026-12-08 16:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-08 16:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-07 02:08",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-07 02:28",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
@@ -2452,6 +2725,12 @@
   {
    "tijd": "2026-12-08 04:36",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-08 14:56",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -4586,12 +4865,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 16:03",
+  "bijgewerkt": "2026-12-08 16:33",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 1597932,
-    "week": 262027341,
+    "week": 261847405,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
@@ -4599,12 +4878,12 @@
      "Thu 03-12": 39098058,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Tue 01-12": 19358959,
+     "Tue 01-12": 19179024,
      "Tue 08-12": 4267596
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27350,
+    "stap_kost": 27217,
     "naam": "hoofd",
     "week_reset": ""
    },
@@ -4621,7 +4900,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26926,
+    "stap_kost": 26861,
     "naam": "oud",
     "week_reset": ""
    }
