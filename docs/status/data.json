@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 06:33",
+ "bijgewerkt": "2026-12-08 07:03",
  "kanalen": {
   "weken": [
    {
@@ -2134,7 +2134,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 06:33)"
+   "tekst": "draait nu (2026-12-08 07:03)"
   },
   {
    "naam": "Git",
@@ -2164,7 +2164,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 06:18: alles klopt"
+   "tekst": "laatste ronde 06:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2181,8 +2181,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 06:33",
-   "volgende": "2026-12-08 07:03"
+   "laatst": "2026-12-08 07:03",
+   "volgende": "2026-12-08 07:33"
   },
   "hype": {
    "aan": true,
@@ -2196,8 +2196,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 06:18",
-   "volgende": "2026-12-08 06:48"
+   "laatst": "2026-12-08 06:48",
+   "volgende": "2026-12-08 07:18"
   },
   "titels": {
    "aan": true,
@@ -2728,12 +2728,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 06:33",
+   "tijd": "2026-12-08 07:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 06:33",
+   "tijd": "2026-12-08 07:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -5212,24 +5212,24 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 06:34",
+  "bijgewerkt": "2026-12-08 07:04",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 277532484,
+    "week": 276816532,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 03-12": 39098058,
-     "Tue 01-12": 39131699,
+     "Tue 01-12": 38415747,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27690,
+    "stap_kost": 27800,
     "naam": "hoofd",
     "week_reset": ""
    },
