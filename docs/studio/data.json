@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08T18:36:32+01:00",
+ "bijgewerkt": "2026-12-08T19:05:17+01:00",
  "kanalen": [
   {
    "id": "doodle",
@@ -8,21 +8,21 @@
    "kleur": "#4fc3f7",
    "url": "https://www.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw",
    "maakt": "elke dag 08:30",
-   "abonnees": 30,
-   "weergaven": 21817,
+   "abonnees": 31,
+   "weergaven": 23097,
    "videos": 22,
    "laatste": [
     {
      "titel": "What If You Respawned Every Time You Died? 🎮",
      "tijd": "2026-12-08T15:30:36Z",
      "id": "qTNbQnMl2Mk",
-     "views": 962
+     "views": 1039
     },
     {
      "titel": "What If You Had to Spend $1 Billion in 24 Hours? 💸",
      "tijd": "2026-12-07T15:30:01Z",
      "id": "4RqOmDMXfKo",
-     "views": 1293
+     "views": 1287
     },
     {
      "titel": "What If Your Phone Battery Was Your Life? 🔋",
@@ -86,7 +86,7 @@
      "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
      "tijd": "2026-12-06T20:00:16Z",
      "id": "7v6ibNyBaRw",
-     "views": 138
+     "views": 144
     },
     {
      "titel": "A Winter Night in the Ice Age, 20,000 BC | History for Sleep",
@@ -111,9 +111,9 @@
      "tijd": "2026-12-27T20:00:00Z"
     }
    ],
-   "stap": "stem",
-   "tekst": "Stem wordt ingesproken",
-   "sinds": "2026-12-08T18:36:32"
+   "stap": "wacht",
+   "tekst": "Rust. Maakt 's nachts 22:00-08:00",
+   "sinds": null
   },
   {
    "id": "towns",
@@ -130,13 +130,13 @@
      "titel": "In this town, my neighbor steals my battery",
      "tijd": "2026-12-07T18:59:11Z",
      "id": "o42t_WHAfUs",
-     "views": 1271
+     "views": 1272
     },
     {
      "titel": "In this town, I disappear when I stop moving",
      "tijd": "2026-12-06T16:00:31Z",
      "id": "8d0QB3S6gzA",
-     "views": 981
+     "views": 1136
     },
     {
      "titel": "Why nobody in this town looks at the sea",
@@ -151,9 +151,9 @@
      "tijd": "2026-12-08T19:00:00Z"
     }
    ],
-   "stap": "stem",
-   "tekst": "Stem wordt nagemaakt",
-   "sinds": "2026-12-08T18:36:32"
+   "stap": "wacht",
+   "tekst": "Rust. Maakt elke dag 13:00",
+   "sinds": "2026-12-08T13:31:02"
   },
   {
    "id": "uitleg",
@@ -209,9 +209,9 @@
     }
    ],
    "volgende": [],
-   "stap": "stem",
-   "tekst": "eigen stem inspreken",
-   "sinds": "2026-12-08T18:33:10"
+   "stap": "video",
+   "tekst": "Viking-short renderen",
+   "sinds": "2026-12-08T18:46:33"
   }
  ]
 }
