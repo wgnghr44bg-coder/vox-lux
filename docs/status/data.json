@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 09:03",
+ "bijgewerkt": "2026-12-08 10:03",
  "kanalen": {
   "weken": [
    {
@@ -1685,16 +1685,16 @@
    {
     "datum": "2026-12-27",
     "dag": "zo",
-    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
-    "map": "dansplaag-1518",
-    "stand": "script klaar, video volgt",
-    "kleur": "zacht"
+    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
+    "map": "gettysburg-1863",
+    "stand": "staat klaar op YouTube",
+    "kleur": "goed"
    }
   ],
   "routine_aan": false
  },
  "scripts": {
-  "klaar_tot": "2027-01-07",
+  "klaar_tot": "2027-01-10",
   "rij": [
    {
     "datum": "2026-12-10",
@@ -1763,16 +1763,16 @@
    },
    {
     "datum": "2026-12-27",
-    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
-    "map": "dansplaag-1518",
+    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
+    "map": "gettysburg-1863",
     "klaar": true,
-    "stand": "script klaar en 's nachts goedgekeurd",
+    "stand": "video staat klaar",
     "controle": "GOED",
     "flesch": 70,
-    "niveau": 6.8,
+    "niveau": 6.4,
     "leesbaar": "MAKKELIJK",
     "toon": "TOON GOED",
-    "afspraken": []
+    "afspraken": null
    },
    {
     "datum": "2026-12-31",
@@ -1810,6 +1810,19 @@
     "flesch": 65,
     "niveau": 7.7,
     "leesbaar": "GOED",
+    "toon": "TOON GOED",
+    "afspraken": []
+   },
+   {
+    "datum": "2027-01-10",
+    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "map": "dansplaag-1518",
+    "klaar": true,
+    "stand": "script klaar en 's nachts goedgekeurd",
+    "controle": "GOED",
+    "flesch": 70,
+    "niveau": 6.8,
+    "leesbaar": "MAKKELIJK",
     "toon": "TOON GOED",
     "afspraken": []
    },
@@ -1856,7 +1869,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "34 GB vrij"
+   "tekst": "32 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1871,7 +1884,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 09:03)"
+   "tekst": "draait nu (2026-12-08 10:03)"
   },
   {
    "naam": "Git",
@@ -1901,7 +1914,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 08:48: alles klopt"
+   "tekst": "laatste ronde 09:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1918,8 +1931,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 09:03",
-   "volgende": "2026-12-08 09:33"
+   "laatst": "2026-12-08 10:03",
+   "volgende": "2026-12-08 10:33"
   },
   "hype": {
    "aan": true,
@@ -1928,18 +1941,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-08 08:10",
-   "volgende": "2026-12-08 09:10"
+   "laatst": "2026-12-08 09:10",
+   "volgende": "2026-12-08 10:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 08:48",
-   "volgende": "2026-12-08 09:18"
+   "laatst": "2026-12-08 09:48",
+   "volgende": "2026-12-08 10:18"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-08 07:25",
-   "volgende": "2026-12-08 09:25"
+   "laatst": "2026-12-08 09:25",
+   "volgende": "2026-12-08 11:25"
   }
  },
  "kanaal": {
@@ -1963,7 +1976,7 @@
     "titel": "Life in Gettysburg, July 1863 | History for Sleep",
     "duur": "2:17:38",
     "privacy": "private",
-    "publiceer": "2027-07-03T19:00:00Z",
+    "publiceer": "2026-12-27T20:00:00Z",
     "views": 1,
     "verwerkt": "processed"
    },
@@ -2236,8 +2249,8 @@
   "geplande": 2,
   "runs": {
    "goed": 3,
-   "totaal": 18,
-   "procent": 17
+   "totaal": 17,
+   "procent": 18
   },
   "fouten": 2,
   "zelfcontrole": {
@@ -2292,7 +2305,7 @@
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 743,
+  "geheugen_mb": 784,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2379,12 +2392,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-08 04:13",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-08 04:20",
    "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
    "fout": false,
@@ -2461,16 +2468,22 @@
    "tekst": "nieuwswacht: GROOT Tesla (2026-12-08) LANG: SpaceX and Tesla terminate merger talks after valuation clash -> BlackswanVault: Short + lange video? (eigenaar beslist)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-08 09:25",
+   "tekst": "hype-wachter: SEINTJE TITEL dansplaag-1518 (2027-01-10): 'Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep' -> voorstel 'The Dancing Plague of Strasbourg, 1518 | History for Slee",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 09:03",
+   "tijd": "2026-12-08 10:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 09:03",
+   "tijd": "2026-12-08 10:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -2983,7 +2996,7 @@
   },
   {
    "map": "dansplaag-1518",
-   "datum": "2026-12-27",
+   "datum": "2027-01-10",
    "reserve": false,
    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
    "status": "script-klaar (nieuwe opbouw, opbouw Sleepy 15 nov, 2026-11-15, Claude; NIEUW geschreven)",
@@ -3118,7 +3131,7 @@
   },
   {
    "map": "gettysburg-1863",
-   "datum": "2027-07-03",
+   "datum": "2026-12-27",
    "reserve": false,
    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
    "status": "klaar",
@@ -3134,7 +3147,7 @@
     true
    ],
    "gereed": 100,
-   "thumb": ""
+   "thumb": "thumbs/gettysburg-1863.jpg"
   },
   {
    "map": "goudkoorts-1849",
@@ -4414,7 +4427,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-08 08:30",
+  "bijgewerkt": "2026-12-08 09:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -4549,16 +4562,16 @@
     "bekeken": "2026-12-03"
    },
    {
-    "map": "dansplaag-1518",
+    "map": "gettysburg-1863",
     "datum": "2026-12-27",
-    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
     "fouten": [],
     "let_op": [],
-    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
-    "waarom": "bevat bekende naam, plaats en jaar; belooft inhoud direct",
+    "voorstel": "",
+    "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "boeren-winter-1300",
@@ -4638,47 +4651,59 @@
      }
     ],
     "bekeken": "2026-12-03"
+   },
+   {
+    "map": "dansplaag-1518",
+    "datum": "2027-01-10",
+    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "fouten": [],
+    "let_op": [],
+    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
+    "waarom": "bevat bekende naam, plaats en jaar; belooft inhoud direct",
+    "youtube": "",
+    "concurrent": [],
+    "bekeken": "2026-12-03"
    }
   ],
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 09:04",
+  "bijgewerkt": "2026-12-08 10:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1510016,
-    "week": 273259712,
+    "5uur": 2669664,
+    "week": 272480516,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 03-12": 39098058,
-     "Tue 01-12": 33348911,
+     "Tue 01-12": 31410067,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Tue 08-12": 1510016
+     "Tue 08-12": 2669664
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27913,
+    "stap_kost": 28537,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 4308511,
-    "week": 21041172,
+    "5uur": 5657514,
+    "week": 22390175,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Sun 06-12": 590994,
-     "Tue 08-12": 4308511
+     "Tue 08-12": 5657514
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27575,
+    "stap_kost": 27466,
     "naam": "oud",
     "week_reset": ""
    }
