@@ -4,6 +4,12 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 
 
 
+## 2026-12-08 08:00-08:45 (account oud, app, tweede start van dezelfde taak)
+- De terminal-run had het dagplan al gemaakt; claim gaf DOEN omdat de taak al op account oud stond. Mijn dubbele dagplanregels weer weggehaald; dagplan van 07:37 geldt. Geen tweede ntfy-bericht.
+- **Wat erbij kwam:** Ask Studio (Browser 1) koos voor Doodle "money left until payday" en voor Odd Towns "$1 when someone says your name, except me"; staan hier als reserve-onderwerpen. Studio BlackswanVault: Nvidia nét boven Tesla, Tesla blijft (Musk = beste niche, Nvidia 3x mislukt).
+- **Verbeterd:** Doodle salaris-lang nieuwe thumbnail "SAME PAY?!"; Odd Towns zee2 nieuwe titel (zie VERBETER-LOG). Les "ik-probleem + tegenstander + mysterie" in Odd Towns Vaste lessen.
+- **Let op Sleep:** Londen 1843 (zo 13 dec) staat nog niet op YouTube; de bewaker stopte vannacht het opnieuw maken (geen goede thumbnail) en houdt de oude versie; moet vóór zo geüpload worden.
+
 ## 2026-12-08 07:30-08:15 (account oud, terminal)
 - **Verbruik:** oud week 22% (gemeten 7 dec 23:08; in de terminal niet te lezen), nieuw week 100% tot za 12 dec 10:00. Account oud doet alles; niets overgeslagen.
 - **Market Doodle:** short 16:30 "What If You Respawned Every Time You Died? 🎮" (Studio nr. 1 van 5, game-regels = sterkste niet-geld-onderwerp; geen geld na de Billion-short). Billion 1.278 / 54,99% bleef kijken (aftelregel zonder inzet), batterij 1.282 / 60,22%; 0 reacties → eindvraag "Stunts or safe?". Niche-uitschieters: "If life had a Wrapped" 36x, IQ-niveau 6-91x, immortal snail 26,5x → in Volgende onderwerpen. Lange salaris-video (8 views/63 u) hernoemd naar "What If Everyone Made the Exact Same Salary?".
