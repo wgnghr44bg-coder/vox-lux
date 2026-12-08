@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 20:33",
+ "bijgewerkt": "2026-12-08 21:03",
  "kanalen": {
   "weken": [
    {
@@ -2101,7 +2101,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "22 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "23 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2116,7 +2116,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 20:33)"
+   "tekst": "draait nu (2026-12-08 21:03)"
   },
   {
    "naam": "Git",
@@ -2146,7 +2146,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2163,8 +2163,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 20:33",
-   "volgende": "2026-12-08 21:03"
+   "laatst": "2026-12-08 21:03",
+   "volgende": "2026-12-08 21:33"
   },
   "hype": {
    "aan": true,
@@ -2178,8 +2178,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 20:18",
-   "volgende": "2026-12-08 20:48"
+   "laatst": "2026-12-08 20:48",
+   "volgende": "2026-12-08 21:18"
   },
   "titels": {
    "aan": true,
@@ -2193,8 +2193,8 @@
   "views_totaal": 4752,
   "video_aantal": 20,
   "week": {
-   "views": 246,
-   "uren": 57,
+   "views": 295,
+   "uren": 67,
    "abonnees": 1
   },
   "vorige_week": {
@@ -2227,7 +2227,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 142,
+    "views": 144,
     "verwerkt": "processed"
    },
    {
@@ -2424,11 +2424,16 @@
     "dag": "2026-12-05",
     "views": 17,
     "abonnees": 0
+   },
+   {
+    "dag": "2026-12-06",
+    "views": 49,
+    "abonnees": 0
    }
   ],
   "maand": {
-   "views": 2327,
-   "uren": 527,
+   "views": 2376,
+   "uren": 537,
    "abonnees": 14
   },
   "vorige_maand": {
@@ -2437,8 +2442,8 @@
    "abonnees": 6
   },
   "jaar": {
-   "views": 5326,
-   "uren": 1017,
+   "views": 5375,
+   "uren": 1028,
    "abonnees": 27
   },
   "top": [
@@ -2446,7 +2451,7 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1644,
+    "views": 1650,
     "uren": 345
    },
    {
@@ -2460,20 +2465,20 @@
     "id": "z1E4tQDqMG0",
     "titel": "A Winter Night in the Ice Age, 20,000 BC | History for Sleep",
     "duur": "1:57:49",
-    "views": 122,
+    "views": 124,
     "uren": 29
    }
   ],
   "partner": {
-   "uren": 1017,
+   "uren": 1027,
    "uren_doel": 4000,
    "abonnees": 27,
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 17.8,
+   "tempo_uren_per_dag": 18.2,
    "tempo_abonnees_per_dag": 0.5,
-   "datum_uren": "2027-05-25",
+   "datum_uren": "2027-05-21",
    "datum_abonnees": "2032-04-07"
   }
  },
@@ -2515,7 +2520,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 4747,
+  "geheugen_mb": 4714,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2688,23 +2693,23 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 20:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 22 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-08 21:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 23 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 20:33",
+   "tijd": "2026-12-08 21:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 20:33",
+   "tijd": "2026-12-08 21:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 20:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-08 21:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4888,12 +4893,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 20:35",
+  "bijgewerkt": "2026-12-08 21:05",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 1688336,
-    "week": 253811405,
+    "week": 248725675,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
@@ -4901,29 +4906,29 @@
      "Thu 03-12": 39098058,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Tue 01-12": 9454688,
+     "Tue 01-12": 4368958,
      "Tue 08-12": 5955932
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25485,
+    "stap_kost": 25558,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 3193916,
-    "week": 31742161,
+    "5uur": 3401457,
+    "week": 31949702,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
-     "Tue 08-12": 15009501,
+     "Tue 08-12": 15217041,
      "Sun 06-12": 590994
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24493,
+    "stap_kost": 24530,
     "naam": "oud",
     "week_reset": ""
    }
