@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 06:03",
+ "bijgewerkt": "2026-12-08 06:33",
  "kanalen": {
   "weken": [
    {
@@ -2119,7 +2119,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "35 GB vrij"
+   "tekst": "36 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2134,7 +2134,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 06:03)"
+   "tekst": "draait nu (2026-12-08 06:33)"
   },
   {
    "naam": "Git",
@@ -2164,7 +2164,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 05:48: alles klopt"
+   "tekst": "laatste ronde 06:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2181,8 +2181,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 06:03",
-   "volgende": "2026-12-08 06:33"
+   "laatst": "2026-12-08 06:33",
+   "volgende": "2026-12-08 07:03"
   },
   "hype": {
    "aan": true,
@@ -2191,13 +2191,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-08 05:10",
-   "volgende": "2026-12-08 06:10"
+   "laatst": "2026-12-08 06:10",
+   "volgende": "2026-12-08 07:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 05:48",
-   "volgende": "2026-12-08 06:18"
+   "laatst": "2026-12-08 06:18",
+   "volgende": "2026-12-08 06:48"
   },
   "titels": {
    "aan": true,
@@ -2530,7 +2530,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beelden en geluid samenvoegen",
+   "beweging en hoofdstuktitels",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2545,7 +2545,7 @@
    "stap": 4
   },
   {
-   "naam": "beelden en geluid samenvoegen",
+   "naam": "beweging en hoofdstuktitels",
    "stap": 4
   },
   {
@@ -2728,12 +2728,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 06:03",
+   "tijd": "2026-12-08 06:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 06:03",
+   "tijd": "2026-12-08 06:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -5212,7 +5212,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 06:04",
+  "bijgewerkt": "2026-12-08 06:34",
   "accounts": [
    {
     "account": "hoofd",
@@ -5229,7 +5229,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27678,
+    "stap_kost": 27690,
     "naam": "hoofd",
     "week_reset": ""
    },
