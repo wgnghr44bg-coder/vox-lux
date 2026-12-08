@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 13:33",
+ "bijgewerkt": "2026-12-08 14:03",
  "kanalen": {
   "weken": [
    {
@@ -1876,7 +1876,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "38 GB vrij"
+   "tekst": "41 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1891,7 +1891,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 13:33)"
+   "tekst": "draait nu (2026-12-08 14:03)"
   },
   {
    "naam": "Git",
@@ -1921,7 +1921,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 13:18: alles klopt"
+   "tekst": "laatste ronde 13:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1938,8 +1938,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 13:33",
-   "volgende": "2026-12-08 14:03"
+   "laatst": "2026-12-08 14:03",
+   "volgende": "2026-12-08 14:33"
   },
   "hype": {
    "aan": true,
@@ -1953,8 +1953,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 13:18",
-   "volgende": "2026-12-08 13:48"
+   "laatst": "2026-12-08 13:48",
+   "volgende": "2026-12-08 14:18"
   },
   "titels": {
    "aan": true,
@@ -2287,7 +2287,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beweging en hoofdstuktitels",
+   "16mm-look",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2302,7 +2302,7 @@
    "stap": 4
   },
   {
-   "naam": "beweging en hoofdstuktitels",
+   "naam": "16mm-look",
    "stap": 4
   },
   {
@@ -2312,7 +2312,7 @@
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 868,
+  "geheugen_mb": 803,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2485,12 +2485,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 13:33",
+   "tijd": "2026-12-08 14:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 13:33",
+   "tijd": "2026-12-08 14:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4072,10 +4072,10 @@
     true,
     true,
     true,
-    false,
+    true,
     false
    ],
-   "gereed": 60,
+   "gereed": 80,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -4675,12 +4675,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 13:34",
+  "bijgewerkt": "2026-12-08 14:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2983156,
-    "week": 268538083,
+    "5uur": 2757580,
+    "week": 265726080,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
@@ -4688,29 +4688,29 @@
      "Thu 03-12": 39098058,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Tue 01-12": 25869702,
+     "Tue 01-12": 23057699,
      "Tue 08-12": 4267596
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28231,
+    "stap_kost": 28259,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 7119396,
-    "week": 27085020,
+    "5uur": 6391877,
+    "week": 27665010,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
-     "Tue 08-12": 10352359,
+     "Tue 08-12": 10932349,
      "Sun 06-12": 590994
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26311,
+    "stap_kost": 26190,
     "naam": "oud",
     "week_reset": ""
    }
