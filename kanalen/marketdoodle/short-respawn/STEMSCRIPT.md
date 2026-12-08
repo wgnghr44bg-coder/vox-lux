@@ -10,4 +10,4 @@
 8 N | At lunch, you try a rocket skateboard, and crash.
 9 N | Poof, you respawn on the table, right in your boss's meeting.
 10 BOSS | You again?!
-11 N | So tonight, you sleep in your own bed. Next stunt: skydive or volcano?
+11 N | So tonight, you sleep in your own bed again. Next stunt: skydive or volcano?

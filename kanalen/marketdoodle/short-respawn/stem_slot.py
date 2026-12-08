@@ -10,7 +10,7 @@ from voice.batch_generator import edge_fade, trim
 from voice.voice_config import VoiceConfig
 H = Path(__file__).parent; inst = b1.standaard(); SR = ov.SR
 NR = int(sys.argv[1]) if len(sys.argv) > 1 else 11
-zinnen = {11: ["So tonight, you sleep in your own bed.", "Next stunt: skydive, or volcano?"]}[NR]
+zinnen = {11: ["So tonight, you sleep in your own bed again.", "Next stunt: skydive, or volcano?"]}[NR]
 SPD = {8: 0.9}.get(NR, 1.05)
 cfg = VoiceConfig(voice="eigen-stem-swan", speed=SPD, seed=23, num_step=inst["model"]["num_step"], guidance_scale=inst["model"]["guidance_scale"], denoise=inst["model"]["denoise"])
 import numpy as np

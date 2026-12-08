@@ -4,7 +4,7 @@ import re, glob, shutil, numpy as np, soundfile as sf, librosa
 from pathlib import Path
 from faster_whisper import WhisperModel
 H = Path(__file__).parent; m = WhisperModel("small.en", device="cpu", compute_type="int8")
-DOEL = {1: "wait im back in bed", 3: "do it again i missed it", 5: "did you hug the lion again", 7: "not on my table", 10: "you again", 11: "so tonight you sleep in your own bed next stunt skydive or volcano"}
+DOEL = {1: "wait im back in bed", 3: "do it again i missed it", 5: "did you hug the lion again", 7: "not on my table", 10: "you again", 11: "so tonight you sleep in your own bed again next stunt skydive or volcano"}
 MAXLEN = {11: 5.0}
 def norm(s): return re.sub(r"[^a-z0-9 ]", "", s.lower().replace("-", " ").replace("$", "").replace("eight", "8").replace("fifty", "50").replace("i'm", "im").replace("p.m.", "pm").replace("eleven", "11").replace("three", "3")).split()
 import sys

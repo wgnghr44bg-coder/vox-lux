@@ -5,7 +5,7 @@ V = Path(__file__).parent / "voice"; K = V / "kand"
 def at(src, dst, f):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-af", f"atempo={f}", str(dst)], check=True)
 at(K / "z1_6.wav", V / "z1.wav", 0.9); at(K / "z3_7.wav", V / "z3.wav", 0.85)
-a, sr = sf.read(str(K / "z11_5.wav"), dtype="float32")
+a, sr = sf.read(str(K / "z11_1.wav"), dtype="float32")
 n = int(0.05 * sr); e = np.convolve(a ** 2, np.ones(n) / n, "same"); stil = e < 1e-6
 best, k = None, int(0.4 * len(a))
 while k < int(0.75 * len(a)):
