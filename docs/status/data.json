@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 19:33",
+ "bijgewerkt": "2026-12-08 20:03",
  "kanalen": {
   "weken": [
    {
@@ -162,29 +162,29 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-08 15:45",
+  "bijgewerkt": "2026-12-08 20:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": 0.5,
+    "pct": 0.4,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": 0.8,
+    "pct": 0.6,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": 0.3,
+    "pct": 0.4,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": 0.6,
+    "pct": 0.0,
     "groot": false,
     "grens": 8
    },
@@ -196,73 +196,73 @@
    },
    {
     "naam": "Microsoft",
-    "pct": 3.1,
+    "pct": 3.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": 0.2,
+    "pct": -0.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": 1.9,
+    "pct": 1.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 2.7,
+    "pct": 2.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": -2.0,
+    "pct": -2.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 0.9,
+    "pct": -0.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 0.1,
+    "pct": -0.1,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -0.6,
+    "pct": -1.5,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": 0.2,
+    "pct": 0.1,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": -0.9,
+    "pct": 0.4,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": -0.0,
+    "pct": 0.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.7,
+    "pct": 0.2,
     "groot": false,
     "grens": 4
    }
@@ -270,11 +270,10 @@
   "onderwerpen": [
    {
     "onderwerp": "Tesla",
-    "punten": 10,
+    "punten": 8,
     "bronnen": [
      "BBC",
      "CNBC",
-     "MarketWatch",
      "NYT"
     ],
     "wat": [
@@ -285,11 +284,6 @@
       "titel": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
       "bron": "CNBC",
       "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html"
-     },
-     {
-      "titel": "Elon Musk’s Tesla-SpaceX merger is dead. A resurrection isn’t off the table.",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories"
      },
      {
       "titel": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
@@ -305,21 +299,51 @@
     "groot": true
    },
    {
-    "onderwerp": "Musk",
-    "punten": 6,
+    "onderwerp": "Fed",
+    "punten": 4,
     "bronnen": [
-     "BBC",
+     "CNBC"
+    ],
+    "wat": [
+     "rente/recessie"
+    ],
+    "koppen": [
+     {
+      "titel": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Wall Street",
+    "punten": 4,
+    "bronnen": [
      "MarketWatch"
+    ],
+    "wat": [
+     "rente/recessie"
+    ],
+    "koppen": [
+     {
+      "titel": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Musk",
+    "punten": 4,
+    "bronnen": [
+     "BBC"
     ],
     "wat": [
      "overname/deal"
     ],
     "koppen": [
-     {
-      "titel": "Elon Musk’s Tesla-SpaceX merger is dead. A resurrection isn’t off the table.",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories"
-     },
      {
       "titel": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
       "bron": "BBC",
@@ -332,7 +356,7 @@
   "groot": [
    "Tesla"
   ],
-  "aantal_koppen": 91
+  "aantal_koppen": 96
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-08 15:55",
@@ -2092,7 +2116,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 19:33)"
+   "tekst": "draait nu (2026-12-08 20:03)"
   },
   {
    "naam": "Git",
@@ -2122,7 +2146,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2139,8 +2163,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 19:33",
-   "volgende": "2026-12-08 20:03"
+   "laatst": "2026-12-08 20:03",
+   "volgende": "2026-12-08 20:33"
   },
   "hype": {
    "aan": true,
@@ -2154,8 +2178,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 19:18",
-   "volgende": "2026-12-08 19:48"
+   "laatst": "2026-12-08 19:48",
+   "volgende": "2026-12-08 20:18"
   },
   "titels": {
    "aan": true,
@@ -2203,7 +2227,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 142,
+    "views": 144,
     "verwerkt": "processed"
    },
    {
@@ -2491,7 +2515,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 4579,
+  "geheugen_mb": 4536,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2664,23 +2688,23 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 19:33",
+   "tijd": "2026-12-08 20:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 23 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 19:33",
+   "tijd": "2026-12-08 20:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 19:33",
+   "tijd": "2026-12-08 20:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 19:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-08 20:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4864,12 +4888,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 19:36",
+  "bijgewerkt": "2026-12-08 20:05",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 923200,
-    "week": 255517197,
+    "week": 254640131,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
@@ -4877,29 +4901,29 @@
      "Thu 03-12": 39098058,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Tue 01-12": 11925616,
+     "Tue 01-12": 11048549,
      "Tue 08-12": 5190797
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26572,
+    "stap_kost": 25695,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 2873654,
-    "week": 31421899,
+    "5uur": 3039931,
+    "week": 31588176,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
-     "Tue 08-12": 14689238,
+     "Tue 08-12": 14855516,
      "Sun 06-12": 590994
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26079,
+    "stap_kost": 24475,
     "naam": "oud",
     "week_reset": ""
    }
