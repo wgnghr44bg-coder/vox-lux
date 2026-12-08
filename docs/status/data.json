@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 12:03",
+ "bijgewerkt": "2026-12-08 13:03",
  "kanalen": {
   "weken": [
    {
@@ -39,7 +39,16 @@
      },
      {
       "datum": "2026-12-08",
-      "items": []
+      "items": [
+       {
+        "kanaal": "Market Doodle",
+        "datum": "2026-12-08",
+        "tijd": "16:30",
+        "titel": "What If You Respawned Every Time You Died? 🎮",
+        "stand": "gepland",
+        "youtube": "qTNbQnMl2Mk"
+       }
+      ]
      },
      {
       "datum": "2026-12-09",
@@ -1867,7 +1876,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "33 GB vrij"
+   "tekst": "39 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1882,7 +1891,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 12:03)"
+   "tekst": "draait nu (2026-12-08 13:03)"
   },
   {
    "naam": "Git",
@@ -1912,7 +1921,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 11:48: alles klopt"
+   "tekst": "laatste ronde 12:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1929,8 +1938,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 12:03",
-   "volgende": "2026-12-08 12:33"
+   "laatst": "2026-12-08 13:03",
+   "volgende": "2026-12-08 13:33"
   },
   "hype": {
    "aan": true,
@@ -1939,13 +1948,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-08 11:10",
-   "volgende": "2026-12-08 12:10"
+   "laatst": "2026-12-08 12:10",
+   "volgende": "2026-12-08 13:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 11:48",
-   "volgende": "2026-12-08 12:18"
+   "laatst": "2026-12-08 12:48",
+   "volgende": "2026-12-08 13:18"
   },
   "titels": {
    "aan": true,
@@ -2056,7 +2065,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 222,
+    "views": 223,
     "verwerkt": "processed"
    }
   ],
@@ -2303,7 +2312,7 @@
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 780,
+  "geheugen_mb": 863,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2343,7 +2352,7 @@
    "ok": true
   }
  ],
- "gpu_slot": false,
+ "gpu_slot": true,
  "week": [
   {
    "datum": "2026-12-08",
@@ -2476,12 +2485,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 12:03",
+   "tijd": "2026-12-08 13:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 12:03",
+   "tijd": "2026-12-08 13:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4666,12 +4675,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 12:05",
+  "bijgewerkt": "2026-12-08 13:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2669664,
-    "week": 270987182,
+    "5uur": 2562065,
+    "week": 270491380,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
@@ -4679,29 +4688,29 @@
      "Thu 03-12": 39098058,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Tue 01-12": 29916733,
-     "Tue 08-12": 2669664
+     "Tue 01-12": 28244090,
+     "Tue 08-12": 3846505
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28408,
+    "stap_kost": 28210,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 5657514,
-    "week": 22390175,
+    "5uur": 6185278,
+    "week": 24653884,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
-     "Sun 06-12": 590994,
-     "Tue 08-12": 5657514
+     "Tue 08-12": 7921223,
+     "Sun 06-12": 590994
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26375,
+    "stap_kost": 25356,
     "naam": "oud",
     "week_reset": ""
    }
