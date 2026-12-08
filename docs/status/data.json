@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 00:33",
+ "bijgewerkt": "2026-12-08 01:03",
  "kanalen": {
   "weken": [
    {
@@ -2125,7 +2125,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "37 GB vrij"
+   "tekst": "36 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2140,7 +2140,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 00:33)"
+   "tekst": "draait nu (2026-12-08 01:03)"
   },
   {
    "naam": "Git",
@@ -2170,7 +2170,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 00:18: alles klopt"
+   "tekst": "laatste ronde 00:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2187,8 +2187,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 00:33",
-   "volgende": "2026-12-08 01:03"
+   "laatst": "2026-12-08 01:03",
+   "volgende": "2026-12-08 01:33"
   },
   "hype": {
    "aan": true,
@@ -2202,8 +2202,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 00:18",
-   "volgende": "2026-12-08 00:48"
+   "laatst": "2026-12-08 00:48",
+   "volgende": "2026-12-08 01:18"
   },
   "titels": {
    "aan": true,
@@ -2233,7 +2233,7 @@
     "duur": "2:17:38",
     "privacy": "private",
     "publiceer": "2027-07-03T19:00:00Z",
-    "views": 0,
+    "views": 1,
     "verwerkt": "processed"
    },
    {
@@ -2734,12 +2734,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 00:33",
+   "tijd": "2026-12-08 01:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 00:33",
+   "tijd": "2026-12-08 01:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -5218,18 +5218,18 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 00:34",
+  "bijgewerkt": "2026-12-08 01:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 10053569,
-    "week": 284347477,
+    "5uur": 8607436,
+    "week": 282785471,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 03-12": 39098058,
-     "Tue 01-12": 45946692,
+     "Tue 01-12": 44384687,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897
     },
@@ -5241,7 +5241,7 @@
    },
    {
     "account": "oud",
-    "5uur": 3900255,
+    "5uur": 979767,
     "week": 16732661,
     "per_dag": {
      "Mon 07-12": 16141666,
