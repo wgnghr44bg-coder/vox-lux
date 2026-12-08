@@ -2,6 +2,12 @@
 
 De regisseur zet hier elke wissel (oud -> nieuw, reden, Studio-advies) en na 48 uur of het hielp. Nieuwste bovenaan.
 
+## 2026-12-08 (regisseur, account oud, Ask Studio)
+- **BlackswanVault, lang hWJ2GWivBrA** (5 weergaven na 39 u): "Buffett's Gone. One Man Now Controls $350 Billion" → **"Buffett Left a $350 Billion Cash Pile. Now What?"** (alleen titel; thumbnail "$350B HIS CALL NOW" laten staan, die noemt het bedrag al). Studio: 69% bekeken (kanaal ±35%), dus de video is goed; probleem = klik (CTR 2,14% op 140 vertoningen) en 5 dagen na het nieuws; "One Man" geeft geen urgentie, het geldbedrag wel. Na 48 u nakijken.
+- **Market Doodle, lang X2XBgv2z2zY** (8 weergaven na 63 u): "Why Paying Everyone the Same Salary Fails" → **"What If Everyone Made the Exact Same Salary?"** (alleen titel, Studio-voorstel van 7 dec: "Why ... Fails" klinkt als een economieles; 27,9% kijkt wie klikt). Thumbnail niet vervangen (experiment lange video za 12 dec doet dat goed). Na 48 u nakijken.
+- **Odd Little Towns, short 8d0QB3S6gzA** (5 na 39 u): NIET hernoemd. Studio: oorzaak is 17:00 + derde persoon na een ik-titel + grap-einde, niet de titel → tijd naar 20:00 en les in Vaste lessen.
+- **Na 48 u:** Market Doodle Dep9ATUJTA0 (titel 6 dec) 358 → 357: hielp niet.
+
 ## 2026-12-06 (regisseur, Ask Studio Market Doodle)
 - **Market Doodle, short Dep9ATUJTA0** (358 weergaven na 63 u; andere shorts 1.100-1.600): "What If You Gave Warren Buffett $1,000 in 1965? 📈" → **"How $1,000 Became $55 Million Without Selling 📈"**. Reden (Studio): maar 52,5% bleef kijken (toppers 60-69%), "1965" en een textielfabriek = rekenen en geschiedenis vóór je iets voelt; gestage daling 0:05-0:16 bij het opnoemen van jaren. Feit: Berkshire per aandeel 1965-2024 ±5,5 mln % → $1.000 ≈ $55 mln. Na 48 u nakijken.
 

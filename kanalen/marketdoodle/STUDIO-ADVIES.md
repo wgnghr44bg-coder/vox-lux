@@ -80,6 +80,7 @@ Rustige shorts met één doorlopende verhaallijn: Card Never Declined 1.632 view
 15. **Kijkerstest (7 dec, 6 rondes nodig): zeg concreet WAT je verliest ("the money and everything you bought", niet "lose it all"), laat een wending meteen kunnen (kraslot i.p.v. loterij) en stel de eindvraag over iets NIEUWS, niet over wat de held al heeft.** Billion-short: "Island or football club?" na het kopen van allebei = onduidelijk (7/10) -> "spend the new billion: volcano or submarine?" (8/10).
 
 ## Volgende onderwerpen (Studio)
+- **Ask Studio 8 dec (niet-geld, volgorde):** ~~What If You Respawned Every Time You Died? 🎮~~ (dagplan 8 dec) → **What If Everyone Could See Your Screen Time Above Your Head?** (Studio nr. 2, 'zichtbaar geheim' zoals Lie Detector 68,9%) → What If Life Had a Yearly Wrapped Recap For Everyone (niche 36x) → What If Your IQ Changed Based on What You Ate (IQ-niveau-shorts 6-91x) → What If One Immortal Predator Chased You Forever (immortal snail 26,5x; publiek zoekt 'shark'). Niet doen: Hear Thoughts (te dicht op Lie Detector), Never Stopped Snowing (zwakst).
 - ~~What If Your Phone Battery Was Your Life?~~ (gemaakt 6 dec 2026, wfX42-2utAM, regisseur-keus)
 - ~~What If You Had to Spend $1 Billion in 24 Hours?~~ (gemaakt 7 dec 2026, 4RqOmDMXfKo, regisseur-keus)
 De automaat kiest hier bovenaan en streept af wat gemaakt is. De eerste zin leest nooit letterlijk de titel voor, maar laat wél meteen de kern van het onderwerp zien (ronde 28 nov nacht).

@@ -4,6 +4,15 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 
 
 
+## 2026-12-08 07:30-08:15 (account oud, terminal)
+- **Verbruik:** oud week 22% (gemeten 7 dec 23:08; in de terminal niet te lezen), nieuw week 100% tot za 12 dec 10:00. Account oud doet alles; niets overgeslagen.
+- **Market Doodle:** short 16:30 "What If You Respawned Every Time You Died? 🎮" (Studio nr. 1 van 5, game-regels = sterkste niet-geld-onderwerp; geen geld na de Billion-short). Billion 1.278 / 54,99% bleef kijken (aftelregel zonder inzet), batterij 1.282 / 60,22%; 0 reacties → eindvraag "Stunts or safe?". Niche-uitschieters: "If life had a Wrapped" 36x, IQ-niveau 6-91x, immortal snail 26,5x → in Volgende onderwerpen. Lange salaris-video (8 views/63 u) hernoemd naar "What If Everyone Made the Exact Same Salary?".
+- **BlackswanVault:** short 18:00 "Musk Called Off the Tesla-SpaceX Merger. Tesla Dropped 10%" (nieuwswacht groot + Studio: Musk vers, Nvidia al 3x). Sinds 3 dec geen Short online. Buffett-lang: 69% bekeken maar CTR 2,14% en te laat na het nieuws → titel "Buffett Left a $350 Billion Cash Pile. Now What?" + les. Week 7-13 dec: 0 lang, zo 13 dec 17:00 lang. Zoektermen publiek: gta 6 stock, bitcoin, nvidia stock price.
+- **Odd Little Towns:** short 20:00 "In this town, my Fortnite skin became my body" (Studio nr. 1, ik-vorm). Batterij-short 1.262 / 81,5% bekeken. **Tijd gewijzigd:** weekend-shorts ook 20:00 (Studio: alle 17:00-shorts < 15 views, alle 20:00-shorts 1.200-13.000); aangepast in PLANNING-AUTOMAAT, blokstad RECEPT.md en de automaat-opdracht. 'I disappear' niet hernoemd (oorzaak tijd/3e persoon/grap-einde).
+- **History Was Rough:** short 19:00 "Life as a Viking in winter was rough" (seizoen + Viking-hype). Ridder-short 0 views na 10 u (jong). Studio niet gevraagd.
+- **Sleep Archives:** niets vandaag; Pearl Harbor 104 views/35 u; Scott do 10 dec ingepland (API). Plekken gevuld t/m 7 jan, niets geruild. Studio niet gevraagd.
+- **Controles (API):** alle uploads van 7-8 dec op het goede kanaal, openbaar op tijd, thumbnail, geen # in de titel, korte beschrijving; geen dubbele (zee v1 privé = bewust). Oud: Buffett-short 9DONN0qyyNA (3 dec) en Harvard-lang (30 nov) hebben een te lange beschrijving, niet aangepast. AI-label niet leesbaar via de API (bekend). Chrome: alleen Browser 1 verbonden, maar alle 6 kanalen zitten erin; Studio werkte voor Doodle (authuser 2), Odd Towns (4) en Blackswan (1).
+
 ## 2026-12-07 (account nieuw, regisseur-2)
 - **Market Doodle:** short 16:30 "What If You Had to Spend $1 Billion in 24 Hours?" (billionaire-hype). Batterij-short (wfX42-2utAM) 1.284 weergaven, openbaar, goed kanaal. Ask Studio niet gevraagd (verbruik: 5 uur 40%, week 73%).
 - **BlackswanVault:** short 18:00 Jensen Huang/Nvidia (inhalen van 5+6 dec), reserve Bitcoin. Buffett lang (hWJ2GWivBrA) openbaar, 5 weergaven na ±14 u: in de gaten houden. Lang deze week = zo 13 dec.
