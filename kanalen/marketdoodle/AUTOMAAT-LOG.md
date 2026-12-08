@@ -135,3 +135,16 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 - TikTok JA: Browser 1 = @marketdoodle (uniqueId gecontroleerd), 720p, ingepland 7 dec 16:30 (GMT+1) Amsterdam, AI-label aan, #whatif #funny #money #billionaire #animation; in de contentlijst gezien (7716495257323490582). TikTok-lessen: nog leeg.
 - Lessen toegepast: 1 (kern in zin 1), 2 (geld), 7+10 (keuzevraag 2 woorden), 14 (waarom: kraslot = meteen uitbetaald). Let op les 11/13 (geen geld na geld): gisteren batterij, dus mocht. Experiment deze week geldt alleen voor de lange video van za 12 dec (niet van toepassing).
 - Register (youtube + tiktok) en beeldbank bijgewerkt.
+
+## 2026-12-08 08:30-12:55 (automaat, account OUD, terminal) - short "What If You Respawned Every Time You Died? 🎮"
+- Run 08:30-09:54 (account oud) maakte script, vooraf, stem en render; daarna liep hij vast (geen hartslag). Om 12:20 overgenomen door account oud (claim "overgenomen").
+- Onderwerp uit het dagplan (Ask Studio 8 dec nr. 1). Vooraf (VOORAF.md): overgenomen = seconde 0 de respawn zelf + vaste DEATHS/RESPAWN-teller, keten waarin elke dood tot de volgende leidt.
+- Opbouw = Black Friday-keten: 12 regels, plekken slaapkamer, skatepark, dierentuin, vergaderzaal, straat; 4 sprekers (jij, papa, mama, baas); 37,6 s. Wending: dutje op de vergadertafel = nieuw respawnpunt. Eindvraag "SKYDIVE OR VOLCANO?" in beeld + stem, slot loopt terug naar het bed.
+- Kijkerstest 3 rondes: 6 -> 8 -> 8/10, eerste zin ja -> VERHAAL: GOED. Hook soort actie; alternatieven in het register.
+- Stem: STEM GOED, tempowachter 0. Wachters tekst/moment/figuur/scène 0, SHORTREGELS alles goed, geluidcheck goed, gelijkwachter GOED, -14,6 LUFS / -1,4 dB.
+- Overname: alleen SCRIPTCHECK.md ontbrak; zelf ingevuld na eigen controle van momenten.jpg en TEKSTCONTROLE.jpg (alle 12 zinnen kloppen met het beeld). BEELDCONTROLE 0 fouten (25 beelden). Hoedwachter: geen hoofddeksels. Richting gecontroleerd: fiets omhoog, skateboard naar rechts, DEATHS stijgt 1-2-3-4.
+- POORT: OPEN, BEELD: GOED. YouTube qTNbQnMl2Mk privé, publishAt 2026-12-08T15:30Z (16:30 NL), kanaal Market Doodle (API), AI-label via videos.update gezet (containsSyntheticMedia true teruggegeven).
+- Gerelateerde video GEZET: fqN3ZBbJ_tM ("Why GTA 6 in Real Life Would Break Society", game-regels, score 8) via Browser 1 authuser=2; na herladen gecontroleerd. Link "Watch next" in de beschrijving.
+- TikTok JA: Browser 1 = @marketdoodle (account-info gecontroleerd), 720p, ingepland 8 dec 16:30 (GMT+1), AI-label aan, #whatif #funny #respawn #gaming #animation; in de contentlijst gezien (7716898130876173607). TikTok-lessen: nog leeg.
+- Lessen toegepast: 1 (kern in zin 1), 7+10 (keuzevraag 2 woorden), 11/13 (geen geld na de $1 Billion), 14 (waarom: "wherever you last slept"). Experiment deze week geldt alleen de lange video van za 12 dec.
+- Controle gisteren: 4RqOmDMXfKo openbaar op Market Doodle. Register (youtube + tiktok) en beeldbank bijgewerkt. Sleep-keten (troje) hervat met keten_pauze.
