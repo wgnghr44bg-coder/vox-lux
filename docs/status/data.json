@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 15:33",
+ "bijgewerkt": "2026-12-08 16:03",
  "kanalen": {
   "weken": [
    {
@@ -162,107 +162,107 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-08 12:00",
+  "bijgewerkt": "2026-12-08 15:45",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": -1.0,
+    "pct": 0.5,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": -1.5,
+    "pct": 0.8,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": -0.7,
+    "pct": 0.3,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": -5.7,
+    "pct": 0.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": 1.0,
+    "pct": 0.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": 1.9,
+    "pct": 3.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": 0.8,
+    "pct": 0.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": 0.3,
+    "pct": 1.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 4.0,
+    "pct": 2.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": -10.4,
-    "groot": true,
+    "pct": -2.0,
+    "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": -2.2,
+    "pct": 0.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": -1.0,
+    "pct": 0.1,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -1.0,
+    "pct": -0.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -0.8,
+    "pct": 0.2,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": 0.3,
+    "pct": -0.9,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 0.8,
+    "pct": -0.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.5,
+    "pct": 0.7,
     "groot": false,
     "grens": 4
    }
@@ -274,42 +274,7 @@
     "bronnen": [
      "BBC",
      "CNBC",
-     "NYT",
-     "koers"
-    ],
-    "wat": [
-     "-10.4% op één dag"
-    ],
-    "koppen": [
-     {
-      "titel": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html"
-     },
-     {
-      "titel": "SpaceX and Tesla terminate merger talks after valuation clash",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
-     },
-     {
-      "titel": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html"
-     },
-     {
-      "titel": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "bron": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "groot": true
-   },
-   {
-    "onderwerp": "Tesla",
-    "punten": 8,
-    "bronnen": [
-     "BBC",
-     "CNBC",
+     "MarketWatch",
      "NYT"
     ],
     "wat": [
@@ -322,69 +287,39 @@
       "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html"
      },
      {
-      "titel": "SpaceX and Tesla terminate merger talks after valuation clash",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
-     },
-     {
-      "titel": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html"
+      "titel": "Elon Musk’s Tesla-SpaceX merger is dead. A resurrection isn’t off the table.",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories"
      },
      {
       "titel": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
       "bron": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "titel": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+      "bron": "NYT",
+      "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
      }
     ],
     "groot": true
    },
    {
-    "onderwerp": "Bitcoin",
-    "punten": 5,
-    "bronnen": [
-     "CNBC"
-    ],
-    "wat": [
-     "faillissement"
-    ],
-    "koppen": [
-     {
-      "titel": "Bitcoin volatility surpasses FTX collapse turmoil",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Olie",
-    "punten": 5,
-    "bronnen": [
-     "CNBC"
-    ],
-    "wat": [
-     "faillissement"
-    ],
-    "koppen": [
-     {
-      "titel": "Bitcoin volatility surpasses FTX collapse turmoil",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html"
-     }
-    ],
-    "groot": false
-   },
-   {
     "onderwerp": "Musk",
-    "punten": 4,
+    "punten": 6,
     "bronnen": [
-     "BBC"
+     "BBC",
+     "MarketWatch"
     ],
     "wat": [
      "overname/deal"
     ],
     "koppen": [
+     {
+      "titel": "Elon Musk’s Tesla-SpaceX merger is dead. A resurrection isn’t off the table.",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories"
+     },
      {
       "titel": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
       "bron": "BBC",
@@ -395,36 +330,257 @@
    }
   ],
   "groot": [
-   "Tesla",
    "Tesla"
   ],
-  "aantal_koppen": 84
+  "aantal_koppen": 91
  },
  "yt_swan": {
-  "bijgewerkt": "2026-12-08 08:14",
+  "bijgewerkt": "2026-12-08 15:55",
   "uren": 48,
-  "aantal_videos": 83,
+  "aantal_videos": 285,
   "onderwerpen": [
    {
-    "onderwerp": "bitcoin",
-    "views_per_uur": 97099,
+    "onderwerp": "billionaire",
+    "views_per_uur": 390135,
+    "kanalen": 19,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "French billionaire slapped as he arrives for corruption trial (Guardian News, 3,899,997 views in 19 u)",
+     "French billionaire slapped as he arrives in court. (Brut America, 632,641 views in 21 u)",
+     "Dadhi Ke Liye Shadi Thukra Di! 😱 Phir Farhan Bana Billionaire 💰🔥 #shorts #moralstory (ANAS VOICE 01, 591,029 views in 27 u)"
+    ]
+   },
+   {
+    "onderwerp": "french",
+    "views_per_uur": 270192,
     "kanalen": 5,
-    "in_nieuws": true,
-    "sterk": true,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "French billionaire slapped as he arrives for corruption trial (Guardian News, 3,899,997 views in 19 u)",
+     "French billionaire slapped as he arrives in court. (Brut America, 632,641 views in 21 u)",
+     "French billionaire Vincent Bolloré slapped as he enters court for trial • FRANCE 24 English (FRANCE 24 English, 477,065 views in 25 u)"
+    ]
+   },
+   {
+    "onderwerp": "french billionaire",
+    "views_per_uur": 270192,
+    "kanalen": 5,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "French billionaire slapped as he arrives for corruption trial (Guardian News, 3,899,997 views in 19 u)",
+     "French billionaire slapped as he arrives in court. (Brut America, 632,641 views in 21 u)",
+     "French billionaire Vincent Bolloré slapped as he enters court for trial • FRANCE 24 English (FRANCE 24 English, 477,065 views in 25 u)"
+    ]
+   },
+   {
+    "onderwerp": "slapped",
+    "views_per_uur": 270192,
+    "kanalen": 5,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "French billionaire slapped as he arrives for corruption trial (Guardian News, 3,899,997 views in 19 u)",
+     "French billionaire slapped as he arrives in court. (Brut America, 632,641 views in 21 u)",
+     "French billionaire Vincent Bolloré slapped as he enters court for trial • FRANCE 24 English (FRANCE 24 English, 477,065 views in 25 u)"
+    ]
+   },
+   {
+    "onderwerp": "december",
+    "views_per_uur": 260973,
+    "kanalen": 4,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [
+     "2026-12-07: SpaceX Stock Just Fell Below Its IPO Price. December 8 Could Make It Worse"
+    ],
+    "voorbeelden": [
+     "First Trade 8th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 622,878 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News & Expert Views | 8th December 2026 (CNBC Awaaz., 608,344 views in 14 u)",
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 672,474 views in 28 u)"
+    ]
+   },
+   {
+    "onderwerp": "billionaire slapped",
+    "views_per_uur": 241572,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "French billionaire slapped as he arrives for corruption trial (Guardian News, 3,899,997 views in 19 u)",
+     "French billionaire slapped as he arrives in court. (Brut America, 632,641 views in 21 u)",
+     "French billionaire slapped in the face as he enters courtroom to stand trial (CNN, 179,518 views in 21 u)"
+    ]
+   },
+   {
+    "onderwerp": "updates",
+    "views_per_uur": 240366,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 8th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 622,878 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News & Expert Views | 8th December 2026 (CNBC Awaaz., 608,344 views in 14 u)",
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 672,474 views in 28 u)"
+    ]
+   },
+   {
+    "onderwerp": "slapped arrives",
+    "views_per_uur": 233054,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "French billionaire slapped as he arrives for corruption trial (Guardian News, 3,899,997 views in 19 u)",
+     "French billionaire slapped as he arrives in court. (Brut America, 632,641 views in 21 u)"
+    ]
+   },
+   {
+    "onderwerp": "trial",
+    "views_per_uur": 231452,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "French billionaire slapped as he arrives for corruption trial (Guardian News, 3,899,997 views in 19 u)",
+     "French billionaire Vincent Bolloré slapped as he enters court for trial • FRANCE 24 English (FRANCE 24 English, 477,065 views in 25 u)",
+     "French billionaire slapped in the face as he enters courtroom to stand trial (CNN, 179,518 views in 21 u)"
+    ]
+   },
+   {
+    "onderwerp": "8th",
+    "views_per_uur": 213516,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 8th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 622,878 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News & Expert Views | 8th December 2026 (CNBC Awaaz., 608,344 views in 14 u)",
+     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | Brent Crude Oil | 8th December 2026 (CNBC Awaaz., 46,102 views in 2 u)"
+    ]
+   },
+   {
+    "onderwerp": "8th december",
+    "views_per_uur": 213516,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 8th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 622,878 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News & Expert Views | 8th December 2026 (CNBC Awaaz., 608,344 views in 14 u)",
+     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | Brent Crude Oil | 8th December 2026 (CNBC Awaaz., 46,102 views in 2 u)"
+    ]
+   },
+   {
+    "onderwerp": "first",
+    "views_per_uur": 194154,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 8th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 622,878 views in 4 u)",
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 672,474 views in 28 u)",
+     "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | US Fed Policy | Brent Crude | CNBC Awaaz (CNBC Awaaz., 68,072 views in 6 u)"
+    ]
+   },
+   {
+    "onderwerp": "trade",
+    "views_per_uur": 188022,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 8th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 622,878 views in 4 u)",
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 672,474 views in 28 u)",
+     "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | US Fed Policy | Brent Crude | CNBC Awaaz (CNBC Awaaz., 68,072 views in 6 u)"
+    ]
+   },
+   {
+    "onderwerp": "first trade",
+    "views_per_uur": 183739,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 8th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 622,878 views in 4 u)",
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 672,474 views in 28 u)",
+     "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | US Fed Policy | Brent Crude | CNBC Awaaz (CNBC Awaaz., 68,072 views in 6 u)"
+    ]
+   },
+   {
+    "onderwerp": "share",
+    "views_per_uur": 182993,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 8th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 622,878 views in 4 u)",
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 672,474 views in 28 u)",
+     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 77,042 views in 14 u)"
+    ]
+   },
+   {
+    "onderwerp": "share updates",
+    "views_per_uur": 181065,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 8th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 622,878 views in 4 u)",
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 672,474 views in 28 u)",
+     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 77,042 views in 14 u)"
+    ]
+   },
+   {
+    "onderwerp": "zee",
+    "views_per_uur": 180603,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 8th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 622,878 views in 4 u)",
+     "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 672,474 views in 28 u)",
+     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 77,042 views in 14 u)"
+    ]
+   },
+   {
+    "onderwerp": "bitcoin",
+    "views_per_uur": 100121,
+    "kanalen": 17,
+    "in_nieuws": false,
+    "sterk": false,
     "al_gedaan": [
      "2026-11-28: Bitcoin Just Lost Half Its Value. Here's Who Is Selling",
      "2026-11-28: Short: Bitcoin Fell Below $60,000. Here's Who Is Selling"
     ],
     "voorbeelden": [
-     "JD Vance & the GOP Civil War, Layoffs Surge 71% & Bitcoin Crashes | PBD #902 (PBD Podcast, 327,025 views in 15 u)",
-     "Fed-Sitzung & Tesla-Hiobsbotschaft – Bitcoin und Nvidia weiter unter Druck! (aktienlust, 17,184 views in 13 u)",
-     "🔴NVIDIA, AI & BITCOIN CRASH?! DOES THE STOCK MARKET HOLD? | LIVE TRADING (Beginner Trading, 19,252 views in 15 u)"
+     "EMERGENCY UPLOAD: Bitcoin Going To \"Zero\" (Graham Stephan, 950,540 views in 47 u)",
+     "JD Vance & the GOP Civil War, Layoffs Surge 71% & Bitcoin Crashes | PBD #902 (PBD Podcast, 344,769 views in 22 u)",
+     "This Just Broke Bitcoin (Minority Mindset, 212,496 views in 26 u)"
     ]
    },
    {
     "onderwerp": "nvidia",
-    "views_per_uur": 79409,
-    "kanalen": 19,
+    "views_per_uur": 67696,
+    "kanalen": 10,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [
@@ -434,471 +590,250 @@
      "2026-11-25: Short: Jensen Huang Is Back. Nvidia Added $1 Trillion in One Day"
     ],
     "voorbeelden": [
-     "Nvidia Stock SINKS After Enron Style Accounting DELAY (Breaking Points, 350,264 views in 14 u)",
-     "Why Nvidia Will Have To Fire Jensen Huang Again (Prof G Markets, 287,092 views in 19 u)",
-     "Fundamentals vs. sentiment: The Committee's Nvidia strategy (CNBC Television, 106,590 views in 11 u)"
+     "Nvidia Stock SINKS After Enron Style Accounting DELAY (Breaking Points, 387,847 views in 21 u)",
+     "Why Nvidia Will Have To Fire Jensen Huang Again (Prof G Markets, 314,876 views in 27 u)",
+     "Fundamentals vs. sentiment: The Committee's Nvidia strategy (CNBC Television, 134,663 views in 19 u)"
     ]
    },
    {
-    "onderwerp": "zee",
-    "views_per_uur": 68240,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 8th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 421,352 views in 6 u)",
-     "NSE TRADING RULES CHANGE | INCRED ₹1,494 CR IPO | ZEE ₹600 CR BUYBACK - DEC 7, MARKET NEWS (Aism India, 62,952 views in 25 u)"
-    ]
-   },
-   {
-    "onderwerp": "december",
-    "views_per_uur": 66542,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [
-     "2026-12-07: SpaceX Stock Just Fell Below Its IPO Price. December 8 Could Make It Worse"
-    ],
-    "voorbeelden": [
-     "First Trade 8th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 421,352 views in 6 u)",
-     "Daily Stock Market News (7 December 2026): Wall Street Falls, Nvidia Delays Report, RBI Hikes to 6% (Yadnya Investment Academy, 25,654 views in 30 u)"
-    ]
-   },
-   {
-    "onderwerp": "first",
-    "views_per_uur": 65950,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 8th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 421,352 views in 6 u)",
-     "Launching My First Startup After Being Laid Off (it's jepi🧑‍💻, 11,491 views in 42 u)"
-    ]
-   },
-   {
-    "onderwerp": "layoffs",
-    "views_per_uur": 45778,
-    "kanalen": 8,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "JD Vance & the GOP Civil War, Layoffs Surge 71% & Bitcoin Crashes | PBD #902 (PBD Podcast, 327,025 views in 15 u)",
-     "DON'T QUIT Your Job! Layoffs Are Getting WORSE in 2026 (Zac Rios, 364,397 views in 36 u)",
-     "'Job Apocalypse': Tech Industry Layoffs Jump 51%: Indian H-1B Workers at Risk? | Firstpost Live | 4K (Firstpost, 145,850 views in 23 u)"
-    ]
-   },
-   {
-    "onderwerp": "ipo",
-    "views_per_uur": 36377,
-    "kanalen": 18,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [
-     "2026-11-20: Short: Anthropic Just Had the Biggest IPO Ever",
-     "2026-12-07: SpaceX Stock Just Fell Below Its IPO Price. December 8 Could Make It Worse",
-     "2026-12-07: Short: SpaceX Stock Fell Below Its $135 IPO Price"
-    ],
-    "voorbeelden": [
-     "India la ipo itha trending ahm😂❤️ #beingsrivarshan #love #dancevideo #dance #gayusri #dhilruba (Sri, 367,900 views in 41 u)",
-     "NSE TRADING RULES CHANGE | INCRED ₹1,494 CR IPO | ZEE ₹600 CR BUYBACK - DEC 7, MARKET NEWS (Aism India, 62,952 views in 25 u)",
-     "Encube Ethicals GMP| Oyo IPO Detail| Monomark Engineering IPO| Gujarat Victory IPO| Swara Baby IPO (Money9, 57,809 views in 23 u)"
-    ]
-   },
-   {
-    "onderwerp": "minutes",
-    "views_per_uur": 21196,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "My name was announced at the layoff meeting, I closed my laptop and left. 8 minutes later (KittyTails, 81,334 views in 7 u)",
-     "The Autism-Therapy Company That Billed $30K for 70 Minutes | WSJ (The Wall Street Journal, 61,086 views in 18 u)"
-    ]
-   },
-   {
-    "onderwerp": "huang",
-    "views_per_uur": 16653,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [
-     "2026-11-25: Jensen Huang Is Back. How Trump Brought Him Back to Nvidia",
-     "2026-11-25: Short: Jensen Huang Is Back. Nvidia Added $1 Trillion in One Day"
-    ],
-    "voorbeelden": [
-     "Why Nvidia Will Have To Fire Jensen Huang Again (Prof G Markets, 287,092 views in 19 u)",
-     "Nvidia se hunde: 2,5 billones perdidos, Huang ante el Congreso y la Fed a punto de subir tipos (Jose Vizner, 18,306 views in 19 u)",
-     "Tesla Ends Talks to Combine With SpaceX; Accenture Terminates Americas CEO; Nvidia’s Huang to... (Bloomberg Podcasts, 12,819 views in 18 u)"
-    ]
-   },
-   {
-    "onderwerp": "layoff",
-    "views_per_uur": 12465,
+    "onderwerp": "court",
+    "views_per_uur": 58169,
     "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "My name was announced at the layoff meeting, I closed my laptop and left. 8 minutes later (KittyTails, 81,334 views in 7 u)",
-     "7º mês de entrevistas depois do layoff (Tech Isma, 26,564 views in 36 u)",
-     "Top salesman hi layoff list mein pehla kyun? #layoff #shorts #youtubeshorts #viral #trending (Lalaji Pro Max, 10,060 views in 16 u)"
-    ]
-   },
-   {
-    "onderwerp": "love",
-    "views_per_uur": 11302,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "India la ipo itha trending ahm😂❤️ #beingsrivarshan #love #dancevideo #dance #gayusri #dhilruba (Sri, 367,900 views in 41 u)",
-     "Ena achu ipo?? 🤣😱 | Youth #movie #love #comedy (Sun NXT Free Movies, 41,478 views in 17 u)"
-    ]
-   },
-   {
-    "onderwerp": "encube",
-    "views_per_uur": 11247,
-    "kanalen": 7,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Encube Ethicals GMP| Oyo IPO Detail| Monomark Engineering IPO| Gujarat Victory IPO| Swara Baby IPO (Money9, 57,809 views in 23 u)",
-     "Mehta Hitech और Encube Ethicals IPO: पैसा लगाएं या बचकर रहें? (The Bonus, 37,287 views in 19 u)",
-     "Encube Ethicals IPO Final Decision || Encube Ethicals IPO Review  (Palash Bopche -WealthyFied, 44,572 views in 26 u)"
-    ]
-   },
-   {
-    "onderwerp": "ethicals",
-    "views_per_uur": 11247,
-    "kanalen": 7,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Encube Ethicals GMP| Oyo IPO Detail| Monomark Engineering IPO| Gujarat Victory IPO| Swara Baby IPO (Money9, 57,809 views in 23 u)",
-     "Mehta Hitech और Encube Ethicals IPO: पैसा लगाएं या बचकर रहें? (The Bonus, 37,287 views in 19 u)",
-     "Encube Ethicals IPO Final Decision || Encube Ethicals IPO Review  (Palash Bopche -WealthyFied, 44,572 views in 26 u)"
-    ]
-   },
-   {
-    "onderwerp": "encube ethicals",
-    "views_per_uur": 11247,
-    "kanalen": 7,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Encube Ethicals GMP| Oyo IPO Detail| Monomark Engineering IPO| Gujarat Victory IPO| Swara Baby IPO (Money9, 57,809 views in 23 u)",
-     "Mehta Hitech और Encube Ethicals IPO: पैसा लगाएं या बचकर रहें? (The Bonus, 37,287 views in 19 u)",
-     "Encube Ethicals IPO Final Decision || Encube Ethicals IPO Review  (Palash Bopche -WealthyFied, 44,572 views in 26 u)"
-    ]
-   },
-   {
-    "onderwerp": "cars",
-    "views_per_uur": 10936,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "AI Layoffs = Economic Paradox? TCS Infosys Wipro Voluntary Layoffs & Termination Flats, Cars, Mobile (Aired Tech, 10,331 views in 46 u)",
-     "Cars Got Huge For A Really Dumb Reason (Logically Answered, 36,275 views in 10 u)"
-    ]
-   },
-   {
-    "onderwerp": "strategy",
-    "views_per_uur": 10865,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Fundamentals vs. sentiment: The Committee's Nvidia strategy (CNBC Television, 106,590 views in 11 u)",
-     "TMC IPO Final Update | TravelPlus IPO | Matangi IPO Listing Strategy | OYO IPO | Jayesh Khatri  (Knowledge Jazz, 19,137 views in 14 u)"
-    ]
-   },
-   {
-    "onderwerp": "job",
-    "views_per_uur": 10345,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "DON'T QUIT Your Job! Layoffs Are Getting WORSE in 2026 (Zac Rios, 364,397 views in 36 u)",
-     "Job Safety after Layoffs 💯 | Vedantu Learning Centre | KRD Ma'am #vedantutelugu #vlctelugu (Vedantu Telugu, 12,051 views in 46 u)"
-    ]
-   },
-   {
-    "onderwerp": "trending",
-    "views_per_uur": 9515,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "India la ipo itha trending ahm😂❤️ #beingsrivarshan #love #dancevideo #dance #gayusri #dhilruba (Sri, 367,900 views in 41 u)",
-     "Top salesman hi layoff list mein pehla kyun? #layoff #shorts #youtubeshorts #viral #trending (Lalaji Pro Max, 10,060 views in 16 u)"
-    ]
-   },
-   {
-    "onderwerp": "oyo ipo",
-    "views_per_uur": 9076,
-    "kanalen": 5,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Encube Ethicals GMP| Oyo IPO Detail| Monomark Engineering IPO| Gujarat Victory IPO| Swara Baby IPO (Money9, 57,809 views in 23 u)",
-     "RITESH AGARWAL'S OYO IPO FINALLY COMING!!! #information (Aism India, 34,631 views in 17 u)",
-     "TMC IPO Final Update | TravelPlus IPO | Matangi IPO Listing Strategy | OYO IPO | Jayesh Khatri  (Knowledge Jazz, 19,137 views in 14 u)"
-    ]
-   },
-   {
-    "onderwerp": "tesla",
-    "views_per_uur": 8723,
-    "kanalen": 3,
-    "in_nieuws": true,
-    "sterk": true,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "CNBC Today On NVIDIA Stock, SpaceX,  Tesla Stock, Micron Stock (SEBI Experts, 86,713 views in 13 u)",
-     "Fed-Sitzung & Tesla-Hiobsbotschaft – Bitcoin und Nvidia weiter unter Druck! (aktienlust, 17,184 views in 13 u)",
-     "Tesla Ends Talks to Combine With SpaceX; Accenture Terminates Americas CEO; Nvidia’s Huang to... (Bloomberg Podcasts, 12,819 views in 18 u)"
+     "French billionaire slapped as he arrives in court. (Brut America, 632,641 views in 21 u)",
+     "French billionaire Vincent Bolloré slapped as he enters court for trial • FRANCE 24 English (FRANCE 24 English, 477,065 views in 25 u)",
+     "French billionaire gets slapped on way into court (Channel 4 News, 195,583 views in 21 u)"
     ]
    }
   ],
   "top_videos": [
    {
+    "id": "k4sl-pJjRmA",
+    "titel": "French billionaire slapped as he arrives for corruption trial",
+    "kanaal": "Guardian News",
+    "views": 3899997,
+    "per_uur": 203505,
+    "uren_oud": 19,
+    "short": true
+   },
+   {
     "id": "laNDDkq0Qwc",
     "titel": "First Trade 8th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
     "kanaal": "Zee Business",
-    "views": 421352,
-    "per_uur": 65677,
-    "uren_oud": 6,
+    "views": 622878,
+    "per_uur": 149086,
+    "uren_oud": 4,
+    "short": false
+   },
+   {
+    "id": "ESIpuAXvQ9k",
+    "titel": "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News & Expert Views | 8th December 2026",
+    "kanaal": "CNBC Awaaz.",
+    "views": 608344,
+    "per_uur": 44407,
+    "uren_oud": 14,
+    "short": false
+   },
+   {
+    "id": "54JlbSzxxMw",
+    "titel": "Ipo ennaku KEBAB venum‼️🤯 #foodiesfindings",
+    "kanaal": "Foodies findings",
+    "views": 43870,
+    "per_uur": 43870,
+    "uren_oud": 1,
+    "short": true
+   },
+   {
+    "id": "gT04oE9qzIw",
+    "titel": "I Accidentally Bought a $9 Million Painting",
+    "kanaal": "ShiftHappensStories",
+    "views": 734046,
+    "per_uur": 43583,
+    "uren_oud": 17,
+    "short": true
+   },
+   {
+    "id": "Br8WxbSM-RA",
+    "titel": "NEW details surface in Ilhan Omar investigation",
+    "kanaal": "Fox Business",
+    "views": 496340,
+    "per_uur": 35047,
+    "uren_oud": 14,
+    "short": false
+   },
+   {
+    "id": "spDjLYkZkSg",
+    "titel": "French billionaire slapped as he arrives in court.",
+    "kanaal": "Brut America",
+    "views": 632641,
+    "per_uur": 29549,
+    "uren_oud": 21,
+    "short": true
+   },
+   {
+    "id": "tuHKGjPh1hg",
+    "titel": "Ladakh Election Results : Ladakh में कांग्रेस ने जीती 51 सीटें और BJP को सिर्फ 20 सीटें मिली #shorts",
+    "kanaal": "ABP NEWS",
+    "views": 1110209,
+    "per_uur": 24064,
+    "uren_oud": 46,
+    "short": true
+   },
+   {
+    "id": "HsnovJlj0rQ",
+    "titel": "First Trade 7th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
+    "kanaal": "Zee Business",
+    "views": 672474,
+    "per_uur": 24042,
+    "uren_oud": 28,
+    "short": false
+   },
+   {
+    "id": "RTbq1vYrvb8",
+    "titel": "Dadhi Ke Liye Shadi Thukra Di! 😱 Phir Farhan Bana Billionaire 💰🔥 #shorts #moralstory",
+    "kanaal": "ANAS VOICE 01",
+    "views": 591029,
+    "per_uur": 21938,
+    "uren_oud": 27,
+    "short": true
+   },
+   {
+    "id": "Z2zbs_j1z_g",
+    "titel": "EMERGENCY UPLOAD: Bitcoin Going To \"Zero\"",
+    "kanaal": "Graham Stephan",
+    "views": 950540,
+    "per_uur": 20383,
+    "uren_oud": 47,
+    "short": false
+   },
+   {
+    "id": "cqeh0PfS8TE",
+    "titel": "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | Brent Crude Oil | 8th December 2026",
+    "kanaal": "CNBC Awaaz.",
+    "views": 46102,
+    "per_uur": 20023,
+    "uren_oud": 2,
+    "short": false
+   },
+   {
+    "id": "FXDf1mCM0TU",
+    "titel": "A Homeless Man Told a Billionaire Her Son Wasn't Hers—10 Minutes Later, a Young Cook Saved Her Life",
+    "kanaal": "Hearthside Drama",
+    "views": 939602,
+    "per_uur": 19671,
+    "uren_oud": 48,
+    "short": false
+   },
+   {
+    "id": "81x4UvoqXZ0",
+    "titel": "French billionaire Vincent Bolloré slapped as he enters court for trial • FRANCE 24 English",
+    "kanaal": "FRANCE 24 English",
+    "views": 477065,
+    "per_uur": 19429,
+    "uren_oud": 25,
+    "short": true
+   },
+   {
+    "id": "E0Mjbm2ua9g",
+    "titel": "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 8 December | Breaking",
+    "kanaal": "ABP NEWS",
+    "views": 306644,
+    "per_uur": 19365,
+    "uren_oud": 16,
     "short": false
    },
    {
     "id": "iJ5Brm81MAs",
     "titel": "Nvidia Stock SINKS After Enron Style Accounting DELAY",
     "kanaal": "Breaking Points",
-    "views": 350264,
-    "per_uur": 25645,
-    "uren_oud": 14,
+    "views": 387847,
+    "per_uur": 18117,
+    "uren_oud": 21,
     "short": false
+   },
+   {
+    "id": "03PcE1IwK9w",
+    "titel": "They're Sacrificing Everything for the AI Bubble",
+    "kanaal": "Casual Finance",
+    "views": 772511,
+    "per_uur": 16469,
+    "uren_oud": 47,
+    "short": false
+   },
+   {
+    "id": "aggT9xD18t8",
+    "titel": "Ladakh Election Results : Congress के सामने BJP तीसरे नंबर पर आई #shorts #ladakh #sonamwangchuk",
+    "kanaal": "ABP NEWS",
+    "views": 712863,
+    "per_uur": 15855,
+    "uren_oud": 45,
+    "short": true
    },
    {
     "id": "sIiB7yNhPK4",
     "titel": "JD Vance & the GOP Civil War, Layoffs Surge 71% & Bitcoin Crashes | PBD #902",
     "kanaal": "PBD Podcast",
-    "views": 327025,
-    "per_uur": 22544,
-    "uren_oud": 15,
+    "views": 344769,
+    "per_uur": 15491,
+    "uren_oud": 22,
     "short": false
+   },
+   {
+    "id": "Cd0uO7gj_MQ",
+    "titel": "A Lonely Billionaire Ate Alone Every Christmas-Until a Little Girl Sat at His Table",
+    "kanaal": "Meeting the Future",
+    "views": 324262,
+    "per_uur": 14789,
+    "uren_oud": 22,
+    "short": false
+   },
+   {
+    "id": "RVAGMrilKYg",
+    "titel": "Ladakh Election Results : Ladakh चुनाव में Congress को मिली बड़ी जीत #shorts #sonamwangchuk #bjp",
+    "kanaal": "ABP NEWS",
+    "views": 590993,
+    "per_uur": 13052,
+    "uren_oud": 45,
+    "short": true
    },
    {
     "id": "WCKuil8DKfw",
     "titel": "Why Nvidia Will Have To Fire Jensen Huang Again",
     "kanaal": "Prof G Markets",
-    "views": 287092,
-    "per_uur": 14980,
-    "uren_oud": 19,
+    "views": 314876,
+    "per_uur": 11699,
+    "uren_oud": 27,
     "short": false
    },
    {
-    "id": "-oHP3qmsHjI",
-    "titel": "My name was announced at the layoff meeting, I closed my laptop and left. 8 minutes later",
-    "kanaal": "KittyTails",
-    "views": 81334,
-    "per_uur": 11104,
-    "uren_oud": 7,
+    "id": "uQLL4t4rHvM",
+    "titel": "🚨 Trump gets economic news he FEARED from Canada!",
+    "kanaal": "Scott MacFarlane Reports",
+    "views": 266584,
+    "per_uur": 11151,
+    "uren_oud": 24,
     "short": false
    },
    {
-    "id": "Zrz7CBE4SXs",
-    "titel": "DON'T QUIT Your Job! Layoffs Are Getting WORSE in 2026",
-    "kanaal": "Zac Rios",
-    "views": 364397,
-    "per_uur": 10081,
-    "uren_oud": 36,
-    "short": false
-   },
-   {
-    "id": "P5-EFqoPidI",
-    "titel": "This AI Dip Is a Buying Opportunity: 5 Stocks to Own",
-    "kanaal": "TheStreet",
-    "views": 130006,
-    "per_uur": 9881,
-    "uren_oud": 13,
-    "short": false
-   },
-   {
-    "id": "2Sooc5Op6C8",
-    "titel": "Fundamentals vs. sentiment: The Committee's Nvidia strategy",
-    "kanaal": "CNBC Television",
-    "views": 106590,
-    "per_uur": 9489,
-    "uren_oud": 11,
-    "short": false
-   },
-   {
-    "id": "JXlpqkisYOY",
-    "titel": "India la ipo itha trending ahm😂❤️ #beingsrivarshan #love #dancevideo #dance #gayusri #dhilruba",
-    "kanaal": "Sri",
-    "views": 367900,
-    "per_uur": 8886,
-    "uren_oud": 41,
+    "id": "S_B4H32Y6sQ",
+    "titel": "Pakistan's $5.6 Billion Mine Project Under Attack - BIG PROBLEM FOR INDIA?",
+    "kanaal": "Prabhjot Speaks",
+    "views": 294135,
+    "per_uur": 10928,
+    "uren_oud": 27,
     "short": true
    },
    {
-    "id": "TRnl6CbdlMQ",
-    "titel": "[속보] 엔비디아 주가 선물 오른 이유는. 코스피도 덩달아 훈풍부나 I 홍장원의 불앤베어",
-    "kanaal": "매경 라이브",
-    "views": 246882,
-    "per_uur": 7100,
-    "uren_oud": 35,
+    "id": "q8XiGNh0Uuo",
+    "titel": "🔴 First Trade Live Updates: Stock Market | Anuj Singhal | US Fed Policy | Brent Crude | CNBC Awaaz",
+    "kanaal": "CNBC Awaaz.",
+    "views": 68072,
+    "per_uur": 10611,
+    "uren_oud": 6,
     "short": false
-   },
-   {
-    "id": "uXQ7SNVyAy8",
-    "titel": "CNBC Today On NVIDIA Stock, SpaceX,  Tesla Stock, Micron Stock",
-    "kanaal": "SEBI Experts",
-    "views": 86713,
-    "per_uur": 6733,
-    "uren_oud": 13,
-    "short": false
-   },
-   {
-    "id": "BLuRzEbXMDM",
-    "titel": "'Job Apocalypse': Tech Industry Layoffs Jump 51%: Indian H-1B Workers at Risk? | Firstpost Live | 4K",
-    "kanaal": "Firstpost",
-    "views": 145850,
-    "per_uur": 6343,
-    "uren_oud": 23,
-    "short": false
-   },
-   {
-    "id": "gu8kFLDxRso",
-    "titel": "Am I Selling Nvidia Stock After it Delays Filing its 10Q Statement? | NVDA Stock Analysis",
-    "kanaal": "Parkev Tatevosian, CFA",
-    "views": 60478,
-    "per_uur": 5336,
-    "uren_oud": 11,
-    "short": false
-   },
-   {
-    "id": "iT8NEAgUwPk",
-    "titel": "🚨 DEMISSÕES EM MASSA NA RIOT: PODE SER O FIM DO CBLOL? MINERVA REAGE E OPINA",
-    "kanaal": "Cortes do Minerva [OFICIAL]",
-    "views": 144078,
-    "per_uur": 4857,
-    "uren_oud": 30,
-    "short": false
-   },
-   {
-    "id": "mcS0smQHxww",
-    "titel": "2027 Layoffs: Think Before You Take any Debt",
-    "kanaal": "codebasics",
-    "views": 83024,
-    "per_uur": 4620,
-    "uren_oud": 18,
-    "short": true
-   },
-   {
-    "id": "psHfLjoyins",
-    "titel": "PRABOWO GIBRAN JANJI 19 JUTA LAPANGAN KERJA FAKTA BANYAK PHK #pragib #prabowo #presidenprabowo",
-    "kanaal": "MAYA TUBE",
-    "views": 91973,
-    "per_uur": 4486,
-    "uren_oud": 21,
-    "short": true
-   },
-   {
-    "id": "3kOTs6eC5EU",
-    "titel": "Nvidia is in SERIOUS Trouble [it just got worse]",
-    "kanaal": "Finance Bureau",
-    "views": 69251,
-    "per_uur": 3687,
-    "uren_oud": 19,
-    "short": false
-   },
-   {
-    "id": "fgu5GLk4zi4",
-    "titel": "NSE TRADING RULES CHANGE | INCRED ₹1,494 CR IPO | ZEE ₹600 CR BUYBACK - DEC 7, MARKET NEWS",
-    "kanaal": "Aism India",
-    "views": 62952,
-    "per_uur": 2563,
-    "uren_oud": 25,
-    "short": true
-   },
-   {
-    "id": "aNUyFoIYoRM",
-    "titel": "Encube Ethicals GMP| Oyo IPO Detail| Monomark Engineering IPO| Gujarat Victory IPO| Swara Baby IPO",
-    "kanaal": "Money9",
-    "views": 57809,
-    "per_uur": 2550,
-    "uren_oud": 23,
-    "short": false
-   },
-   {
-    "id": "S6tAsMqTs3g",
-    "titel": "Jobs Fall, OpenAI Stalls, Nvidia's Report Is Late: What Now? | QPOS Market Pulse, Dec 7 #Shorts",
-    "kanaal": "QPOS",
-    "views": 116620,
-    "per_uur": 2430,
-    "uren_oud": 48,
-    "short": true
-   },
-   {
-    "id": "MBZe-wa06sQ",
-    "titel": "Ena achu ipo?? 🤣😱 | Youth #movie #love #comedy",
-    "kanaal": "Sun NXT Free Movies",
-    "views": 41478,
-    "per_uur": 2416,
-    "uren_oud": 17,
-    "short": true
-   },
-   {
-    "id": "RZzeUJ6F8KM",
-    "titel": "Could Nvidias Filing Trigger a 30% Rally",
-    "kanaal": "Yahoo Finance",
-    "views": 21290,
-    "per_uur": 2323,
-    "uren_oud": 9,
-    "short": false
-   },
-   {
-    "id": "qAvgxwqFWeA",
-    "titel": "Hiệu ứng dây chuyền từ cú lao dốc của cổ phiếu Nvidia | VTV24",
-    "kanaal": "VTV24",
-    "views": 51366,
-    "per_uur": 2318,
-    "uren_oud": 22,
-    "short": false
-   },
-   {
-    "id": "61j7wAtffKA",
-    "titel": "4 BIG US EVENTS THAT COULD MOVE NIFTY THIS WEEK!",
-    "kanaal": "Aism India",
-    "views": 47109,
-    "per_uur": 2212,
-    "uren_oud": 21,
-    "short": true
-   },
-   {
-    "id": "-u-eCcP4mjc",
-    "titel": "RITESH AGARWAL'S OYO IPO FINALLY COMING!!! #information",
-    "kanaal": "Aism India",
-    "views": 34631,
-    "per_uur": 1982,
-    "uren_oud": 17,
-    "short": true
    }
   ],
   "kanalen_zoals_wij": [
@@ -906,79 +841,79 @@
     "id": "Z2zbs_j1z_g",
     "titel": "EMERGENCY UPLOAD: Bitcoin Going To \"Zero\"",
     "kanaal": "Graham Stephan",
-    "views": 919246,
-    "uren_oud": 39,
-    "per_uur": 23641,
-    "keer_gewoon": 18.8,
-    "uitschieter": true
-   },
-   {
-    "id": "vA8_S9J3dKI",
-    "titel": "Cars Got Huge For A Really Dumb Reason",
-    "kanaal": "Logically Answered",
-    "views": 36275,
-    "uren_oud": 10,
-    "per_uur": 3570,
-    "keer_gewoon": 9.9,
+    "views": 950540,
+    "uren_oud": 47,
+    "per_uur": 20383,
+    "keer_gewoon": 16.5,
     "uitschieter": true
    },
    {
     "id": "7jWv2pUEPwU",
     "titel": "I Bought A $12K Home Near Hiroshima, Japan",
     "kanaal": "CNBC Make It",
-    "views": 993451,
-    "uren_oud": 64,
-    "per_uur": 15485,
-    "keer_gewoon": 9.8,
+    "views": 1038998,
+    "uren_oud": 72,
+    "per_uur": 14449,
+    "keer_gewoon": 9.4,
+    "uitschieter": true
+   },
+   {
+    "id": "vA8_S9J3dKI",
+    "titel": "Cars Got Huge For A Really Dumb Reason",
+    "kanaal": "Logically Answered",
+    "views": 57548,
+    "uren_oud": 18,
+    "per_uur": 3213,
+    "keer_gewoon": 9.1,
     "uitschieter": true
    },
    {
     "id": "T0RtxzsT9j8",
     "titel": "Japan's $63 Billion Plan to Hide Inflation",
     "kanaal": "Economics Explained",
-    "views": 462263,
-    "uren_oud": 88,
-    "per_uur": 5266,
-    "keer_gewoon": 5.6,
+    "views": 472183,
+    "uren_oud": 96,
+    "per_uur": 4942,
+    "keer_gewoon": 5.3,
     "uitschieter": true
    },
    {
     "id": "1oST4qkZCZQ",
     "titel": "When You Burn Through $2.7 Billion...The Collapse of CharacterAI",
     "kanaal": "Logically Answered",
-    "views": 151335,
-    "uren_oud": 83,
-    "per_uur": 1820,
-    "keer_gewoon": 5.1,
+    "views": 153643,
+    "uren_oud": 91,
+    "per_uur": 1690,
+    "keer_gewoon": 4.8,
     "uitschieter": true
    },
    {
     "id": "eL4JATet7x4",
     "titel": "The Autism-Therapy Company That Billed $30K for 70 Minutes | WSJ",
     "kanaal": "The Wall Street Journal",
-    "views": 61086,
-    "uren_oud": 18,
-    "per_uur": 3364,
-    "keer_gewoon": 4.5,
+    "views": 71808,
+    "uren_oud": 26,
+    "per_uur": 2771,
+    "keer_gewoon": 3.8,
     "uitschieter": true
    },
    {
     "id": "UCrXtuFJh1A",
     "titel": "The Hidden Risks Of A Stock Market That Never Closes",
     "kanaal": "CNBC",
-    "views": 96564,
-    "uren_oud": 16,
-    "per_uur": 5973,
-    "keer_gewoon": 2.6,
+    "views": 116861,
+    "uren_oud": 24,
+    "per_uur": 4886,
+    "keer_gewoon": 2.2,
     "uitschieter": true
    },
    {
     "id": "ssUZt1-YgQY",
     "titel": "Why Russia Wants to Cut Kyiv in Two | WSJ",
     "kanaal": "The Wall Street Journal",
-    "views": 220856,
-    "uren_oud": 132,
-    "per_uur": 1677,
+    "views": 222996,
+    "uren_oud": 139,
+    "per_uur": 1599,
     "keer_gewoon": 2.2,
     "uitschieter": true
    },
@@ -986,9 +921,9 @@
     "id": "21c-okOvav8",
     "titel": "Airbnb Hosts Are (Finally) Getting What They Deserve...",
     "kanaal": "Logically Answered",
-    "views": 109502,
-    "uren_oud": 160,
-    "per_uur": 686,
+    "views": 110336,
+    "uren_oud": 167,
+    "per_uur": 659,
     "keer_gewoon": 1.9,
     "uitschieter": false
    },
@@ -996,39 +931,39 @@
     "id": "Zzcr9IICcc0",
     "titel": "Firing the CEO of Nvidia Again | 10Q Scandal",
     "kanaal": "Meet Kevin",
-    "views": 168438,
-    "uren_oud": 81,
-    "per_uur": 2083,
-    "keer_gewoon": 1.9,
-    "uitschieter": false
-   },
-   {
-    "id": "C5YY9jr2gv0",
-    "titel": "The Economy JUST Sh*t its Pants.",
-    "kanaal": "Meet Kevin",
-    "views": 164437,
+    "views": 169735,
     "uren_oud": 89,
-    "per_uur": 1845,
-    "keer_gewoon": 1.7,
+    "per_uur": 1916,
+    "keer_gewoon": 1.9,
     "uitschieter": false
    },
    {
     "id": "EkH78V3b4tU",
     "titel": "NSA *JUST* Warned: Banks & Crypto are Screwed [Cryptography Breach]",
     "kanaal": "Meet Kevin",
-    "views": 203059,
-    "uren_oud": 109,
-    "per_uur": 1871,
+    "views": 203286,
+    "uren_oud": 116,
+    "per_uur": 1749,
     "keer_gewoon": 1.7,
+    "uitschieter": false
+   },
+   {
+    "id": "C5YY9jr2gv0",
+    "titel": "The Economy JUST Sh*t its Pants.",
+    "kanaal": "Meet Kevin",
+    "views": 164759,
+    "uren_oud": 97,
+    "per_uur": 1701,
+    "keer_gewoon": 1.6,
     "uitschieter": false
    },
    {
     "id": "RofloZ7-vqM",
     "titel": "Jensen Screwed Us.",
     "kanaal": "Meet Kevin",
-    "views": 171280,
-    "uren_oud": 133,
-    "per_uur": 1285,
+    "views": 171331,
+    "uren_oud": 141,
+    "per_uur": 1215,
     "keer_gewoon": 1.2,
     "uitschieter": false
    },
@@ -1036,9 +971,9 @@
     "id": "zzBBWzF1LVs",
     "titel": "We need to Talk about Tesla (and SpaceX).",
     "kanaal": "Meet Kevin",
-    "views": 110525,
-    "uren_oud": 99,
-    "per_uur": 1115,
+    "views": 110908,
+    "uren_oud": 107,
+    "per_uur": 1037,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -1046,9 +981,9 @@
     "id": "KTWsGgTx93c",
     "titel": "I'm SHOCKED by the Jensen Congressional Hearing.",
     "kanaal": "Meet Kevin",
-    "views": 115806,
-    "uren_oud": 105,
-    "per_uur": 1108,
+    "views": 115925,
+    "uren_oud": 112,
+    "per_uur": 1032,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -1056,9 +991,9 @@
     "id": "rhFseaMGK5k",
     "titel": "What I Saw Inside Warren Buffett’s World in Omaha",
     "kanaal": "The Wall Street Journal",
-    "views": 10835,
-    "uren_oud": 16,
-    "per_uur": 664,
+    "views": 14991,
+    "uren_oud": 24,
+    "per_uur": 623,
     "keer_gewoon": 0.9,
     "uitschieter": false
    },
@@ -1066,19 +1001,9 @@
     "id": "orstkXlS7dg",
     "titel": "wtf is happening",
     "kanaal": "Meet Kevin",
-    "views": 74456,
-    "uren_oud": 82,
-    "per_uur": 908,
-    "keer_gewoon": 0.8,
-    "uitschieter": false
-   },
-   {
-    "id": "UCoZt1sCgjA",
-    "titel": "The First Domino *JUST* Fell.",
-    "kanaal": "Meet Kevin",
-    "views": 144960,
-    "uren_oud": 161,
-    "per_uur": 898,
+    "views": 74723,
+    "uren_oud": 90,
+    "per_uur": 832,
     "keer_gewoon": 0.8,
     "uitschieter": false
    },
@@ -1086,9 +1011,9 @@
     "id": "EEy0N9HwZgo",
     "titel": "Jensen Testifies.",
     "kanaal": "Meet Kevin",
-    "views": 85236,
-    "uren_oud": 108,
-    "per_uur": 786,
+    "views": 85319,
+    "uren_oud": 116,
+    "per_uur": 734,
     "keer_gewoon": 0.7,
     "uitschieter": false
    },
@@ -1096,19 +1021,19 @@
     "id": "TGFUb6w1hCo",
     "titel": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most?",
     "kanaal": "CNBC",
-    "views": 69808,
-    "uren_oud": 64,
-    "per_uur": 1088,
-    "keer_gewoon": 0.5,
+    "views": 71329,
+    "uren_oud": 72,
+    "per_uur": 992,
+    "keer_gewoon": 0.4,
     "uitschieter": false
    },
    {
     "id": "wLjIgUSuHrI",
     "titel": "The Stock Market & Jensen.",
     "kanaal": "Meet Kevin",
-    "views": 53786,
-    "uren_oud": 135,
-    "per_uur": 399,
+    "views": 53857,
+    "uren_oud": 142,
+    "per_uur": 378,
     "keer_gewoon": 0.4,
     "uitschieter": false
    },
@@ -1116,9 +1041,9 @@
     "id": "BWfcEVgggfc",
     "titel": "Santa Green & Marvell Earnings",
     "kanaal": "Meet Kevin",
-    "views": 49804,
-    "uren_oud": 154,
-    "per_uur": 324,
+    "views": 49841,
+    "uren_oud": 161,
+    "per_uur": 309,
     "keer_gewoon": 0.3,
     "uitschieter": false
    }
@@ -1893,7 +1818,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 15:33)"
+   "tekst": "draait nu (2026-12-08 16:03)"
   },
   {
    "naam": "Git",
@@ -1923,7 +1848,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 15:18: alles klopt"
+   "tekst": "laatste ronde 15:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1940,8 +1865,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 15:33",
-   "volgende": "2026-12-08 16:03"
+   "laatst": "2026-12-08 16:03",
+   "volgende": "2026-12-08 16:33"
   },
   "hype": {
    "aan": true,
@@ -1955,8 +1880,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 15:18",
-   "volgende": "2026-12-08 15:48"
+   "laatst": "2026-12-08 15:48",
+   "volgende": "2026-12-08 16:18"
   },
   "titels": {
    "aan": true,
@@ -2004,7 +1929,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 138,
+    "views": 133,
     "verwerkt": "processed"
    },
    {
@@ -2471,12 +2396,12 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-08 15:33",
+   "tijd": "2026-12-08 16:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 15:33",
+   "tijd": "2026-12-08 16:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4661,12 +4586,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 15:34",
+  "bijgewerkt": "2026-12-08 16:03",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 1597932,
-    "week": 263464392,
+    "week": 262027341,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
@@ -4674,12 +4599,12 @@
      "Thu 03-12": 39098058,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897,
-     "Tue 01-12": 20796010,
+     "Tue 01-12": 19358959,
      "Tue 08-12": 4267596
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27306,
+    "stap_kost": 27350,
     "naam": "hoofd",
     "week_reset": ""
    },
@@ -4696,7 +4621,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26974,
+    "stap_kost": 26926,
     "naam": "oud",
     "week_reset": ""
    }
