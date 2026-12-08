@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 22:03",
+ "bijgewerkt": "2026-12-08 22:33",
  "kanalen": {
   "weken": [
    {
@@ -1835,20 +1835,13 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "",
+    "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
+    "map": "kerst-loopgraven-1914",
+    "detail": "Beelden maken · 92%",
     "soort": "nu"
    }
   ],
-  "daarna": [
-   {
-    "wanneer": "na Blackbeard",
-    "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
-    "map": "kerst-loopgraven-1914",
-    "detail": "keten maakt de video voor zo 20-12 21:00"
-   }
-  ],
+  "daarna": [],
   "publicaties": [
    {
     "datum": "2026-12-10",
@@ -2101,7 +2094,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "22 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "18 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2116,7 +2109,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 22:03)"
+   "tekst": "draait nu (2026-12-08 22:33)"
   },
   {
    "naam": "Git",
@@ -2145,8 +2138,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": false,
-   "tekst": "laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen"
+   "ok": true,
+   "tekst": "laatste ronde 22:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2163,8 +2156,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 22:03",
-   "volgende": "2026-12-08 22:33"
+   "laatst": "2026-12-08 22:33",
+   "volgende": "2026-12-08 23:03"
   },
   "hype": {
    "aan": true,
@@ -2173,13 +2166,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-08 21:10",
-   "volgende": "2026-12-08 22:10"
+   "laatst": "2026-12-08 22:10",
+   "volgende": "2026-12-08 23:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 21:48",
-   "volgende": "2026-12-08 22:18"
+   "laatst": "2026-12-08 22:18",
+   "volgende": "2026-12-08 22:48"
   },
   "titels": {
    "aan": true,
@@ -2236,7 +2229,7 @@
     "duur": "1:57:49",
     "privacy": "public",
     "publiceer": "2026-11-28T20:00:31Z",
-    "views": 125,
+    "views": 126,
     "verwerkt": "processed"
    },
    {
@@ -2486,12 +2479,12 @@
   "geplande": 2,
   "runs": {
    "goed": 3,
-   "totaal": 20,
-   "procent": 15
+   "totaal": 18,
+   "procent": 17
   },
-  "fouten": 4,
+  "fouten": 3,
   "zelfcontrole": {
-   "goed": 10,
+   "goed": 11,
    "totaal": 14
   }
  },
@@ -2504,23 +2497,45 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": -1,
+ "stap": 2,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": -1,
-  "stapnaam": "",
-  "voortgang": null,
-  "detail": "",
-  "taken": [],
+  "map": "kerst-loopgraven-1914",
+  "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
+  "datum": "2026-12-20",
+  "thumb": "",
+  "stap": 2,
+  "stapnaam": "Beelden maken",
+  "voortgang": 92,
+  "detail": "82 van 89 beelden",
+  "taken": [
+   "routine zonder Claude",
+   "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stem inspreken (OmniVoice)",
+   "beelden maken (ComfyUI)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "routine zonder Claude",
+   "stap": 0
+  },
+  {
+   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stap": 2
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  },
+  {
+   "naam": "beelden maken (ComfyUI)",
+   "stap": 2
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 4636,
+  "bezig_procent": 3,
+  "geheugen_mb": 4056,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2607,30 +2622,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-08 04:27",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-08 04:27",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-08 04:35",
-   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-08 04:36",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-08 04:37",
    "tekst": "bewaker: keten gestart voor troje",
    "fout": false,
@@ -2689,27 +2680,46 @@
    "tekst": "(verbruik-wachter, account oud, terminal): niets uitgesteld vandaag. Open: tiktok-blackswan + tiktok-towns; Chrome van OUD = 1 browser (@marketdoodle), account NIEUW week 100% -> niet geplaatst, 1 ntf",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-08 22:10",
+   "tekst": "bewaker: keten gestart voor kerst-loopgraven-1914",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-08 22:10",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken voor 2026-12-20 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-08 22:18",
+   "tekst": "sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-08 22:18",
+   "tekst": "sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arch",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 22:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 22 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-08 22:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 18 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 22:03",
+   "tijd": "2026-12-08 22:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 22:03",
+   "tijd": "2026-12-08 22:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
-   "fout": true
-  },
-  {
-   "tijd": "2026-12-08 22:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -3554,7 +3564,7 @@
    "datum": "2026-12-20",
    "reserve": false,
    "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
-   "status": "bezig (2026-12-06, routine-lokaal)",
+   "status": "bezig (2026-12-08, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "oorlog",
@@ -3562,11 +3572,11 @@
    "stappen": [
     true,
     false,
-    true,
+    false,
     false,
     false
    ],
-   "gereed": 40,
+   "gereed": 20,
    "thumb": ""
   },
   {
@@ -4893,7 +4903,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 22:05",
+  "bijgewerkt": "2026-12-08 22:38",
   "accounts": [
    {
     "account": "hoofd",
@@ -4911,24 +4921,24 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23042,
+    "stap_kost": 23082,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 3959785,
-    "week": 32508030,
+    "5uur": 3312620,
+    "week": 32677401,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
-     "Tue 08-12": 15775369,
+     "Tue 08-12": 15944740,
      "Sun 06-12": 590994
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24305,
+    "stap_kost": 24244,
     "naam": "oud",
     "week_reset": ""
    }
