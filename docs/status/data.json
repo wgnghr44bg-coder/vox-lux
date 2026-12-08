@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 03:33",
+ "bijgewerkt": "2026-12-08 04:03",
  "kanalen": {
   "weken": [
    {
@@ -1860,27 +1860,21 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "Video bouwen",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
+    "detail": "Controles",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Blackbeard",
+    "wanneer": "na Troje",
     "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
     "map": "londen-kerst-1843",
     "detail": "keten maakt de video voor zo 13-12 21:00"
    },
    {
     "wanneer": "na Londen",
-    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-    "map": "troje",
-    "detail": "keten maakt de video voor do 17-12 21:00"
-   },
-   {
-    "wanneer": "na Troje",
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
     "detail": "keten maakt de video voor zo 20-12 21:00"
@@ -2125,7 +2119,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "38 GB vrij"
+   "tekst": "35 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2140,7 +2134,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-08 03:33)"
+   "tekst": "draait nu (2026-12-08 04:03)"
   },
   {
    "naam": "Git",
@@ -2170,7 +2164,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 03:18: alles klopt"
+   "tekst": "laatste ronde 03:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2187,8 +2181,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-08 03:33",
-   "volgende": "2026-12-08 04:03"
+   "laatst": "2026-12-08 04:03",
+   "volgende": "2026-12-08 04:33"
   },
   "hype": {
    "aan": true,
@@ -2202,8 +2196,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-08 03:18",
-   "volgende": "2026-12-08 03:48"
+   "laatst": "2026-12-08 03:48",
+   "volgende": "2026-12-08 04:18"
   },
   "titels": {
    "aan": true,
@@ -2523,23 +2517,26 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": 5,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
+  "map": "troje",
+  "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+  "datum": "2026-12-17",
+  "thumb": "thumbs/troje.jpg",
+  "stap": 5,
+  "stapnaam": "Controles",
   "voortgang": null,
-  "detail": "bezig",
+  "detail": "",
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "16mm-look",
+   "kwaliteitscontrole",
    "video samenvoegen (ffmpeg)"
   ],
-  "eind": null
+  "eind": {
+   "klaar": "2026-12-08 04:09",
+   "youtube": "2026-12-08 04:29"
+  }
  },
  "nu_bezig": [
   {
@@ -2551,8 +2548,8 @@
    "stap": 4
   },
   {
-   "naam": "16mm-look",
-   "stap": 4
+   "naam": "kwaliteitscontrole",
+   "stap": 5
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
@@ -2560,7 +2557,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 24,
+  "bezig_procent": 25,
   "geheugen_mb": 838,
   "totaal_mb": 8192
  },
@@ -2734,12 +2731,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-08 03:33",
+   "tijd": "2026-12-08 04:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-08 03:33",
+   "tijd": "2026-12-08 04:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -5218,18 +5215,18 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-08 03:36",
+  "bijgewerkt": "2026-12-08 04:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1779454,
-    "week": 280947177,
+    "5uur": 1468686,
+    "week": 280287168,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 03-12": 39098058,
-     "Tue 01-12": 42546392,
+     "Tue 01-12": 41886383,
      "Fri 04-12": 40783719,
      "Wed 02-12": 26478897
     },
@@ -5241,7 +5238,7 @@
    },
    {
     "account": "oud",
-    "5uur": 613632,
+    "5uur": 396393,
     "week": 16732661,
     "per_dag": {
      "Mon 07-12": 16141666,
