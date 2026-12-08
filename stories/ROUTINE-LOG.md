@@ -719,3 +719,12 @@ ValueError: empty separator)
 - 2026-12-08 04:27 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
 - 2026-12-08 04:35 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
 - 2026-12-08 04:36 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
+- 2026-12-08 04:37 bewaker: keten gestart voor troje
+- 2026-12-08 04:37 routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)
+- 2026-12-08 04:42 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
+- 2026-12-08 08:00 nieuwswacht: GROOT Tesla (2026-12-08) LANG: SpaceX and Tesla terminate merger talks after valuation clash -> BlackswanVault: Short + lange video? (eigenaar beslist)
+- 2026-12-08 08:00 nieuwswacht: GROOT Tesla (2026-12-08) LANG: SpaceX and Tesla terminate merger talks after valuation clash -> BlackswanVault: Short + lange video? (eigenaar beslist)
+
+- 2026-12-08 YouTube-hype: tesla (STERK: YouTube + nieuws, 3 kanalen, 8723 views/uur). BlackswanVault: video waard?
+- 2026-12-08 09:25 hype-wachter: SEINTJE TITEL dansplaag-1518 (2027-01-10): 'Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep' -> voorstel 'The Dancing Plague of Strasbourg, 1518 | History for Sleep' (bevat bekende naam, plaats en jaar; belooft inhoud direct)
+- 2026-12-08 14:56 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
