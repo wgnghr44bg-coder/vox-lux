@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-09 11:33",
+ "bijgewerkt": "2026-12-09 12:03",
  "kanalen": {
   "weken": [
    {
@@ -171,77 +171,77 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-06 12:00",
+  "bijgewerkt": "2026-12-09 12:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": -1.5,
+    "pct": 0.5,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": -2.4,
+    "pct": 0.8,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": -0.8,
+    "pct": 0.6,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": -7.8,
+    "pct": -0.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.3,
+    "pct": 1.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -3.7,
+    "pct": 4.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -2.2,
+    "pct": -1.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": -1.6,
+    "pct": 1.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": -0.3,
+    "pct": 1.5,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": -3.3,
+    "pct": -0.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": -7.8,
+    "pct": 0.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 1.3,
+    "pct": 0.2,
     "groot": false,
     "grens": 6
    },
@@ -253,19 +253,19 @@
    },
    {
     "naam": "Walmart",
-    "pct": 0.6,
+    "pct": 0.5,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": 4.4,
+    "pct": 2.5,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": -1.4,
+    "pct": -0.5,
     "groot": false,
     "grens": 7
    },
@@ -278,26 +278,32 @@
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Nvidia",
-    "punten": 3,
+    "onderwerp": "Tesla",
+    "punten": 6,
     "bronnen": [
-     "CNBC"
+     "MarketWatch",
+     "NYT"
     ],
     "wat": [
-     "record"
+     "overname/deal"
     ],
     "koppen": [
      {
-      "titel": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
+      "titel": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories"
+     },
+     {
+      "titel": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+      "bron": "NYT",
+      "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
      }
     ],
     "groot": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 60
+  "aantal_koppen": 87
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-06 08:10",
@@ -1937,7 +1943,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-09 11:33)"
+   "tekst": "draait nu (2026-12-09 12:03)"
   },
   {
    "naam": "Git",
@@ -1967,7 +1973,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 11:18: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 11:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1984,8 +1990,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-09 11:33",
-   "volgende": "2026-12-09 12:03"
+   "laatst": "2026-12-09 12:03",
+   "volgende": "2026-12-09 12:33"
   },
   "hype": {
    "aan": true,
@@ -1999,8 +2005,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-09 11:18",
-   "volgende": "2026-12-09 11:48"
+   "laatst": "2026-12-09 11:48",
+   "volgende": "2026-12-09 12:18"
   },
   "titels": {
    "aan": true,
@@ -2302,10 +2308,10 @@
   "geplande": 2,
   "runs": {
    "goed": 3,
-   "totaal": 19,
-   "procent": 16
+   "totaal": 20,
+   "procent": 15
   },
-  "fouten": 4,
+  "fouten": 5,
   "zelfcontrole": {
    "goed": 10,
    "totaal": 14
@@ -2424,12 +2430,6 @@
  "logboek": [
   {
    "tijd": "2026-12-08 04:27",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-08 04:27",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
    "fout": false,
    "klaar": false
@@ -2505,27 +2505,39 @@
    "tekst": "(verbruik-wachter, account oud, terminal): niets uitgesteld vandaag. Open: tiktok-blackswan + tiktok-towns; Chrome van OUD = 1 browser (@marketdoodle), account NIEUW week 100% -> niet geplaatst, 1 ntf",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-09 11:48",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arc",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-09 11:33",
+   "tijd": "2026-12-09 11:48",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arc",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-09 12:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 19 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-09 11:33",
+   "tijd": "2026-12-09 12:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-09 11:33",
+   "tijd": "2026-12-09 12:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-09 11:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 11:18: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-09 12:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 11:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4662,19 +4674,19 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-09 11:35",
+  "bijgewerkt": "2026-12-09 12:04",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 7461311,
-    "week": 246332863,
+    "week": 244796565,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 03-12": 39098058,
      "Fri 04-12": 40783719,
-     "Wed 02-12": 18857160,
+     "Wed 02-12": 17320862,
      "Tue 08-12": 8092504,
      "Wed 09-12": 7461311
     },
@@ -4686,19 +4698,19 @@
    },
    {
     "account": "oud",
-    "5uur": 635112,
-    "week": 33816582,
+    "5uur": 807695,
+    "week": 33989164,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Tue 08-12": 16448808,
      "Sun 06-12": 590994,
-     "Wed 09-12": 635112
+     "Wed 09-12": 807695
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23084,
+    "stap_kost": 23106,
     "naam": "oud",
     "week_reset": ""
    }
