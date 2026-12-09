@@ -732,3 +732,13 @@ ValueError: empty separator)
 - 2026-12-08 17:18 sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)
 
 - 2026-12-08 18:00 (verbruik-wachter, account oud, terminal): niets uitgesteld vandaag. Open: tiktok-blackswan + tiktok-towns; Chrome van OUD = 1 browser (@marketdoodle), account NIEUW week 100% -> niet geplaatst, 1 ntfy aan eigenaar. Overdrachten blijven open.
+- 2026-12-09 11:48 sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-09 20:00 nieuwswacht: GROOT Inflatie (2026-12-09): These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know. -> BlackswanVault: Short? (eigenaar beslist)
+- 2026-12-09 22:10 bewaker: keten gestart voor londen-kerst-1843
+- 2026-12-09 22:10 routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)
+- 2026-12-09 22:16 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)
+- 2026-12-09 22:16 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
+- 2026-12-09 22:20 sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
+- 2026-12-09 22:20 sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-09 22:23 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
+- 2026-12-09 22:25 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
