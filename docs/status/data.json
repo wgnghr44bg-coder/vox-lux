@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-09 23:33",
+ "bijgewerkt": "2026-12-10 00:03",
  "kanalen": {
   "weken": [
    {
@@ -79,7 +79,7 @@
         "datum": "2026-12-10",
         "tijd": "21:00",
         "titel": "Captain Scott's Expedition to the South Pole, 1911",
-        "stand": "gepland",
+        "stand": "online",
         "youtube": "9MScU0VBy30"
        }
       ]
@@ -1878,6 +1878,12 @@
   "daarna": [
    {
     "wanneer": "na Blackbeard",
+    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "detail": "keten maakt de video voor zo 13-12 21:00"
+   },
+   {
+    "wanneer": "na Londen",
     "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
     "map": "troje",
     "detail": "keten maakt de video voor do 17-12 21:00"
@@ -1887,6 +1893,12 @@
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
     "detail": "keten maakt de video voor zo 20-12 21:00"
+   },
+   {
+    "wanneer": "na Kerst",
+    "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
+    "map": "bethlehem",
+    "detail": "keten maakt de video voor do 24-12 21:00"
    }
   ],
   "publicaties": [
@@ -1895,7 +1907,7 @@
     "dag": "do",
     "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
     "map": "scott-antarctica-1912",
-    "stand": "staat klaar op YouTube",
+    "stand": "online",
     "kleur": "goed"
    },
    {
@@ -1961,6 +1973,14 @@
     "map": "gettysburg-1863",
     "stand": "staat klaar op YouTube",
     "kleur": "goed"
+   },
+   {
+    "datum": "2026-12-31",
+    "dag": "do",
+    "titel": "A Winter in a Medieval Village, 1300 | History for Sleep",
+    "map": "boeren-winter-1300",
+    "stand": "wordt nu gemaakt",
+    "kleur": "nu"
    }
   ],
   "routine_aan": false
@@ -2156,7 +2176,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-09 23:33)"
+   "tekst": "draait nu (2026-12-10 00:03)"
   },
   {
    "naam": "Git",
@@ -2186,7 +2206,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:18: alles klopt"
+   "tekst": "laatste ronde 23:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2203,8 +2223,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-09 23:33",
-   "volgende": "2026-12-10 00:03"
+   "laatst": "2026-12-10 00:03",
+   "volgende": "2026-12-10 00:33"
   },
   "hype": {
    "aan": true,
@@ -2218,8 +2238,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-09 23:18",
-   "volgende": "2026-12-09 23:48"
+   "laatst": "2026-12-09 23:48",
+   "volgende": "2026-12-10 00:18"
   },
   "titels": {
    "aan": true,
@@ -2233,13 +2253,13 @@
   "views_totaal": 4864,
   "video_aantal": 20,
   "week": {
-   "views": 310,
-   "uren": 55,
-   "abonnees": 1
+   "views": 258,
+   "uren": 51,
+   "abonnees": 0
   },
   "vorige_week": {
-   "views": 902,
-   "uren": 172,
+   "views": 808,
+   "uren": 157,
    "abonnees": 4
   },
   "recent": [
@@ -2335,11 +2355,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-11",
-    "views": 118,
-    "abonnees": 1
-   },
    {
     "dag": "2026-11-12",
     "views": 142,
@@ -2472,14 +2487,14 @@
    }
   ],
   "maand": {
-   "views": 2405,
-   "uren": 515,
-   "abonnees": 14
+   "views": 2287,
+   "uren": 468,
+   "abonnees": 13
   },
   "vorige_maand": {
-   "views": 2163,
-   "uren": 499,
-   "abonnees": 7
+   "views": 2291,
+   "uren": 545,
+   "abonnees": 9
   },
   "jaar": {
    "views": 5481,
@@ -2491,8 +2506,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1606,
-    "uren": 322
+    "views": 1507,
+    "uren": 281
    },
    {
     "id": "KU6eoe5vy-U",
@@ -2516,18 +2531,18 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 16.7,
-   "tempo_abonnees_per_dag": 0.5,
-   "datum_uren": "2027-06-05",
-   "datum_abonnees": "2032-04-08"
+   "tempo_uren_per_dag": 15.1,
+   "tempo_abonnees_per_dag": 0.46,
+   "datum_uren": "2027-06-26",
+   "datum_abonnees": "2032-09-05"
   }
  },
  "kpi": {
   "geplande": 2,
   "runs": {
-   "goed": 3,
-   "totaal": 17,
-   "procent": 18
+   "goed": 2,
+   "totaal": 15,
+   "procent": 13
   },
   "fouten": 3,
   "zelfcontrole": {
@@ -2582,7 +2597,7 @@
  ],
  "videokaart": {
   "bezig_procent": 6,
-  "geheugen_mb": 771,
+  "geheugen_mb": 744,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2625,16 +2640,10 @@
  "gpu_slot": false,
  "week": [
   {
-   "datum": "2026-12-09",
-   "plek": false,
-   "video": "",
-   "soort": ""
-  },
-  {
    "datum": "2026-12-10",
    "plek": false,
    "video": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-   "soort": "gepland"
+   "soort": "online"
   },
   {
    "datum": "2026-12-11",
@@ -2662,6 +2671,12 @@
   },
   {
    "datum": "2026-12-15",
+   "plek": false,
+   "video": "",
+   "soort": ""
+  },
+  {
+   "datum": "2026-12-16",
    "plek": false,
    "video": "",
    "soort": ""
@@ -2755,17 +2770,17 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-09 23:33",
+   "tijd": "2026-12-10 00:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 26 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-09 23:33",
+   "tijd": "2026-12-10 00:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-09 23:33",
+   "tijd": "2026-12-10 00:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4133,7 +4148,7 @@
    "reserve": false,
    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
    "status": "klaar",
-   "soort": "gepland",
+   "soort": "online",
    "id": "9MScU0VBy30",
    "afspeellijst": "reis",
    "opening": "scène",
@@ -4903,12 +4918,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-09 23:35",
+  "bijgewerkt": "2026-12-10 00:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 969353,
-    "week": 229949150,
+    "5uur": 1163052,
+    "week": 230142849,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
@@ -4916,29 +4931,30 @@
      "Thu 03-12": 39098058,
      "Fri 04-12": 40783719,
      "Wed 09-12": 9934758,
-     "Tue 08-12": 8092504
+     "Tue 08-12": 8092504,
+     "Thu 10-12": 193700
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26564,
+    "stap_kost": 26654,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1777942,
-    "week": 39013608,
+    "5uur": 1884065,
+    "week": 39207926,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Tue 08-12": 16448808,
      "Sun 06-12": 590994,
-     "Wed 09-12": 5832139
+     "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 20622,
+    "stap_kost": 20781,
     "naam": "oud",
     "week_reset": ""
    }
