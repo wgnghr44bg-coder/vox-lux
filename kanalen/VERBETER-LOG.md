@@ -2,6 +2,11 @@
 
 De regisseur zet hier elke wissel (oud -> nieuw, reden, Studio-advies) en na 48 uur of het hielp. Nieuwste bovenaan.
 
+## 2026-12-09 (regisseur, account oud)
+- Geen nieuwe aanpassingen: de zwakke video's (Doodle lang X2XBgv2z2zY, Odd Towns zee2 _Y2Zvp2-91E) zijn al 1 keer aangepast (max 1x).
+- **Na ±24 u:** Doodle X2XBgv2z2zY (titel 8 dec + thumbnail 8 dec) nog 8 weergaven: tot nu toe hielp het niet (48 u-oordeel morgen).
+- **Let op:** Odd Towns 'I disappear when I stop moving' (8d0QB3S6gzA) NIET hernoemd en toch van 5 (39 u) naar 1.185 (65 u). Shorts kunnen laat opstarten: oordeel pas na ±72 u en niets overhaast hernoemen.
+
 ## 2026-12-08 (regisseur, account oud, Ask Studio)
 - **Aanvulling tweede run (app, 08:00-08:45):** Market Doodle X2XBgv2z2zY kreeg ook een **nieuwe thumbnail**: zelfde scène, kop "EVERYONE: $5,000" → **"SAME PAY?!"** (2 woorden, Studio 7 dec; `kanalen/marketdoodle/video-salaris/thumbnail-verbeter-8dec.jpg`). Titel was al gewisseld. Odd Little Towns **_Y2Zvp2-91E** (zee2, 3 weergaven na 63 u): "In this town, looking at the sea floods the town" → **"Why nobody in this town looks at the sea"** (alleen titel; mysterie i.p.v. de regel voorlezen; Studio 8 dec: flops legden de regel uit zonder mysterie of tegenstander). Na 48 u nakijken.
 - **BlackswanVault, lang hWJ2GWivBrA** (5 weergaven na 39 u): "Buffett's Gone. One Man Now Controls $350 Billion" → **"Buffett Left a $350 Billion Cash Pile. Now What?"** (alleen titel; thumbnail "$350B HIS CALL NOW" laten staan, die noemt het bedrag al). Studio: 69% bekeken (kanaal ±35%), dus de video is goed; probleem = klik (CTR 2,14% op 140 vertoningen) en 5 dagen na het nieuws; "One Man" geeft geen urgentie, het geldbedrag wel. Na 48 u nakijken.

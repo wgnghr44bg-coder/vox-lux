@@ -51,6 +51,7 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 - **Tijd:** advies di/do 20:00 staat klaar als volgend experiment (nu één ding tegelijk).
 
 ## Vaste lessen
+- **(Ask Studio 9 dec) Het GEVOLG zelf in zin 1, niet pas na 6 s.** Fortnite-short: 83,4% bekeken maar maar 61,4% bleef kijken (GTA 83,2%, batterij 73,4%), omdat pas na 6 s bleek dat ik als banaan vastzat. Opbouw (snelle start, oneerlijke momenten, schurk onthuld, keuze 'free me or trap him') wel houden.
 - **(Ask Studio 8 dec, regisseur) Winnaar-formule = ik-probleem + tegenstander + mysterie.** Batterij-short: 1.266 in 11 u, 73,4% bleef kijken, 81,5% bekeken. Hij opent met een raadsel (waarom is mijn batterij altijd leeg?) en lost het op met een tegenstander (Polly). Zee en stilstaan legden de regel meteen uit, zonder mysterie of menselijk conflict. Elke Short: de verteller heeft een eigen probleem, er is iemand die het erger maakt, en het slot is een gespannen keuze van de verteller.
 - **(Studio 8 dec) 20:00 elke dag, nooit 17:00; eindig met een gespannen keuze, geen grap.** Alle Shorts om 20:00 CET: 1.200-13.000 views; alle om 17:00: onder 15. 'I disappear when I stop moving' (5 views/39 u): ik-titel maar 3e-persoon-script (Leo), en een grap-einde ('Yes, I won') i.p.v. een spannende keuze ('Run or press start?'). Eerste zin moet ook het GEVOLG van de regel noemen (batterij: 'when it hits zero, you fall asleep right where you are').
 - **(Studio 7 dec) Ik-vorm wint, derde persoon "Leo" verliest.** GTA/crush (ik): 13.016 / 1.253 views; zee en stilstaan (Leo, 3e persoon, weekend 17:00): 2-3 views.
@@ -92,6 +93,7 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 Let op: er bestaat al een klein kanaal "The Block Towns" ("In This World, EVERYTHING Is SQUISHY", 338k). Blijf herkenbaar met onze eigen verteller Leo, de teller boven de hoofden en de verborgen hint.
 
 ## Volgende onderwerpen (Studio)
+**Regisseur 9 dec (Ask Studio):** 1) ~~In this town, my Minecraft hunger bar is real~~ (dagplan 9 dec 20:00); 2) In this town, my Spotify Wrapped plays out loud wherever I walk (sterke tweede, hype); 3-4) regendruppel-loterij en sneeuwpop zwakker (te 'whimsical', geen game/tech-haak).
 **Regisseur 1 dec (Ask Studio):** 1) ~~crush bij in slaap vallen~~ gepland wo 2 dec; 2) In this town, when it rains, every raindrop is a lottery ticket (goede tweede); 3) In this town, every streetlamp whispers your name after curfew (reserve, 30 nov niet gemaakt); 4) In this town, you can never say "I hate you" (minder: geen directe dreiging in beeld).
 - **EERST (di 1 dec 20:00, keuze eigenaar):** In this town, GTA 6 came out… except for me.
 **Ronde 30 nov (bovenaan = eerst; altijd in de vorm "In this town, ...", zie Vaste lessen 1-4):**

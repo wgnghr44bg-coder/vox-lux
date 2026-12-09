@@ -4,6 +4,15 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 
 
 
+## 2026-12-09 ±08:50-09:40 (account oud, app)
+- **Verbruik:** oud 5 uur 12%, week 53% (reset zo 13 dec 22:00). Genoeg ruimte voor de 2 shorts van vandaag.
+- **Market Doodle:** short 16:30 "What If Everyone Saw Your Screen Time? 📱". Ask Studio (Browser 3, authuser=1): nr. 1 van 4, eerste zin regel + gevolg; Respawn-tempo kopiëren. Respawn 3.383 in 17 u (96,1% bekeken, nr. 1 van 10). Za-lang = verzamelvideo (vrijdag-run).
+- **Odd Little Towns:** short 20:00 "In this town, my Minecraft hunger bar is real". Ask Studio (Browser 1, authuser=4): gaming = beste; gevolg in zin 1 (Fortnite 61,4% bleef kijken, banaan pas na 6 s). Les toegevoegd. Za 12 dec (ISO-week 50, even) = nieuwe lange video (gta6nacht ligt klaar).
+- **Sleep Archives:** niets; Scott do 10 dec 21:00 ingepland (API). Niets geruild.
+- **BlackswanVault:** gepauzeerd. History/How gestopt.
+- **Controles:** uploads 5-8 dec op Doodle, Towns, Sleep: goed kanaal, openbaar op tijd, thumbnail, tekstregels OK, geen dubbele. AI-label niet leesbaar via de API (bekend). Gerelateerde video's Doodle compleet; Towns heeft nog geen lange video. Zwakke video's al 1x aangepast, niets nieuws. 'I disappear' groeide laat (5 → 1.185): niet overhaast hernoemen.
+- **Chrome:** Browser 1 heeft nu alle kanalen in de accountwisselaar (Towns = authuser 4); Doodle-Studio werkt in Browser 3 met authuser 1.
+
 ## 2026-12-08 08:00-08:45 (account oud, app, tweede start van dezelfde taak)
 - De terminal-run had het dagplan al gemaakt; claim gaf DOEN omdat de taak al op account oud stond. Mijn dubbele dagplanregels weer weggehaald; dagplan van 07:37 geldt. Geen tweede ntfy-bericht.
 - **Wat erbij kwam:** Ask Studio (Browser 1) koos voor Doodle "money left until payday" en voor Odd Towns "$1 when someone says your name, except me"; staan hier als reserve-onderwerpen. Studio BlackswanVault: Nvidia nét boven Tesla, Tesla blijft (Musk = beste niche, Nvidia 3x mislukt).
