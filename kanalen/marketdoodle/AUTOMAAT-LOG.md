@@ -148,3 +148,18 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 - TikTok JA: Browser 1 = @marketdoodle (account-info gecontroleerd), 720p, ingepland 8 dec 16:30 (GMT+1), AI-label aan, #whatif #funny #respawn #gaming #animation; in de contentlijst gezien (7716898130876173607). TikTok-lessen: nog leeg.
 - Lessen toegepast: 1 (kern in zin 1), 7+10 (keuzevraag 2 woorden), 11/13 (geen geld na de $1 Billion), 14 (waarom: "wherever you last slept"). Experiment deze week geldt alleen de lange video van za 12 dec.
 - Controle gisteren: 4RqOmDMXfKo openbaar op Market Doodle. Register (youtube + tiktok) en beeldbank bijgewerkt. Sleep-keten (troje) hervat met keten_pauze.
+
+## 2026-12-09 08:45-12:00 (automaat, account OUD) - short "What If Everyone Could See Your Screen Time? 📱"
+- Geen dagplanregel voor Market Doodle (regisseur nog niet gedraaid): zelf gekozen = Ask Studio 8 dec nr. 2 (screen time boven je hoofd). Titel en mappen gecontroleerd: nog niet gemaakt.
+- Vooraf (VOORAF.md): toppers 22-32k views, allemaal kleine kanalen. Overgenomen: zin 1 = regel + getal al boven het hoofd in beeld 1; elke stap een nieuw persoon met eigen getal; clou = strenge papa met het hoogste getal. Transcript top 1 gelezen; top 2 niet (Chrome-tabblad werd door een andere taak gesloten).
+- Opbouw: rustige doorlopende dag (les 7 dec) met 5 plekken (schoolbus, schoolplein, kantine, voetbalveld, veranda) en 4 sprekers (chauffeur, juf, crush, papa); 12 zinnen; 41,3 s. Wending ±19 s: telefoon in de prullenbak. Eindvraag "SCREEN TIME OR SEARCH HISTORY?" in beeld + stem, loopt terug naar zin 1.
+- Kijkerstest: 7/10 -> 8/10, eerste zin ja -> VERHAAL: GOED (crush "Ew" -> "Gross", eindvraag over iets nieuws, reset uitgelegd).
+- Stem: OmniVoice (verteller) + Chatterbox voor chauffeur/crush/papa. Stemwachter: chauffeur eerst te hoog/vlak -> nieuwe opname (whatif-baas als voorbeeld). Tempowachter 0. STEM: GOED.
+- Wachters tekst/moment/figuur/scène 0, SHORTREGELS alles goed, geluidcheck goed, gelijkwachter GOED, -14,6 LUFS / -1,5 dB. POORT: OPEN, BEELD: GOED.
+- Eigen beeldcontrole vond 3 fouten in render 1: telefoon op de borst bij zwaaiende armen (plein), telefoon los op de tafelrand (hand weggeknipt achter de tafel, kantine), maan achter de eindtekst. Hersteld + nieuwe controle 'TELEFOON zonder hand' in maak_short.py. Render 2: 0 fouten (28 beelden).
+- Hoedwachter: alleen de pet van de chauffeur, zit op het hoofd. Richting gecontroleerd: getallen stijgen 3H -> 5H, dalen naar 0H bij middernacht; telefoon valt omlaag in de prullenbak.
+- YouTube nV7gkvVlwow privé, publishAt 2026-12-09T15:30Z (16:30 NL), kanaal Market Doodle (API), AI-label via videos.update (true teruggegeven).
+- Gerelateerde video GEZET: jJacEFpBrXY ("Swapped Lives With Your Dad", papa-thema, beste score) via Browser 1 authuser=2; na herladen gecontroleerd. Link "Watch next" in de beschrijving.
+- TikTok JA: Browser 1 = @marketdoodle (uniqueId gecontroleerd), 720p, ingepland 9 dec 16:30 (GMT+1), AI-label aan, #whatif #funny #screentime #animation (7717247826631085315). TikTok-lessen: nog leeg.
+- Lessen toegepast: 1 (kern in zin 1), 7+10 (eindvraag 2 woorden), 11 (jij gooit de telefoon weg), 13 (geen geld na geld/respawn), 14 (reset uitgelegd), 15 (eindvraag over iets nieuws), 7 dec rustige lijn. Experiment deze week geldt alleen de lange video van za 12 dec.
+- Controle gisteren: qTNbQnMl2Mk openbaar op Market Doodle (3.324 views), AI-label opnieuw bevestigd via API. Register (youtube + tiktok) en beeldbank bijgewerkt.
