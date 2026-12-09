@@ -1,0 +1,15 @@
+# What If Everyone Could See Your Screen Time? (9 dec 2026, automaat oud). Opbouw = toppers (vooraf) + rustige doorlopende lijn (les 7 dec): 1 dag van jou.
+# haak schoolbus (getal 3H boven jouw hoofd, chauffeur) -> schoolplein (5H, juf) -> kantine (crush met 0H, "Ew") -> wending: jij gooit je telefoon in de prullenbak
+# -> voetbalveld (getal stopt) -> veranda (papa's preek, zijn getal 15H) -> jij gooit papa's telefoon ook weg -> slot: middernacht alles op 0, keuzevraag (nieuw) + loop naar "your screen time".
+N|bus|In this world, your screen time floats right above your head, and everyone can see it.
+DRIVER|bus|Three hours? You just woke up!
+N|plein|By the first bell, you've scrolled all the way to five hours.
+TEACH|plein|Five hours? Put it away!
+N|kantine|At lunch, your crush sits next to you, and her number is zero.
+SIS|kantine|Five hours? Gross.
+N|kantine|So you throw your phone straight into the trash.
+N|veld|All afternoon, you play soccer, and your number finally stops.
+N|veranda|That night, Dad lectures you about screens, then his own number pops up: fifteen hours.
+DAD|veranda|Those were work emails!
+N|veranda|So you throw Dad's phone in the trash too.
+N|slot|At midnight, every number resets to zero. Would you rather show screen time, or search history?

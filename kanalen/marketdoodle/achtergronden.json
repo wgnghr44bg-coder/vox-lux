@@ -2140,5 +2140,204 @@
    "k": 0.95,
    "_uitleg": "zelf getekende kaart (7 dec, Billion-short)"
   }
+ },
+ "r-kamer": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1180,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 780,
+   "k": 0.95,
+   "_uitleg": "8 dec 2026, Respawn-short: maat gekozen op bed/tafel/lantaarn (plaat nagekeken)"
+  }
+ },
+ "r-kamernacht": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1200,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 780,
+   "k": 0.95,
+   "_uitleg": "8 dec 2026, Respawn-short: maat gekozen op bed/tafel/lantaarn (plaat nagekeken)"
+  }
+ },
+ "r-skatepark": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1150,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 950,
+   "k": 0.95,
+   "_uitleg": "8 dec 2026, Respawn-short: maat gekozen op bed/tafel/lantaarn (plaat nagekeken)"
+  }
+ },
+ "r-dierentuin": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1200,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 950,
+   "k": 0.95,
+   "_uitleg": "8 dec 2026, Respawn-short: maat gekozen op bed/tafel/lantaarn (plaat nagekeken)"
+  }
+ },
+ "r-vergadering": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1440,
+    1920
+   ],
+   "tafel": [
+    0,
+    1080,
+    1340,
+    1440
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 1000,
+   "k": 0.95,
+   "_uitleg": "8 dec 2026, Respawn-short: maat gekozen op bed/tafel/lantaarn (plaat nagekeken)"
+  }
+ },
+ "r-straat": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1300,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 950,
+   "k": 0.95,
+   "_uitleg": "8 dec 2026, Respawn-short: maat gekozen op bed/tafel/lantaarn (plaat nagekeken)"
+  }
+ },
+ "r-bus": {
+  "vlakken": {
+   "vloer": [
+    0,
+    950,
+    1080,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 950,
+   "k": 1.01,
+   "_uitleg": "9 dec 2026, Schermtijd-short: maat zo gekozen dat iemand vooraan ~520-560 px is (decors.jpg nagekeken)"
+  }
+ },
+ "r-plein": {
+  "vlakken": {
+   "vloer": [
+    0,
+    800,
+    1080,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 950,
+   "k": 1.02,
+   "_uitleg": "9 dec 2026, Schermtijd-short: maat zo gekozen dat iemand vooraan ~520-560 px is (decors.jpg nagekeken)"
+  }
+ },
+ "r-kantine": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1150,
+    1080,
+    1920
+   ],
+   "tafel": [
+    150,
+    1120,
+    930,
+    1220
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 800,
+   "k": 1.02,
+   "_uitleg": "9 dec 2026, Schermtijd-short: maat zo gekozen dat iemand vooraan ~520-560 px is (decors.jpg nagekeken); mensen achter de tafel (onder 1150 weggeknipt)"
+  }
+ },
+ "r-veld": {
+  "vlakken": {
+   "vloer": [
+    0,
+    950,
+    1080,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 1050,
+   "k": 1.02,
+   "_uitleg": "9 dec 2026, Schermtijd-short: maat zo gekozen dat iemand vooraan ~520-560 px is (decors.jpg nagekeken)"
+  }
+ },
+ "r-veranda": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1350,
+    1080,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 1080,
+   "k": 1.02,
+   "_uitleg": "9 dec 2026, Schermtijd-short: maat zo gekozen dat iemand vooraan ~520-560 px is (decors.jpg nagekeken)"
+  }
  }
 }
