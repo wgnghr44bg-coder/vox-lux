@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-09 01:33",
+ "bijgewerkt": "2026-12-09 10:03",
  "kanalen": {
   "weken": [
    {
@@ -1837,7 +1837,7 @@
    {
     "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
     "map": "blackbeard-1718",
-    "detail": "Stem (B1)",
+    "detail": "",
     "soort": "nu"
    }
   ],
@@ -2113,7 +2113,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "16 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "10 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2128,7 +2128,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-09 01:33)"
+   "tekst": "draait nu (2026-12-09 10:03)"
   },
   {
    "naam": "Git",
@@ -2158,7 +2158,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 01:18: alles klopt"
+   "tekst": "laatste ronde 09:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2171,38 +2171,38 @@
   "scriptgenerator": {
    "aan": false,
    "laatst": "2026-11-09 06:00",
-   "volgende": "2026-12-09 06:00"
+   "volgende": "2026-12-10 06:00"
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-09 01:33",
-   "volgende": "2026-12-09 02:03"
+   "laatst": "2026-12-09 10:03",
+   "volgende": "2026-12-09 10:33"
   },
   "hype": {
    "aan": true,
    "laatst": "2026-12-08 08:30",
-   "volgende": "2026-12-09 08:30"
+   "volgende": "2026-12-10 08:30"
   },
   "bewaker": {
    "aan": true,
    "laatst": "2026-12-09 01:10",
-   "volgende": "2026-12-09 02:10"
+   "volgende": "2026-12-09 10:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-09 01:18",
-   "volgende": "2026-12-09 01:48"
+   "laatst": "2026-12-09 09:48",
+   "volgende": "2026-12-09 10:18"
   },
   "titels": {
    "aan": true,
    "laatst": "2026-12-09 01:25",
-   "volgende": "2026-12-09 03:25"
+   "volgende": "2026-12-09 11:25"
   }
  },
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 27,
-  "views_totaal": 4806,
+  "views_totaal": 4828,
   "video_aantal": 20,
   "week": {
    "views": 204,
@@ -2221,7 +2221,7 @@
     "duur": "2:17:38",
     "privacy": "private",
     "publiceer": "2026-12-27T20:00:00Z",
-    "views": 1,
+    "views": 0,
     "verwerkt": "processed"
    },
    {
@@ -2239,7 +2239,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 148,
+    "views": 171,
     "verwerkt": "processed"
    },
    {
@@ -2266,7 +2266,7 @@
     "duur": "2:10:23",
     "privacy": "public",
     "publiceer": "2026-11-17T20:00:19Z",
-    "views": 88,
+    "views": 90,
     "verwerkt": "processed"
    },
    {
@@ -2284,7 +2284,7 @@
     "duur": "1:57:36",
     "privacy": "public",
     "publiceer": "2026-11-12T22:23:52Z",
-    "views": 79,
+    "views": 80,
     "verwerkt": "processed"
    },
    {
@@ -2511,40 +2511,30 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 3,
+ "stap": -1,
  "huidig": {
   "map": "blackbeard-1718",
   "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
   "datum": "2027-08-14",
   "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 3,
-  "stapnaam": "Stem (B1)",
+  "stap": -1,
+  "stapnaam": "",
   "voortgang": null,
-  "detail": "bezig",
+  "detail": "",
   "taken": [
-   "routine zonder Claude",
-   "tekstcontrole",
-   "video samenvoegen (ffmpeg)"
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
  "nu_bezig": [
   {
-   "naam": "routine zonder Claude",
-   "stap": 0
-  },
-  {
-   "naam": "tekstcontrole",
-   "stap": 3
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
+   "naam": "stem inspreken (OmniVoice)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 55,
-  "geheugen_mb": 2563,
+  "bezig_procent": 6,
+  "geheugen_mb": 1461,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2717,17 +2707,17 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-09 01:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 16 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-09 10:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 10 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-09 01:33",
+   "tijd": "2026-12-09 10:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-09 01:33",
+   "tijd": "2026-12-09 10:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4912,41 +4902,43 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-09 01:35",
+  "bijgewerkt": "2026-12-09 10:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2136572,
-    "week": 243523349,
+    "5uur": 3606601,
+    "week": 242478153,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 03-12": 39098058,
      "Fri 04-12": 40783719,
-     "Wed 02-12": 23508957,
-     "Tue 08-12": 8092504
+     "Wed 02-12": 18857160,
+     "Tue 08-12": 8092504,
+     "Wed 09-12": 3606601
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 21580,
+    "stap_kost": 22687,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1439308,
-    "week": 33181469,
+    "5uur": 118398,
+    "week": 33299867,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Tue 08-12": 16448808,
-     "Sun 06-12": 590994
+     "Sun 06-12": 590994,
+     "Wed 09-12": 118398
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23943,
+    "stap_kost": 23212,
     "naam": "oud",
     "week_reset": ""
    }
