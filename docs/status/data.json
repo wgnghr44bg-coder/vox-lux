@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 00:03",
+ "bijgewerkt": "2026-12-11 00:33",
  "kanalen": {
   "weken": [
    {
@@ -1644,19 +1644,13 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
-    "map": "kerst-loopgraven-1914",
-    "detail": "Beelden maken · 99%",
+    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "detail": "Stem (B1)",
     "soort": "nu"
    }
   ],
   "daarna": [
-   {
-    "wanneer": "na Kerst",
-    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-    "map": "londen-kerst-1843",
-    "detail": "keten maakt de video voor zo 13-12 21:00"
-   },
    {
     "wanneer": "na Londen",
     "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
@@ -1665,6 +1659,12 @@
    },
    {
     "wanneer": "na Troje",
+    "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
+    "map": "kerst-loopgraven-1914",
+    "detail": "keten maakt de video voor zo 20-12 21:00"
+   },
+   {
+    "wanneer": "na Kerst",
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
     "detail": "keten maakt de video voor do 24-12 21:00"
@@ -1909,7 +1909,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "25 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "26 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1924,7 +1924,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 00:03)"
+   "tekst": "draait nu (2026-12-11 00:33)"
   },
   {
    "naam": "Git",
@@ -1954,7 +1954,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:48: alles klopt"
+   "tekst": "laatste ronde 00:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1971,8 +1971,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 00:03",
-   "volgende": "2026-12-11 00:33"
+   "laatst": "2026-12-11 00:33",
+   "volgende": "2026-12-11 01:03"
   },
   "hype": {
    "aan": true,
@@ -1981,13 +1981,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-10 23:10",
-   "volgende": "2026-12-11 00:10"
+   "laatst": "2026-12-11 00:10",
+   "volgende": "2026-12-11 01:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 23:48",
-   "volgende": "2026-12-11 00:18"
+   "laatst": "2026-12-11 00:18",
+   "volgende": "2026-12-11 00:48"
   },
   "titels": {
    "aan": true,
@@ -2080,7 +2080,7 @@
     "duur": "1:57:36",
     "privacy": "public",
     "publiceer": "2026-11-12T22:23:52Z",
-    "views": 81,
+    "views": 82,
     "verwerkt": "processed"
    },
    {
@@ -2307,22 +2307,25 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 2,
+ "stap": 3,
  "huidig": {
-  "map": "kerst-loopgraven-1914",
-  "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
-  "datum": "2026-12-20",
-  "thumb": "thumbs/kerst-loopgraven-1914.jpg",
-  "stap": 2,
-  "stapnaam": "Beelden maken",
-  "voortgang": 99,
-  "detail": "89 van 89 beelden",
+  "map": "londen-kerst-1843",
+  "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+  "datum": "2026-12-13",
+  "thumb": "thumbs/londen-kerst-1843.jpg",
+  "stap": 3,
+  "stapnaam": "Stem (B1)",
+  "voortgang": null,
+  "detail": "bezig",
   "taken": [
    "routine zonder Claude",
-   "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stem inspreken (OmniVoice B1)",
    "stem inspreken (OmniVoice)"
   ],
-  "eind": null
+  "eind": {
+   "klaar": "2026-12-11 13:38",
+   "youtube": "2026-12-11 13:58"
+  }
  },
  "nu_bezig": [
   {
@@ -2330,8 +2333,8 @@
    "stap": 0
   },
   {
-   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
-   "stap": 2
+   "naam": "stem inspreken (OmniVoice B1)",
+   "stap": 3
   },
   {
    "naam": "stem inspreken (OmniVoice)",
@@ -2339,8 +2342,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 29,
-  "geheugen_mb": 651,
+  "bezig_procent": 99,
+  "geheugen_mb": 7772,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2427,36 +2430,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-10 04:43",
-   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-10 04:44",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-10 04:45",
-   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-10 04:45",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-10 04:49",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-10 04:49",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
    "fout": false,
@@ -2509,37 +2482,61 @@
    "tekst": "routine-lokaal: kerst-loopgraven-1914: 14 beelden fout; 14 beschrijvingen terug naar het origineel, nog één beeldcontrole",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 00:03",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (beeldcontrole: BEELDEN FOUT: 75/89 goedgekeurd, fout: ['004', '012', '014', '021', '024', '027', '030', '042', '044', '049', '055', '062',",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 00:04",
+   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 00:04",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 00:11",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 00:11",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-11 00:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 25 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-11 00:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 26 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 00:03",
+   "tijd": "2026-12-11 00:33",
    "tekst": "Zelfcontrole: Video 2026-12-13 (londen-kerst-1843): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 00:03",
+   "tijd": "2026-12-11 00:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 00:03",
+   "tijd": "2026-12-11 00:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-08 17:18",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arc",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-09 11:48",
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arc",
@@ -2579,6 +2576,12 @@
   {
    "tijd": "2026-12-10 10:52",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 00:03",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (beeldcontrole: BEELDEN FOUT: 75/89 goedgekeurd, fout: ['004', '012', '014', '021', '024', '027', '030', '042', '044', '049', '055', '062',",
    "fout": true,
    "klaar": false
   }
@@ -3476,7 +3479,7 @@
    "datum": "2026-12-13",
    "reserve": false,
    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-   "status": "bezig (2026-12-10, routine-lokaal)",
+   "status": "bezig (2026-12-11, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "reis",
@@ -4657,18 +4660,18 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 00:05",
+  "bijgewerkt": "2026-12-11 00:34",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 637435,
-    "week": 200058663,
+    "week": 196397475,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 10-12": 9818694,
-     "Fri 04-12": 40172596,
+     "Fri 04-12": 36511407,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
@@ -4680,7 +4683,7 @@
    },
    {
     "account": "oud",
-    "5uur": 1976089,
+    "5uur": 1828485,
     "week": 49928884,
     "per_dag": {
      "Mon 07-12": 16141666,
