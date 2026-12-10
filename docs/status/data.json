@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 20:33",
+ "bijgewerkt": "2026-12-10 21:03",
  "kanalen": {
   "weken": [
    {
@@ -2395,7 +2395,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 20:33)"
+   "tekst": "draait nu (2026-12-10 21:03)"
   },
   {
    "naam": "Git",
@@ -2425,7 +2425,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2442,8 +2442,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 20:33",
-   "volgende": "2026-12-10 21:03"
+   "laatst": "2026-12-10 21:03",
+   "volgende": "2026-12-10 21:33"
   },
   "hype": {
    "aan": true,
@@ -2457,8 +2457,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 20:18",
-   "volgende": "2026-12-10 20:48"
+   "laatst": "2026-12-10 20:48",
+   "volgende": "2026-12-10 21:18"
   },
   "titels": {
    "aan": true,
@@ -2470,9 +2470,9 @@
   "naam": "Sleep Archives",
   "abonnees": 27,
   "views_totaal": 4888,
-  "video_aantal": 20,
+  "video_aantal": 21,
   "week": {
-   "views": 258,
+   "views": 327,
    "uren": 51,
    "abonnees": 0
   },
@@ -2495,8 +2495,8 @@
     "id": "9MScU0VBy30",
     "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
     "duur": "2:02:43",
-    "privacy": "private",
-    "publiceer": "2026-12-10T20:00:00Z",
+    "privacy": "public",
+    "publiceer": "2026-12-10T20:00:20Z",
     "views": 1,
     "verwerkt": "processed"
    },
@@ -2703,11 +2703,16 @@
     "dag": "2026-12-07",
     "views": 106,
     "abonnees": 0
+   },
+   {
+    "dag": "2026-12-08",
+    "views": 69,
+    "abonnees": 0
    }
   ],
   "maand": {
-   "views": 2287,
-   "uren": 468,
+   "views": 2356,
+   "uren": 469,
    "abonnees": 13
   },
   "vorige_maand": {
@@ -2716,8 +2721,8 @@
    "abonnees": 9
   },
   "jaar": {
-   "views": 5481,
-   "uren": 1034,
+   "views": 5550,
+   "uren": 1035,
    "abonnees": 27
   },
   "top": [
@@ -2725,8 +2730,15 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1507,
+    "views": 1521,
     "uren": 281
+   },
+   {
+    "id": "7v6ibNyBaRw",
+    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
+    "duur": "2:07:05",
+    "views": 177,
+    "uren": 13
    },
    {
     "id": "KU6eoe5vy-U",
@@ -2734,13 +2746,6 @@
     "duur": "2:06:10",
     "views": 133,
     "uren": 38
-   },
-   {
-    "id": "7v6ibNyBaRw",
-    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
-    "duur": "2:07:05",
-    "views": 128,
-    "uren": 13
    }
   ],
   "partner": {
@@ -2752,7 +2757,7 @@
    "valt_eruit_vanaf": "2027-09-18",
    "tempo_uren_per_dag": 15.1,
    "tempo_abonnees_per_dag": 0.46,
-   "datum_uren": "2027-06-26",
+   "datum_uren": "2027-06-25",
    "datum_abonnees": "2032-09-05"
   }
  },
@@ -2967,23 +2972,23 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-10 20:33",
+   "tijd": "2026-12-10 21:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 22 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 20:33",
+   "tijd": "2026-12-10 21:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 20:33",
+   "tijd": "2026-12-10 21:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 20:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-10 21:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -5120,19 +5125,19 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 20:34",
+  "bijgewerkt": "2026-12-10 21:04",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 387557,
-    "week": 206807121,
+    "week": 206743299,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 10-12": 9181259,
      "Fri 04-12": 40783719,
-     "Thu 03-12": 6774769,
+     "Thu 03-12": 6710948,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
@@ -5144,20 +5149,20 @@
    },
    {
     "account": "oud",
-    "5uur": 1419185,
-    "week": 48432814,
+    "5uur": 1513667,
+    "week": 48592647,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
-     "Thu 10-12": 9224888,
+     "Thu 10-12": 9384721,
      "Tue 08-12": 16448808,
      "Sun 06-12": 590994,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23927,
+    "stap_kost": 23863,
     "naam": "oud",
     "week_reset": ""
    }
