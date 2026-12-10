@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 04:33",
+ "bijgewerkt": "2026-12-10 05:03",
  "kanalen": {
   "weken": [
    {
@@ -1869,19 +1869,13 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-    "map": "londen-kerst-1843",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
     "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
   "daarna": [
-   {
-    "wanneer": "na Londen",
-    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-    "map": "troje",
-    "detail": "keten maakt de video voor do 17-12 21:00"
-   },
    {
     "wanneer": "na Troje",
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
@@ -2155,7 +2149,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "24 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "14 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2170,7 +2164,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 04:33)"
+   "tekst": "draait nu (2026-12-10 05:03)"
   },
   {
    "naam": "Git",
@@ -2200,7 +2194,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:18: alles klopt"
+   "tekst": "laatste ronde 04:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2217,8 +2211,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 04:33",
-   "volgende": "2026-12-10 05:03"
+   "laatst": "2026-12-10 05:03",
+   "volgende": "2026-12-10 05:33"
   },
   "hype": {
    "aan": true,
@@ -2232,8 +2226,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 04:18",
-   "volgende": "2026-12-10 04:48"
+   "laatst": "2026-12-10 04:48",
+   "volgende": "2026-12-10 05:18"
   },
   "titels": {
    "aan": true,
@@ -2535,10 +2529,10 @@
   "geplande": 2,
   "runs": {
    "goed": 2,
-   "totaal": 16,
-   "procent": 12
+   "totaal": 15,
+   "procent": 13
   },
-  "fouten": 3,
+  "fouten": 4,
   "zelfcontrole": {
    "goed": 11,
    "totaal": 14
@@ -2555,14 +2549,14 @@
  ],
  "stap": 2,
  "huidig": {
-  "map": "londen-kerst-1843",
-  "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-  "datum": "2026-12-13",
-  "thumb": "",
+  "map": "troje",
+  "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+  "datum": "2026-12-17",
+  "thumb": "thumbs/troje.jpg",
   "stap": 2,
   "stapnaam": "Beelden maken",
   "voortgang": 99,
-  "detail": "86 van 86 beelden",
+  "detail": "83 van 83 beelden",
   "taken": [
    "routine zonder Claude",
    "beeldcontrole (Qwen2.5-VL + CLIP)",
@@ -2585,8 +2579,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 94,
-  "geheugen_mb": 7298,
+  "bezig_procent": 6,
+  "geheugen_mb": 665,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2673,114 +2667,114 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-09 22:23",
-   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-09 22:25",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-09 22:25",
+   "tijd": "2026-12-10 04:30",
    "tekst": "bewaker: keten gestart voor londen-kerst-1843",
    "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-09 22:25",
+   "tijd": "2026-12-10 04:30",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-09 22:30",
+   "tijd": "2026-12-10 04:35",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
    "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-09 22:30",
+   "tijd": "2026-12-10 04:35",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
    "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-09 22:37",
+   "tijd": "2026-12-10 04:43",
    "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
    "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-09 22:39",
+   "tijd": "2026-12-10 04:44",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   },
   {
-   "tijd": "2026-12-09 22:40",
-   "tekst": "bewaker: keten gestart voor troje",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-09 22:40",
-   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-09 22:45",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-10 04:29",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-10 04:30",
+   "tijd": "2026-12-10 04:45",
    "tekst": "bewaker: keten gestart voor londen-kerst-1843",
    "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-10 04:30",
+   "tijd": "2026-12-10 04:45",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 04:49",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 04:49",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 04:57",
+   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 04:58",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 04:59",
+   "tekst": "bewaker: keten gestart voor troje",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 04:59",
+   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-10 04:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 24 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-10 04:58",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 05:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 14 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 04:33",
+   "tijd": "2026-12-10 05:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 04:33",
+   "tijd": "2026-12-10 05:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-08 04:36",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-08 14:56",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
@@ -2820,6 +2814,12 @@
   {
    "tijd": "2026-12-10 04:29",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 04:44",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -4342,7 +4342,7 @@
    "datum": "2026-12-17",
    "reserve": false,
    "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-   "status": "bezig (2026-12-09, routine-lokaal)",
+   "status": "bezig (2026-12-10, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "oudheid",
@@ -4907,11 +4907,11 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 04:35",
+  "bijgewerkt": "2026-12-10 05:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 193700,
+    "5uur": 0,
     "week": 230142849,
     "per_dag": {
      "Mon 07-12": 38906903,
@@ -4931,7 +4931,7 @@
    },
    {
     "account": "oud",
-    "5uur": 194318,
+    "5uur": 0,
     "week": 39207926,
     "per_dag": {
      "Mon 07-12": 16141666,
