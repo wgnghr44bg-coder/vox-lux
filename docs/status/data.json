@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 04:03",
+ "bijgewerkt": "2026-12-10 04:33",
  "kanalen": {
   "weken": [
    {
@@ -1869,19 +1869,13 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "Video bouwen",
+    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
   "daarna": [
-   {
-    "wanneer": "na Blackbeard",
-    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-    "map": "londen-kerst-1843",
-    "detail": "keten maakt de video voor zo 13-12 21:00"
-   },
    {
     "wanneer": "na Londen",
     "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
@@ -2161,7 +2155,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "26 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "24 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2176,7 +2170,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 04:03)"
+   "tekst": "draait nu (2026-12-10 04:33)"
   },
   {
    "naam": "Git",
@@ -2206,7 +2200,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 03:48: alles klopt"
+   "tekst": "laatste ronde 04:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2223,8 +2217,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 04:03",
-   "volgende": "2026-12-10 04:33"
+   "laatst": "2026-12-10 04:33",
+   "volgende": "2026-12-10 05:03"
   },
   "hype": {
    "aan": true,
@@ -2233,13 +2227,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-10 03:10",
-   "volgende": "2026-12-10 04:10"
+   "laatst": "2026-12-10 04:10",
+   "volgende": "2026-12-10 05:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 03:48",
-   "volgende": "2026-12-10 04:18"
+   "laatst": "2026-12-10 04:18",
+   "volgende": "2026-12-10 04:48"
   },
   "titels": {
    "aan": true,
@@ -2541,8 +2535,8 @@
   "geplande": 2,
   "runs": {
    "goed": 2,
-   "totaal": 15,
-   "procent": 13
+   "totaal": 16,
+   "procent": 12
   },
   "fouten": 3,
   "zelfcontrole": {
@@ -2559,21 +2553,20 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": 2,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
-  "voortgang": null,
-  "detail": "bezig",
+  "map": "londen-kerst-1843",
+  "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+  "datum": "2026-12-13",
+  "thumb": "",
+  "stap": 2,
+  "stapnaam": "Beelden maken",
+  "voortgang": 99,
+  "detail": "86 van 86 beelden",
   "taken": [
    "routine zonder Claude",
-   "video bouwen",
-   "16mm-look",
-   "video samenvoegen (ffmpeg)"
+   "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2583,21 +2576,17 @@
    "stap": 0
   },
   {
-   "naam": "video bouwen",
-   "stap": 4
+   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stap": 2
   },
   {
-   "naam": "16mm-look",
-   "stap": 4
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
+   "naam": "stem inspreken (OmniVoice)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 6,
-  "geheugen_mb": 762,
+  "bezig_procent": 94,
+  "geheugen_mb": 7298,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2684,24 +2673,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-09 22:16",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-09 22:20",
-   "tekst": "sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-09 22:20",
-   "tekst": "sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arch",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-09 22:23",
    "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
    "fout": false,
@@ -2766,32 +2737,44 @@
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 04:29",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 04:30",
+   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 04:30",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-10 04:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 26 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-10 04:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 24 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 04:03",
+   "tijd": "2026-12-10 04:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 04:03",
+   "tijd": "2026-12-10 04:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-08 04:22",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-08 04:36",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
@@ -2831,6 +2814,12 @@
   {
    "tijd": "2026-12-09 22:39",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 04:29",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -3728,7 +3717,7 @@
    "datum": "2026-12-13",
    "reserve": false,
    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-   "status": "bezig (2026-12-09, routine-lokaal)",
+   "status": "bezig (2026-12-10, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "reis",
@@ -4918,11 +4907,11 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 04:07",
+  "bijgewerkt": "2026-12-10 04:35",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 480689,
+    "5uur": 193700,
     "week": 230142849,
     "per_dag": {
      "Mon 07-12": 38906903,
@@ -4942,7 +4931,7 @@
    },
    {
     "account": "oud",
-    "5uur": 292152,
+    "5uur": 194318,
     "week": 39207926,
     "per_dag": {
      "Mon 07-12": 16141666,
