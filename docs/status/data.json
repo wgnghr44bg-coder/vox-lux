@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 15:33",
+ "bijgewerkt": "2026-12-10 16:03",
  "kanalen": {
   "weken": [
    {
@@ -171,11 +171,11 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-10 12:00",
+  "bijgewerkt": "2026-12-10 15:45",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": 0.0,
+    "pct": -0.2,
     "groot": false,
     "grens": 2.5
    },
@@ -187,85 +187,85 @@
    },
    {
     "naam": "Dow Jones",
-    "pct": -0.0,
+    "pct": -0.9,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": 2.3,
+    "pct": -0.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.5,
+    "pct": -0.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -4.0,
+    "pct": 0.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -0.7,
+    "pct": -0.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": -0.7,
+    "pct": -0.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": -1.4,
+    "pct": 2.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": -4.3,
+    "pct": 2.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 1.4,
+    "pct": 7.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": -1.0,
+    "pct": -0.3,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": 0.4,
+    "pct": 0.2,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -0.1,
+    "pct": -1.5,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": -5.0,
+    "pct": -4.5,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 0.1,
+    "pct": 1.1,
     "groot": false,
     "grens": 7
    },
@@ -277,25 +277,6 @@
    }
   ],
   "onderwerpen": [
-   {
-    "onderwerp": "Goud",
-    "punten": 7,
-    "bronnen": [
-     "MarketWatch"
-    ],
-    "wat": [
-     "crash",
-     "record"
-    ],
-    "koppen": [
-     {
-      "titel": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories"
-     }
-    ],
-    "groot": true
-   },
    {
     "onderwerp": "Broadcom",
     "punten": 6,
@@ -314,7 +295,7 @@
       "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
      },
      {
-      "titel": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
+      "titel": "Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
       "bron": "MarketWatch",
       "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
      }
@@ -322,26 +303,19 @@
     "groot": false
    },
    {
-    "onderwerp": "Nvidia",
-    "punten": 6,
+    "onderwerp": "Bitcoin",
+    "punten": 5,
     "bronnen": [
-     "CNBC",
-     "MarketWatch"
+     "CNBC"
     ],
     "wat": [
-     "CEO/top weg",
-     "rechtszaak"
+     "crash"
     ],
     "koppen": [
      {
-      "titel": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "titel": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
       "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
-     },
-     {
-      "titel": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories"
+      "link": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html"
      }
     ],
     "groot": false
@@ -363,520 +337,502 @@
      }
     ],
     "groot": false
-   },
-   {
-    "onderwerp": "Wall Street",
-    "punten": 4,
-    "bronnen": [
-     "MarketWatch"
-    ],
-    "wat": [
-     "rente/recessie"
-    ],
-    "koppen": [
-     {
-      "titel": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories"
-     }
-    ],
-    "groot": false
    }
   ],
-  "groot": [
-   "Goud"
-  ],
-  "aantal_koppen": 105
+  "groot": [],
+  "aantal_koppen": 112
  },
  "yt_swan": {
-  "bijgewerkt": "2026-12-10 08:10",
+  "bijgewerkt": "2026-12-10 15:55",
   "uren": 48,
-  "aantal_videos": 286,
+  "aantal_videos": 284,
   "onderwerpen": [
    {
     "onderwerp": "fed",
-    "views_per_uur": 703571,
-    "kanalen": 25,
-    "in_nieuws": true,
-    "sterk": true,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 277,876 views in 2 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | US Fed Rate | 10th December 2026 (CNBC Awaaz., 421,706 views in 6 u)",
-     "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting (Associated Press, 437,154 views in 11 u)"
-    ]
-   },
-   {
-    "onderwerp": "rate",
-    "views_per_uur": 565520,
-    "kanalen": 15,
+    "views_per_uur": 445580,
+    "kanalen": 27,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 277,876 views in 2 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | US Fed Rate | 10th December 2026 (CNBC Awaaz., 421,706 views in 6 u)",
-     "🔴LIVE: அதல பாதாளத்திற்கு செல்லப் போகும் தங்கம் விலை | Federal Reserve Interest Rate | Sun News (Sun News, 269,846 views in 6 u)"
-    ]
-   },
-   {
-    "onderwerp": "rate hike",
-    "views_per_uur": 351395,
-    "kanalen": 10,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 277,876 views in 2 u)",
-     "Fed Interest Rate Hike | Impact on Stock Market, Nifty & Sensex | What Happens Next? ANKIT SIR (Baaten Bazar Ki (BBK), 114,074 views in 3 u)",
-     "US Fed Interest Rate Hike | Donald Trump |அமெரிக்காவின் முடிவால் சந்தையில் வரப்போகும் பெரிய மாற்றம் (Sathiyam News, 144,166 views in 6 u)"
-    ]
-   },
-   {
-    "onderwerp": "warsh",
-    "views_per_uur": 334844,
-    "kanalen": 9,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 277,876 views in 2 u)",
-     "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting (Associated Press, 437,154 views in 11 u)",
-     "LIVE: Fed Chair Kevin Warsh Speaks on Interest Rates | FOMC Meeting Live | US Stock Market Live (moneycontrol, 682,127 views in 22 u)"
-    ]
-   },
-   {
-    "onderwerp": "kevin",
-    "views_per_uur": 334643,
-    "kanalen": 7,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 277,876 views in 2 u)",
-     "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting (Associated Press, 437,154 views in 11 u)",
-     "LIVE: Fed Chair Kevin Warsh Speaks on Interest Rates | FOMC Meeting Live | US Stock Market Live (moneycontrol, 682,127 views in 22 u)"
-    ]
-   },
-   {
-    "onderwerp": "kevin warsh",
-    "views_per_uur": 322926,
-    "kanalen": 7,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 277,876 views in 2 u)",
-     "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting (Associated Press, 437,154 views in 11 u)",
-     "LIVE: Fed Chair Kevin Warsh Speaks on Interest Rates | FOMC Meeting Live | US Stock Market Live (moneycontrol, 682,127 views in 22 u)"
-    ]
-   },
-   {
-    "onderwerp": "interest",
-    "views_per_uur": 297239,
-    "kanalen": 12,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "🔴LIVE: அதல பாதாளத்திற்கு செல்லப் போகும் தங்கம் விலை | Federal Reserve Interest Rate | Sun News (Sun News, 269,846 views in 6 u)",
-     "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting (Associated Press, 437,154 views in 11 u)",
-     "Fed Interest Rate Hike | Impact on Stock Market, Nifty & Sensex | What Happens Next? ANKIT SIR (Baaten Bazar Ki (BBK), 114,074 views in 3 u)"
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | US Fed Rate | 10th December 2026 (CNBC Awaaz., 637,958 views in 14 u)",
+     "LIVE: Kevin Warsh's FOMC Press Conference | Fed Hikes Interest Rate By 25BPS | US Fed Rate Decision (NDTV Profit, 208,391 views in 6 u)",
+     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 280,691 views in 9 u)"
     ]
    },
    {
     "onderwerp": "billionaire",
-    "views_per_uur": 280925,
+    "views_per_uur": 445185,
     "kanalen": 22,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Billionaire Daughter 💰 (SeerMaster, 3,038,375 views in 33 u)",
-     "ZOYA MARRIES A BILLIONAIRE 🥺💞~mini wood toy_woodworking art skill_wood_hand craft#shorts#kpop (NAYRA NARRATORS, 357,605 views in 7 u)",
-     "That's Not Billionaire Wayne, That's School Bully Wayne… 💀🔥 #movieclips #foryou #wayne #batman (tho mas, 475,356 views in 25 u)"
+     "ZOYA MARRIES A BILLIONAIRE 🥺💞~mini wood toy_woodworking art skill_wood_hand craft#shorts#kpop (NAYRA NARRATORS, 1,526,133 views in 14 u)",
+     "#sheru #core #billionaire (SHEERU BAHI , 2,442,578 views in 25 u)",
+     "Billionaire Daughter 💰 (SeerMaster, 3,100,217 views in 41 u)"
     ]
    },
    {
-    "onderwerp": "fomc",
-    "views_per_uur": 275987,
-    "kanalen": 6,
+    "onderwerp": "rate",
+    "views_per_uur": 334279,
+    "kanalen": 15,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 277,876 views in 2 u)",
-     "LIVE: Fed Chair Kevin Warsh Speaks on Interest Rates | FOMC Meeting Live | US Stock Market Live (moneycontrol, 682,127 views in 22 u)",
-     "Live FOMC Meeting Analysis | Hindi Fed Rate Hike Discussion | Live Gold Analysis | Silver Update (Mohammad Arafat, 146,609 views in 10 u)"
-    ]
-   },
-   {
-    "onderwerp": "press conference",
-    "views_per_uur": 231176,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 277,876 views in 2 u)",
-     "Fed Interest Rates Decision & Kevin Warsh Press Conference - LIVE Breaking News Coverage (Agenda-Free TV, 305,297 views in 10 u)",
-     "LIVE: Kevin Warsh's FOMC Press Conference | Fed Hikes Interest Rate By 25BPS | US Fed Rate Decision (NDTV Profit, 204,147 views in 17 u)"
-    ]
-   },
-   {
-    "onderwerp": "updates",
-    "views_per_uur": 211700,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 10th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 447,737 views in 6 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | US Fed Rate | 10th December 2026 (CNBC Awaaz., 421,706 views in 6 u)",
-     "First Trade 9th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 646,666 views in 20 u)"
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | US Fed Rate | 10th December 2026 (CNBC Awaaz., 637,958 views in 14 u)",
+     "LIVE: Kevin Warsh's FOMC Press Conference | Fed Hikes Interest Rate By 25BPS | US Fed Rate Decision (NDTV Profit, 208,391 views in 6 u)",
+     "🔴LIVE: அதல பாதாளத்திற்கு செல்லப் போகும் தங்கம் விலை | Federal Reserve Interest Rate | Sun News (Sun News, 420,369 views in 14 u)"
     ]
    },
    {
     "onderwerp": "december",
-    "views_per_uur": 208344,
-    "kanalen": 4,
+    "views_per_uur": 310213,
+    "kanalen": 6,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [
      "2026-12-07: SpaceX Stock Just Fell Below Its IPO Price. December 8 Could Make It Worse"
     ],
     "voorbeelden": [
-     "First Trade 10th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 447,737 views in 6 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | US Fed Rate | 10th December 2026 (CNBC Awaaz., 421,706 views in 6 u)",
-     "First Trade 9th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 646,666 views in 20 u)"
+     "First Trade 10th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 649,420 views in 3 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | US Fed Rate | 10th December 2026 (CNBC Awaaz., 637,958 views in 14 u)",
+     "First Trade 9th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 650,131 views in 28 u)"
+    ]
+   },
+   {
+    "onderwerp": "updates",
+    "views_per_uur": 285104,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 10th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 649,420 views in 3 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | US Fed Rate | 10th December 2026 (CNBC Awaaz., 637,958 views in 14 u)",
+     "First Trade 9th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 650,131 views in 28 u)"
+    ]
+   },
+   {
+    "onderwerp": "10th",
+    "views_per_uur": 280798,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 10th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 649,420 views in 3 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | US Fed Rate | 10th December 2026 (CNBC Awaaz., 637,958 views in 14 u)",
+     "Final Trade 10th Dec 2026 | बनाएं आखिरी डेढ़ घंटे में कमाई की स्ट्रैटेजी #AnilSinghvi के साथ... (Zee Business, 91,457 views in 5 u)"
+    ]
+   },
+   {
+    "onderwerp": "10th december",
+    "views_per_uur": 260499,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 10th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 649,420 views in 3 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | US Fed Rate | 10th December 2026 (CNBC Awaaz., 637,958 views in 14 u)",
+     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | Crude Oil | SAIL OFS | 10th December 2026 (CNBC Awaaz., 122,482 views in 13 u)"
+    ]
+   },
+   {
+    "onderwerp": "share",
+    "views_per_uur": 252473,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 10th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 649,420 views in 3 u)",
+     "First Trade 9th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 650,131 views in 28 u)",
+     "OYO IPO at Just ₹13 Per Share! 😱 Opportunity or Risk? (Pushkar Raj Thakur: Stock Market Educator 📈, 43,992 views in 4 u)"
+    ]
+   },
+   {
+    "onderwerp": "interest",
+    "views_per_uur": 209545,
+    "kanalen": 12,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "LIVE: Kevin Warsh's FOMC Press Conference | Fed Hikes Interest Rate By 25BPS | US Fed Rate Decision (NDTV Profit, 208,391 views in 6 u)",
+     "🔴LIVE: அதல பாதாளத்திற்கு செல்லப் போகும் தங்கம் விலை | Federal Reserve Interest Rate | Sun News (Sun News, 420,369 views in 14 u)",
+     "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting (Associated Press, 446,224 views in 19 u)"
     ]
    },
    {
     "onderwerp": "fed rate",
-    "views_per_uur": 188299,
-    "kanalen": 9,
-    "in_nieuws": true,
-    "sterk": true,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | US Fed Rate | 10th December 2026 (CNBC Awaaz., 421,706 views in 6 u)",
-     "Fed Rate Hike के बाद Gold Crash होगा या आएगी तेजी? SAGAR SINHA (Sagar Sinha , 803,740 views in 38 u)",
-     "What Will Happen to Gold After Fed Rate Hike? (Pushkar Raj Thakur: Stock Market Educator 📈, 314,717 views in 16 u)"
-    ]
-   },
-   {
-    "onderwerp": "fed fomc",
-    "views_per_uur": 183392,
-    "kanalen": 2,
-    "in_nieuws": true,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 277,876 views in 2 u)",
-     "बोहोत बड़ी खबर😱 आज रात कोई Share Holder सोयेगा नहीं🔴 Stock Market🔴 Nifty Tomorrow🔴 Fed FOMC Rate Hike (Stock Market का Commando, 107,140 views in 20 u)"
-    ]
-   },
-   {
-    "onderwerp": "fomc kevin",
-    "views_per_uur": 182609,
-    "kanalen": 2,
+    "views_per_uur": 168090,
+    "kanalen": 10,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 277,876 views in 2 u)",
-     "FOMC LIVE - Kevin Warsh MISTAKE?- 12/9- Stock Market LIVE, Live Trading, Stock News (Stock Market Live, 43,614 views in 10 u)"
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | US Fed Rate | 10th December 2026 (CNBC Awaaz., 637,958 views in 14 u)",
+     "LIVE: Kevin Warsh's FOMC Press Conference | Fed Hikes Interest Rate By 25BPS | US Fed Rate Decision (NDTV Profit, 208,391 views in 6 u)",
+     "US Fed Rate Hike : America में ब्याज दरों में बढ़ोत्तरी, अब Gold Price होगी कम? Gold Rate News (Times Now Navbharat, 239,380 views in 12 u)"
     ]
    },
    {
-    "onderwerp": "interest rate",
-    "views_per_uur": 179944,
-    "kanalen": 7,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "🔴LIVE: அதல பாதாளத்திற்கு செல்லப் போகும் தங்கம் விலை | Federal Reserve Interest Rate | Sun News (Sun News, 269,846 views in 6 u)",
-     "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting (Associated Press, 437,154 views in 11 u)",
-     "Fed Interest Rate Hike | Impact on Stock Market, Nifty & Sensex | What Happens Next? ANKIT SIR (Baaten Bazar Ki (BBK), 114,074 views in 3 u)"
-    ]
-   },
-   {
-    "onderwerp": "reserve",
-    "views_per_uur": 171181,
-    "kanalen": 9,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "🔴LIVE: அதல பாதாளத்திற்கு செல்லப் போகும் தங்கம் விலை | Federal Reserve Interest Rate | Sun News (Sun News, 269,846 views in 6 u)",
-     "BREAKING: The Federal Reserve Just Broke The Stock Market (Graham Stephan, 402,761 views in 11 u)",
-     " BREAKING: Fed Reserve DEFIES TRUMP and raises interest rates  (MS NOW, 315,391 views in 11 u)"
-    ]
-   },
-   {
-    "onderwerp": "gold",
-    "views_per_uur": 166325,
+    "onderwerp": "hike",
+    "views_per_uur": 158097,
     "kanalen": 11,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Fed Rate Hike के बाद Gold Crash होगा या आएगी तेजी? SAGAR SINHA (Sagar Sinha , 803,740 views in 38 u)",
-     "FED அறிவிக்கும் வட்டி விகிதம் | Gold Price விதியை தீர்மானிக்கும் Dot Plot | Tamil Pokkisham (Tamil Pokkisham, 282,688 views in 14 u)",
-     "LIVE: US Fed Meeting, Kevin Warsh Speech & Gold-Silver Impact: फेडरल रिजर्व का ब्याज दरों पर फैसला (Gold Price Today News, 218,759 views in 11 u)"
+     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 280,691 views in 9 u)",
+     "US Fed Rate Hike : America में ब्याज दरों में बढ़ोत्तरी, अब Gold Price होगी कम? Gold Rate News (Times Now Navbharat, 239,380 views in 12 u)",
+     "Fed Rate Hike के बाद Gold Crash होगा या आएगी तेजी? SAGAR SINHA (Sagar Sinha , 822,269 views in 46 u)"
+    ]
+   },
+   {
+    "onderwerp": "rate hike",
+    "views_per_uur": 158097,
+    "kanalen": 11,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 280,691 views in 9 u)",
+     "US Fed Rate Hike : America में ब्याज दरों में बढ़ोत्तरी, अब Gold Price होगी कम? Gold Rate News (Times Now Navbharat, 239,380 views in 12 u)",
+     "Fed Rate Hike के बाद Gold Crash होगा या आएगी तेजी? SAGAR SINHA (Sagar Sinha , 822,269 views in 46 u)"
+    ]
+   },
+   {
+    "onderwerp": "kevin",
+    "views_per_uur": 145724,
+    "kanalen": 6,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "LIVE: Kevin Warsh's FOMC Press Conference | Fed Hikes Interest Rate By 25BPS | US Fed Rate Decision (NDTV Profit, 208,391 views in 6 u)",
+     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 280,691 views in 9 u)",
+     "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting (Associated Press, 446,224 views in 19 u)"
+    ]
+   },
+   {
+    "onderwerp": "gold",
+    "views_per_uur": 136773,
+    "kanalen": 13,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "US Fed Rate Hike : America में ब्याज दरों में बढ़ोत्तरी, अब Gold Price होगी कम? Gold Rate News (Times Now Navbharat, 239,380 views in 12 u)",
+     "Fed Rate Hike के बाद Gold Crash होगा या आएगी तेजी? SAGAR SINHA (Sagar Sinha , 822,269 views in 46 u)",
+     "FED அறிவிக்கும் வட்டி விகிதம் | Gold Price விதியை தீர்மானிக்கும் Dot Plot | Tamil Pokkisham (Tamil Pokkisham, 325,747 views in 22 u)"
+    ]
+   },
+   {
+    "onderwerp": "interest rate",
+    "views_per_uur": 124505,
+    "kanalen": 6,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "LIVE: Kevin Warsh's FOMC Press Conference | Fed Hikes Interest Rate By 25BPS | US Fed Rate Decision (NDTV Profit, 208,391 views in 6 u)",
+     "🔴LIVE: அதல பாதாளத்திற்கு செல்லப் போகும் தங்கம் விலை | Federal Reserve Interest Rate | Sun News (Sun News, 420,369 views in 14 u)",
+     "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting (Associated Press, 446,224 views in 19 u)"
+    ]
+   },
+   {
+    "onderwerp": "warsh",
+    "views_per_uur": 119802,
+    "kanalen": 8,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 280,691 views in 9 u)",
+     "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting (Associated Press, 446,224 views in 19 u)",
+     "FOMC Press Conference LIVE | Federal Reserve Chair Kevin Warsh | December 9, 2026 | Rate Decision (NDTV Profit, 143,647 views in 8 u)"
     ]
    },
    {
     "onderwerp": "rates",
-    "views_per_uur": 161429,
-    "kanalen": 9,
+    "views_per_uur": 118927,
+    "kanalen": 8,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "LIVE: Fed Chair Kevin Warsh Speaks on Interest Rates | FOMC Meeting Live | US Stock Market Live (moneycontrol, 682,127 views in 22 u)",
-     "Fed Interest Rates Decision & Kevin Warsh Press Conference - LIVE Breaking News Coverage (Agenda-Free TV, 305,297 views in 10 u)",
-     " BREAKING: Fed Reserve DEFIES TRUMP and raises interest rates  (MS NOW, 315,391 views in 11 u)"
+     " BREAKING: Fed Reserve DEFIES TRUMP and raises interest rates  (MS NOW, 323,580 views in 19 u)",
+     "Fed Interest Rates Decision & Kevin Warsh Press Conference - LIVE Breaking News Coverage (Agenda-Free TV, 307,244 views in 18 u)",
+     "Housing market hits worst month since 2010 as Fed votes unanimously to raise interest rates (NBC News, 285,078 views in 17 u)"
     ]
    },
    {
-    "onderwerp": "10th",
-    "views_per_uur": 150331,
-    "kanalen": 2,
+    "onderwerp": "kevin warsh",
+    "views_per_uur": 112584,
+    "kanalen": 6,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 10th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 447,737 views in 6 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | US Fed Rate | 10th December 2026 (CNBC Awaaz., 421,706 views in 6 u)",
-     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | Crude Oil | SAIL OFS | 10th December 2026 (CNBC Awaaz., 56,383 views in 6 u)"
+     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 280,691 views in 9 u)",
+     "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting (Associated Press, 446,224 views in 19 u)",
+     "FOMC Press Conference LIVE | Federal Reserve Chair Kevin Warsh | December 9, 2026 | Rate Decision (NDTV Profit, 143,647 views in 8 u)"
+    ]
+   },
+   {
+    "onderwerp": "fomc",
+    "views_per_uur": 111887,
+    "kanalen": 4,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "LIVE: Kevin Warsh's FOMC Press Conference | Fed Hikes Interest Rate By 25BPS | US Fed Rate Decision (NDTV Profit, 208,391 views in 6 u)",
+     "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE (NDTV Profit, 280,691 views in 9 u)",
+     "FOMC Press Conference LIVE | Federal Reserve Chair Kevin Warsh | December 9, 2026 | Rate Decision (NDTV Profit, 143,647 views in 8 u)"
+    ]
+   },
+   {
+    "onderwerp": "reserve",
+    "views_per_uur": 111048,
+    "kanalen": 6,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "🔴LIVE: அதல பாதாளத்திற்கு செல்லப் போகும் தங்கம் விலை | Federal Reserve Interest Rate | Sun News (Sun News, 420,369 views in 14 u)",
+     "BREAKING: The Federal Reserve Just Broke The Stock Market (Graham Stephan, 478,002 views in 18 u)",
+     "FOMC Press Conference LIVE | Federal Reserve Chair Kevin Warsh | December 9, 2026 | Rate Decision (NDTV Profit, 143,647 views in 8 u)"
     ]
    }
   ],
   "top_videos": [
    {
-    "id": "Ie3lYfdvR_Y",
-    "titel": "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE",
-    "kanaal": "NDTV Profit",
-    "views": 277876,
-    "per_uur": 178050,
-    "uren_oud": 2,
-    "short": false
-   },
-   {
-    "id": "e7hSF5zLxbw",
-    "titel": "Billionaire Daughter 💰",
-    "kanaal": "SeerMaster",
-    "views": 3038375,
-    "per_uur": 91634,
-    "uren_oud": 33,
-    "short": true
-   },
-   {
     "id": "aJwZSlYJmA8",
     "titel": "First Trade 10th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
     "kanaal": "Zee Business",
-    "views": 447737,
-    "per_uur": 72140,
-    "uren_oud": 6,
-    "short": false
-   },
-   {
-    "id": "22sVMwZ4EUM",
-    "titel": "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | US Fed Rate | 10th December 2026",
-    "kanaal": "CNBC Awaaz.",
-    "views": 421706,
-    "per_uur": 68150,
-    "uren_oud": 6,
+    "views": 649420,
+    "per_uur": 203219,
+    "uren_oud": 3,
     "short": false
    },
    {
     "id": "hC1nsgPNivI",
     "titel": "ZOYA MARRIES A BILLIONAIRE 🥺💞~mini wood toy_woodworking art skill_wood_hand craft#shorts#kpop",
     "kanaal": "NAYRA NARRATORS",
-    "views": 357605,
-    "per_uur": 53720,
-    "uren_oud": 7,
+    "views": 1526133,
+    "per_uur": 105930,
+    "uren_oud": 14,
     "short": true
+   },
+   {
+    "id": "Z-tnQdE9_Wg",
+    "titel": "#sheru #core #billionaire",
+    "kanaal": "SHEERU BAHI ",
+    "views": 2442578,
+    "per_uur": 97280,
+    "uren_oud": 25,
+    "short": true
+   },
+   {
+    "id": "e7hSF5zLxbw",
+    "titel": "Billionaire Daughter 💰",
+    "kanaal": "SeerMaster",
+    "views": 3100217,
+    "per_uur": 75785,
+    "uren_oud": 41,
+    "short": true
+   },
+   {
+    "id": "22sVMwZ4EUM",
+    "titel": "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | US Fed Rate | 10th December 2026",
+    "kanaal": "CNBC Awaaz.",
+    "views": 637958,
+    "per_uur": 45771,
+    "uren_oud": 14,
+    "short": false
    },
    {
     "id": "KzgrWfOzLHU",
     "titel": "Nationwide hemp ban to take effect Friday",
     "kanaal": "ABC News",
-    "views": 1678712,
-    "per_uur": 46712,
-    "uren_oud": 36,
+    "views": 1736713,
+    "per_uur": 39753,
+    "uren_oud": 44,
+    "short": false
+   },
+   {
+    "id": "b2aI3kO-8Zk",
+    "titel": "LIVE: Kevin Warsh's FOMC Press Conference | Fed Hikes Interest Rate By 25BPS | US Fed Rate Decision",
+    "kanaal": "NDTV Profit",
+    "views": 208391,
+    "per_uur": 33140,
+    "uren_oud": 6,
     "short": false
    },
    {
     "id": "msI5QSMLlLI",
     "titel": "🔴LIVE: அதல பாதாளத்திற்கு செல்லப் போகும் தங்கம் விலை | Federal Reserve Interest Rate | Sun News",
     "kanaal": "Sun News",
-    "views": 269846,
-    "per_uur": 46105,
-    "uren_oud": 6,
+    "views": 420369,
+    "per_uur": 30902,
+    "uren_oud": 14,
     "short": false
    },
    {
-    "id": "bc1lWcdG8hg",
-    "titel": "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting",
-    "kanaal": "Associated Press",
-    "views": 437154,
-    "per_uur": 39973,
-    "uren_oud": 11,
+    "id": "Ie3lYfdvR_Y",
+    "titel": "US Fed FOMC LIVE | Kevin Warsh Announces Rate Hike | Monetary Policy Press Conference LIVE",
+    "kanaal": "NDTV Profit",
+    "views": 280691,
+    "per_uur": 30146,
+    "uren_oud": 9,
     "short": false
    },
    {
     "id": "hMJfxEyXGuQ",
     "titel": "BREAKING: The Federal Reserve Just Broke The Stock Market",
     "kanaal": "Graham Stephan",
-    "views": 402761,
-    "per_uur": 38346,
-    "uren_oud": 11,
+    "views": 478002,
+    "per_uur": 26187,
+    "uren_oud": 18,
+    "short": false
+   },
+   {
+    "id": "SA8N6FiJWhA",
+    "titel": "A BILLIONAIRE Left His Only Daughter With His Siblings — What He Discovered SHOCKED Him!",
+    "kanaal": "Abigail Studios",
+    "views": 461503,
+    "per_uur": 26054,
+    "uren_oud": 18,
+    "short": false
+   },
+   {
+    "id": "ebNuSGGdOZ0",
+    "titel": "She Hired a \"Beggar\" Husband… Turns Out He’s a Billionaire CEO! 😱 #shorts #chinesedrama",
+    "kanaal": "FilmFlicked",
+    "views": 687473,
+    "per_uur": 24512,
+    "uren_oud": 28,
     "short": false
    },
    {
     "id": "lUrSMBXfgo8",
     "titel": "HAHAHA: GLOBO FECHA JORNAL E FAZ DEMISSÃO EM MASSA!",
     "kanaal": "oiluiz TV",
-    "views": 480869,
-    "per_uur": 36354,
-    "uren_oud": 13,
+    "views": 511947,
+    "per_uur": 24404,
+    "uren_oud": 21,
     "short": false
    },
    {
-    "id": "H_1XfocoEp8",
-    "titel": "Fed Interest Rate Hike | Impact on Stock Market, Nifty & Sensex | What Happens Next? ANKIT SIR",
-    "kanaal": "Baaten Bazar Ki (BBK)",
-    "views": 114074,
-    "per_uur": 34457,
-    "uren_oud": 3,
+    "id": "bc1lWcdG8hg",
+    "titel": "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting",
+    "kanaal": "Associated Press",
+    "views": 446224,
+    "per_uur": 23879,
+    "uren_oud": 19,
     "short": false
    },
    {
     "id": "Oi1iadoV8fU",
     "titel": "[이슈] 美 100일 '끝장 봉쇄'…결국 파산한 이란/경제 붕괴 '대공황'…최악 민생고 '지옥'/2026년 12월 9일(수)/KBS",
     "kanaal": "KBS News",
-    "views": 553872,
-    "per_uur": 33268,
-    "uren_oud": 17,
+    "views": 572333,
+    "per_uur": 23457,
+    "uren_oud": 24,
     "short": false
    },
    {
     "id": "N4r4OVvFjfE",
     "titel": "First Trade 9th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
     "kanaal": "Zee Business",
-    "views": 646666,
-    "per_uur": 32010,
-    "uren_oud": 20,
+    "views": 650131,
+    "per_uur": 23259,
+    "uren_oud": 28,
     "short": false
    },
    {
-    "id": "PNQFyLoh2Z4",
-    "titel": "LIVE: Fed Chair Kevin Warsh Speaks on Interest Rates | FOMC Meeting Live | US Stock Market Live",
-    "kanaal": "moneycontrol",
-    "views": 682127,
-    "per_uur": 31421,
+    "id": "ZWEGzqS8_GE",
+    "titel": "Por que bilionários estão comprando fazendas no Brasil agora?",
+    "kanaal": "Fernando Miranda - Marketing, Vendas & Growth",
+    "views": 396737,
+    "per_uur": 22156,
+    "uren_oud": 18,
+    "short": true
+   },
+   {
+    "id": "BKMbIVxa9-U",
+    "titel": "RBI ka naya experiment money",
+    "kanaal": "Aparnaa Singhh",
+    "views": 463192,
+    "per_uur": 21386,
     "uren_oud": 22,
+    "short": true
+   },
+   {
+    "id": "xS1qvOW5j3I",
+    "titel": "That's Not Billionaire Wayne, That's School Bully Wayne… 💀🔥 #movieclips #foryou #wayne #batman",
+    "kanaal": "tho mas",
+    "views": 672960,
+    "per_uur": 20386,
+    "uren_oud": 33,
+    "short": true
+   },
+   {
+    "id": "bAtohF3mI1s",
+    "titel": "US Fed Rate Hike : America में ब्याज दरों में बढ़ोत्तरी, अब Gold Price होगी कम? Gold Rate News",
+    "kanaal": "Times Now Navbharat",
+    "views": 239380,
+    "per_uur": 20323,
+    "uren_oud": 12,
+    "short": false
+   },
+   {
+    "id": "H4c-Oyn-Y7M",
+    "titel": "Final Trade 10th Dec 2026 | बनाएं आखिरी डेढ़ घंटे में कमाई की स्ट्रैटेजी #AnilSinghvi के साथ...",
+    "kanaal": "Zee Business",
+    "views": 91457,
+    "per_uur": 20299,
+    "uren_oud": 5,
+    "short": false
+   },
+   {
+    "id": "yoEfAt_WOgc",
+    "titel": "FOMC Press Conference LIVE | Federal Reserve Chair Kevin Warsh | December 9, 2026 | Rate Decision",
+    "kanaal": "NDTV Profit",
+    "views": 143647,
+    "per_uur": 18955,
+    "uren_oud": 8,
+    "short": false
+   },
+   {
+    "id": "fp8RxtYT5hE",
+    "titel": "Fed Rate Hike के बाद Gold Crash होगा या आएगी तेजी? SAGAR SINHA",
+    "kanaal": "Sagar Sinha ",
+    "views": 822269,
+    "per_uur": 17909,
+    "uren_oud": 46,
+    "short": true
+   },
+   {
+    "id": "N99Nw5XEC78",
+    "titel": " BREAKING: Fed Reserve DEFIES TRUMP and raises interest rates ",
+    "kanaal": "MS NOW",
+    "views": 323580,
+    "per_uur": 17256,
+    "uren_oud": 19,
     "short": false
    },
    {
     "id": "v0jY_VzNyec",
     "titel": "Fed Interest Rates Decision & Kevin Warsh Press Conference - LIVE Breaking News Coverage",
     "kanaal": "Agenda-Free TV",
-    "views": 305297,
-    "per_uur": 30120,
-    "uren_oud": 10,
-    "short": false
-   },
-   {
-    "id": "N99Nw5XEC78",
-    "titel": " BREAKING: Fed Reserve DEFIES TRUMP and raises interest rates ",
-    "kanaal": "MS NOW",
-    "views": 315391,
-    "per_uur": 28669,
-    "uren_oud": 11,
-    "short": false
-   },
-   {
-    "id": "wb5up6OPijs",
-    "titel": "US Fed Interest Rate Hike | Donald Trump |அமெரிக்காவின் முடிவால் சந்தையில் வரப்போகும் பெரிய மாற்றம்",
-    "kanaal": "Sathiyam News",
-    "views": 144166,
-    "per_uur": 25114,
-    "uren_oud": 6,
-    "short": true
-   },
-   {
-    "id": "fp8RxtYT5hE",
-    "titel": "Fed Rate Hike के बाद Gold Crash होगा या आएगी तेजी? SAGAR SINHA",
-    "kanaal": "Sagar Sinha ",
-    "views": 803740,
-    "per_uur": 21061,
-    "uren_oud": 38,
-    "short": true
-   },
-   {
-    "id": "69cxSf-Nl8s",
-    "titel": "Trump LOSES IT and Picks Natalie Harp to EMAIL FED RESERVE to Lobby for Lower Interest Rates!",
-    "kanaal": "Legal AF",
-    "views": 299999,
-    "per_uur": 20844,
-    "uren_oud": 14,
-    "short": false
-   },
-   {
-    "id": "a_0A4F-g1hA",
-    "titel": "FED அறிவிக்கும் வட்டி விகிதம் | Gold Price விதியை தீர்மானிக்கும் Dot Plot | Tamil Pokkisham",
-    "kanaal": "Tamil Pokkisham",
-    "views": 282688,
-    "per_uur": 20338,
-    "uren_oud": 14,
-    "short": false
-   },
-   {
-    "id": "6LPDRQE6_BI",
-    "titel": "LIVE: US Fed Meeting, Kevin Warsh Speech & Gold-Silver Impact: फेडरल रिजर्व का ब्याज दरों पर फैसला",
-    "kanaal": "Gold Price Today News",
-    "views": 218759,
-    "per_uur": 20203,
-    "uren_oud": 11,
-    "short": false
-   },
-   {
-    "id": "SAE2U9_HesQ",
-    "titel": "After 20 Years, INDIA Got 'HIGH' Rank in HDI Index! Great News For Indians #shorts",
-    "kanaal": "FactTechz",
-    "views": 818727,
-    "per_uur": 20177,
-    "uren_oud": 41,
-    "short": true
-   },
-   {
-    "id": "KTxUH0tJnfs",
-    "titel": "What Will Happen to Gold After Fed Rate Hike?",
-    "kanaal": "Pushkar Raj Thakur: Stock Market Educator 📈",
-    "views": 314717,
-    "per_uur": 19540,
-    "uren_oud": 16,
-    "short": false
-   },
-   {
-    "id": "xS1qvOW5j3I",
-    "titel": "That's Not Billionaire Wayne, That's School Bully Wayne… 💀🔥 #movieclips #foryou #wayne #batman",
-    "kanaal": "tho mas",
-    "views": 475356,
-    "per_uur": 18818,
-    "uren_oud": 25,
-    "short": true
-   },
-   {
-    "id": "3KvZK1Z_LIs",
-    "titel": "'Highly unusual': Natalie Harp emails Fed urging lower rates",
-    "kanaal": "CNN",
-    "views": 320837,
-    "per_uur": 18226,
+    "views": 307244,
+    "per_uur": 17178,
     "uren_oud": 18,
     "short": false
    }
@@ -886,109 +842,109 @@
     "id": "hMJfxEyXGuQ",
     "titel": "BREAKING: The Federal Reserve Just Broke The Stock Market",
     "kanaal": "Graham Stephan",
-    "views": 402761,
-    "uren_oud": 11,
-    "per_uur": 38346,
-    "keer_gewoon": 14.2,
-    "uitschieter": true
-   },
-   {
-    "id": "wmrDPz2UxVE",
-    "titel": "How Norway Is Defending Its Arctic Territory From Russia | WSJ",
-    "kanaal": "The Wall Street Journal",
-    "views": 343265,
-    "uren_oud": 38,
-    "per_uur": 9114,
-    "keer_gewoon": 7.1,
+    "views": 478002,
+    "uren_oud": 18,
+    "per_uur": 26187,
+    "keer_gewoon": 10.0,
     "uitschieter": true
    },
    {
     "id": "7jWv2pUEPwU",
     "titel": "I Bought A $12K Home Near Hiroshima, Japan",
     "kanaal": "CNBC Make It",
-    "views": 1184711,
-    "uren_oud": 112,
-    "per_uur": 10563,
-    "keer_gewoon": 6.9,
+    "views": 1207073,
+    "uren_oud": 120,
+    "per_uur": 10067,
+    "keer_gewoon": 6.7,
+    "uitschieter": true
+   },
+   {
+    "id": "wmrDPz2UxVE",
+    "titel": "How Norway Is Defending Its Arctic Territory From Russia | WSJ",
+    "kanaal": "The Wall Street Journal",
+    "views": 372734,
+    "uren_oud": 45,
+    "per_uur": 8207,
+    "keer_gewoon": 6.7,
     "uitschieter": true
    },
    {
     "id": "vA8_S9J3dKI",
     "titel": "Cars Got Huge For A Really Dumb Reason",
     "kanaal": "Logically Answered",
-    "views": 114453,
-    "uren_oud": 58,
-    "per_uur": 1968,
-    "keer_gewoon": 6.0,
+    "views": 120994,
+    "uren_oud": 66,
+    "per_uur": 1836,
+    "keer_gewoon": 5.6,
     "uitschieter": true
    },
    {
     "id": "Z2zbs_j1z_g",
     "titel": "EMERGENCY UPLOAD: Bitcoin Going To \"Zero\"",
     "kanaal": "Graham Stephan",
-    "views": 1010319,
-    "uren_oud": 87,
-    "per_uur": 11628,
-    "keer_gewoon": 4.3,
+    "views": 1011871,
+    "uren_oud": 95,
+    "per_uur": 10693,
+    "keer_gewoon": 4.1,
     "uitschieter": true
    },
    {
     "id": "T0RtxzsT9j8",
     "titel": "Japan's $63 Billion Plan to Hide Inflation",
     "kanaal": "Economics Explained",
-    "views": 516293,
-    "uren_oud": 136,
-    "per_uur": 3802,
-    "keer_gewoon": 4.2,
+    "views": 521972,
+    "uren_oud": 144,
+    "per_uur": 3636,
+    "keer_gewoon": 4.0,
     "uitschieter": true
    },
    {
     "id": "1oST4qkZCZQ",
     "titel": "When You Burn Through $2.7 Billion...The Collapse of CharacterAI",
     "kanaal": "Logically Answered",
-    "views": 160399,
-    "uren_oud": 131,
-    "per_uur": 1223,
-    "keer_gewoon": 3.7,
+    "views": 161328,
+    "uren_oud": 139,
+    "per_uur": 1161,
+    "keer_gewoon": 3.6,
     "uitschieter": true
    },
    {
     "id": "-6l9j7431kM",
     "titel": "HOLY SH*T NVIDIA'S SCANDAL FILING IS OUT",
     "kanaal": "Meet Kevin",
-    "views": 69381,
-    "uren_oud": 5,
-    "per_uur": 12768,
-    "keer_gewoon": 3.7,
+    "views": 99515,
+    "uren_oud": 13,
+    "per_uur": 7548,
+    "keer_gewoon": 2.8,
     "uitschieter": true
    },
    {
     "id": "8dM7PMkYHnc",
     "titel": "The Fed *JUST* F**Ked Christmas!",
     "kanaal": "Meet Kevin",
-    "views": 95888,
-    "uren_oud": 10,
-    "per_uur": 9965,
-    "keer_gewoon": 2.9,
+    "views": 109072,
+    "uren_oud": 17,
+    "per_uur": 6278,
+    "keer_gewoon": 2.4,
     "uitschieter": true
    },
    {
     "id": "wBegdodZOZw",
     "titel": "The FOMC *Live* Rate Hike | Warsh Rug Pull",
     "kanaal": "Meet Kevin",
-    "views": 98739,
-    "uren_oud": 11,
-    "per_uur": 9354,
-    "keer_gewoon": 2.7,
+    "views": 99663,
+    "uren_oud": 18,
+    "per_uur": 5444,
+    "keer_gewoon": 2.0,
     "uitschieter": true
    },
    {
     "id": "eL4JATet7x4",
     "titel": "The Autism-Therapy Company That Billed $30K for 70 Minutes | WSJ",
     "kanaal": "The Wall Street Journal",
-    "views": 148071,
-    "uren_oud": 66,
-    "per_uur": 2238,
+    "views": 154641,
+    "uren_oud": 74,
+    "per_uur": 2092,
     "keer_gewoon": 1.7,
     "uitschieter": false
    },
@@ -996,19 +952,9 @@
     "id": "UCrXtuFJh1A",
     "titel": "The Hidden Risks Of A Stock Market That Never Closes",
     "kanaal": "CNBC",
-    "views": 164973,
-    "uren_oud": 64,
-    "per_uur": 2571,
-    "keer_gewoon": 1.3,
-    "uitschieter": false
-   },
-   {
-    "id": "FejhvoqHO3s",
-    "titel": "Watch BEFORE the Fed.",
-    "kanaal": "Meet Kevin",
-    "views": 59821,
-    "uren_oud": 15,
-    "per_uur": 4027,
+    "views": 167228,
+    "uren_oud": 72,
+    "per_uur": 2325,
     "keer_gewoon": 1.2,
     "uitschieter": false
    },
@@ -1016,19 +962,29 @@
     "id": "OonYW--7ddA",
     "titel": "Ah F**K.... Elon......",
     "kanaal": "Meet Kevin",
-    "views": 126889,
-    "uren_oud": 33,
-    "per_uur": 3904,
-    "keer_gewoon": 1.1,
+    "views": 128628,
+    "uren_oud": 40,
+    "per_uur": 3195,
+    "keer_gewoon": 1.2,
     "uitschieter": false
    },
    {
-    "id": "oQbYRBdcMes",
-    "titel": "the stock market has people's panties all twisted up",
+    "id": "rhFseaMGK5k",
+    "titel": "What I Saw Inside Warren Buffett’s World in Omaha",
+    "kanaal": "The Wall Street Journal",
+    "views": 88507,
+    "uren_oud": 72,
+    "per_uur": 1228,
+    "keer_gewoon": 1.0,
+    "uitschieter": false
+   },
+   {
+    "id": "FejhvoqHO3s",
+    "titel": "Watch BEFORE the Fed.",
     "kanaal": "Meet Kevin",
-    "views": 51744,
-    "uren_oud": 15,
-    "per_uur": 3432,
+    "views": 60339,
+    "uren_oud": 23,
+    "per_uur": 2669,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -1036,9 +992,9 @@
     "id": "UX6YN8XmRHw",
     "titel": "Jensen *Indictment* | The Nvidia Situation is WORSENING",
     "kanaal": "Meet Kevin",
-    "views": 124563,
-    "uren_oud": 37,
-    "per_uur": 3344,
+    "views": 125077,
+    "uren_oud": 45,
+    "per_uur": 2780,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -1046,90 +1002,80 @@
     "id": "RJyjJRVJUlI",
     "titel": "The Bitcoin Singularity Is Here",
     "kanaal": "Andrei Jikh",
-    "views": 1402003,
-    "uren_oud": 37,
-    "per_uur": 37459,
+    "views": 1443069,
+    "uren_oud": 45,
+    "per_uur": 31942,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
    {
-    "id": "rhFseaMGK5k",
-    "titel": "What I Saw Inside Warren Buffett’s World in Omaha",
-    "kanaal": "The Wall Street Journal",
-    "views": 74433,
-    "uren_oud": 64,
-    "per_uur": 1157,
+    "id": "oQbYRBdcMes",
+    "titel": "the stock market has people's panties all twisted up",
+    "kanaal": "Meet Kevin",
+    "views": 52239,
+    "uren_oud": 23,
+    "per_uur": 2288,
     "keer_gewoon": 0.9,
-    "uitschieter": false
-   },
-   {
-    "id": "TGFUb6w1hCo",
-    "titel": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most?",
-    "kanaal": "CNBC",
-    "views": 79002,
-    "uren_oud": 112,
-    "per_uur": 704,
-    "keer_gewoon": 0.4,
     "uitschieter": false
    },
    {
     "id": "gU_BWBtrafw",
     "titel": "BACK FROM VACATION: GREEN BABY",
     "kanaal": "Meet Kevin",
-    "views": 56418,
-    "uren_oud": 38,
-    "per_uur": 1487,
-    "keer_gewoon": 0.4,
+    "views": 56502,
+    "uren_oud": 46,
+    "per_uur": 1237,
+    "keer_gewoon": 0.5,
     "uitschieter": false
    },
    {
     "id": "Zzcr9IICcc0",
     "titel": "Firing the CEO of Nvidia Again | 10Q Scandal",
     "kanaal": "Meet Kevin",
-    "views": 171679,
-    "uren_oud": 129,
-    "per_uur": 1332,
-    "keer_gewoon": 0.4,
+    "views": 171734,
+    "uren_oud": 137,
+    "per_uur": 1257,
+    "keer_gewoon": 0.5,
     "uitschieter": false
    },
    {
     "id": "C5YY9jr2gv0",
     "titel": "The Economy JUST Sh*t its Pants.",
     "kanaal": "Meet Kevin",
-    "views": 165528,
-    "uren_oud": 137,
-    "per_uur": 1207,
+    "views": 165543,
+    "uren_oud": 145,
+    "per_uur": 1143,
     "keer_gewoon": 0.4,
     "uitschieter": false
    },
    {
-    "id": "jP-uYXFmZlE",
-    "titel": "How a WSJ Report on Autism-Therapy Billing Led to a Congressional Probe",
-    "kanaal": "The Wall Street Journal",
-    "views": 1899,
-    "uren_oud": 7,
-    "per_uur": 283,
-    "keer_gewoon": 0.2,
+    "id": "TGFUb6w1hCo",
+    "titel": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most?",
+    "kanaal": "CNBC",
+    "views": 79653,
+    "uren_oud": 120,
+    "per_uur": 664,
+    "keer_gewoon": 0.3,
     "uitschieter": false
    },
    {
     "id": "orstkXlS7dg",
     "titel": "wtf is happening",
     "kanaal": "Meet Kevin",
-    "views": 75318,
-    "uren_oud": 130,
-    "per_uur": 579,
+    "views": 75340,
+    "uren_oud": 138,
+    "per_uur": 547,
     "keer_gewoon": 0.2,
     "uitschieter": false
    },
    {
-    "id": "zzBBWzF1LVs",
-    "titel": "We need to Talk about Tesla (and SpaceX).",
-    "kanaal": "Meet Kevin",
-    "views": 111836,
-    "uren_oud": 147,
-    "per_uur": 760,
-    "keer_gewoon": 0.2,
+    "id": "jP-uYXFmZlE",
+    "titel": "How a WSJ Report on Autism-Therapy Billing Led to a Congressional Probe",
+    "kanaal": "The Wall Street Journal",
+    "views": 2571,
+    "uren_oud": 14,
+    "per_uur": 178,
+    "keer_gewoon": 0.1,
     "uitschieter": false
    }
   ]
@@ -2309,7 +2255,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 15:33)"
+   "tekst": "draait nu (2026-12-10 16:03)"
   },
   {
    "naam": "Git",
@@ -2339,7 +2285,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 15:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2356,8 +2302,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 15:33",
-   "volgende": "2026-12-10 16:03"
+   "laatst": "2026-12-10 16:03",
+   "volgende": "2026-12-10 16:33"
   },
   "hype": {
    "aan": true,
@@ -2371,8 +2317,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 15:18",
-   "volgende": "2026-12-10 15:48"
+   "laatst": "2026-12-10 15:48",
+   "volgende": "2026-12-10 16:18"
   },
   "titels": {
    "aan": true,
@@ -2420,7 +2366,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 178,
+    "views": 177,
     "verwerkt": "processed"
    },
    {
@@ -2887,23 +2833,23 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-10 15:33",
+   "tijd": "2026-12-10 16:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 22 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 15:33",
+   "tijd": "2026-12-10 16:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 15:33",
+   "tijd": "2026-12-10 16:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 15:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-10 16:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -5040,19 +4986,19 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 15:34",
+  "bijgewerkt": "2026-12-10 16:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 7417228,
-    "week": 219132782,
+    "5uur": 5649788,
+    "week": 219089386,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 10-12": 8793702,
      "Fri 04-12": 40783719,
-     "Thu 03-12": 19487988,
+     "Thu 03-12": 19444592,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
@@ -5064,20 +5010,20 @@
    },
    {
     "account": "oud",
-    "5uur": 5566854,
-    "week": 47013629,
+    "5uur": 5437739,
+    "week": 47078980,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Tue 08-12": 16448808,
-     "Thu 10-12": 7805703,
+     "Thu 10-12": 7871054,
      "Sun 06-12": 590994,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23904,
+    "stap_kost": 23938,
     "naam": "oud",
     "week_reset": ""
    }
