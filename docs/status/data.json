@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 10:33",
+ "bijgewerkt": "2026-12-10 11:03",
  "kanalen": {
   "weken": [
    {
@@ -2011,21 +2011,15 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "Video bouwen",
+    "wat": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
+    "map": "pearl-harbor-1941",
+    "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Blackbeard",
-    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-    "map": "troje",
-    "detail": "keten maakt de video voor do 17-12 21:00"
-   },
-   {
-    "wanneer": "na Troje",
+    "wanneer": "na Pearl",
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
     "detail": "keten maakt de video voor zo 20-12 21:00"
@@ -2297,7 +2291,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "24 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "22 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2312,7 +2306,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 10:33)"
+   "tekst": "draait nu (2026-12-10 11:03)"
   },
   {
    "naam": "Git",
@@ -2342,7 +2336,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 10:18: alles klopt"
+   "tekst": "laatste ronde 10:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2359,8 +2353,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 10:33",
-   "volgende": "2026-12-10 11:03"
+   "laatst": "2026-12-10 11:03",
+   "volgende": "2026-12-10 11:33"
   },
   "hype": {
    "aan": true,
@@ -2374,8 +2368,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 10:18",
-   "volgende": "2026-12-10 10:48"
+   "laatst": "2026-12-10 10:48",
+   "volgende": "2026-12-10 11:18"
   },
   "titels": {
    "aan": true,
@@ -2677,10 +2671,10 @@
   "geplande": 2,
   "runs": {
    "goed": 2,
-   "totaal": 14,
-   "procent": 14
+   "totaal": 15,
+   "procent": 13
   },
-  "fouten": 3,
+  "fouten": 4,
   "zelfcontrole": {
    "goed": 11,
    "totaal": 14
@@ -2695,45 +2689,35 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": 2,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
-  "voortgang": null,
-  "detail": "bezig",
+  "map": "pearl-harbor-1941",
+  "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
+  "datum": "2026-12-06",
+  "thumb": "thumbs/pearl-harbor-1941.jpg",
+  "stap": 2,
+  "stapnaam": "Beelden maken",
+  "voortgang": 99,
+  "detail": "88 van 88 beelden",
   "taken": [
-   "routine zonder Claude",
-   "video bouwen",
-   "16mm-look",
-   "video samenvoegen (ffmpeg)"
+   "stem inspreken (OmniVoice)",
+   "beelden maken (ComfyUI)"
   ],
   "eind": null
  },
  "nu_bezig": [
   {
-   "naam": "routine zonder Claude",
-   "stap": 0
-  },
-  {
-   "naam": "video bouwen",
-   "stap": 4
-  },
-  {
-   "naam": "16mm-look",
-   "stap": 4
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
+   "naam": "stem inspreken (OmniVoice)",
    "stap": -1
+  },
+  {
+   "naam": "beelden maken (ComfyUI)",
+   "stap": 2
   }
  ],
  "videokaart": {
-  "bezig_procent": 6,
-  "geheugen_mb": 694,
+  "bezig_procent": 1,
+  "geheugen_mb": 3407,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2821,12 +2805,6 @@
  "logboek": [
   {
    "tijd": "2026-12-10 04:35",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-10 04:35",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
    "fout": false,
    "klaar": false
@@ -2902,21 +2880,33 @@
    "tekst": "regisseur: londen-kerst-1843: thumbnail-v3.jpg zelf gemaakt uit thumb3/tb.png (thumbnail_v3.opmaak, LONDON / CHRISTMAS 1843; de beeldkeuring keurde sinds 30 nov elke nacht alle beelden af, keten stopt",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 10:52",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-10 10:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 24 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-10 10:52",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 11:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 22 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 10:33",
+   "tijd": "2026-12-10 11:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 10:33",
+   "tijd": "2026-12-10 11:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -5054,44 +5044,44 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 10:36",
+  "bijgewerkt": "2026-12-10 11:08",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1236302,
-    "week": 220740700,
+    "5uur": 2974277,
+    "week": 222264189,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
-     "Thu 10-12": 1430002,
-     "Thu 03-12": 28459607,
+     "Thu 10-12": 3167977,
      "Fri 04-12": 40783719,
+     "Thu 03-12": 28245121,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26115,
+    "stap_kost": 24461,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 2238848,
-    "week": 41446774,
+    "5uur": 2433315,
+    "week": 41641241,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Tue 08-12": 16448808,
-     "Thu 10-12": 2238848,
+     "Thu 10-12": 2433315,
      "Sun 06-12": 590994,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 20939,
+    "stap_kost": 20966,
     "naam": "oud",
     "week_reset": ""
    }
