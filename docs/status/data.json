@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 22:33",
+ "bijgewerkt": "2026-12-10 23:04",
  "kanalen": {
   "weken": [
    {
@@ -11,6 +11,14 @@
      {
       "datum": "2026-12-07",
       "items": [
+       {
+        "kanaal": "Market Doodle",
+        "datum": "2026-12-07",
+        "tijd": "16:30",
+        "titel": "What If You Had to Spend $1 Billion in 24 Hours? 💸",
+        "stand": "online",
+        "youtube": "4RqOmDMXfKo"
+       },
        {
         "kanaal": "BlackswanVault",
         "datum": "2026-12-07",
@@ -33,6 +41,14 @@
       "datum": "2026-12-08",
       "items": [
        {
+        "kanaal": "Market Doodle",
+        "datum": "2026-12-08",
+        "tijd": "16:30",
+        "titel": "What If You Respawned Every Time You Died? 🎮",
+        "stand": "online",
+        "youtube": "qTNbQnMl2Mk"
+       },
+       {
         "kanaal": "BlackswanVault",
         "datum": "2026-12-08",
         "tijd": "18:00",
@@ -44,7 +60,16 @@
      },
      {
       "datum": "2026-12-09",
-      "items": []
+      "items": [
+       {
+        "kanaal": "Market Doodle",
+        "datum": "2026-12-09",
+        "tijd": "16:30",
+        "titel": "What If Everyone Could See Your Screen Time? 📱",
+        "stand": "online",
+        "youtube": "nV7gkvVlwow"
+       }
+      ]
      },
      {
       "datum": "2026-12-10",
@@ -143,9 +168,7 @@
    "BlackswanVault": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za. Lange video 15:00, Short 17:00 NL. Short = EIGEN apart hype-onderwerp (niet geknipt uit de lange video). Alleen echte hype; geen goed onderwerp = dag overslaan.",
    "Market Doodle": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za lange What If-video 17:00 NL. ELKE DAG een Short 19:00 NL met een EIGEN nieuw What If-onderwerp, liefst in de lijn van de lange video (eigenaar 24 nov: 3 lang per week + elke dag Short; rond 22 dec evalueren). Simpele 2D, gezinnetje, Engels."
   },
-  "fouten": [
-   "Market Doodle: YouTube niet te lezen (HTTPSConnectionPool(host='www.googleapis.com', port=443): Ma)"
-  ]
+  "fouten": []
  },
  "nieuws": {
   "bijgewerkt": "2026-12-10 20:00",
@@ -2079,7 +2102,7 @@
    {
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
-    "detail": "Beelden maken · 91%",
+    "detail": "Beelden maken · 85%",
     "soort": "nu"
    }
   ],
@@ -2366,7 +2389,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 22:33)"
+   "tekst": "draait nu (2026-12-10 23:03)"
   },
   {
    "naam": "Git",
@@ -2396,7 +2419,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 22:18: alles klopt"
+   "tekst": "laatste ronde 22:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2413,8 +2436,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 22:33",
-   "volgende": "2026-12-10 23:03"
+   "laatst": "2026-12-10 23:03",
+   "volgende": "2026-12-10 23:33"
   },
   "hype": {
    "aan": true,
@@ -2428,8 +2451,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 22:18",
-   "volgende": "2026-12-10 22:48"
+   "laatst": "2026-12-10 22:48",
+   "volgende": "2026-12-10 23:18"
   },
   "titels": {
    "aan": true,
@@ -2477,7 +2500,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 181,
+    "views": 182,
     "verwerkt": "processed"
    },
    {
@@ -2762,8 +2785,8 @@
   "thumb": "thumbs/kerst-loopgraven-1914.jpg",
   "stap": 2,
   "stapnaam": "Beelden maken",
-  "voortgang": 91,
-  "detail": "81 van 89 beelden",
+  "voortgang": 85,
+  "detail": "76 van 89 beelden",
   "taken": [
    "routine zonder Claude",
    "beeldcontrole (Qwen2.5-VL + CLIP)",
@@ -2791,8 +2814,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 61,
-  "geheugen_mb": 7121,
+  "bezig_procent": 100,
+  "geheugen_mb": 7312,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2965,17 +2988,17 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-10 22:33",
+   "tijd": "2026-12-10 23:04",
    "tekst": "Zelfcontrole: Schijfruimte C:: 21 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 22:33",
+   "tijd": "2026-12-10 23:04",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 22:33",
+   "tijd": "2026-12-10 23:04",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -5113,19 +5136,19 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 22:37",
+  "bijgewerkt": "2026-12-10 23:08",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 899350,
-    "week": 204680738,
+    "5uur": 654468,
+    "week": 202638446,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 10-12": 9693053,
      "Fri 04-12": 40783719,
-     "Thu 03-12": 4136593,
+     "Thu 03-12": 2094302,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
@@ -5137,20 +5160,20 @@
    },
    {
     "account": "oud",
-    "5uur": 1961690,
-    "week": 49378542,
+    "5uur": 1957182,
+    "week": 49559066,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
-     "Thu 10-12": 10170616,
+     "Thu 10-12": 10351139,
      "Tue 08-12": 16448808,
      "Sun 06-12": 590994,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24111,
+    "stap_kost": 24189,
     "naam": "oud",
     "week_reset": ""
    }
