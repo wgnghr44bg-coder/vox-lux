@@ -768,3 +768,10 @@ ValueError: empty separator)
 - 2026-12-10 04:59 routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)
 - 2026-12-10 05:04 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
 - 2026-12-10 07:31 regisseur: londen-kerst-1843: thumbnail-v3.jpg zelf gemaakt uit thumb3/tb.png (thumbnail_v3.opmaak, LONDON / CHRISTMAS 1843; de beeldkeuring keurde sinds 30 nov elke nacht alle beelden af, keten stopte steeds). Keten kan nu door; moet vóór zo 13 dec 21:00 klaar zijn.
+
+- 2026-12-10 YouTube-hype: fed (STERK: YouTube + nieuws, 25 kanalen, 703571 views/uur). BlackswanVault: video waard?
+
+- 2026-12-10 YouTube-hype: fed rate (STERK: YouTube + nieuws, 9 kanalen, 188299 views/uur). BlackswanVault: video waard?
+
+- 2026-12-10 Doodle-hype: What If You Could Understand Every Language? (50923 views/uur)
+- 2026-12-10 10:52 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
