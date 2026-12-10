@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 23:33",
+ "bijgewerkt": "2026-12-11 00:03",
  "kanalen": {
   "weken": [
    {
@@ -1653,6 +1653,18 @@
   "daarna": [
    {
     "wanneer": "na Kerst",
+    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "detail": "keten maakt de video voor zo 13-12 21:00"
+   },
+   {
+    "wanneer": "na Londen",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
+    "detail": "keten maakt de video voor do 17-12 21:00"
+   },
+   {
+    "wanneer": "na Troje",
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
     "detail": "keten maakt de video voor do 24-12 21:00"
@@ -1660,19 +1672,11 @@
   ],
   "publicaties": [
    {
-    "datum": "2026-12-10",
-    "dag": "do",
-    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "map": "scott-antarctica-1912",
-    "stand": "online",
-    "kleur": "goed"
-   },
-   {
     "datum": "2026-12-12",
     "dag": "za",
     "titel": "—",
     "map": "",
-    "stand": "vrije plek: de routine kiest een onderwerp",
+    "stand": "geen video (te weinig tijd om er nog een te maken)",
     "kleur": "zacht"
    },
    {
@@ -1745,19 +1749,6 @@
  "scripts": {
   "klaar_tot": "2027-01-10",
   "rij": [
-   {
-    "datum": "2026-12-10",
-    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "map": "scott-antarctica-1912",
-    "klaar": true,
-    "stand": "video staat klaar",
-    "controle": "GOED",
-    "flesch": 71,
-    "niveau": 6.7,
-    "leesbaar": "MAKKELIJK",
-    "toon": "TOON GOED",
-    "afspraken": null
-   },
    {
     "datum": "2026-12-13",
     "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
@@ -1933,17 +1924,17 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 23:33)"
+   "tekst": "draait nu (2026-12-11 00:03)"
   },
   {
    "naam": "Git",
    "ok": true,
-   "tekst": "vastgelopen rebase gevonden en veilig opgelost (wijzigingen bewaard als stash)"
+   "tekst": "alles gepusht"
   },
   {
-   "naam": "Video 2026-12-10 (scott-antarctica-1912)",
-   "ok": true,
-   "tekst": "staat op YouTube ingepland"
+   "naam": "Video 2026-12-13 (londen-kerst-1843)",
+   "ok": false,
+   "tekst": "nog NIET op YouTube (minder dan 2 dagen tot publicatie)"
   },
   {
    "naam": "Stem en muziek (B1 + W3)",
@@ -1963,7 +1954,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:18: alles klopt"
+   "tekst": "laatste ronde 23:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1980,8 +1971,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 23:33",
-   "volgende": "2026-12-11 00:03"
+   "laatst": "2026-12-11 00:03",
+   "volgende": "2026-12-11 00:33"
   },
   "hype": {
    "aan": true,
@@ -1995,8 +1986,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 23:18",
-   "volgende": "2026-12-10 23:48"
+   "laatst": "2026-12-10 23:48",
+   "volgende": "2026-12-11 00:18"
   },
   "titels": {
    "aan": true,
@@ -2010,13 +2001,13 @@
   "views_totaal": 4888,
   "video_aantal": 21,
   "week": {
-   "views": 327,
-   "uren": 51,
+   "views": 296,
+   "uren": 35,
    "abonnees": 0
   },
   "vorige_week": {
-   "views": 808,
-   "uren": 157,
+   "views": 716,
+   "uren": 155,
    "abonnees": 4
   },
   "recent": [
@@ -2089,7 +2080,7 @@
     "duur": "1:57:36",
     "privacy": "public",
     "publiceer": "2026-11-12T22:23:52Z",
-    "views": 82,
+    "views": 81,
     "verwerkt": "processed"
    },
    {
@@ -2112,11 +2103,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-12",
-    "views": 142,
-    "abonnees": 2
-   },
    {
     "dag": "2026-11-13",
     "views": 65,
@@ -2249,14 +2235,14 @@
    }
   ],
   "maand": {
-   "views": 2356,
-   "uren": 469,
-   "abonnees": 13
+   "views": 2214,
+   "uren": 422,
+   "abonnees": 11
   },
   "vorige_maand": {
-   "views": 2291,
-   "uren": 545,
-   "abonnees": 9
+   "views": 2340,
+   "uren": 558,
+   "abonnees": 10
   },
   "jaar": {
    "views": 5550,
@@ -2268,8 +2254,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1521,
-    "uren": 281
+    "views": 1411,
+    "uren": 249
    },
    {
     "id": "7v6ibNyBaRw",
@@ -2293,22 +2279,22 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 15.1,
-   "tempo_abonnees_per_dag": 0.46,
-   "datum_uren": "2027-06-25",
-   "datum_abonnees": "2032-09-05"
+   "tempo_uren_per_dag": 14.5,
+   "tempo_abonnees_per_dag": 0.39,
+   "datum_uren": "2027-07-04",
+   "datum_abonnees": "2033-09-22"
   }
  },
  "kpi": {
   "geplande": 1,
   "runs": {
-   "goed": 2,
-   "totaal": 15,
-   "procent": 13
+   "goed": 0,
+   "totaal": 12,
+   "procent": 0
   },
-  "fouten": 3,
+  "fouten": 4,
   "zelfcontrole": {
-   "goed": 11,
+   "goed": 10,
    "totaal": 14
   }
  },
@@ -2353,8 +2339,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 37,
-  "geheugen_mb": 6734,
+  "bezig_procent": 29,
+  "geheugen_mb": 651,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2397,12 +2383,6 @@
  "gpu_slot": false,
  "week": [
   {
-   "datum": "2026-12-10",
-   "plek": false,
-   "video": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-   "soort": "online"
-  },
-  {
    "datum": "2026-12-11",
    "plek": false,
    "video": "",
@@ -2437,6 +2417,12 @@
    "plek": false,
    "video": "",
    "soort": ""
+  },
+  {
+   "datum": "2026-12-17",
+   "plek": false,
+   "video": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+   "soort": "bezig"
   }
  ],
  "logboek": [
@@ -2527,17 +2513,22 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-10 23:33",
+   "tijd": "2026-12-11 00:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 25 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 23:33",
+   "tijd": "2026-12-11 00:03",
+   "tekst": "Zelfcontrole: Video 2026-12-13 (londen-kerst-1843): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-11 00:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 23:33",
+   "tijd": "2026-12-11 00:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -3908,16 +3899,7 @@
    "soort": "online",
    "id": "9MScU0VBy30",
    "afspeellijst": "reis",
-   "opening": "scène",
-   "stappen": [
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "gereed": 100,
-   "thumb": "thumbs/scott-antarctica-1912.jpg"
+   "opening": "scène"
   },
   {
    "map": "sherwood-1190",
@@ -4675,44 +4657,43 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 23:35",
+  "bijgewerkt": "2026-12-11 00:05",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 637435,
-    "week": 202021519,
+    "week": 200058663,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 10-12": 9818694,
-     "Fri 04-12": 40783719,
-     "Thu 03-12": 1351734,
+     "Fri 04-12": 40172596,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27736,
+    "stap_kost": 27658,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1964910,
-    "week": 49747953,
+    "5uur": 1976089,
+    "week": 49928884,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
-     "Thu 10-12": 10540027,
+     "Thu 10-12": 10720957,
      "Tue 08-12": 16448808,
      "Sun 06-12": 590994,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24176,
+    "stap_kost": 24146,
     "naam": "oud",
     "week_reset": ""
    }
