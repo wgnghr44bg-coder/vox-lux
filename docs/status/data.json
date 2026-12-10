@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 19:33",
+ "bijgewerkt": "2026-12-10 20:03",
  "kanalen": {
   "weken": [
    {
@@ -171,136 +171,195 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-10 15:45",
+  "bijgewerkt": "2026-12-10 20:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": -0.2,
-    "groot": false,
+    "pct": -2.6,
+    "groot": true,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": 0.2,
-    "groot": false,
+    "pct": -2.7,
+    "groot": true,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": -0.9,
-    "groot": false,
+    "pct": -2.7,
+    "groot": true,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": -0.9,
+    "pct": -4.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.4,
+    "pct": -2.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": 0.6,
+    "pct": -3.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -0.3,
+    "pct": -3.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": -0.1,
+    "pct": -2.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 2.6,
+    "pct": -0.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": 2.3,
+    "pct": -0.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 7.8,
+    "pct": 2.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": -0.3,
+    "pct": -1.2,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": 0.2,
+    "pct": -2.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -1.5,
+    "pct": -1.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": -4.5,
+    "pct": -6.0,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 1.1,
+    "pct": -0.1,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": -0.1,
+    "pct": -1.5,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Broadcom",
-    "punten": 6,
+    "onderwerp": "Dow Jones",
+    "punten": 10,
     "bronnen": [
+     "BBC",
      "CNBC",
-     "MarketWatch"
+     "MarketWatch",
+     "NYT",
+     "koers"
     ],
     "wat": [
-     "cijfers",
-     "record"
+     "-2.7% op één dag"
     ],
     "koppen": [
      {
-      "titel": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "titel": "Here's the inflation breakdown for November 2026 — in one chart",
       "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
      },
      {
-      "titel": "Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
+      "titel": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
+     },
+     {
+      "titel": "Caterpillar’s stock weighs down the Dow and shows that AI pressures extend far beyond tech",
       "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
+      "link": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories"
+     },
+     {
+      "titel": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "bron": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss"
      }
     ],
+    "groot": true
+   },
+   {
+    "onderwerp": "Nasdaq",
+    "punten": 5,
+    "bronnen": [
+     "koers"
+    ],
+    "wat": [
+     "-2.7% op één dag (geen nieuws erover)"
+    ],
+    "koppen": [],
     "groot": false
+   },
+   {
+    "onderwerp": "S&P 500",
+    "punten": 10,
+    "bronnen": [
+     "CNBC",
+     "NYT",
+     "koers"
+    ],
+    "wat": [
+     "-2.6% op één dag"
+    ],
+    "koppen": [
+     {
+      "titel": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html"
+     },
+     {
+      "titel": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
+     },
+     {
+      "titel": "U.S. Stocks Slide on Inflation Fears and A.I. Pullback",
+      "bron": "NYT",
+      "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html"
+     },
+     {
+      "titel": "The recent stock market slide complicates the Fed’s interest rate plan.",
+      "bron": "NYT",
+      "link": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan"
+     }
+    ],
+    "groot": true
    },
    {
     "onderwerp": "Bitcoin",
@@ -337,10 +396,49 @@
      }
     ],
     "groot": false
+   },
+   {
+    "onderwerp": "Fed",
+    "punten": 4,
+    "bronnen": [
+     "MarketWatch"
+    ],
+    "wat": [
+     "rente/recessie"
+    ],
+    "koppen": [
+     {
+      "titel": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Nvidia",
+    "punten": 3,
+    "bronnen": [
+     "CNBC"
+    ],
+    "wat": [
+     "rechtszaak"
+    ],
+    "koppen": [
+     {
+      "titel": "Nvidia’s China problem: A map through the indictments",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+     }
+    ],
+    "groot": false
    }
   ],
-  "groot": [],
-  "aantal_koppen": 112
+  "groot": [
+   "Dow Jones",
+   "S&P 500"
+  ],
+  "aantal_koppen": 119
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-10 15:55",
@@ -2297,7 +2395,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 19:33)"
+   "tekst": "draait nu (2026-12-10 20:03)"
   },
   {
    "naam": "Git",
@@ -2327,7 +2425,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2344,8 +2442,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 19:33",
-   "volgende": "2026-12-10 20:03"
+   "laatst": "2026-12-10 20:03",
+   "volgende": "2026-12-10 20:33"
   },
   "hype": {
    "aan": true,
@@ -2359,8 +2457,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 19:18",
-   "volgende": "2026-12-10 19:48"
+   "laatst": "2026-12-10 19:48",
+   "volgende": "2026-12-10 20:18"
   },
   "titels": {
    "aan": true,
@@ -2408,7 +2506,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 178,
+    "views": 181,
     "verwerkt": "processed"
    },
    {
@@ -2659,13 +2757,13 @@
   }
  },
  "kpi": {
-  "geplande": 2,
+  "geplande": 1,
   "runs": {
    "goed": 2,
    "totaal": 16,
    "procent": 12
   },
-  "fouten": 5,
+  "fouten": 4,
   "zelfcontrole": {
    "goed": 10,
    "totaal": 14
@@ -2783,18 +2881,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-10 04:45",
-   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-10 04:45",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-10 04:49",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
    "fout": false,
@@ -2865,43 +2951,43 @@
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arc",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 20:00",
+   "tekst": "nieuwswacht: GROOT Dow Jones (2026-12-10) LANG: Here's the inflation breakdown for November 2026 — in one chart -> BlackswanVault: Short + lange video? (eigenaar beslist)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 20:00",
+   "tekst": "nieuwswacht: GROOT S&P 500 (2026-12-10) LANG: Sullivan: Four power-related stocks to play the next stage of the AI buildout -> BlackswanVault: Short + lange video? (eigenaar beslist)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-10 13:18",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arc",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-10 19:33",
+   "tijd": "2026-12-10 20:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 22 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 19:33",
+   "tijd": "2026-12-10 20:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 19:33",
+   "tijd": "2026-12-10 20:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 19:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-10 20:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-09 11:48",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arc",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-09 22:25",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
@@ -2941,6 +3027,12 @@
   {
    "tijd": "2026-12-10 12:18",
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 13:18",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arc",
    "fout": true,
    "klaar": false
   }
@@ -5028,19 +5120,19 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 19:34",
+  "bijgewerkt": "2026-12-10 20:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 678000,
-    "week": 210187467,
+    "5uur": 528851,
+    "week": 207388153,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 10-12": 9181259,
      "Fri 04-12": 40783719,
-     "Thu 03-12": 10155116,
+     "Thu 03-12": 7355801,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
@@ -5052,20 +5144,20 @@
    },
    {
     "account": "oud",
-    "5uur": 1416296,
-    "week": 48100398,
+    "5uur": 1414798,
+    "week": 48272361,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
-     "Thu 10-12": 8892472,
+     "Thu 10-12": 9064435,
      "Tue 08-12": 16448808,
      "Sun 06-12": 590994,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23943,
+    "stap_kost": 23936,
     "naam": "oud",
     "week_reset": ""
    }
