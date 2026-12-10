@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 05:33",
+ "bijgewerkt": "2026-12-10 06:03",
  "kanalen": {
   "weken": [
    {
@@ -2170,7 +2170,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 05:33)"
+   "tekst": "draait nu (2026-12-10 06:03)"
   },
   {
    "naam": "Git",
@@ -2200,7 +2200,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 05:18: alles klopt"
+   "tekst": "laatste ronde 05:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2213,12 +2213,12 @@
   "scriptgenerator": {
    "aan": false,
    "laatst": "2026-11-09 06:00",
-   "volgende": "2026-12-10 06:00"
+   "volgende": "2026-12-11 06:00"
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 05:33",
-   "volgende": "2026-12-10 06:03"
+   "laatst": "2026-12-10 06:03",
+   "volgende": "2026-12-10 06:33"
   },
   "hype": {
    "aan": true,
@@ -2232,8 +2232,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 05:18",
-   "volgende": "2026-12-10 05:48"
+   "laatst": "2026-12-10 05:48",
+   "volgende": "2026-12-10 06:18"
   },
   "titels": {
    "aan": true,
@@ -2281,7 +2281,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 172,
+    "views": 173,
     "verwerkt": "processed"
    },
    {
@@ -2764,17 +2764,17 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-10 05:33",
+   "tijd": "2026-12-10 06:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 25 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 05:33",
+   "tijd": "2026-12-10 06:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 05:33",
+   "tijd": "2026-12-10 06:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4912,7 +4912,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 05:35",
+  "bijgewerkt": "2026-12-10 06:04",
   "accounts": [
    {
     "account": "hoofd",
