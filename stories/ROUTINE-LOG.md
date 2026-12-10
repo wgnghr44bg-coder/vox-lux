@@ -764,3 +764,7 @@ ValueError: empty separator)
 - 2026-12-10 04:49 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
 - 2026-12-10 04:57 routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl
 - 2026-12-10 04:58 routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan
+- 2026-12-10 04:59 bewaker: keten gestart voor troje
+- 2026-12-10 04:59 routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)
+- 2026-12-10 05:04 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
+- 2026-12-10 07:31 regisseur: londen-kerst-1843: thumbnail-v3.jpg zelf gemaakt uit thumb3/tb.png (thumbnail_v3.opmaak, LONDON / CHRISTMAS 1843; de beeldkeuring keurde sinds 30 nov elke nacht alle beelden af, keten stopte steeds). Keten kan nu door; moet vóór zo 13 dec 21:00 klaar zijn.

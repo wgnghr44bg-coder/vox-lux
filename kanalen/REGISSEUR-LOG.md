@@ -4,6 +4,14 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 
 
 
+## 2026-12-10 07:30-08:10 (account oud, terminal)
+- **Verbruik:** in de terminal niet te lezen; laatste meting oud week 75% (9 dec 21:19, reset zo 13 dec), nieuw 100% tot za 12 dec. Vandaag maar 1 short + 1 ingeplande lange video: past.
+- **Odd Little Towns:** short 20:00 "In this town, everyone freezes when it snows… except me". Ask Studio (Browser 1, authuser=4): "freezes at midnight except me" nr. 1, "snows on everyone except me" nr. 2, gecombineerd met de sneeuw-hype van deze week (3 sneeuwstormen VS 9-15 dec). Fortnite 1.382 in 24 u, 61,15% bleef kijken (zwakker begin dan GTA 82,8%) → gevolg in zin 1. 19:00 UTC houden. Niche 7 d: Supervillain 26,2x, 100-pound shoes 23,3x. Geen zoektermen (kanaal te nieuw). Gisteren honger-short mislukt (kijkerstest), dus niets online op 9 dec.
+- **Sleep Archives:** Scott vanavond 21:00 (ingepland, goed). **Fout gevonden en hersteld:** Londen 1843 (zo 13 dec) stond nog niet op YouTube; de keten stopte sinds 30 nov elke nacht op "geen goede thumbnail". Zelf thumbnail-v3.jpg gemaakt (LONDON / CHRISTMAS 1843, ganzen-etalage, bekeken). Vannacht moet de bewaker hem maken; morgen nakijken. Troje (do 17) stopte op de montage-controles, draait nu opnieuw. Studio niet gevraagd.
+- **Market Doodle:** niets (do). Screen Time 1.572 in 16 u, Respawn 4.833. Studio niet gevraagd.
+- **BlackswanVault:** gepauzeerd.
+- **Controles (API):** uploads 8-9 dec op Doodle, Towns, Sleep: goed kanaal, openbaar op tijd, thumbnail, geen # in de titel, beschrijving kort, geen dubbele. Geen zwakke video's in het 24-72 u-venster.
+
 ## 2026-12-09 ±08:50-09:40 (account oud, app)
 - **Verbruik:** oud 5 uur 12%, week 53% (reset zo 13 dec 22:00). Genoeg ruimte voor de 2 shorts van vandaag.
 - **Market Doodle:** short 16:30 "What If Everyone Saw Your Screen Time? 📱". Ask Studio (Browser 3, authuser=1): nr. 1 van 4, eerste zin regel + gevolg; Respawn-tempo kopiëren. Respawn 3.383 in 17 u (96,1% bekeken, nr. 1 van 10). Za-lang = verzamelvideo (vrijdag-run).
