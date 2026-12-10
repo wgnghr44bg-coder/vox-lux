@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 12:03",
+ "bijgewerkt": "2026-12-10 12:33",
  "kanalen": {
   "weken": [
    {
@@ -2309,7 +2309,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 12:03)"
+   "tekst": "draait nu (2026-12-10 12:33)"
   },
   {
    "naam": "Git",
@@ -2338,8 +2338,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": true,
-   "tekst": "laatste ronde 11:48: alles klopt"
+   "ok": false,
+   "tekst": "laatste ronde 12:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2356,8 +2356,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 12:03",
-   "volgende": "2026-12-10 12:33"
+   "laatst": "2026-12-10 12:33",
+   "volgende": "2026-12-10 13:03"
   },
   "hype": {
    "aan": true,
@@ -2366,13 +2366,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-10 11:10",
-   "volgende": "2026-12-10 12:10"
+   "laatst": "2026-12-10 12:10",
+   "volgende": "2026-12-10 13:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 11:48",
-   "volgende": "2026-12-10 12:18"
+   "laatst": "2026-12-10 12:18",
+   "volgende": "2026-12-10 12:48"
   },
   "titels": {
    "aan": true,
@@ -2483,7 +2483,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 224,
+    "views": 225,
     "verwerkt": "processed"
    }
   ],
@@ -2674,12 +2674,12 @@
   "geplande": 2,
   "runs": {
    "goed": 2,
-   "totaal": 15,
-   "procent": 13
+   "totaal": 16,
+   "procent": 12
   },
-  "fouten": 3,
+  "fouten": 5,
   "zelfcontrole": {
-   "goed": 11,
+   "goed": 10,
    "totaal": 14
   }
  },
@@ -2708,7 +2708,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 4,
-  "geheugen_mb": 4837,
+  "geheugen_mb": 4887,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2795,12 +2795,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-10 04:43",
-   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-10 04:44",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
    "fout": true,
@@ -2877,22 +2871,39 @@
    "tekst": "nieuwswacht: GROOT Goud (2026-12-10): Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound. -> BlackswanVault: Short? (eigenaa",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 12:18",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-10 12:03",
+   "tijd": "2026-12-10 12:18",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 12:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 22 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 12:03",
+   "tijd": "2026-12-10 12:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 12:03",
+   "tijd": "2026-12-10 12:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-10 12:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 12:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -5029,44 +5040,44 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 12:04",
+  "bijgewerkt": "2026-12-10 12:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6819350,
-    "week": 224068690,
+    "5uur": 7127204,
+    "week": 222043212,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
-     "Thu 10-12": 7192543,
+     "Thu 10-12": 7500398,
      "Fri 04-12": 40783719,
-     "Thu 03-12": 26025055,
+     "Thu 03-12": 23691722,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25172,
+    "stap_kost": 24660,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 2727264,
-    "week": 41935190,
+    "5uur": 1779421,
+    "week": 42045736,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Tue 08-12": 16448808,
-     "Thu 10-12": 2727264,
+     "Thu 10-12": 2837810,
      "Sun 06-12": 590994,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 21077,
+    "stap_kost": 20978,
     "naam": "oud",
     "week_reset": ""
    }
