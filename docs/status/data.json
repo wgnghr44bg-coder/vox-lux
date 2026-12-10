@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 16:33",
+ "bijgewerkt": "2026-12-10 17:03",
  "kanalen": {
   "weken": [
    {
@@ -2297,7 +2297,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 16:33)"
+   "tekst": "draait nu (2026-12-10 17:03)"
   },
   {
    "naam": "Git",
@@ -2327,7 +2327,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 16:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 16:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2344,8 +2344,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 16:33",
-   "volgende": "2026-12-10 17:03"
+   "laatst": "2026-12-10 17:03",
+   "volgende": "2026-12-10 17:33"
   },
   "hype": {
    "aan": true,
@@ -2359,8 +2359,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 16:18",
-   "volgende": "2026-12-10 16:48"
+   "laatst": "2026-12-10 16:48",
+   "volgende": "2026-12-10 17:18"
   },
   "titels": {
    "aan": true,
@@ -2408,7 +2408,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 177,
+    "views": 178,
     "verwerkt": "processed"
    },
    {
@@ -2875,23 +2875,23 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-10 16:33",
+   "tijd": "2026-12-10 17:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 22 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 16:33",
+   "tijd": "2026-12-10 17:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 16:33",
+   "tijd": "2026-12-10 17:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 16:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-10 17:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -5028,19 +5028,19 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 16:34",
+  "bijgewerkt": "2026-12-10 17:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3883645,
-    "week": 219089386,
+    "5uur": 1601159,
+    "week": 219025616,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 10-12": 8793702,
      "Fri 04-12": 40783719,
-     "Thu 03-12": 19444592,
+     "Thu 03-12": 19380822,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
@@ -5052,20 +5052,20 @@
    },
    {
     "account": "oud",
-    "5uur": 5333483,
-    "week": 47078980,
+    "5uur": 5315407,
+    "week": 47250597,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Tue 08-12": 16448808,
-     "Thu 10-12": 7871054,
+     "Thu 10-12": 8042671,
      "Sun 06-12": 590994,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23921,
+    "stap_kost": 23990,
     "naam": "oud",
     "week_reset": ""
    }
