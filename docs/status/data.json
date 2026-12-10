@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 11:03",
+ "bijgewerkt": "2026-12-10 11:33",
  "kanalen": {
   "weken": [
    {
@@ -2011,15 +2011,15 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
-    "map": "pearl-harbor-1941",
-    "detail": "Beelden maken · 99%",
+    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+    "map": "blackbeard-1718",
+    "detail": "",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Pearl",
+    "wanneer": "na Blackbeard",
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
     "detail": "keten maakt de video voor zo 20-12 21:00"
@@ -2306,7 +2306,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 11:03)"
+   "tekst": "draait nu (2026-12-10 11:33)"
   },
   {
    "naam": "Git",
@@ -2336,7 +2336,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 10:48: alles klopt"
+   "tekst": "laatste ronde 11:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2353,8 +2353,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 11:03",
-   "volgende": "2026-12-10 11:33"
+   "laatst": "2026-12-10 11:33",
+   "volgende": "2026-12-10 12:03"
   },
   "hype": {
    "aan": true,
@@ -2363,18 +2363,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-10 10:10",
-   "volgende": "2026-12-10 11:10"
+   "laatst": "2026-12-10 11:10",
+   "volgende": "2026-12-10 12:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 10:48",
-   "volgende": "2026-12-10 11:18"
+   "laatst": "2026-12-10 11:18",
+   "volgende": "2026-12-10 11:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-10 09:25",
-   "volgende": "2026-12-10 11:25"
+   "laatst": "2026-12-10 11:25",
+   "volgende": "2026-12-10 13:25"
   }
  },
  "kanaal": {
@@ -2689,35 +2689,23 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 2,
+ "stap": -1,
  "huidig": {
-  "map": "pearl-harbor-1941",
-  "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
-  "datum": "2026-12-06",
-  "thumb": "thumbs/pearl-harbor-1941.jpg",
-  "stap": 2,
-  "stapnaam": "Beelden maken",
-  "voortgang": 99,
-  "detail": "88 van 88 beelden",
-  "taken": [
-   "stem inspreken (OmniVoice)",
-   "beelden maken (ComfyUI)"
-  ],
+  "map": "blackbeard-1718",
+  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+  "datum": "2027-08-14",
+  "thumb": "thumbs/blackbeard-1718.jpg",
+  "stap": -1,
+  "stapnaam": "",
+  "voortgang": null,
+  "detail": "",
+  "taken": [],
   "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
-  },
-  {
-   "naam": "beelden maken (ComfyUI)",
-   "stap": 2
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 1,
-  "geheugen_mb": 3407,
+  "bezig_procent": 4,
+  "geheugen_mb": 4648,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2896,17 +2884,17 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-10 11:03",
+   "tijd": "2026-12-10 11:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 22 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 11:03",
+   "tijd": "2026-12-10 11:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 11:03",
+   "tijd": "2026-12-10 11:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4850,7 +4838,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-10 09:25",
+  "bijgewerkt": "2026-12-10 11:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -5044,44 +5032,44 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 11:08",
+  "bijgewerkt": "2026-12-10 11:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2974277,
-    "week": 222264189,
+    "5uur": 4716357,
+    "week": 222197942,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
-     "Thu 10-12": 3167977,
+     "Thu 10-12": 4910057,
      "Fri 04-12": 40783719,
-     "Thu 03-12": 28245121,
+     "Thu 03-12": 26436794,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24461,
+    "stap_kost": 23002,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 2433315,
-    "week": 41641241,
+    "5uur": 2537571,
+    "week": 41745497,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Tue 08-12": 16448808,
-     "Thu 10-12": 2433315,
+     "Thu 10-12": 2537571,
      "Sun 06-12": 590994,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 20966,
+    "stap_kost": 21088,
     "naam": "oud",
     "week_reset": ""
    }
