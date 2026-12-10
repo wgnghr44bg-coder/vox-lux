@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 11:33",
+ "bijgewerkt": "2026-12-10 12:03",
  "kanalen": {
   "weken": [
    {
@@ -171,7 +171,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-10 08:00",
+  "bijgewerkt": "2026-12-10 12:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -259,24 +259,68 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": 3.2,
+    "pct": -5.0,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 0.2,
+    "pct": 0.1,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.1,
+    "pct": -0.1,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
+   {
+    "onderwerp": "Goud",
+    "punten": 7,
+    "bronnen": [
+     "MarketWatch"
+    ],
+    "wat": [
+     "crash",
+     "record"
+    ],
+    "koppen": [
+     {
+      "titel": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories"
+     }
+    ],
+    "groot": true
+   },
+   {
+    "onderwerp": "Broadcom",
+    "punten": 6,
+    "bronnen": [
+     "CNBC",
+     "MarketWatch"
+    ],
+    "wat": [
+     "cijfers",
+     "record"
+    ],
+    "koppen": [
+     {
+      "titel": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+     },
+     {
+      "titel": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
+     }
+    ],
+    "groot": false
+   },
    {
     "onderwerp": "Nvidia",
     "punten": 6,
@@ -303,49 +347,6 @@
     "groot": false
    },
    {
-    "onderwerp": "Broadcom",
-    "punten": 6,
-    "bronnen": [
-     "CNBC",
-     "MarketWatch"
-    ],
-    "wat": [
-     "cijfers",
-     "record"
-    ],
-    "koppen": [
-     {
-      "titel": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
-     },
-     {
-      "titel": "Broadcom’s stock rises as the chip maker expects revenue to double",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Microsoft",
-    "punten": 5,
-    "bronnen": [
-     "MarketWatch"
-    ],
-    "wat": [
-     "crash"
-    ],
-    "koppen": [
-     {
-      "titel": "Microsoft’s stock just had its worst day since June. Here’s why.",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories"
-     }
-    ],
-    "groot": false
-   },
-   {
     "onderwerp": "Inflatie",
     "punten": 5,
     "bronnen": [
@@ -364,26 +365,28 @@
     "groot": false
    },
    {
-    "onderwerp": "Fed",
+    "onderwerp": "Wall Street",
     "punten": 4,
     "bronnen": [
-     "CNBC"
+     "MarketWatch"
     ],
     "wat": [
      "rente/recessie"
     ],
     "koppen": [
      {
-      "titel": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html"
+      "titel": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories"
      }
     ],
     "groot": false
    }
   ],
-  "groot": [],
-  "aantal_koppen": 98
+  "groot": [
+   "Goud"
+  ],
+  "aantal_koppen": 105
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-10 08:10",
@@ -2306,7 +2309,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 11:33)"
+   "tekst": "draait nu (2026-12-10 12:03)"
   },
   {
    "naam": "Git",
@@ -2336,7 +2339,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 11:18: alles klopt"
+   "tekst": "laatste ronde 11:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2353,8 +2356,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 11:33",
-   "volgende": "2026-12-10 12:03"
+   "laatst": "2026-12-10 12:03",
+   "volgende": "2026-12-10 12:33"
   },
   "hype": {
    "aan": true,
@@ -2368,8 +2371,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 11:18",
-   "volgende": "2026-12-10 11:48"
+   "laatst": "2026-12-10 11:48",
+   "volgende": "2026-12-10 12:18"
   },
   "titels": {
    "aan": true,
@@ -2417,7 +2420,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 175,
+    "views": 176,
     "verwerkt": "processed"
    },
    {
@@ -2674,7 +2677,7 @@
    "totaal": 15,
    "procent": 13
   },
-  "fouten": 4,
+  "fouten": 3,
   "zelfcontrole": {
    "goed": 11,
    "totaal": 14
@@ -2705,7 +2708,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 4,
-  "geheugen_mb": 4648,
+  "geheugen_mb": 4837,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2792,12 +2795,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-10 04:35",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-10 04:43",
    "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
    "fout": false,
@@ -2874,38 +2871,32 @@
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 12:00",
+   "tekst": "nieuwswacht: GROOT Goud (2026-12-10): Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound. -> BlackswanVault: Short? (eigenaa",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-10 10:52",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-10 11:33",
+   "tijd": "2026-12-10 12:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 22 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 11:33",
+   "tijd": "2026-12-10 12:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 11:33",
+   "tijd": "2026-12-10 12:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-08 16:18",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-08 17:18",
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, londen-kerst-1843, troje op bezig staat (taak 'Sleep Arc",
@@ -2945,6 +2936,12 @@
   {
    "tijd": "2026-12-10 04:58",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 10:52",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -5032,44 +5029,44 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 11:34",
+  "bijgewerkt": "2026-12-10 12:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 4716357,
-    "week": 222197942,
+    "5uur": 6819350,
+    "week": 224068690,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
-     "Thu 10-12": 4910057,
+     "Thu 10-12": 7192543,
      "Fri 04-12": 40783719,
-     "Thu 03-12": 26436794,
+     "Thu 03-12": 26025055,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23002,
+    "stap_kost": 25172,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 2537571,
-    "week": 41745497,
+    "5uur": 2727264,
+    "week": 41935190,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Tue 08-12": 16448808,
-     "Thu 10-12": 2537571,
+     "Thu 10-12": 2727264,
      "Sun 06-12": 590994,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 21088,
+    "stap_kost": 21077,
     "naam": "oud",
     "week_reset": ""
    }
