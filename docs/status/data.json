@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 07:33",
+ "bijgewerkt": "2026-12-10 08:03",
  "kanalen": {
   "weken": [
    {
@@ -171,214 +171,219 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-09 20:00",
+  "bijgewerkt": "2026-12-10 08:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": -0.2,
+    "pct": 0.0,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": -0.2,
+    "pct": 0.2,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": -0.1,
+    "pct": -0.0,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": 1.9,
+    "pct": 2.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.7,
+    "pct": -0.5,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -4.1,
+    "pct": -4.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -1.3,
+    "pct": -0.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": -1.1,
+    "pct": -0.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": -1.8,
+    "pct": -1.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": -2.8,
+    "pct": -4.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 0.3,
+    "pct": 1.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": -1.2,
+    "pct": -1.0,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": 0.3,
+    "pct": 0.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -1.5,
-    "groot": false,
-    "grens": 7
-   },
-   {
-    "naam": "Bitcoin",
-    "pct": 7.3,
-    "groot": false,
-    "grens": 10
-   },
-   {
-    "naam": "Olie",
     "pct": -0.1,
     "groot": false,
     "grens": 7
    },
    {
+    "naam": "Bitcoin",
+    "pct": 3.2,
+    "groot": false,
+    "grens": 10
+   },
+   {
+    "naam": "Olie",
+    "pct": 0.2,
+    "groot": false,
+    "grens": 7
+   },
+   {
     "naam": "Goud",
-    "pct": 0.3,
+    "pct": 0.1,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Inflatie",
-    "punten": 7,
+    "onderwerp": "Nvidia",
+    "punten": 6,
     "bronnen": [
-     "MarketWatch",
-     "NYT"
-    ],
-    "wat": [
-     "crash",
-     "rente/recessie"
-    ],
-    "koppen": [
-     {
-      "titel": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories"
-     },
-     {
-      "titel": "Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
-      "bron": "NYT",
-      "link": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html"
-     }
-    ],
-    "groot": true
-   },
-   {
-    "onderwerp": "Fed",
-    "punten": 4,
-    "bronnen": [
+     "CNBC",
      "MarketWatch"
     ],
     "wat": [
-     "rente/recessie"
+     "CEO/top weg",
+     "rechtszaak"
     ],
     "koppen": [
      {
-      "titel": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
+      "titel": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+     },
+     {
+      "titel": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
       "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories"
+      "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories"
      }
     ],
     "groot": false
    },
    {
     "onderwerp": "Broadcom",
-    "punten": 2,
+    "punten": 6,
     "bronnen": [
-     "CNBC"
+     "CNBC",
+     "MarketWatch"
     ],
     "wat": [
-     "cijfers"
+     "cijfers",
+     "record"
     ],
     "koppen": [
      {
-      "titel": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
+      "titel": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
       "bron": "CNBC",
       "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+     },
+     {
+      "titel": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
      }
     ],
     "groot": false
    },
    {
-    "onderwerp": "Wall Street",
-    "punten": 2,
+    "onderwerp": "Microsoft",
+    "punten": 5,
     "bronnen": [
-     "CNBC"
+     "MarketWatch"
     ],
     "wat": [
-     "cijfers"
+     "crash"
     ],
     "koppen": [
      {
-      "titel": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+      "titel": "Microsoft’s stock just had its worst day since June. Here’s why.",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories"
      }
     ],
     "groot": false
    },
    {
-    "onderwerp": "Nvidia",
-    "punten": 2,
+    "onderwerp": "Inflatie",
+    "punten": 5,
+    "bronnen": [
+     "NYT"
+    ],
+    "wat": [
+     "crash"
+    ],
+    "koppen": [
+     {
+      "titel": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+      "bron": "NYT",
+      "link": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Fed",
+    "punten": 4,
     "bronnen": [
      "CNBC"
     ],
     "wat": [
-     "cijfers"
+     "rente/recessie"
     ],
     "koppen": [
      {
-      "titel": "Options traders see historic earnings move for this Nvidia-linked giant",
+      "titel": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
       "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html"
+      "link": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html"
      }
     ],
     "groot": false
    }
   ],
-  "groot": [
-   "Inflatie"
-  ],
-  "aantal_koppen": 99
+  "groot": [],
+  "aantal_koppen": 98
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-09 15:55",
@@ -2170,7 +2175,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 07:33)"
+   "tekst": "draait nu (2026-12-10 08:03)"
   },
   {
    "naam": "Git",
@@ -2200,7 +2205,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 07:18: alles klopt"
+   "tekst": "laatste ronde 07:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2217,8 +2222,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 07:33",
-   "volgende": "2026-12-10 08:03"
+   "laatst": "2026-12-10 08:03",
+   "volgende": "2026-12-10 08:33"
   },
   "hype": {
    "aan": true,
@@ -2232,8 +2237,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 07:18",
-   "volgende": "2026-12-10 07:48"
+   "laatst": "2026-12-10 07:48",
+   "volgende": "2026-12-10 08:18"
   },
   "titels": {
    "aan": true,
@@ -2244,7 +2249,7 @@
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 27,
-  "views_totaal": 4864,
+  "views_totaal": 4868,
   "video_aantal": 20,
   "week": {
    "views": 258,
@@ -2317,7 +2322,7 @@
     "duur": "2:04:50",
     "privacy": "public",
     "publiceer": "2026-11-14T20:00:16Z",
-    "views": 21,
+    "views": 20,
     "verwerkt": "processed"
    },
    {
@@ -2591,7 +2596,7 @@
  ],
  "videokaart": {
   "bezig_procent": 6,
-  "geheugen_mb": 785,
+  "geheugen_mb": 786,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2764,17 +2769,17 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-10 07:33",
+   "tijd": "2026-12-10 08:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 25 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 07:33",
+   "tijd": "2026-12-10 08:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 07:33",
+   "tijd": "2026-12-10 08:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4912,32 +4917,32 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 07:33",
+  "bijgewerkt": "2026-12-10 08:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 179494,
-    "week": 229806700,
+    "5uur": 325431,
+    "week": 227851742,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
-     "Thu 03-12": 38582415,
+     "Thu 10-12": 519130,
+     "Thu 03-12": 36481520,
      "Fri 04-12": 40783719,
      "Wed 09-12": 9934758,
-     "Tue 08-12": 8092504,
-     "Thu 10-12": 373193
+     "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26844,
+    "stap_kost": 26874,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1058390,
-    "week": 40266316,
+    "5uur": 1213634,
+    "week": 40421560,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
@@ -4945,11 +4950,11 @@
      "Tue 08-12": 16448808,
      "Sun 06-12": 590994,
      "Wed 09-12": 6026457,
-     "Thu 10-12": 1058390
+     "Thu 10-12": 1213634
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 20899,
+    "stap_kost": 21047,
     "naam": "oud",
     "week_reset": ""
    }
