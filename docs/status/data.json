@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 02:03",
+ "bijgewerkt": "2026-12-10 02:33",
  "kanalen": {
   "weken": [
    {
@@ -2176,7 +2176,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 02:03)"
+   "tekst": "draait nu (2026-12-10 02:33)"
   },
   {
    "naam": "Git",
@@ -2206,7 +2206,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 01:48: alles klopt"
+   "tekst": "laatste ronde 02:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2223,8 +2223,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 02:03",
-   "volgende": "2026-12-10 02:33"
+   "laatst": "2026-12-10 02:33",
+   "volgende": "2026-12-10 03:03"
   },
   "hype": {
    "aan": true,
@@ -2233,13 +2233,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-10 01:10",
-   "volgende": "2026-12-10 02:10"
+   "laatst": "2026-12-10 02:10",
+   "volgende": "2026-12-10 03:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 01:48",
-   "volgende": "2026-12-10 02:18"
+   "laatst": "2026-12-10 02:18",
+   "volgende": "2026-12-10 02:48"
   },
   "titels": {
    "aan": true,
@@ -2597,7 +2597,7 @@
  ],
  "videokaart": {
   "bezig_procent": 6,
-  "geheugen_mb": 748,
+  "geheugen_mb": 760,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2770,17 +2770,17 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-10 02:03",
+   "tijd": "2026-12-10 02:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 26 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 02:03",
+   "tijd": "2026-12-10 02:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 02:03",
+   "tijd": "2026-12-10 02:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4918,11 +4918,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 02:04",
+  "bijgewerkt": "2026-12-10 02:33",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1163052,
+    "5uur": 480689,
     "week": 230142849,
     "per_dag": {
      "Mon 07-12": 38906903,
@@ -4942,7 +4942,7 @@
    },
    {
     "account": "oud",
-    "5uur": 1234429,
+    "5uur": 741157,
     "week": 39207926,
     "per_dag": {
      "Mon 07-12": 16141666,
