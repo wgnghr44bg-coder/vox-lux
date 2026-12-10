@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 03:33",
+ "bijgewerkt": "2026-12-10 04:03",
  "kanalen": {
   "weken": [
    {
@@ -2161,7 +2161,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "30 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "26 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2176,7 +2176,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 03:33)"
+   "tekst": "draait nu (2026-12-10 04:03)"
   },
   {
    "naam": "Git",
@@ -2206,7 +2206,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 03:18: alles klopt"
+   "tekst": "laatste ronde 03:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2223,8 +2223,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 03:33",
-   "volgende": "2026-12-10 04:03"
+   "laatst": "2026-12-10 04:03",
+   "volgende": "2026-12-10 04:33"
   },
   "hype": {
    "aan": true,
@@ -2238,8 +2238,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 03:18",
-   "volgende": "2026-12-10 03:48"
+   "laatst": "2026-12-10 03:48",
+   "volgende": "2026-12-10 04:18"
   },
   "titels": {
    "aan": true,
@@ -2597,7 +2597,7 @@
  ],
  "videokaart": {
   "bezig_procent": 6,
-  "geheugen_mb": 760,
+  "geheugen_mb": 762,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2770,17 +2770,17 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-10 03:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 30 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-10 04:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 26 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 03:33",
+   "tijd": "2026-12-10 04:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 03:33",
+   "tijd": "2026-12-10 04:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4918,7 +4918,7 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 03:36",
+  "bijgewerkt": "2026-12-10 04:07",
   "accounts": [
    {
     "account": "hoofd",
@@ -4942,7 +4942,7 @@
    },
    {
     "account": "oud",
-    "5uur": 462276,
+    "5uur": 292152,
     "week": 39207926,
     "per_dag": {
      "Mon 07-12": 16141666,
