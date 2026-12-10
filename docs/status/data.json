@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 15:03",
+ "bijgewerkt": "2026-12-10 15:33",
  "kanalen": {
   "weken": [
    {
@@ -2294,7 +2294,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "23 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "22 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2309,7 +2309,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 15:03)"
+   "tekst": "draait nu (2026-12-10 15:33)"
   },
   {
    "naam": "Git",
@@ -2339,7 +2339,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 14:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 15:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2356,8 +2356,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 15:03",
-   "volgende": "2026-12-10 15:33"
+   "laatst": "2026-12-10 15:33",
+   "volgende": "2026-12-10 16:03"
   },
   "hype": {
    "aan": true,
@@ -2366,18 +2366,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-10 14:10",
-   "volgende": "2026-12-10 15:10"
+   "laatst": "2026-12-10 15:10",
+   "volgende": "2026-12-10 16:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 14:48",
-   "volgende": "2026-12-10 15:18"
+   "laatst": "2026-12-10 15:18",
+   "volgende": "2026-12-10 15:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-10 13:25",
-   "volgende": "2026-12-10 15:25"
+   "laatst": "2026-12-10 15:25",
+   "volgende": "2026-12-10 17:25"
   }
  },
  "kanaal": {
@@ -2420,7 +2420,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 177,
+    "views": 178,
     "verwerkt": "processed"
    },
    {
@@ -2483,7 +2483,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 225,
+    "views": 226,
     "verwerkt": "processed"
    }
   ],
@@ -2887,23 +2887,23 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-10 15:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 23 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-10 15:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 22 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 15:03",
+   "tijd": "2026-12-10 15:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 15:03",
+   "tijd": "2026-12-10 15:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 15:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 14:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-10 15:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4846,7 +4846,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-10 13:25",
+  "bijgewerkt": "2026-12-10 15:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -5040,44 +5040,44 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 15:04",
+  "bijgewerkt": "2026-12-10 15:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 7684388,
-    "week": 219399338,
+    "5uur": 7417228,
+    "week": 219132782,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
-     "Thu 10-12": 8652408,
+     "Thu 10-12": 8793702,
      "Fri 04-12": 40783719,
-     "Thu 03-12": 19895837,
+     "Thu 03-12": 19487988,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24372,
+    "stap_kost": 25534,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 5505027,
-    "week": 46857563,
+    "5uur": 5566854,
+    "week": 47013629,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Tue 08-12": 16448808,
-     "Thu 10-12": 7649637,
+     "Thu 10-12": 7805703,
      "Sun 06-12": 590994,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23853,
+    "stap_kost": 23904,
     "naam": "oud",
     "week_reset": ""
    }
