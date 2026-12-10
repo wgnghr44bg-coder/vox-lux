@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 07:03",
+ "bijgewerkt": "2026-12-10 07:33",
  "kanalen": {
   "weken": [
    {
@@ -2170,7 +2170,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 07:03)"
+   "tekst": "draait nu (2026-12-10 07:33)"
   },
   {
    "naam": "Git",
@@ -2200,7 +2200,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 06:48: alles klopt"
+   "tekst": "laatste ronde 07:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2217,8 +2217,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 07:03",
-   "volgende": "2026-12-10 07:33"
+   "laatst": "2026-12-10 07:33",
+   "volgende": "2026-12-10 08:03"
   },
   "hype": {
    "aan": true,
@@ -2227,18 +2227,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-10 06:10",
-   "volgende": "2026-12-10 07:10"
+   "laatst": "2026-12-10 07:10",
+   "volgende": "2026-12-10 08:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 06:48",
-   "volgende": "2026-12-10 07:18"
+   "laatst": "2026-12-10 07:18",
+   "volgende": "2026-12-10 07:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-10 05:25",
-   "volgende": "2026-12-10 07:25"
+   "laatst": "2026-12-10 07:25",
+   "volgende": "2026-12-10 09:25"
   }
  },
  "kanaal": {
@@ -2591,7 +2591,7 @@
  ],
  "videokaart": {
   "bezig_procent": 6,
-  "geheugen_mb": 665,
+  "geheugen_mb": 785,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2678,12 +2678,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-10 04:30",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-10 04:35",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
    "fout": false,
@@ -2760,21 +2754,27 @@
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 07:31",
+   "tekst": "regisseur: londen-kerst-1843: thumbnail-v3.jpg zelf gemaakt uit thumb3/tb.png (thumbnail_v3.opmaak, LONDON / CHRISTMAS 1843; de beeldkeuring keurde sinds 30 nov elke nacht alle beelden af, keten stopt",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-10 07:03",
+   "tijd": "2026-12-10 07:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 25 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 07:03",
+   "tijd": "2026-12-10 07:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 07:03",
+   "tijd": "2026-12-10 07:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -3735,7 +3735,7 @@
     false
    ],
    "gereed": 40,
-   "thumb": ""
+   "thumb": "thumbs/londen-kerst-1843.jpg"
   },
   {
    "map": "machu-picchu",
@@ -4718,7 +4718,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-10 05:25",
+  "bijgewerkt": "2026-12-10 07:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -4912,17 +4912,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 07:04",
+  "bijgewerkt": "2026-12-10 07:33",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 179494,
-    "week": 230322343,
+    "week": 229806700,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
-     "Thu 03-12": 39098058,
+     "Thu 03-12": 38582415,
      "Fri 04-12": 40783719,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504,
@@ -4936,19 +4936,20 @@
    },
    {
     "account": "oud",
-    "5uur": 0,
-    "week": 39207926,
+    "5uur": 1058390,
+    "week": 40266316,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Tue 08-12": 16448808,
      "Sun 06-12": 590994,
-     "Wed 09-12": 6026457
+     "Wed 09-12": 6026457,
+     "Thu 10-12": 1058390
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 20781,
+    "stap_kost": 20899,
     "naam": "oud",
     "week_reset": ""
    }
