@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 10:03",
+ "bijgewerkt": "2026-12-10 10:33",
  "kanalen": {
   "weken": [
    {
@@ -2297,7 +2297,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "27 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "24 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2312,7 +2312,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-10 10:03)"
+   "tekst": "draait nu (2026-12-10 10:33)"
   },
   {
    "naam": "Git",
@@ -2342,7 +2342,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 09:48: alles klopt"
+   "tekst": "laatste ronde 10:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2359,8 +2359,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-10 10:03",
-   "volgende": "2026-12-10 10:33"
+   "laatst": "2026-12-10 10:33",
+   "volgende": "2026-12-10 11:03"
   },
   "hype": {
    "aan": true,
@@ -2369,13 +2369,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-10 09:10",
-   "volgende": "2026-12-10 10:10"
+   "laatst": "2026-12-10 10:10",
+   "volgende": "2026-12-10 11:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-10 09:48",
-   "volgende": "2026-12-10 10:18"
+   "laatst": "2026-12-10 10:18",
+   "volgende": "2026-12-10 10:48"
   },
   "titels": {
    "aan": true,
@@ -2459,7 +2459,7 @@
     "duur": "2:04:50",
     "privacy": "public",
     "publiceer": "2026-11-14T20:00:16Z",
-    "views": 21,
+    "views": 22,
     "verwerkt": "processed"
    },
    {
@@ -2733,7 +2733,7 @@
  ],
  "videokaart": {
   "bezig_procent": 6,
-  "geheugen_mb": 699,
+  "geheugen_mb": 694,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2906,17 +2906,17 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-10 10:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 27 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-10 10:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 24 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 10:03",
+   "tijd": "2026-12-10 10:33",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-10 10:03",
+   "tijd": "2026-12-10 10:33",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -5054,17 +5054,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-10 10:06",
+  "bijgewerkt": "2026-12-10 10:36",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 774321,
-    "week": 220278719,
+    "5uur": 1236302,
+    "week": 220740700,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
-     "Thu 10-12": 968020,
+     "Thu 10-12": 1430002,
      "Thu 03-12": 28459607,
      "Fri 04-12": 40783719,
      "Wed 09-12": 9934758,
@@ -5072,26 +5072,26 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26744,
+    "stap_kost": 26115,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 2144610,
-    "week": 41352536,
+    "5uur": 2238848,
+    "week": 41446774,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Tue 08-12": 16448808,
-     "Thu 10-12": 2144610,
+     "Thu 10-12": 2238848,
      "Sun 06-12": 590994,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 20916,
+    "stap_kost": 20939,
     "naam": "oud",
     "week_reset": ""
    }
