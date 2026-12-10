@@ -775,3 +775,5 @@ ValueError: empty separator)
 
 - 2026-12-10 Doodle-hype: What If You Could Understand Every Language? (50923 views/uur)
 - 2026-12-10 10:52 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
+- 2026-12-10 23:11 routine-lokaal: kerst-loopgraven-1914: 14 beelden fout; 14 beschrijvingen terug naar het origineel, nog één beeldcontrole
+- 2026-12-11 00:03 routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (beeldcontrole: BEELDEN FOUT: 75/89 goedgekeurd, fout: ['004', '012', '014', '021', '024', '027', '030', '042', '044', '049', '055', '062', '067', '070']); de oude versie blijft staan
