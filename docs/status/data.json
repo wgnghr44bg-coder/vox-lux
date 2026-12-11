@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 23:03",
+ "bijgewerkt": "2026-12-11 23:33",
  "kanalen": {
   "weken": [
    {
@@ -2123,7 +2123,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "28 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "27 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2138,7 +2138,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 23:03)"
+   "tekst": "draait nu (2026-12-11 23:33)"
   },
   {
    "naam": "Git",
@@ -2158,7 +2158,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 22:48: alles klopt"
+   "tekst": "laatste ronde 23:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2175,8 +2175,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 23:03",
-   "volgende": "2026-12-11 23:33"
+   "laatst": "2026-12-11 23:33",
+   "volgende": "2026-12-12 00:03"
   },
   "hype": {
    "aan": true,
@@ -2185,18 +2185,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-11 22:10",
-   "volgende": "2026-12-11 23:10"
+   "laatst": "2026-12-11 23:10",
+   "volgende": "2026-12-12 00:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 22:48",
-   "volgende": "2026-12-11 23:18"
+   "laatst": "2026-12-11 23:18",
+   "volgende": "2026-12-11 23:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-11 21:25",
-   "volgende": "2026-12-11 23:25"
+   "laatst": "2026-12-11 23:25",
+   "volgende": "2026-12-12 01:25"
   }
  },
  "kanaal": {
@@ -2727,8 +2727,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-11 23:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 28 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-11 23:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 27 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -4662,7 +4662,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-11 21:25",
+  "bijgewerkt": "2026-12-11 23:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -4672,7 +4672,7 @@
     "let_op": [],
     "voorstel": "",
     "waarom": "",
-    "youtube": "",
+    "youtube": "op YouTube staat 'A Winter Night in the Ice Age, 20,000 BC | History for Sleep'",
     "concurrent": [],
     "bekeken": ""
    },
@@ -4840,25 +4840,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 23:04",
+  "bijgewerkt": "2026-12-11 23:34",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 165318635,
+    "week": 162040222,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
-     "Fri 04-12": 5279815,
+     "Fri 04-12": 2001403,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 14652,
+    "stap_kost": 9547,
     "naam": "hoofd",
     "week_reset": ""
    },
@@ -4869,16 +4869,16 @@
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 11-12": 1270639,
-     "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Thu 10-12": 10720957,
      "Tue 08-12": 16448808,
      "Sun 06-12": 590994,
-     "Wed 09-12": 6026457
+     "Wed 09-12": 6026457,
+     "Fri 04-12": 0
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 14517,
+    "stap_kost": 13824,
     "naam": "oud",
     "week_reset": ""
    }
