@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 22:03",
+ "bijgewerkt": "2026-12-11 22:33",
  "kanalen": {
   "weken": [
    {
@@ -1860,7 +1860,7 @@
    {
     "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
     "map": "blackbeard-1718",
-    "detail": "",
+    "detail": "Video bouwen",
     "soort": "nu"
    }
   ],
@@ -2123,7 +2123,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "27 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "28 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2138,7 +2138,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 22:03)"
+   "tekst": "draait nu (2026-12-11 22:33)"
   },
   {
    "naam": "Git",
@@ -2157,8 +2157,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": false,
-   "tekst": "laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen"
+   "ok": true,
+   "tekst": "laatste ronde 22:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2175,8 +2175,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 22:03",
-   "volgende": "2026-12-11 22:33"
+   "laatst": "2026-12-11 22:33",
+   "volgende": "2026-12-11 23:03"
   },
   "hype": {
    "aan": true,
@@ -2185,13 +2185,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-11 21:10",
-   "volgende": "2026-12-11 22:10"
+   "laatst": "2026-12-11 22:10",
+   "volgende": "2026-12-11 23:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 21:48",
-   "volgende": "2026-12-11 22:18"
+   "laatst": "2026-12-11 22:18",
+   "volgende": "2026-12-11 22:48"
   },
   "titels": {
    "aan": true,
@@ -2239,7 +2239,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 74,
+    "views": 68,
     "verwerkt": "processed"
    },
    {
@@ -2284,7 +2284,7 @@
     "duur": "2:04:50",
     "privacy": "public",
     "publiceer": "2026-11-14T20:00:16Z",
-    "views": 22,
+    "views": 23,
     "verwerkt": "processed"
    },
    {
@@ -2293,7 +2293,7 @@
     "duur": "1:57:36",
     "privacy": "public",
     "publiceer": "2026-11-12T22:23:52Z",
-    "views": 82,
+    "views": 83,
     "verwerkt": "processed"
    },
    {
@@ -2498,12 +2498,12 @@
   "geplande": 2,
   "runs": {
    "goed": 1,
-   "totaal": 11,
-   "procent": 9
+   "totaal": 10,
+   "procent": 10
   },
-  "fouten": 3,
+  "fouten": 1,
   "zelfcontrole": {
-   "goed": 10,
+   "goed": 11,
    "totaal": 12
   }
  },
@@ -2516,23 +2516,50 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": -1,
+ "stap": 4,
  "huidig": {
   "map": "blackbeard-1718",
   "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
   "datum": "2027-08-14",
   "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": -1,
-  "stapnaam": "",
+  "stap": 4,
+  "stapnaam": "Video bouwen",
   "voortgang": null,
-  "detail": "",
-  "taken": [],
+  "detail": "bezig",
+  "taken": [
+   "routine zonder Claude",
+   "video bouwen",
+   "muziek maken (Audio Engine W3)",
+   "stem inspreken (OmniVoice)",
+   "video samenvoegen (ffmpeg)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "routine zonder Claude",
+   "stap": 0
+  },
+  {
+   "naam": "video bouwen",
+   "stap": 4
+  },
+  {
+   "naam": "muziek maken (Audio Engine W3)",
+   "stap": 4
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 26,
-  "geheugen_mb": 740,
+  "bezig_procent": 27,
+  "geheugen_mb": 706,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2619,36 +2646,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-11 00:11",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-11 00:11",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-11 04:10",
-   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-11 04:10",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-11 04:17",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-11 04:17",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
    "fout": false,
@@ -2701,33 +2698,46 @@
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijk",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 22:10",
+   "tekst": "bewaker: keten gestart voor troje",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 22:10",
+   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 22:17",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 22:18",
+   "tekst": "sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 22:18",
+   "tekst": "sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijke",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-11 15:48",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijk",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-11 22:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 27 GB vrij (te weinig voor een video, ± 30 GB nodig)",
-   "fout": true
-  },
-  {
-   "tijd": "2026-12-11 22:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-11 22:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 28 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-09 22:25",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-09 22:39",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
@@ -2767,6 +2777,12 @@
   {
    "tijd": "2026-12-11 14:48",
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 15:48",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijk",
    "fout": true,
    "klaar": false
   }
@@ -4280,7 +4296,7 @@
    "datum": "2026-12-17",
    "reserve": false,
    "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-   "status": "bezig (2026-12-10, routine-lokaal)",
+   "status": "bezig (2026-12-11, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "oudheid",
@@ -4289,10 +4305,10 @@
     true,
     true,
     true,
-    true,
+    false,
     false
    ],
-   "gereed": 80,
+   "gereed": 60,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -4829,25 +4845,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 22:03",
+  "bijgewerkt": "2026-12-11 22:34",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 168855827,
+    "week": 168617602,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
-     "Fri 04-12": 8817008,
+     "Fri 04-12": 8578783,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 14848,
+    "stap_kost": 14652,
     "naam": "hoofd",
     "week_reset": ""
    },
@@ -4867,7 +4883,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 16197,
+    "stap_kost": 15432,
     "naam": "oud",
     "week_reset": ""
    }
