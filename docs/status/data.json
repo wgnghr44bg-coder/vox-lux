@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 23:33",
+ "bijgewerkt": "2026-12-12 00:03",
  "kanalen": {
   "weken": [
    {
@@ -1956,6 +1956,14 @@
     "map": "boeren-winter-1300",
     "stand": "wordt nu gemaakt",
     "kleur": "nu"
+   },
+   {
+    "datum": "2027-01-02",
+    "dag": "za",
+    "titel": "—",
+    "map": "",
+    "stand": "vrije plek: de routine kiest een onderwerp",
+    "kleur": "zacht"
    }
   ],
   "routine_aan": false
@@ -2096,6 +2104,23 @@
      "geen src-feiten/begin.txt (nog oude opbouw)",
      "geen thumbnail-v3.jpg en geen regel 'thumbnail kenmerk:' in planning.txt"
     ]
+   },
+   {
+    "datum": "2027-02-20",
+    "titel": "How Medieval Monks Lived, 1150 | <N> Hours of History for Sleep",
+    "map": "klooster-1150",
+    "klaar": false,
+    "stand": "nog in de oude opbouw, moet omgebouwd",
+    "controle": "nog niet",
+    "flesch": null,
+    "niveau": null,
+    "leesbaar": null,
+    "toon": null,
+    "afspraken": [
+     "titel mist of eindigt niet op '| History for Sleep'",
+     "geen src-feiten/begin.txt (nog oude opbouw)",
+     "geen thumbnail-v3.jpg en geen regel 'thumbnail kenmerk:' in planning.txt"
+    ]
    }
   ]
  },
@@ -2138,7 +2163,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 23:33)"
+   "tekst": "draait nu (2026-12-12 00:03)"
   },
   {
    "naam": "Git",
@@ -2158,7 +2183,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:18: alles klopt"
+   "tekst": "laatste ronde 23:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2175,8 +2200,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 23:33",
-   "volgende": "2026-12-12 00:03"
+   "laatst": "2026-12-12 00:03",
+   "volgende": "2026-12-12 00:33"
   },
   "hype": {
    "aan": true,
@@ -2190,8 +2215,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 23:18",
-   "volgende": "2026-12-11 23:48"
+   "laatst": "2026-12-11 23:48",
+   "volgende": "2026-12-12 00:18"
   },
   "titels": {
    "aan": true,
@@ -2205,14 +2230,14 @@
   "views_totaal": 4941,
   "video_aantal": 21,
   "week": {
-   "views": 321,
-   "uren": 41,
+   "views": 266,
+   "uren": 26,
    "abonnees": 0
   },
   "vorige_week": {
-   "views": 716,
-   "uren": 155,
-   "abonnees": 4
+   "views": 619,
+   "uren": 132,
+   "abonnees": 2
   },
   "recent": [
    {
@@ -2239,7 +2264,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 74,
+    "views": 79,
     "verwerkt": "processed"
    },
    {
@@ -2293,7 +2318,7 @@
     "duur": "1:57:36",
     "privacy": "public",
     "publiceer": "2026-11-12T22:23:52Z",
-    "views": 82,
+    "views": 84,
     "verwerkt": "processed"
    },
    {
@@ -2307,11 +2332,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-13",
-    "views": 65,
-    "abonnees": 1
-   },
    {
     "dag": "2026-11-14",
     "views": 88,
@@ -2444,13 +2464,13 @@
    }
   ],
   "maand": {
-   "views": 2239,
-   "uren": 428,
-   "abonnees": 11
+   "views": 2174,
+   "uren": 413,
+   "abonnees": 10
   },
   "vorige_maand": {
-   "views": 2340,
-   "uren": 558,
+   "views": 2412,
+   "uren": 575,
    "abonnees": 10
   },
   "jaar": {
@@ -2463,8 +2483,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1424,
-    "uren": 252
+    "views": 1379,
+    "uren": 246
    },
    {
     "id": "7v6ibNyBaRw",
@@ -2488,10 +2508,10 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 14.7,
-   "tempo_abonnees_per_dag": 0.39,
-   "datum_uren": "2027-06-30",
-   "datum_abonnees": "2033-09-17"
+   "tempo_uren_per_dag": 14.0,
+   "tempo_abonnees_per_dag": 0.36,
+   "datum_uren": "2027-07-11",
+   "datum_abonnees": "2034-05-23"
   }
  },
  "kpi": {
@@ -2597,12 +2617,6 @@
  "gpu_slot": false,
  "week": [
   {
-   "datum": "2026-12-11",
-   "plek": false,
-   "video": "",
-   "soort": ""
-  },
-  {
    "datum": "2026-12-12",
    "plek": true,
    "video": "",
@@ -2637,6 +2651,12 @@
    "plek": false,
    "video": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
    "soort": "bezig"
+  },
+  {
+   "datum": "2026-12-18",
+   "plek": false,
+   "video": "",
+   "soort": ""
   }
  ],
  "logboek": [
@@ -2727,7 +2747,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-11 23:33",
+   "tijd": "2026-12-12 00:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 27 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
@@ -4840,19 +4860,18 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 23:34",
+  "bijgewerkt": "2026-12-12 00:04",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 162040222,
+    "week": 159546630,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sat 05-12": 54871903,
+     "Sat 05-12": 54379714,
      "Sun 06-12": 38261306,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
-     "Fri 04-12": 2001403,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
@@ -4873,12 +4892,11 @@
      "Thu 10-12": 10720957,
      "Tue 08-12": 16448808,
      "Sun 06-12": 590994,
-     "Wed 09-12": 6026457,
-     "Fri 04-12": 0
+     "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 13824,
+    "stap_kost": 12966,
     "naam": "oud",
     "week_reset": ""
    }
