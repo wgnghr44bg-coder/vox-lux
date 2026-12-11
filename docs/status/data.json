@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 06:03",
+ "bijgewerkt": "2026-12-11 06:33",
  "kanalen": {
   "weken": [
    {
@@ -1930,7 +1930,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 06:03)"
+   "tekst": "draait nu (2026-12-11 06:33)"
   },
   {
    "naam": "Git",
@@ -1950,7 +1950,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 05:48: alles klopt"
+   "tekst": "laatste ronde 06:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1967,8 +1967,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 06:03",
-   "volgende": "2026-12-11 06:33"
+   "laatst": "2026-12-11 06:33",
+   "volgende": "2026-12-11 07:03"
   },
   "hype": {
    "aan": true,
@@ -1977,13 +1977,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-11 05:10",
-   "volgende": "2026-12-11 06:10"
+   "laatst": "2026-12-11 06:10",
+   "volgende": "2026-12-11 07:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 05:48",
-   "volgende": "2026-12-11 06:18"
+   "laatst": "2026-12-11 06:18",
+   "volgende": "2026-12-11 06:48"
   },
   "titels": {
    "aan": true,
@@ -2340,7 +2340,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 26,
+  "bezig_procent": 27,
   "geheugen_mb": 727,
   "totaal_mb": 8192
  },
@@ -2514,12 +2514,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-11 06:03",
+   "tijd": "2026-12-11 06:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 19 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 06:03",
+   "tijd": "2026-12-11 06:33",
    "tekst": "Zelfcontrole: Video 2026-12-13 (londen-kerst-1843): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4648,7 +4648,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 06:04",
+  "bijgewerkt": "2026-12-11 06:34",
   "accounts": [
    {
     "account": "hoofd",
