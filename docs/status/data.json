@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 07:33",
+ "bijgewerkt": "2026-12-11 08:03",
  "kanalen": {
   "weken": [
    {
@@ -171,53 +171,53 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-06 12:00",
+  "bijgewerkt": "2026-12-11 08:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": -1.5,
-    "groot": false,
+    "pct": -2.9,
+    "groot": true,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": -2.4,
-    "groot": false,
+    "pct": -3.0,
+    "groot": true,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": -0.8,
-    "groot": false,
+    "pct": -3.1,
+    "groot": true,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": -7.8,
+    "pct": -5.5,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.3,
+    "pct": -3.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -3.7,
+    "pct": -3.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -2.2,
+    "pct": -3.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": -1.6,
+    "pct": -3.0,
     "groot": false,
     "grens": 8
    },
@@ -229,75 +229,195 @@
    },
    {
     "naam": "Tesla",
-    "pct": -3.3,
+    "pct": -0.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": -7.8,
+    "pct": 2.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 1.3,
+    "pct": -1.4,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -1.0,
+    "pct": -3.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": 0.6,
+    "pct": -1.3,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": 4.4,
+    "pct": -7.2,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": -1.4,
+    "pct": -3.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.3,
+    "pct": -1.6,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Nvidia",
-    "punten": 3,
+    "onderwerp": "Dow Jones",
+    "punten": 10,
     "bronnen": [
-     "CNBC"
+     "BBC",
+     "CNBC",
+     "MarketWatch",
+     "NYT",
+     "koers"
     ],
     "wat": [
+     "-3.1% op één dag"
+    ],
+    "koppen": [
+     {
+      "titel": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"
+     },
+     {
+      "titel": "Here's the inflation breakdown for November 2026 — in one chart",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
+     },
+     {
+      "titel": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
+     },
+     {
+      "titel": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories"
+     }
+    ],
+    "groot": true
+   },
+   {
+    "onderwerp": "Nasdaq",
+    "punten": 10,
+    "bronnen": [
+     "CNBC",
+     "koers"
+    ],
+    "wat": [
+     "-3.0% op één dag"
+    ],
+    "koppen": [
+     {
+      "titel": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
+     }
+    ],
+    "groot": true
+   },
+   {
+    "onderwerp": "S&P 500",
+    "punten": 10,
+    "bronnen": [
+     "CNBC",
+     "NYT",
+     "koers"
+    ],
+    "wat": [
+     "-2.9% op één dag"
+    ],
+    "koppen": [
+     {
+      "titel": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html"
+     },
+     {
+      "titel": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
+     },
+     {
+      "titel": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+      "bron": "NYT",
+      "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html"
+     },
+     {
+      "titel": "The recent stock market slide complicates the Fed’s interest rate plan.",
+      "bron": "NYT",
+      "link": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan"
+     }
+    ],
+    "groot": true
+   },
+   {
+    "onderwerp": "Nvidia",
+    "punten": 5,
+    "bronnen": [
+     "CNBC",
+     "MarketWatch"
+    ],
+    "wat": [
+     "rechtszaak",
      "record"
     ],
     "koppen": [
      {
-      "titel": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "titel": "Nvidia’s China problem: A map through the indictments",
       "bron": "CNBC",
-      "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
+      "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+     },
+     {
+      "titel": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Inflatie",
+    "punten": 5,
+    "bronnen": [
+     "NYT"
+    ],
+    "wat": [
+     "crash"
+    ],
+    "koppen": [
+     {
+      "titel": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+      "bron": "NYT",
+      "link": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html"
      }
     ],
     "groot": false
    }
   ],
-  "groot": [],
-  "aantal_koppen": 60
+  "groot": [
+   "Dow Jones",
+   "Nasdaq",
+   "S&P 500"
+  ],
+  "aantal_koppen": 113
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-06 08:10",
@@ -1930,7 +2050,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 07:33)"
+   "tekst": "draait nu (2026-12-11 08:03)"
   },
   {
    "naam": "Git",
@@ -1950,7 +2070,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 07:18: alles klopt"
+   "tekst": "laatste ronde 07:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1967,8 +2087,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 07:33",
-   "volgende": "2026-12-11 08:03"
+   "laatst": "2026-12-11 08:03",
+   "volgende": "2026-12-11 08:33"
   },
   "hype": {
    "aan": true,
@@ -1982,8 +2102,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 07:18",
-   "volgende": "2026-12-11 07:48"
+   "laatst": "2026-12-11 07:48",
+   "volgende": "2026-12-11 08:18"
   },
   "titels": {
    "aan": true,
@@ -2340,8 +2460,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 26,
-  "geheugen_mb": 868,
+  "bezig_procent": 27,
+  "geheugen_mb": 838,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2428,24 +2548,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-10 04:59",
-   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-10 05:04",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-10 07:31",
-   "tekst": "regisseur: londen-kerst-1843: thumbnail-v3.jpg zelf gemaakt uit thumb3/tb.png (thumbnail_v3.opmaak, LONDON / CHRISTMAS 1843; de beeldkeuring keurde sinds 30 nov elke nacht alle beelden af, keten stopt",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-10 10:52",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
@@ -2510,16 +2612,34 @@
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 08:00",
+   "tekst": "nieuwswacht: GROOT Dow Jones (2026-12-11) LANG: U.S. House advances resolution to halt Iran war as government shutdown looms -> BlackswanVault: Short + lange video? (eigenaar beslist)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 08:00",
+   "tekst": "nieuwswacht: GROOT Nasdaq (2026-12-11) LANG: Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities -> BlackswanVault: Short + lange video? (eigenaar beslist)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 08:00",
+   "tekst": "nieuwswacht: GROOT S&P 500 (2026-12-11) LANG: A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now -> BlackswanVault: Short + lange video? (eigenaar beslist)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-11 07:33",
+   "tijd": "2026-12-11 08:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 18 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 07:33",
+   "tijd": "2026-12-11 08:03",
    "tekst": "Zelfcontrole: Video 2026-12-13 (londen-kerst-1843): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4648,31 +4768,32 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 07:33",
+  "bijgewerkt": "2026-12-11 08:03",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 0,
-    "week": 192905113,
+    "5uur": 152752,
+    "week": 191627963,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 10-12": 9818694,
-     "Fri 04-12": 33019046,
+     "Fri 04-12": 31589143,
      "Wed 09-12": 9934758,
-     "Tue 08-12": 8092504
+     "Tue 08-12": 8092504,
+     "Fri 11-12": 152752
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27458,
+    "stap_kost": 27478,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 869919,
-    "week": 50798802,
+    "5uur": 1042531,
+    "week": 50971414,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
@@ -4681,11 +4802,11 @@
      "Tue 08-12": 16448808,
      "Sun 06-12": 590994,
      "Wed 09-12": 6026457,
-     "Fri 11-12": 869919
+     "Fri 11-12": 1042531
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23883,
+    "stap_kost": 23761,
     "naam": "oud",
     "week_reset": ""
    }
