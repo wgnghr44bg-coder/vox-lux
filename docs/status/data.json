@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 06:33",
+ "bijgewerkt": "2026-12-11 07:03",
  "kanalen": {
   "weken": [
    {
@@ -1930,7 +1930,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 06:33)"
+   "tekst": "draait nu (2026-12-11 07:03)"
   },
   {
    "naam": "Git",
@@ -1950,7 +1950,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 06:18: alles klopt"
+   "tekst": "laatste ronde 06:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1967,8 +1967,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 06:33",
-   "volgende": "2026-12-11 07:03"
+   "laatst": "2026-12-11 07:03",
+   "volgende": "2026-12-11 07:33"
   },
   "hype": {
    "aan": true,
@@ -1982,8 +1982,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 06:18",
-   "volgende": "2026-12-11 06:48"
+   "laatst": "2026-12-11 06:48",
+   "volgende": "2026-12-11 07:18"
   },
   "titels": {
    "aan": true,
@@ -1993,7 +1993,7 @@
  },
  "kanaal": {
   "naam": "Sleep Archives",
-  "abonnees": 27,
+  "abonnees": 28,
   "views_totaal": 4901,
   "video_aantal": 21,
   "week": {
@@ -2022,7 +2022,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 12,
+    "views": 15,
     "verwerkt": "processed"
    },
    {
@@ -2094,7 +2094,7 @@
     "duur": "1:56:34",
     "privacy": "public",
     "publiceer": "2026-11-04T20:00:36Z",
-    "views": 226,
+    "views": 228,
     "verwerkt": "processed"
    }
   ],
@@ -2271,14 +2271,14 @@
   "partner": {
    "uren": 1034,
    "uren_doel": 4000,
-   "abonnees": 27,
+   "abonnees": 28,
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
    "tempo_uren_per_dag": 14.5,
    "tempo_abonnees_per_dag": 0.39,
    "datum_uren": "2027-07-04",
-   "datum_abonnees": "2033-09-22"
+   "datum_abonnees": "2033-09-20"
   }
  },
  "kpi": {
@@ -2316,7 +2316,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beelden en geluid samenvoegen",
+   "beweging en hoofdstuktitels",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2331,7 +2331,7 @@
    "stap": 4
   },
   {
-   "naam": "beelden en geluid samenvoegen",
+   "naam": "beweging en hoofdstuktitels",
    "stap": 4
   },
   {
@@ -2514,12 +2514,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-11 06:33",
+   "tijd": "2026-12-11 07:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 19 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 06:33",
+   "tijd": "2026-12-11 07:03",
    "tekst": "Zelfcontrole: Video 2026-12-13 (londen-kerst-1843): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4648,7 +4648,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 06:34",
+  "bijgewerkt": "2026-12-11 07:03",
   "accounts": [
    {
     "account": "hoofd",
@@ -4665,7 +4665,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27658,
+    "stap_kost": 27458,
     "naam": "hoofd",
     "week_reset": ""
    },
