@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 16:03",
+ "bijgewerkt": "2026-12-11 16:33",
  "kanalen": {
   "weken": [
    {
@@ -1154,137 +1154,137 @@
   ]
  },
  "nl_hype": {
-  "bijgewerkt": "2026-12-11 08:20",
+  "bijgewerkt": "2026-12-11 16:05",
   "markt": [
    {
     "naam": "AEX",
-    "pct": -1.1,
+    "pct": -1.4,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "ASML",
-    "pct": -1.9,
+    "pct": -0.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Shell",
-    "pct": 0.9,
+    "pct": -4.7,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "ING",
-    "pct": 1.2,
+    "pct": -4.1,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Adyen",
-    "pct": -1.1,
+    "pct": -2.0,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Prosus",
-    "pct": 2.1,
+    "pct": 2.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Unilever",
-    "pct": -1.0,
+    "pct": 0.7,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "Ahold Delhaize",
-    "pct": -1.3,
+    "pct": 1.7,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "Heineken",
-    "pct": -0.7,
+    "pct": -0.1,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Philips",
-    "pct": 0.0,
+    "pct": -0.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "ABN AMRO",
-    "pct": 0.7,
+    "pct": -4.9,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "BESI",
-    "pct": -3.5,
+    "pct": -0.3,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Bitcoin",
-    "pct": -0.3,
+    "pct": -2.5,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "S&P 500",
-    "pct": -2.9,
-    "groot": true,
+    "pct": -0.0,
+    "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": -3.0,
-    "groot": true,
+    "pct": 0.1,
+    "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": -3.1,
-    "groot": true,
+    "pct": -0.0,
+    "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": -5.5,
+    "pct": -0.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -3.1,
+    "pct": -0.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -3.6,
+    "pct": -0.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -3.7,
+    "pct": -2.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": -3.0,
+    "pct": 0.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": -0.3,
+    "pct": 3.1,
     "groot": false,
     "grens": 8
    },
@@ -1296,84 +1296,47 @@
    },
    {
     "naam": "Broadcom",
-    "pct": 2.0,
+    "pct": 3.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": -1.4,
+    "pct": -0.4,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -3.0,
+    "pct": 0.2,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -1.3,
+    "pct": 0.9,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Olie",
-    "pct": -3.7,
+    "pct": -6.8,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": -1.5,
+    "pct": -0.7,
     "groot": false,
     "grens": 4
    }
   ],
   "nieuws": [
    {
-    "onderwerp": "Dow Jones",
-    "punten": 10,
-    "bronnen": [
-     "koers"
-    ],
-    "wat": [
-     "-3.1% op één dag"
-    ],
-    "koppen": [],
-    "groot": true
-   },
-   {
-    "onderwerp": "Nasdaq",
-    "punten": 10,
-    "bronnen": [
-     "koers"
-    ],
-    "wat": [
-     "-3.0% op één dag"
-    ],
-    "koppen": [],
-    "groot": true
-   },
-   {
-    "onderwerp": "S&P 500",
-    "punten": 10,
-    "bronnen": [
-     "koers"
-    ],
-    "wat": [
-     "-2.9% op één dag"
-    ],
-    "koppen": [],
-    "groot": true
-   },
-   {
     "onderwerp": "Rente",
-    "punten": 8,
+    "punten": 6,
     "bronnen": [
      "FD",
-     "NOS",
      "nu.nl"
     ],
     "wat": [
@@ -1381,97 +1344,27 @@
     ],
     "koppen": [
      {
-      "titel": "Centrale Bank VS gaat met nieuwe renteverhoging weer in tegen wens Trump",
+      "titel": "ABN AMRO verhoogt spaarrente, vooral wie spaargeld vastzet krijgt meer",
       "bron": "nu.nl",
-      "link": "https://www.nu.nl/economie/6419360/centrale-bank-vs-gaat-met-nieuwe-renteverhoging-weer-in-tegen-wens-trump.html"
+      "link": "https://www.nu.nl/economie/6419508/abn-amro-verhoogt-spaarrente-vooral-wie-spaargeld-vastzet-krijgt-meer.html"
      },
      {
       "titel": "Rentevrees en AI-onrust duwen koersen in New York 3% omlaag",
       "bron": "FD",
       "link": "https://fd.nl/financiele-markten/1622211/rentevrees-en-ai-onrust-duwen-koersen-in-new-york-3-omlaag"
-     },
-     {
-      "titel": "Fed verhoogt rente opnieuw, tegen wens van president Trump in",
-      "bron": "NOS",
-      "link": "https://nos.nl/l/2643113"
-     }
-    ],
-    "groot": true
-   },
-   {
-    "onderwerp": "Kabinet",
-    "punten": 8,
-    "bronnen": [
-     "FD"
-    ],
-    "wat": [
-     "daling",
-     "overname/deal"
-    ],
-    "koppen": [
-     {
-      "titel": "Terwijl het kabinet ruziet, verkoopt het staatspapier als warme broodjes",
-      "bron": "FD",
-      "link": "https://fd.nl/financiele-markten/1622047/terwijl-het-kabinet-ruziet-gaat-het-staatspapier-als-warme-broodjes"
-     }
-    ],
-    "groot": true
-   },
-   {
-    "onderwerp": "Trump",
-    "punten": 6,
-    "bronnen": [
-     "NOS",
-     "nu.nl"
-    ],
-    "wat": [
-     "rente/economie"
-    ],
-    "koppen": [
-     {
-      "titel": "Centrale Bank VS gaat met nieuwe renteverhoging weer in tegen wens Trump",
-      "bron": "nu.nl",
-      "link": "https://www.nu.nl/economie/6419360/centrale-bank-vs-gaat-met-nieuwe-renteverhoging-weer-in-tegen-wens-trump.html"
-     },
-     {
-      "titel": "Fed verhoogt rente opnieuw, tegen wens van president Trump in",
-      "bron": "NOS",
-      "link": "https://nos.nl/l/2643113"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Nvidia",
-    "punten": 5,
-    "bronnen": [
-     "NOS",
-     "nu.nl"
-    ],
-    "wat": [
-     "rechtszaak"
-    ],
-    "koppen": [
-     {
-      "titel": "Huang gaat 1 dollar verdienen, NVIDIA vreest boetes voor leveringen naar Taiwan",
-      "bron": "nu.nl",
-      "link": "https://www.nu.nl/tech/6419376/huang-gaat-1-dollar-verdienen-nvidia-vreest-boetes-voor-leveringen-naar-taiwan.html"
-     },
-     {
-      "titel": "Nvidia verlaagt salaris Huang naar 1 dollar en vreest boetes om leveringen naar Taiwan",
-      "bron": "NOS",
-      "link": "https://nos.nl/l/2643125"
      }
     ],
     "groot": false
    },
    {
     "onderwerp": "Energie",
-    "punten": 4,
+    "punten": 6,
     "bronnen": [
+     "NOS",
      "nu.nl"
     ],
     "wat": [
+     "prijzen",
      "rechtszaak",
      "rente/economie"
     ],
@@ -1485,42 +1378,53 @@
       "titel": "Groei zonne- en windenergie stokt, na 2030 ligt zelfs krimp op de loer",
       "bron": "nu.nl",
       "link": "https://www.nu.nl/klimaat/6419405/groei-zonne-en-windenergie-stokt-na-2030-ligt-zelfs-krimp-op-de-loer.html"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Inflatie",
-    "punten": 4,
-    "bronnen": [
-     "FD"
-    ],
-    "wat": [
-     "rente/economie"
-    ],
-    "koppen": [
+     },
      {
-      "titel": "Live: Europese futures en Aziatische beurzen flink lager door inflatie en AI-twijfels",
-      "bron": "FD",
-      "link": "https://fd.nl/financiele-markten/1622212/live-beleggers-weer-in-de-ban-van-inflatie-en-ai-twijfels"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Fed",
-    "punten": 4,
-    "bronnen": [
-     "NOS"
-    ],
-    "wat": [
-     "rente/economie"
-    ],
-    "koppen": [
-     {
-      "titel": "Fed verhoogt rente opnieuw, tegen wens van president Trump in",
+      "titel": "Tarieven vaste energiecontracten gedaald, variabele contracten juist duurder",
       "bron": "NOS",
-      "link": "https://nos.nl/l/2643113"
+      "link": "https://nos.nl/l/2643347"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "ABN AMRO",
+    "punten": 4,
+    "bronnen": [
+     "nu.nl"
+    ],
+    "wat": [
+     "rente/economie"
+    ],
+    "koppen": [
+     {
+      "titel": "ABN AMRO verhoogt spaarrente, vooral wie spaargeld vastzet krijgt meer",
+      "bron": "nu.nl",
+      "link": "https://www.nu.nl/economie/6419508/abn-amro-verhoogt-spaarrente-vooral-wie-spaargeld-vastzet-krijgt-meer.html"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "AI",
+    "punten": 3,
+    "bronnen": [
+     "nu.nl"
+    ],
+    "wat": [
+     "ontslagen",
+     "record"
+    ],
+    "koppen": [
+     {
+      "titel": "AI pakt volgens Randstad-topman geen banen af, maar creëert juist werk",
+      "bron": "nu.nl",
+      "link": "https://www.nu.nl/economie/6419541/ai-pakt-volgens-randstad-topman-geen-banen-af-maar-creeert-juist-werk.html"
+     },
+     {
+      "titel": "Opkomst AI bezorgt Nederlandse industrie hoogste groei in vijf jaar",
+      "bron": "nu.nl",
+      "link": "https://www.nu.nl/economie/6419394/opkomst-ai-bezorgt-nederlandse-industrie-hoogste-groei-in-vijf-jaar.html"
      }
     ],
     "groot": false
@@ -1544,19 +1448,37 @@
     "groot": false
    },
    {
-    "onderwerp": "AI",
+    "onderwerp": "Huizenmarkt",
     "punten": 3,
     "bronnen": [
      "nu.nl"
     ],
     "wat": [
-     "record"
+     "prijzen"
     ],
     "koppen": [
      {
-      "titel": "Opkomst AI bezorgt Nederlandse industrie hoogste groei in vijf jaar",
+      "titel": "Prijsstijging op woningmarkt vlakt volgend jaar verder af",
       "bron": "nu.nl",
-      "link": "https://www.nu.nl/economie/6419394/opkomst-ai-bezorgt-nederlandse-industrie-hoogste-groei-in-vijf-jaar.html"
+      "link": "https://www.nu.nl/economie/6419385/prijsstijging-op-woningmarkt-vlakt-volgend-jaar-verder-af.html"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Nvidia",
+    "punten": 3,
+    "bronnen": [
+     "nu.nl"
+    ],
+    "wat": [
+     "rechtszaak"
+    ],
+    "koppen": [
+     {
+      "titel": "Huang gaat 1 dollar verdienen, NVIDIA vreest boetes voor leveringen naar Taiwan",
+      "bron": "nu.nl",
+      "link": "https://www.nu.nl/tech/6419376/huang-gaat-1-dollar-verdienen-nvidia-vreest-boetes-voor-leveringen-naar-taiwan.html"
      }
     ],
     "groot": false
@@ -1564,132 +1486,112 @@
   ],
   "kanalen_zoals_wij": [
    {
+    "id": "VG78rLifXUM",
+    "titel": "Oekraïne heeft rusland figuurlijk bij de strot",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 22442,
+    "uren_oud": 5,
+    "per_uur": 4436,
+    "keer_gewoon": 14.3,
+    "uitschieter": true
+   },
+   {
     "id": "CZQwHETKYL8",
     "titel": "MEER BITCOIN GEKOCHT + RENTE NOG VERDER OMHOOG...",
     "kanaal": "Focuss Op Financiën",
-    "views": 6647,
-    "uren_oud": 19,
-    "per_uur": 344,
-    "keer_gewoon": 10.1,
+    "views": 7757,
+    "uren_oud": 27,
+    "per_uur": 286,
+    "keer_gewoon": 8.4,
     "uitschieter": true
    },
    {
     "id": "99GZYjD3ww4",
     "titel": "Ai Voorspelt Bitcoin Prijs 2027! | Kerst Special DoopieCash X Spieren Voor Spieren.",
     "kanaal": "DoopieCash",
-    "views": 13388,
-    "uren_oud": 10,
-    "per_uur": 1301,
-    "keer_gewoon": 9.0,
-    "uitschieter": true
-   },
-   {
-    "id": "tsw1R6Q0xpg",
-    "titel": "Putin wordt keer op keer voorgelogen",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 47900,
-    "uren_oud": 37,
-    "per_uur": 1286,
-    "keer_gewoon": 6.6,
-    "uitschieter": true
-   },
-   {
-    "id": "eVrYK07wVuY",
-    "titel": "TOP 3 AANDELEN OM TE KOPEN - DECEMBER 2026",
-    "kanaal": "Geld op Geld",
-    "views": 8919,
-    "uren_oud": 110,
-    "per_uur": 81,
-    "keer_gewoon": 5.8,
+    "views": 15520,
+    "uren_oud": 18,
+    "per_uur": 860,
+    "keer_gewoon": 6.2,
     "uitschieter": true
    },
    {
     "id": "Zib22N6vdEY",
     "titel": "MIJN AANDELEN PORTFOLIO STRATEGIE - VAN €0 NAAR €40K ging met BELEGGEN IN AANDELEN",
     "kanaal": "Investeren doe je zo",
-    "views": 2245,
-    "uren_oud": 118,
-    "per_uur": 19,
-    "keer_gewoon": 4.8,
+    "views": 2254,
+    "uren_oud": 126,
+    "per_uur": 18,
+    "keer_gewoon": 6.0,
+    "uitschieter": true
+   },
+   {
+    "id": "eVrYK07wVuY",
+    "titel": "TOP 3 AANDELEN OM TE KOPEN - DECEMBER 2026",
+    "kanaal": "Geld op Geld",
+    "views": 9012,
+    "uren_oud": 117,
+    "per_uur": 77,
+    "keer_gewoon": 5.5,
     "uitschieter": true
    },
    {
     "id": "jDQjLtbt0eA",
     "titel": "BELEGGERS HOUDEN HUN ADEM IN...",
     "kanaal": "Focuss Op Financiën",
-    "views": 10549,
-    "uren_oud": 67,
-    "per_uur": 157,
-    "keer_gewoon": 4.6,
+    "views": 10608,
+    "uren_oud": 75,
+    "per_uur": 141,
+    "keer_gewoon": 4.1,
+    "uitschieter": true
+   },
+   {
+    "id": "aVUCC1bgMSE",
+    "titel": "Onenigheid Over Nvidia: Waar Liggen NU De Kansen In AI-aandelen? | De Aandeelhouder Podcast Afl. 310",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 3571,
+    "uren_oud": 6,
+    "per_uur": 587,
+    "keer_gewoon": 3.7,
+    "uitschieter": true
+   },
+   {
+    "id": "tsw1R6Q0xpg",
+    "titel": "Putin wordt keer op keer voorgelogen",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 49070,
+    "uren_oud": 45,
+    "per_uur": 1091,
+    "keer_gewoon": 3.5,
     "uitschieter": true
    },
    {
     "id": "oGZTA_mHM1Q",
     "titel": "BITCOIN $40.000: VANAF DIT PUNT GA IK VERKOPEN",
     "kanaal": "Focuss Op Financiën",
-    "views": 13383,
-    "uren_oud": 115,
-    "per_uur": 116,
-    "keer_gewoon": 3.4,
+    "views": 13413,
+    "uren_oud": 123,
+    "per_uur": 109,
+    "keer_gewoon": 3.2,
     "uitschieter": true
    },
    {
     "id": "eoH8sehGaOw",
     "titel": "Kerst Special: DoopieCash Platinum! DoopieCash X Spieren Voor Spieren!",
     "kanaal": "DoopieCash",
-    "views": 16002,
-    "uren_oud": 35,
-    "per_uur": 454,
-    "keer_gewoon": 3.2,
-    "uitschieter": true
-   },
-   {
-    "id": "G40qFoABUcw",
-    "titel": "Waarom maakte Oekraïne operatie Whale nu bekend?",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 66161,
-    "uren_oud": 117,
-    "per_uur": 564,
-    "keer_gewoon": 2.9,
-    "uitschieter": true
-   },
-   {
-    "id": "OBdt03XGVBo",
-    "titel": "BITCOIN BLIJFT VERDER CRASHEN",
-    "kanaal": "Focuss Op Financiën",
-    "views": 14201,
-    "uren_oud": 163,
-    "per_uur": 87,
-    "keer_gewoon": 2.6,
-    "uitschieter": true
-   },
-   {
-    "id": "iGEJ8uBKUZQ",
-    "titel": "De situatie in Noord-Oekraïne, rond Sumy",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 65018,
-    "uren_oud": 141,
-    "per_uur": 460,
-    "keer_gewoon": 2.4,
+    "views": 16391,
+    "uren_oud": 43,
+    "per_uur": 381,
+    "keer_gewoon": 2.7,
     "uitschieter": true
    },
    {
     "id": "P5tpAutd8YQ",
     "titel": "MARKT IS GEVAARLIJKER DAN OOIT!",
     "kanaal": "DoopieCash",
-    "views": 50672,
-    "uren_oud": 157,
-    "per_uur": 322,
-    "keer_gewoon": 2.2,
-    "uitschieter": true
-   },
-   {
-    "id": "J8hbO2qmaRc",
-    "titel": "Oekraïne operatie Whale is eindelijk openbaar gemaakt",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 67564,
-    "uren_oud": 159,
-    "per_uur": 425,
+    "views": 50825,
+    "uren_oud": 165,
+    "per_uur": 308,
     "keer_gewoon": 2.2,
     "uitschieter": true
    },
@@ -1697,195 +1599,185 @@
     "id": "o158TTAunYs",
     "titel": "Bitcoin Crasht 40K.... Totale Paniek Of Een Sinterklaas Cadeautje?",
     "kanaal": "DoopieCash",
-    "views": 39952,
-    "uren_oud": 140,
-    "per_uur": 285,
-    "keer_gewoon": 2.0,
-    "uitschieter": true
-   },
-   {
-    "id": "snCMmvxkDvo",
-    "titel": "Het rentebesluit van de Fed is heel mooi",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 8081,
-    "uren_oud": 21,
-    "per_uur": 387,
-    "keer_gewoon": 2.0,
-    "uitschieter": true
+    "views": 39992,
+    "uren_oud": 148,
+    "per_uur": 271,
+    "keer_gewoon": 1.9,
+    "uitschieter": false
    },
    {
     "id": "iZo19PPLg3k",
     "titel": "Kerst Special Kick Off! DoopieCash X Spieren Voor Spieren!",
     "kanaal": "DoopieCash",
-    "views": 22293,
-    "uren_oud": 83,
-    "per_uur": 268,
-    "keer_gewoon": 1.9,
+    "views": 22352,
+    "uren_oud": 91,
+    "per_uur": 246,
+    "keer_gewoon": 1.8,
     "uitschieter": false
    },
    {
     "id": "AJm3laC4AoM",
     "titel": "Kerst Special: Beginnen Met Traden Q&A! DoopieCash X Spieren Voor Spieren!",
     "kanaal": "DoopieCash",
-    "views": 15686,
-    "uren_oud": 59,
-    "per_uur": 266,
-    "keer_gewoon": 1.8,
+    "views": 15787,
+    "uren_oud": 67,
+    "per_uur": 236,
+    "keer_gewoon": 1.7,
+    "uitschieter": false
+   },
+   {
+    "id": "G40qFoABUcw",
+    "titel": "Waarom maakte Oekraïne operatie Whale nu bekend?",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 66281,
+    "uren_oud": 125,
+    "per_uur": 530,
+    "keer_gewoon": 1.7,
+    "uitschieter": false
+   },
+   {
+    "id": "iGEJ8uBKUZQ",
+    "titel": "De situatie in Noord-Oekraïne, rond Sumy",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 65124,
+    "uren_oud": 149,
+    "per_uur": 436,
+    "keer_gewoon": 1.4,
+    "uitschieter": false
+   },
+   {
+    "id": "J8hbO2qmaRc",
+    "titel": "Oekraïne operatie Whale is eindelijk openbaar gemaakt",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 67738,
+    "uren_oud": 167,
+    "per_uur": 406,
+    "keer_gewoon": 1.3,
     "uitschieter": false
    },
    {
     "id": "_tfNZBURlZE",
     "titel": "Nvidia & de Fed: Waarom Deze Dagen Cruciaal zijn | Beurs Update",
     "kanaal": "DeAandeelHouder TV",
-    "views": 7357,
-    "uren_oud": 41,
-    "per_uur": 180,
-    "keer_gewoon": 1.6,
+    "views": 7618,
+    "uren_oud": 49,
+    "per_uur": 157,
+    "keer_gewoon": 1.0,
     "uitschieter": false
    },
    {
-    "id": "BDt3DuwZ92c",
-    "titel": "De verliescijfers van Rusland zijn schokkend te noemen",
+    "id": "snCMmvxkDvo",
+    "titel": "Het rentebesluit van de Fed is heel mooi",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 41024,
-    "uren_oud": 166,
-    "per_uur": 247,
-    "keer_gewoon": 1.3,
+    "views": 8910,
+    "uren_oud": 29,
+    "per_uur": 311,
+    "keer_gewoon": 1.0,
     "uitschieter": false
    },
    {
     "id": "idEaQqQNRmM",
     "titel": "HET KAN NIET! De politiek heeft GEFAALD | DoopieCash Podcast",
     "kanaal": "DoopieCash",
-    "views": 16119,
-    "uren_oud": 117,
-    "per_uur": 137,
-    "keer_gewoon": 1.0,
+    "views": 16187,
+    "uren_oud": 125,
+    "per_uur": 129,
+    "keer_gewoon": 0.9,
     "uitschieter": false
    }
   ],
-  "groot": [
-   "Dow Jones",
-   "Nasdaq",
-   "S&P 500",
-   "Rente",
-   "Kabinet"
-  ],
-  "aantal_koppen": 62,
+  "groot": [],
+  "aantal_koppen": 72,
   "youtube": [
    {
     "onderwerp": "nvidia",
-    "views_per_uur": 296,
+    "views_per_uur": 839,
     "kanalen": 3,
     "in_nieuws": true,
     "sterk": true,
     "voorbeelden": [
-     "Nvidia & de Fed: Waarom Deze Dagen Cruciaal zijn | Beurs Update (DeAandeelHouder TV, 7,357 views)",
-     "Nvidia sloot geheime deal met Chinese overheid. 'How much lower can it go?!' | BNR Beurs (BNR Beurs, 3,043 views)",
-     "Dit formulier kan Nvidia pijn doen (DeAandeelHouder TV, 608 views)"
+     "Onenigheid Over Nvidia: Waar Liggen NU De Kansen In AI-aandelen? | De Aandeelhouder Podcast Afl. 310 (DeAandeelHouder TV, 3,571 views)",
+     "Nvidia & de Fed: Waarom Deze Dagen Cruciaal zijn | Beurs Update (DeAandeelHouder TV, 7,618 views)",
+     "Nvidia sloot geheime deal met Chinese overheid. 'How much lower can it go?!' | BNR Beurs (BNR Beurs, 3,065 views)"
     ]
    },
    {
-    "onderwerp": "asml",
-    "views_per_uur": 154,
-    "kanalen": 4,
+    "onderwerp": "interessante",
+    "views_per_uur": 180,
+    "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "ASML en AI bepalen de economische vooruitzichten voor 2027 (BNR Beurs, 6,830 views)",
-     "ASML uitgelegd: wat doet het grootste bedrijf van de Amsterdamse beurs? (Beleggenbeginthier, 3 views)",
-     "Wat doet ASML eigenlijk? Uitgelegd in 1 minuut #shorts (Beleggenbeginthier, 6 views)"
+     "Over interessante laaggewaardeerde aandelen (Tom Lassing - Beursbox, 4,045 views)",
+     "4 INTERESSANTE NIET-AI AANDELEN (leren investeren, 32 views)"
+    ]
+   },
+   {
+    "onderwerp": "december",
+    "views_per_uur": 97,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Deze december lijkt op Kerst 2018 (DeAandeelHouder TV, 576 views)",
+     "Toine Manders over box 3 op het Paraguay Congres, 19 december | Project Paraguay (Project Paraguay, 73 views)"
     ]
    },
    {
     "onderwerp": "huizenmarkt",
-    "views_per_uur": 128,
-    "kanalen": 5,
+    "views_per_uur": 96,
+    "kanalen": 4,
     "in_nieuws": true,
     "sterk": true,
     "voorbeelden": [
-     "Helpt vergrijzing de huizenmarkt (Teenmag, 1,751 views)",
-     "Waarom zijn huizen zo duur? Huizenmarkt uitgelegd (+ crash in 2027?) (Geld Uitgelegd, 597 views)",
-     "Woontoren van 135 meter - 'Het wordt meer een New York' #leidscherijn #huizenmarkt (U in de Wijk Leidsche Rijn, 393 views)"
+     "Helpt vergrijzing de huizenmarkt (Teenmag, 2,032 views)",
+     "Woontoren van 135 meter - 'Het wordt meer een New York' #leidscherijn #huizenmarkt (U in de Wijk Leidsche Rijn, 394 views)",
+     "Wat Gebeurt Er Met De Huizenmarkt Als De Babyboomers Er Niet Meer Zijn? (RP0009, 15 views)"
     ]
    },
    {
-    "onderwerp": "bitcoin",
-    "views_per_uur": 44,
+    "onderwerp": "dividend",
+    "views_per_uur": 37,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "Dankzij mijn VIP (1) status bij OKX kreeg ik vandaag deze toffe gift box! #beleggen #Bitcoin #Crypto (eenrijkerleven, 1,211 views)",
-     "Bitcoin, goud, zilver en aandelen dalen hard. Nu kopen of wachten? (Tineke Zwart, 879 views)"
+     "💰 De uitdagingen van dividend beleggen 💰 (Beleggen met Thomas, 954 views)",
+     "dividend uit 26 verschillende aandelen (Dividend Community, 441 views)"
     ]
    },
    {
     "onderwerp": "woningmarkt",
-    "views_per_uur": 38,
+    "views_per_uur": 29,
     "kanalen": 4,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "Montana Meiland's ENORME blunder op de woningmarkt?! 😱🏡 (Huispedia, 527 views)",
-     "Woningmarkt Rotterdam, najaar 2026: dit veranderde er in drie maanden (Huisverklikker, 300 views)",
-     "Woningmarkt Eindhoven, najaar 2026: dit veranderde er in drie maanden (Huisverklikker, 0 views)"
+     "Montana Meiland's ENORME blunder op de woningmarkt?! 😱🏡 (Huispedia, 576 views)",
+     "Woningmarkt Rotterdam, najaar 2026: dit veranderde er in drie maanden (Huisverklikker, 309 views)",
+     "Woningmarkt Breda, najaar 2026: dit veranderde er in drie maanden (Huisverklikker, 6 views)"
     ]
    },
    {
-    "onderwerp": "duur",
-    "views_per_uur": 18,
+    "onderwerp": "box",
+    "views_per_uur": 28,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "Waarom zijn huizen zo duur? Huizenmarkt uitgelegd (+ crash in 2027?) (Geld Uitgelegd, 597 views)",
-     "Tesla is zelfs voor SpaceX te duur | BNR Beurs (BNR Beurs, 624 views)"
+     "Dankzij mijn VIP (1) status bij OKX kreeg ik vandaag deze toffe gift box! #beleggen #Bitcoin #Crypto (eenrijkerleven, 1,239 views)",
+     "Toine Manders over box 3 op het Paraguay Congres, 19 december | Project Paraguay (Project Paraguay, 73 views)"
     ]
    },
    {
-    "onderwerp": "vastgoed",
-    "views_per_uur": 17,
+    "onderwerp": "etf's",
+    "views_per_uur": 16,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "Vastgoed van Binnenuit | De psychologie van beleggen – met Milou Brand van Jong Beleggen (Annexum, 756 views)",
-     "Amerikaanse huizenmarkt op kantelpunt... is dit hét moment om vastgoed te kopen? (Vastgoed Buddies - Investeren in Amerika, 144 views)"
-    ]
-   },
-   {
-    "onderwerp": "crash",
-    "views_per_uur": 14,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "voorbeelden": [
-     "Waarom zijn huizen zo duur? Huizenmarkt uitgelegd (+ crash in 2027?) (Geld Uitgelegd, 597 views)",
-     "Rentes in de VS weer verhoogd! #aandelen #rentes #crash #beleggen #nederlands (Tijd Voor Aandelen, 174 views)"
-    ]
-   },
-   {
-    "onderwerp": "uitgelegd",
-    "views_per_uur": 9,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "voorbeelden": [
-     "Waarom zijn huizen zo duur? Huizenmarkt uitgelegd (+ crash in 2027?) (Geld Uitgelegd, 597 views)",
-     "ASML uitgelegd: wat doet het grootste bedrijf van de Amsterdamse beurs? (Beleggenbeginthier, 3 views)",
-     "Wat doet ASML eigenlijk? Uitgelegd in 1 minuut #shorts (Beleggenbeginthier, 6 views)"
-    ]
-   },
-   {
-    "onderwerp": "stap",
-    "views_per_uur": 5,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "voorbeelden": [
-     "€20.000 beleggen in 2027? Zo zou ik het aanpakken (stap voor stap) (Tijd Voor Aandelen, 142 views)",
-     "Bij vermogen opbouwen telt elke stap #scildon #laterbegintvandaag #beleggen #financieletips (Scildon - ORV, Vermogen en Aanvullend Pensioen, 49 views)"
+     "Waarom ETF's voor de meeste mensen beter zijn dan losse aandelen (Rowan Nijboer, 300 views)",
+     "Beleggen in ETF's: hoe begin je eraan? (Testaankoop, 122 views)"
     ]
    },
    {
@@ -1895,142 +1787,131 @@
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "ASML uitgelegd: wat doet het grootste bedrijf van de Amsterdamse beurs? (Beleggenbeginthier, 3 views)",
-     "Woningmarkt najaar 2026: de tien grootste steden naast elkaar (Huisverklikker, 6 views)"
-    ]
-   },
-   {
-    "onderwerp": "minuut",
-    "views_per_uur": 0,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "voorbeelden": [
-     "Wat doet ASML eigenlijk? Uitgelegd in 1 minuut #shorts (Beleggenbeginthier, 6 views)",
-     "ASML in één minuut (Uwbeurs, 24 views)"
+     "ASML uitgelegd: wat doet het grootste bedrijf van de Amsterdamse beurs? (Beleggenbeginthier, 4 views)",
+     "Woningmarkt najaar 2026: de tien grootste steden naast elkaar (Huisverklikker, 7 views)"
     ]
    }
   ],
   "top_videos": [
    {
+    "id": "aVUCC1bgMSE",
+    "titel": "Onenigheid Over Nvidia: Waar Liggen NU De Kansen In AI-aandelen? | De Aandeelhouder Podcast Afl. 310",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 3571,
+    "per_uur": 587,
+    "uren_oud": 6
+   },
+   {
     "id": "j8fHDAUxK9I",
     "titel": "Over interessante laaggewaardeerde aandelen",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 3107,
-    "per_uur": 194,
-    "uren_oud": 16
+    "views": 4045,
+    "per_uur": 170,
+    "uren_oud": 24
    },
    {
     "id": "_tfNZBURlZE",
     "titel": "Nvidia & de Fed: Waarom Deze Dagen Cruciaal zijn | Beurs Update",
     "kanaal": "DeAandeelHouder TV",
-    "views": 7357,
-    "per_uur": 180,
-    "uren_oud": 41
-   },
-   {
-    "id": "jDQjLtbt0eA",
-    "titel": "BELEGGERS HOUDEN HUN ADEM IN...",
-    "kanaal": "Focuss Op Financiën",
-    "views": 10549,
+    "views": 7618,
     "per_uur": 157,
-    "uren_oud": 67
-   },
-   {
-    "id": "uAPvSHjcK1U",
-    "titel": "ASML en AI bepalen de economische vooruitzichten voor 2027",
-    "kanaal": "BNR Beurs",
-    "views": 6830,
-    "per_uur": 154,
-    "uren_oud": 44
+    "uren_oud": 49
    },
    {
     "id": "z6QbkIkxL3Q",
     "titel": "Is Vopak Na 55% Koerswinst Nog Aantrekkelijk Gewaardeerd? | CFO Talk (English Subtitles)",
     "kanaal": "DeAandeelHouder TV",
-    "views": 5007,
-    "per_uur": 113,
-    "uren_oud": 44
+    "views": 5221,
+    "per_uur": 100,
+    "uren_oud": 52
+   },
+   {
+    "id": "FsTdLosFfH0",
+    "titel": "Deze december lijkt op Kerst 2018",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 576,
+    "per_uur": 95,
+    "uren_oud": 6
    },
    {
     "id": "yFOkbHd24Lg",
     "titel": "Helpt vergrijzing de huizenmarkt",
     "kanaal": "Teenmag",
-    "views": 1751,
-    "per_uur": 111,
-    "uren_oud": 16
+    "views": 2032,
+    "per_uur": 86,
+    "uren_oud": 24
+   },
+   {
+    "id": "XY8liK1KSkw",
+    "titel": "“Ik Heb €1,5 Miljoen In Amerika En Wil Terug Naar Nederland” - Financieel Verlangen Show",
+    "kanaal": "Financieel Verlangen Show",
+    "views": 3934,
+    "per_uur": 85,
+    "uren_oud": 46
    },
    {
     "id": "_-uNUGWSfVo",
     "titel": "Nvidia sloot geheime deal met Chinese overheid. 'How much lower can it go?!' | BNR Beurs",
     "kanaal": "BNR Beurs",
-    "views": 3043,
-    "per_uur": 63,
-    "uren_oud": 48
+    "views": 3065,
+    "per_uur": 55,
+    "uren_oud": 56
    },
    {
     "id": "V4MYKyKGgPY",
     "titel": "Dit formulier kan Nvidia pijn doen",
     "kanaal": "DeAandeelHouder TV",
-    "views": 608,
-    "per_uur": 50,
-    "uren_oud": 12
+    "views": 750,
+    "per_uur": 38,
+    "uren_oud": 20
    },
    {
     "id": "bH7evLVHCiU",
     "titel": "Wat was de beste én slechtste belegging van redacteur Igor?",
     "kanaal": "IEX",
-    "views": 581,
-    "per_uur": 32,
-    "uren_oud": 18
+    "views": 695,
+    "per_uur": 27,
+    "uren_oud": 26
    },
    {
     "id": "cbqeP66mQDU",
     "titel": "Dankzij mijn VIP (1) status bij OKX kreeg ik vandaag deze toffe gift box! #beleggen #Bitcoin #Crypto",
     "kanaal": "eenrijkerleven",
-    "views": 1211,
-    "per_uur": 31,
-    "uren_oud": 39
+    "views": 1239,
+    "per_uur": 26,
+    "uren_oud": 47
+   },
+   {
+    "id": "Fx391g3W8hs",
+    "titel": "Meesman: 3 mln indexen, 50.000 aandelen ▶️ @7DTV",
+    "kanaal": "7DTV Shorts",
+    "views": 657,
+    "per_uur": 23,
+    "uren_oud": 28
    },
    {
     "id": "wypEwtT4gNQ",
     "titel": "Montana Meiland's ENORME blunder op de woningmarkt?! 😱🏡",
     "kanaal": "Huispedia",
-    "views": 527,
-    "per_uur": 29,
-    "uren_oud": 18
+    "views": 576,
+    "per_uur": 22,
+    "uren_oud": 26
    },
    {
     "id": "OzPAPGMEPoo",
     "titel": "€ 10.000,-- aflossen, wat scheelt dat nou echt? 🧐",
     "kanaal": "123Advies | Hypotheken & Verzekeringen",
-    "views": 1039,
-    "per_uur": 25,
-    "uren_oud": 42
+    "views": 1068,
+    "per_uur": 21,
+    "uren_oud": 50
    },
    {
     "id": "sGE6gJl9DjM",
     "titel": "💰 De uitdagingen van dividend beleggen 💰",
     "kanaal": "Beleggen met Thomas",
-    "views": 919,
-    "per_uur": 25,
-    "uren_oud": 37
-   },
-   {
-    "id": "-fSmZQhNEio",
-    "titel": "Deze rekensom maakt het verschil voor jouw kids",
-    "kanaal": "Tjerk Moraal CFP®",
-    "views": 1731,
-    "per_uur": 24,
-    "uren_oud": 71
-   },
-   {
-    "id": "A7EMjoDk3Bo",
-    "titel": "Beleggen in opties zonder voorkennis",
-    "kanaal": "DeAandeelHouder TV",
-    "views": 310,
-    "per_uur": 18,
-    "uren_oud": 17
+    "views": 954,
+    "per_uur": 21,
+    "uren_oud": 45
    }
   ]
  },
@@ -2317,7 +2198,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 16:03)"
+   "tekst": "draait nu (2026-12-11 16:33)"
   },
   {
    "naam": "Git",
@@ -2337,7 +2218,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 16:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2354,8 +2235,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 16:03",
-   "volgende": "2026-12-11 16:33"
+   "laatst": "2026-12-11 16:33",
+   "volgende": "2026-12-11 17:03"
   },
   "hype": {
    "aan": true,
@@ -2364,13 +2245,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-11 15:10",
-   "volgende": "2026-12-11 16:10"
+   "laatst": "2026-12-11 16:10",
+   "volgende": "2026-12-11 17:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 15:48",
-   "volgende": "2026-12-11 16:18"
+   "laatst": "2026-12-11 16:18",
+   "volgende": "2026-12-11 16:48"
   },
   "titels": {
    "aan": true,
@@ -2885,13 +2766,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-11 16:03",
+   "tijd": "2026-12-11 16:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 30 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 16:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-11 16:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -5003,7 +4884,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 16:03",
+  "bijgewerkt": "2026-12-11 16:33",
   "accounts": [
    {
     "account": "hoofd",
