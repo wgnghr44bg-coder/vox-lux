@@ -4,6 +4,14 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 
 
 
+## 2026-12-11 07:30-08:15 (account oud, terminal)
+- **Verbruik:** in de terminal niet te lezen; laatste meting oud week 97% (10 dec 21:18, reset zo 13 dec 21:00), nieuw week reset za 12 dec 10:00. Daarom zuinig: alleen Ask Studio voor Market Doodle.
+- **Market Doodle:** short 16:30 "What If You Could Understand Every Language? 🌍" (Ask Studio nr. 1: niche-video 1,67 mln in 48 u; geen geld/game/telefoon deze week). Screen Time 2.102, 62,1% bleef kijken (boven normaal); enige daling in de laatste 4 s -> einde strakker. 16:30 houden. Plus verzamelvideo voor za 17:00 (vrijdag-run). Geen zoektermen (kanaal te nieuw).
+- **Odd Little Towns:** short 20:00 "In this town, the face you make opening a gift stays forever" (hype: 'funny face stuck' 44k/u + kerst; geen except me/game/teller). Za 18:00 lang = gta6nacht. Sneeuw-short 1.285 in 12 u. Studio niet gevraagd (verbruik).
+- **Sleep Archives:** Scott gisteren 21:00 online (goed). Londen 1843 (zo 13) zit nu in de montage. Let op: Troje (do 17) stopte gisteren op de montage-controles en kerst-loopgraven (zo 20) vannacht op de beeldcontrole (14/89 fout); bewaker probeert opnieuw, morgen nakijken.
+- **Controles:** alle uploads op het goede kanaal, openbaar op tijd, thumbnail, titels zonder #. Geen zwakke video's (24-72 u). Oude Sleep-beschrijvingen (vóór 29 nov) zijn te lang, niet aangepast (lopen al).
+- **BlackswanVault:** gepauzeerd.
+
 ## 2026-12-10 07:30-08:10 (account oud, terminal)
 - **Verbruik:** in de terminal niet te lezen; laatste meting oud week 75% (9 dec 21:19, reset zo 13 dec), nieuw 100% tot za 12 dec. Vandaag maar 1 short + 1 ingeplande lange video: past.
 - **Odd Little Towns:** short 20:00 "In this town, everyone freezes when it snows… except me". Ask Studio (Browser 1, authuser=4): "freezes at midnight except me" nr. 1, "snows on everyone except me" nr. 2, gecombineerd met de sneeuw-hype van deze week (3 sneeuwstormen VS 9-15 dec). Fortnite 1.382 in 24 u, 61,15% bleef kijken (zwakker begin dan GTA 82,8%) → gevolg in zin 1. 19:00 UTC houden. Niche 7 d: Supervillain 26,2x, 100-pound shoes 23,3x. Geen zoektermen (kanaal te nieuw). Gisteren honger-short mislukt (kijkerstest), dus niets online op 9 dec.
