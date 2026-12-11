@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 07:03",
+ "bijgewerkt": "2026-12-11 07:33",
  "kanalen": {
   "weken": [
    {
@@ -1915,7 +1915,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "19 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "18 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1930,7 +1930,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 07:03)"
+   "tekst": "draait nu (2026-12-11 07:33)"
   },
   {
    "naam": "Git",
@@ -1950,7 +1950,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 06:48: alles klopt"
+   "tekst": "laatste ronde 07:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1967,8 +1967,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 07:03",
-   "volgende": "2026-12-11 07:33"
+   "laatst": "2026-12-11 07:33",
+   "volgende": "2026-12-11 08:03"
   },
   "hype": {
    "aan": true,
@@ -1977,18 +1977,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-11 06:10",
-   "volgende": "2026-12-11 07:10"
+   "laatst": "2026-12-11 07:10",
+   "volgende": "2026-12-11 08:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 06:48",
-   "volgende": "2026-12-11 07:18"
+   "laatst": "2026-12-11 07:18",
+   "volgende": "2026-12-11 07:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-11 05:25",
-   "volgende": "2026-12-11 07:25"
+   "laatst": "2026-12-11 07:25",
+   "volgende": "2026-12-11 09:25"
   }
  },
  "kanaal": {
@@ -2340,8 +2340,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 27,
-  "geheugen_mb": 727,
+  "bezig_procent": 26,
+  "geheugen_mb": 868,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2514,12 +2514,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-11 07:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 19 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-11 07:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 18 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 07:03",
+   "tijd": "2026-12-11 07:33",
    "tekst": "Zelfcontrole: Video 2026-12-13 (londen-kerst-1843): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4454,7 +4454,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-11 05:25",
+  "bijgewerkt": "2026-12-11 07:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -4648,18 +4648,18 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 07:03",
+  "bijgewerkt": "2026-12-11 07:33",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 193247067,
+    "week": 192905113,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 10-12": 9818694,
-     "Fri 04-12": 33360999,
+     "Fri 04-12": 33019046,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
@@ -4671,8 +4671,8 @@
    },
    {
     "account": "oud",
-    "5uur": 0,
-    "week": 49928884,
+    "5uur": 869919,
+    "week": 50798802,
     "per_dag": {
      "Mon 07-12": 16141666,
      "Fri 04-12": 0,
@@ -4680,11 +4680,12 @@
      "Thu 10-12": 10720957,
      "Tue 08-12": 16448808,
      "Sun 06-12": 590994,
-     "Wed 09-12": 6026457
+     "Wed 09-12": 6026457,
+     "Fri 11-12": 869919
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24146,
+    "stap_kost": 23883,
     "naam": "oud",
     "week_reset": ""
    }
