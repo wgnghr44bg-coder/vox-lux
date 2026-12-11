@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 15:03",
+ "bijgewerkt": "2026-12-11 15:33",
  "kanalen": {
   "weken": [
    {
@@ -2366,8 +2366,8 @@
   },
   {
    "naam": "Schijfruimte C:",
-   "ok": true,
-   "tekst": "30 GB vrij"
+   "ok": false,
+   "tekst": "30 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2382,7 +2382,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 15:03)"
+   "tekst": "draait nu (2026-12-11 15:33)"
   },
   {
    "naam": "Git",
@@ -2402,7 +2402,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 14:48: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 15:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2419,8 +2419,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 15:03",
-   "volgende": "2026-12-11 15:33"
+   "laatst": "2026-12-11 15:33",
+   "volgende": "2026-12-11 16:03"
   },
   "hype": {
    "aan": true,
@@ -2429,18 +2429,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-11 14:10",
-   "volgende": "2026-12-11 15:10"
+   "laatst": "2026-12-11 15:10",
+   "volgende": "2026-12-11 16:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 14:48",
-   "volgende": "2026-12-11 15:18"
+   "laatst": "2026-12-11 15:18",
+   "volgende": "2026-12-11 15:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-11 13:25",
-   "volgende": "2026-12-11 15:25"
+   "laatst": "2026-12-11 15:25",
+   "volgende": "2026-12-11 17:25"
   }
  },
  "kanaal": {
@@ -2740,9 +2740,9 @@
    "totaal": 11,
    "procent": 9
   },
-  "fouten": 2,
+  "fouten": 3,
   "zelfcontrole": {
-   "goed": 11,
+   "goed": 10,
    "totaal": 12
   }
  },
@@ -2770,8 +2770,8 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 27,
-  "geheugen_mb": 694,
+  "bezig_procent": 26,
+  "geheugen_mb": 698,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2950,8 +2950,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-11 15:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 14:48: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-11 15:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 30 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-11 15:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4885,7 +4890,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-11 13:25",
+  "bijgewerkt": "2026-12-11 15:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -4932,24 +4937,8 @@
     "voorstel": "",
     "waarom": "",
     "youtube": "",
-    "concurrent": [
-     {
-      "titel": "Weird Things Rich Victorian Women Did Every Day | History for Sleep",
-      "kanaal": "Sleepy Lost World",
-      "per_dag": 3203
-     },
-     {
-      "titel": "The Room Rented for One Year | A Cozy Victorian Sleep Story",
-      "kanaal": "Sleepy Victorian",
-      "per_dag": 1599
-     },
-     {
-      "titel": "The Stranger Who Stayed in a Yorkshire Village | Cozy Victorian Sleep Story",
-      "kanaal": "The Quiet Inn",
-      "per_dag": 1520
-     }
-    ],
-    "bekeken": "2026-12-11"
+    "concurrent": [],
+    "bekeken": ""
    },
    {
     "map": "troje",
@@ -5079,25 +5068,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 15:04",
+  "bijgewerkt": "2026-12-11 15:34",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 173799882,
+    "week": 173210258,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 10-12": 9818694,
-     "Fri 04-12": 13761062,
+     "Fri 04-12": 13171439,
      "Wed 09-12": 9934758,
      "Fri 11-12": 152752,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 36640,
+    "stap_kost": 35689,
     "naam": "hoofd",
     "week_reset": ""
    },
@@ -5117,7 +5106,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 20195,
+    "stap_kost": 19838,
     "naam": "oud",
     "week_reset": ""
    }
