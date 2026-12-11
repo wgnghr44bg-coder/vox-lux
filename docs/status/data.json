@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 21:03",
+ "bijgewerkt": "2026-12-11 21:33",
  "kanalen": {
   "weken": [
    {
@@ -2138,7 +2138,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 21:03)"
+   "tekst": "draait nu (2026-12-11 21:33)"
   },
   {
    "naam": "Git",
@@ -2158,7 +2158,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 21:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2175,8 +2175,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 21:03",
-   "volgende": "2026-12-11 21:33"
+   "laatst": "2026-12-11 21:33",
+   "volgende": "2026-12-11 22:03"
   },
   "hype": {
    "aan": true,
@@ -2185,25 +2185,317 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-11 20:10",
-   "volgende": "2026-12-11 21:10"
+   "laatst": "2026-12-11 21:10",
+   "volgende": "2026-12-11 22:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 20:48",
-   "volgende": "2026-12-11 21:18"
+   "laatst": "2026-12-11 21:18",
+   "volgende": "2026-12-11 21:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-11 19:25",
-   "volgende": "2026-12-11 21:25"
+   "laatst": "2026-12-11 21:25",
+   "volgende": "2026-12-11 23:25"
   }
  },
  "kanaal": {
-  "fout": "HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=30)"
+  "naam": "Sleep Archives",
+  "abonnees": 29,
+  "views_totaal": 4941,
+  "video_aantal": 21,
+  "week": {
+   "views": 321,
+   "uren": 41,
+   "abonnees": 0
+  },
+  "vorige_week": {
+   "views": 716,
+   "uren": 155,
+   "abonnees": 4
+  },
+  "recent": [
+   {
+    "id": "4i-gOILazVQ",
+    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
+    "duur": "2:17:38",
+    "privacy": "private",
+    "publiceer": "2026-12-27T20:00:00Z",
+    "views": 0,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "jv5G8BiIx4s",
+    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "duur": "2:00:46",
+    "privacy": "private",
+    "publiceer": "2026-12-13T20:00:00Z",
+    "views": 0,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "9MScU0VBy30",
+    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "duur": "2:02:43",
+    "privacy": "public",
+    "publiceer": "2026-12-10T20:00:20Z",
+    "views": 74,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "7v6ibNyBaRw",
+    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
+    "duur": "2:07:05",
+    "privacy": "public",
+    "publiceer": "2026-12-06T20:00:16Z",
+    "views": 183,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "z1E4tQDqMG0",
+    "titel": "A Winter Night in the Ice Age, 20,000 BC | History for Sleep",
+    "duur": "1:57:49",
+    "privacy": "public",
+    "publiceer": "2026-11-28T20:00:31Z",
+    "views": 126,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "KU6eoe5vy-U",
+    "titel": "The First Thanksgiving, Plymouth 1621 | History for Sleep",
+    "duur": "2:06:10",
+    "privacy": "public",
+    "publiceer": "2026-11-21T20:00:12Z",
+    "views": 135,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "YZ4sZ_EivLc",
+    "titel": "A Year in the Great Depression, 1933 | History for Sleep",
+    "duur": "2:10:23",
+    "privacy": "public",
+    "publiceer": "2026-11-17T20:00:19Z",
+    "views": 90,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "Y46Rpy4703k",
+    "titel": "Life in Egypt When Tutankhamun Was King, 1330 BC | History for Sleep",
+    "duur": "2:04:50",
+    "privacy": "public",
+    "publiceer": "2026-11-14T20:00:16Z",
+    "views": 22,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "KwUvlP42M34",
+    "titel": "Life in Ancient Babylon, 600 BC | History for Sleep",
+    "duur": "1:57:36",
+    "privacy": "public",
+    "publiceer": "2026-11-12T22:23:52Z",
+    "views": 82,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "ZZ5JMtF9kuI",
+    "titel": "Quiet WW2 Facts to Fall Asleep To | History for Sleep",
+    "duur": "2:42:38",
+    "privacy": "public",
+    "publiceer": "2026-11-08T10:53:11Z",
+    "views": 21,
+    "verwerkt": "processed"
+   }
+  ],
+  "dagen": [
+   {
+    "dag": "2026-11-13",
+    "views": 65,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-11-14",
+    "views": 88,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-15",
+    "views": 68,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-16",
+    "views": 80,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-17",
+    "views": 14,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-11-18",
+    "views": 82,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-19",
+    "views": 87,
+    "abonnees": 2
+   },
+   {
+    "dag": "2026-11-20",
+    "views": 66,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-21",
+    "views": 81,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-22",
+    "views": 106,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-11-23",
+    "views": 101,
+    "abonnees": 2
+   },
+   {
+    "dag": "2026-11-24",
+    "views": 147,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-25",
+    "views": 125,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-26",
+    "views": 147,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-27",
+    "views": 114,
+    "abonnees": 2
+   },
+   {
+    "dag": "2026-11-28",
+    "views": 128,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-29",
+    "views": 162,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-11-30",
+    "views": 83,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-01",
+    "views": 91,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-02",
+    "views": 52,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-12-03",
+    "views": 31,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-04",
+    "views": 55,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-05",
+    "views": 17,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-06",
+    "views": 48,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-07",
+    "views": 106,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-08",
+    "views": 69,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-09",
+    "views": 26,
+    "abonnees": 0
+   }
+  ],
+  "maand": {
+   "views": 2239,
+   "uren": 428,
+   "abonnees": 11
+  },
+  "vorige_maand": {
+   "views": 2340,
+   "uren": 558,
+   "abonnees": 10
+  },
+  "jaar": {
+   "views": 5575,
+   "uren": 1040,
+   "abonnees": 27
+  },
+  "top": [
+   {
+    "id": "_duWLxwIEss",
+    "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
+    "duur": "2:03:36",
+    "views": 1424,
+    "uren": 252
+   },
+   {
+    "id": "7v6ibNyBaRw",
+    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
+    "duur": "2:07:05",
+    "views": 183,
+    "uren": 13
+   },
+   {
+    "id": "KU6eoe5vy-U",
+    "titel": "The First Thanksgiving, Plymouth 1621 | History for Sleep",
+    "duur": "2:06:10",
+    "views": 135,
+    "uren": 39
+   }
+  ],
+  "partner": {
+   "uren": 1040,
+   "uren_doel": 4000,
+   "abonnees": 29,
+   "abonnees_doel": 1000,
+   "eerste_uren": "2026-09-18",
+   "valt_eruit_vanaf": "2027-09-18",
+   "tempo_uren_per_dag": 14.7,
+   "tempo_abonnees_per_dag": 0.39,
+   "datum_uren": "2027-06-30",
+   "datum_abonnees": "2033-09-17"
+  }
  },
  "kpi": {
-  "geplande": 0,
+  "geplande": 2,
   "runs": {
    "goed": 1,
    "totaal": 11,
@@ -2239,8 +2531,8 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 27,
-  "geheugen_mb": 715,
+  "bezig_procent": 26,
+  "geheugen_mb": 690,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2277,7 +2569,7 @@
   {
    "naam": "YouTube",
    "wat": "API",
-   "ok": false
+   "ok": true
   }
  ],
  "gpu_slot": false,
@@ -2419,13 +2711,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-11 21:03",
+   "tijd": "2026-12-11 21:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 27 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 21:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-11 21:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 21:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4359,7 +4651,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-11 19:25",
+  "bijgewerkt": "2026-12-11 21:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -4369,7 +4661,7 @@
     "let_op": [],
     "voorstel": "",
     "waarom": "",
-    "youtube": "op YouTube staat 'A Winter Night in the Ice Age, 20,000 BC | History for Sleep'",
+    "youtube": "",
     "concurrent": [],
     "bekeken": ""
    },
@@ -4537,25 +4829,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 21:04",
+  "bijgewerkt": "2026-12-11 21:33",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 170395382,
+    "week": 169500255,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
-     "Thu 10-12": 9818694,
-     "Fri 04-12": 10356563,
-     "Wed 09-12": 9934758,
      "Fri 11-12": 152752,
+     "Thu 10-12": 9818694,
+     "Fri 04-12": 9461436,
+     "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28221,
+    "stap_kost": 25060,
     "naam": "hoofd",
     "week_reset": ""
    },
@@ -4575,7 +4867,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 16928,
+    "stap_kost": 16905,
     "naam": "oud",
     "week_reset": ""
    }
