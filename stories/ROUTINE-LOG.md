@@ -777,3 +777,17 @@ ValueError: empty separator)
 - 2026-12-10 10:52 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
 - 2026-12-10 23:11 routine-lokaal: kerst-loopgraven-1914: 14 beelden fout; 14 beschrijvingen terug naar het origineel, nog één beeldcontrole
 - 2026-12-11 00:03 routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (beeldcontrole: BEELDEN FOUT: 75/89 goedgekeurd, fout: ['004', '012', '014', '021', '024', '027', '030', '042', '044', '049', '055', '062', '067', '070']); de oude versie blijft staan
+- 2026-12-11 00:04 bewaker: keten gestart voor londen-kerst-1843
+- 2026-12-11 00:04 routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)
+- 2026-12-11 00:11 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)
+- 2026-12-11 00:11 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
+- 2026-12-11 04:10 bewaker: keten gestart voor londen-kerst-1843
+- 2026-12-11 04:10 routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)
+- 2026-12-11 04:17 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)
+- 2026-12-11 04:17 routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)
+- 2026-12-11 08:00 nieuwswacht: GROOT Dow Jones (2026-12-11) LANG: U.S. House advances resolution to halt Iran war as government shutdown looms -> BlackswanVault: Short + lange video? (eigenaar beslist)
+- 2026-12-11 08:00 nieuwswacht: GROOT Nasdaq (2026-12-11) LANG: Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities -> BlackswanVault: Short + lange video? (eigenaar beslist)
+- 2026-12-11 08:00 nieuwswacht: GROOT S&P 500 (2026-12-11) LANG: A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now -> BlackswanVault: Short + lange video? (eigenaar beslist)
+
+- 2026-12-11 Doodle-hype: What If You Built A Horse With A Horn!? 😳🦄 (124332 views/uur)
+- 2026-12-11 13:31 londen-kerst-1843: geüpload https://youtu.be/jv5G8BiIx4s (privé, publiek 2026-12-13T20:00:00Z), kanaal Sleep Archives gecontroleerd
