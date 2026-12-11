@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 11:33",
+ "bijgewerkt": "2026-12-11 12:03",
  "kanalen": {
   "weken": [
    {
@@ -171,7 +171,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-11 08:00",
+  "bijgewerkt": "2026-12-11 12:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -259,19 +259,19 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": -7.2,
+    "pct": -0.1,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": -3.4,
+    "pct": -5.8,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": -1.6,
+    "pct": 0.2,
     "groot": false,
     "grens": 4
    }
@@ -297,19 +297,19 @@
       "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"
      },
      {
-      "titel": "Here's the inflation breakdown for November 2026 — in one chart",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
-     },
-     {
       "titel": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
       "bron": "CNBC",
       "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
      },
      {
-      "titel": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories"
+      "titel": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html"
+     },
+     {
+      "titel": "Here's the inflation breakdown for November 2026 — in one chart",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
      }
     ],
     "groot": true
@@ -338,6 +338,7 @@
     "punten": 10,
     "bronnen": [
      "CNBC",
+     "MarketWatch",
      "NYT",
      "koers"
     ],
@@ -346,24 +347,24 @@
     ],
     "koppen": [
      {
-      "titel": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html"
-     },
-     {
       "titel": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
       "bron": "CNBC",
       "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
      },
      {
-      "titel": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
-      "bron": "NYT",
-      "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html"
+      "titel": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html"
      },
      {
-      "titel": "The recent stock market slide complicates the Fed’s interest rate plan.",
+      "titel": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
+     },
+     {
+      "titel": "Since 2009, Even Buffett Didn’t Beat the Stock Market",
       "bron": "NYT",
-      "link": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan"
+      "link": "https://www.nytimes.com/2026/12/11/business/buffett-stock-market-dividends-index-funds.html"
      }
     ],
     "groot": true
@@ -394,19 +395,73 @@
     "groot": false
    },
    {
-    "onderwerp": "Inflatie",
+    "onderwerp": "Wall Street",
     "punten": 5,
     "bronnen": [
-     "NYT"
+     "MarketWatch"
     ],
     "wat": [
      "crash"
     ],
     "koppen": [
      {
-      "titel": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
-      "bron": "NYT",
-      "link": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html"
+      "titel": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Apple",
+    "punten": 4,
+    "bronnen": [
+     "MarketWatch"
+    ],
+    "wat": [
+     "rente/recessie"
+    ],
+    "koppen": [
+     {
+      "titel": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Recessie",
+    "punten": 4,
+    "bronnen": [
+     "MarketWatch"
+    ],
+    "wat": [
+     "rente/recessie"
+    ],
+    "koppen": [
+     {
+      "titel": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Walmart",
+    "punten": 4,
+    "bronnen": [
+     "MarketWatch"
+    ],
+    "wat": [
+     "rente/recessie"
+    ],
+    "koppen": [
+     {
+      "titel": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories"
      }
     ],
     "groot": false
@@ -417,7 +472,7 @@
    "Nasdaq",
    "S&P 500"
   ],
-  "aantal_koppen": 113
+  "aantal_koppen": 101
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-06 08:10",
@@ -2047,19 +2102,13 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "Video bouwen",
+    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "detail": "Controles",
     "soort": "nu"
    }
   ],
   "daarna": [
-   {
-    "wanneer": "na Blackbeard",
-    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-    "map": "londen-kerst-1843",
-    "detail": "keten maakt de video voor zo 13-12 21:00"
-   },
    {
     "wanneer": "na Londen",
     "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
@@ -2318,7 +2367,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "17 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "15 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2333,7 +2382,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 11:33)"
+   "tekst": "draait nu (2026-12-11 12:03)"
   },
   {
    "naam": "Git",
@@ -2353,7 +2402,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 11:18: alles klopt"
+   "tekst": "laatste ronde 11:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2370,8 +2419,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 11:33",
-   "volgende": "2026-12-11 12:03"
+   "laatst": "2026-12-11 12:03",
+   "volgende": "2026-12-11 12:33"
   },
   "hype": {
    "aan": true,
@@ -2385,8 +2434,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 11:18",
-   "volgende": "2026-12-11 11:48"
+   "laatst": "2026-12-11 11:48",
+   "volgende": "2026-12-11 12:18"
   },
   "titels": {
    "aan": true,
@@ -2425,7 +2474,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 22,
+    "views": 27,
     "verwerkt": "processed"
    },
    {
@@ -2706,23 +2755,26 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": 5,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
+  "map": "londen-kerst-1843",
+  "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+  "datum": "2026-12-13",
+  "thumb": "thumbs/londen-kerst-1843.jpg",
+  "stap": 5,
+  "stapnaam": "Controles",
   "voortgang": null,
-  "detail": "bezig",
+  "detail": "",
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beweging en hoofdstuktitels",
+   "videocontrole",
    "video samenvoegen (ffmpeg)"
   ],
-  "eind": null
+  "eind": {
+   "klaar": "2026-12-11 13:20",
+   "youtube": "2026-12-11 13:40"
+  }
  },
  "nu_bezig": [
   {
@@ -2734,8 +2786,8 @@
    "stap": 4
   },
   {
-   "naam": "beweging en hoofdstuktitels",
-   "stap": 4
+   "naam": "videocontrole",
+   "stap": 5
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
@@ -2917,12 +2969,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-11 11:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 17 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-11 12:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 15 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 11:33",
+   "tijd": "2026-12-11 12:03",
    "tekst": "Zelfcontrole: Video 2026-12-13 (londen-kerst-1843): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -5051,25 +5103,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 11:34",
+  "bijgewerkt": "2026-12-11 12:05",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 152752,
-    "week": 182836334,
+    "week": 181508495,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 10-12": 9818694,
-     "Fri 04-12": 22797514,
+     "Fri 04-12": 21469676,
      "Wed 09-12": 9934758,
      "Fri 11-12": 152752,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29949,
+    "stap_kost": 26216,
     "naam": "hoofd",
     "week_reset": ""
    },
@@ -5089,7 +5141,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23934,
+    "stap_kost": 23939,
     "naam": "oud",
     "week_reset": ""
    }
