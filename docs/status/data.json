@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 12:03",
+ "bijgewerkt": "2026-12-11 12:33",
  "kanalen": {
   "weken": [
    {
@@ -2102,13 +2102,19 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-    "map": "londen-kerst-1843",
-    "detail": "Controles",
+    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+    "map": "blackbeard-1718",
+    "detail": "Video bouwen",
     "soort": "nu"
    }
   ],
   "daarna": [
+   {
+    "wanneer": "na Blackbeard",
+    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "map": "londen-kerst-1843",
+    "detail": "keten maakt de video voor zo 13-12 21:00"
+   },
    {
     "wanneer": "na Londen",
     "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
@@ -2367,7 +2373,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "15 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "11 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2382,7 +2388,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 12:03)"
+   "tekst": "draait nu (2026-12-11 12:33)"
   },
   {
    "naam": "Git",
@@ -2402,7 +2408,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 11:48: alles klopt"
+   "tekst": "laatste ronde 12:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2419,8 +2425,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 12:03",
-   "volgende": "2026-12-11 12:33"
+   "laatst": "2026-12-11 12:33",
+   "volgende": "2026-12-11 13:03"
   },
   "hype": {
    "aan": true,
@@ -2429,13 +2435,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-11 11:10",
-   "volgende": "2026-12-11 12:10"
+   "laatst": "2026-12-11 12:10",
+   "volgende": "2026-12-11 13:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 11:48",
-   "volgende": "2026-12-11 12:18"
+   "laatst": "2026-12-11 12:18",
+   "volgende": "2026-12-11 12:48"
   },
   "titels": {
    "aan": true,
@@ -2755,26 +2761,23 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 5,
+ "stap": 4,
  "huidig": {
-  "map": "londen-kerst-1843",
-  "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-  "datum": "2026-12-13",
-  "thumb": "thumbs/londen-kerst-1843.jpg",
-  "stap": 5,
-  "stapnaam": "Controles",
+  "map": "blackbeard-1718",
+  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+  "datum": "2027-08-14",
+  "thumb": "thumbs/blackbeard-1718.jpg",
+  "stap": 4,
+  "stapnaam": "Video bouwen",
   "voortgang": null,
-  "detail": "",
+  "detail": "bezig",
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "videocontrole",
+   "16mm-look",
    "video samenvoegen (ffmpeg)"
   ],
-  "eind": {
-   "klaar": "2026-12-11 13:20",
-   "youtube": "2026-12-11 13:40"
-  }
+  "eind": null
  },
  "nu_bezig": [
   {
@@ -2786,8 +2789,8 @@
    "stap": 4
   },
   {
-   "naam": "videocontrole",
-   "stap": 5
+   "naam": "16mm-look",
+   "stap": 4
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
@@ -2795,7 +2798,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 27,
+  "bezig_procent": 26,
   "geheugen_mb": 703,
   "totaal_mb": 8192
  },
@@ -2969,12 +2972,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-11 12:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 15 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-11 12:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 11 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 12:03",
+   "tijd": "2026-12-11 12:33",
    "tekst": "Zelfcontrole: Video 2026-12-13 (londen-kerst-1843): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -3931,10 +3934,10 @@
     true,
     true,
     true,
-    false,
+    true,
     false
    ],
-   "gereed": 60,
+   "gereed": 80,
    "thumb": "thumbs/londen-kerst-1843.jpg"
   },
   {
@@ -5103,31 +5106,31 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 12:05",
+  "bijgewerkt": "2026-12-11 12:35",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 152752,
-    "week": 181508495,
+    "5uur": 43387,
+    "week": 180333382,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 10-12": 9818694,
-     "Fri 04-12": 21469676,
+     "Fri 04-12": 20294563,
      "Wed 09-12": 9934758,
      "Fri 11-12": 152752,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26216,
+    "stap_kost": 28080,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1270639,
+    "5uur": 400720,
     "week": 51199522,
     "per_dag": {
      "Mon 07-12": 16141666,
@@ -5141,7 +5144,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23939,
+    "stap_kost": 24026,
     "naam": "oud",
     "week_reset": ""
    }
