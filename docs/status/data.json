@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 13:33",
+ "bijgewerkt": "2026-12-11 14:03",
  "kanalen": {
   "weken": [
    {
@@ -100,8 +100,8 @@
         "datum": "2026-12-13",
         "tijd": "21:00",
         "titel": "A Quiet Christmas Eve in Victorian London, 1843",
-        "stand": "wordt gemaakt",
-        "youtube": ""
+        "stand": "gepland",
+        "youtube": "jv5G8BiIx4s"
        }
       ]
      }
@@ -2102,15 +2102,15 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-    "map": "londen-kerst-1843",
-    "detail": "YouTube upload",
+    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+    "map": "blackbeard-1718",
+    "detail": "",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Londen",
+    "wanneer": "na Blackbeard",
     "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
     "map": "troje",
     "detail": "keten maakt de video voor do 17-12 21:00"
@@ -2142,8 +2142,8 @@
     "dag": "zo",
     "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
     "map": "londen-kerst-1843",
-    "stand": "wordt nu gemaakt",
-    "kleur": "nu"
+    "stand": "staat klaar op YouTube",
+    "kleur": "goed"
    },
    {
     "datum": "2026-12-17",
@@ -2212,13 +2212,13 @@
     "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
     "map": "londen-kerst-1843",
     "klaar": true,
-    "stand": "video wordt gemaakt",
+    "stand": "video staat klaar",
     "controle": "GOED",
     "flesch": 69,
     "niveau": 7.1,
     "leesbaar": "GOED",
     "toon": "TOON GOED",
-    "afspraken": []
+    "afspraken": null
    },
    {
     "datum": "2026-12-17",
@@ -2366,8 +2366,8 @@
   },
   {
    "naam": "Schijfruimte C:",
-   "ok": false,
-   "tekst": "7 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "ok": true,
+   "tekst": "30 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2382,7 +2382,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 13:33)"
+   "tekst": "draait nu (2026-12-11 14:03)"
   },
   {
    "naam": "Git",
@@ -2391,8 +2391,8 @@
   },
   {
    "naam": "Video 2026-12-13 (londen-kerst-1843)",
-   "ok": false,
-   "tekst": "nog NIET op YouTube (minder dan 2 dagen tot publicatie)"
+   "ok": true,
+   "tekst": "staat op YouTube ingepland"
   },
   {
    "naam": "Stem en muziek (B1 + W3)",
@@ -2402,7 +2402,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 13:18: alles klopt"
+   "tekst": "laatste ronde 13:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2419,8 +2419,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 13:33",
-   "volgende": "2026-12-11 14:03"
+   "laatst": "2026-12-11 14:03",
+   "volgende": "2026-12-11 14:33"
   },
   "hype": {
    "aan": true,
@@ -2434,8 +2434,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 13:18",
-   "volgende": "2026-12-11 13:48"
+   "laatst": "2026-12-11 13:48",
+   "volgende": "2026-12-11 14:18"
   },
   "titels": {
    "aan": true,
@@ -2444,18 +2444,305 @@
   }
  },
  "kanaal": {
-  "fout": "'NoneType' object has no attribute 'groups'"
+  "naam": "Sleep Archives",
+  "abonnees": 28,
+  "views_totaal": 4901,
+  "video_aantal": 21,
+  "week": {
+   "views": 295,
+   "uren": 35,
+   "abonnees": 0
+  },
+  "vorige_week": {
+   "views": 716,
+   "uren": 155,
+   "abonnees": 4
+  },
+  "recent": [
+   {
+    "id": "4i-gOILazVQ",
+    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
+    "duur": "2:17:38",
+    "privacy": "private",
+    "publiceer": "2026-12-27T20:00:00Z",
+    "views": 0,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "jv5G8BiIx4s",
+    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "duur": "2:00:46",
+    "privacy": "private",
+    "publiceer": "2026-12-13T20:00:00Z",
+    "views": 0,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "9MScU0VBy30",
+    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "duur": "2:02:43",
+    "privacy": "public",
+    "publiceer": "2026-12-10T20:00:20Z",
+    "views": 27,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "7v6ibNyBaRw",
+    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
+    "duur": "2:07:05",
+    "privacy": "public",
+    "publiceer": "2026-12-06T20:00:16Z",
+    "views": 182,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "z1E4tQDqMG0",
+    "titel": "A Winter Night in the Ice Age, 20,000 BC | History for Sleep",
+    "duur": "1:57:49",
+    "privacy": "public",
+    "publiceer": "2026-11-28T20:00:31Z",
+    "views": 126,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "KU6eoe5vy-U",
+    "titel": "The First Thanksgiving, Plymouth 1621 | History for Sleep",
+    "duur": "2:06:10",
+    "privacy": "public",
+    "publiceer": "2026-11-21T20:00:12Z",
+    "views": 135,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "YZ4sZ_EivLc",
+    "titel": "A Year in the Great Depression, 1933 | History for Sleep",
+    "duur": "2:10:23",
+    "privacy": "public",
+    "publiceer": "2026-11-17T20:00:19Z",
+    "views": 90,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "Y46Rpy4703k",
+    "titel": "Life in Egypt When Tutankhamun Was King, 1330 BC | History for Sleep",
+    "duur": "2:04:50",
+    "privacy": "public",
+    "publiceer": "2026-11-14T20:00:16Z",
+    "views": 22,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "KwUvlP42M34",
+    "titel": "Life in Ancient Babylon, 600 BC | History for Sleep",
+    "duur": "1:57:36",
+    "privacy": "public",
+    "publiceer": "2026-11-12T22:23:52Z",
+    "views": 82,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "ZZ5JMtF9kuI",
+    "titel": "Quiet WW2 Facts to Fall Asleep To | History for Sleep",
+    "duur": "2:42:38",
+    "privacy": "public",
+    "publiceer": "2026-11-08T10:53:11Z",
+    "views": 21,
+    "verwerkt": "processed"
+   }
+  ],
+  "dagen": [
+   {
+    "dag": "2026-11-13",
+    "views": 65,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-11-14",
+    "views": 88,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-15",
+    "views": 68,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-16",
+    "views": 80,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-17",
+    "views": 14,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-11-18",
+    "views": 82,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-19",
+    "views": 87,
+    "abonnees": 2
+   },
+   {
+    "dag": "2026-11-20",
+    "views": 66,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-21",
+    "views": 81,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-22",
+    "views": 106,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-11-23",
+    "views": 101,
+    "abonnees": 2
+   },
+   {
+    "dag": "2026-11-24",
+    "views": 147,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-25",
+    "views": 125,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-26",
+    "views": 147,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-27",
+    "views": 114,
+    "abonnees": 2
+   },
+   {
+    "dag": "2026-11-28",
+    "views": 128,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-29",
+    "views": 162,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-11-30",
+    "views": 83,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-01",
+    "views": 91,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-02",
+    "views": 52,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-12-03",
+    "views": 31,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-04",
+    "views": 55,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-05",
+    "views": 17,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-06",
+    "views": 48,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-07",
+    "views": 106,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-08",
+    "views": 69,
+    "abonnees": 0
+   }
+  ],
+  "maand": {
+   "views": 2213,
+   "uren": 422,
+   "abonnees": 11
+  },
+  "vorige_maand": {
+   "views": 2340,
+   "uren": 558,
+   "abonnees": 10
+  },
+  "jaar": {
+   "views": 5549,
+   "uren": 1035,
+   "abonnees": 27
+  },
+  "top": [
+   {
+    "id": "_duWLxwIEss",
+    "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
+    "duur": "2:03:36",
+    "views": 1411,
+    "uren": 249
+   },
+   {
+    "id": "7v6ibNyBaRw",
+    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
+    "duur": "2:07:05",
+    "views": 176,
+    "uren": 13
+   },
+   {
+    "id": "KU6eoe5vy-U",
+    "titel": "The First Thanksgiving, Plymouth 1621 | History for Sleep",
+    "duur": "2:06:10",
+    "views": 133,
+    "uren": 38
+   }
+  ],
+  "partner": {
+   "uren": 1034,
+   "uren_doel": 4000,
+   "abonnees": 28,
+   "abonnees_doel": 1000,
+   "eerste_uren": "2026-09-18",
+   "valt_eruit_vanaf": "2027-09-18",
+   "tempo_uren_per_dag": 14.5,
+   "tempo_abonnees_per_dag": 0.39,
+   "datum_uren": "2027-07-04",
+   "datum_abonnees": "2033-09-20"
+  }
  },
  "kpi": {
-  "geplande": 0,
+  "geplande": 2,
   "runs": {
-   "goed": 0,
+   "goed": 1,
    "totaal": 11,
-   "procent": 0
+   "procent": 9
   },
-  "fouten": 2,
+  "fouten": 0,
   "zelfcontrole": {
-   "goed": 10,
+   "goed": 12,
    "totaal": 12
   }
  },
@@ -2468,43 +2755,23 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 6,
+ "stap": -1,
  "huidig": {
-  "map": "londen-kerst-1843",
-  "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-  "datum": "2026-12-13",
-  "thumb": "thumbs/londen-kerst-1843.jpg",
-  "stap": 6,
-  "stapnaam": "YouTube upload",
+  "map": "blackbeard-1718",
+  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+  "datum": "2027-08-14",
+  "thumb": "thumbs/blackbeard-1718.jpg",
+  "stap": -1,
+  "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [
-   "routine zonder Claude",
-   "uploaden en controleren",
-   "wachten op verwerking YouTube"
-  ],
-  "eind": {
-   "klaar": "2026-12-11 13:21",
-   "youtube": "2026-12-11 13:41"
-  }
+  "taken": [],
+  "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "routine zonder Claude",
-   "stap": 0
-  },
-  {
-   "naam": "uploaden en controleren",
-   "stap": 6
-  },
-  {
-   "naam": "wachten op verwerking YouTube",
-   "stap": 6
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 26,
-  "geheugen_mb": 702,
+  "bezig_procent": 27,
+  "geheugen_mb": 694,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2541,7 +2808,7 @@
   {
    "naam": "YouTube",
    "wat": "API",
-   "ok": false
+   "ok": true
   }
  ],
  "gpu_slot": false,
@@ -2562,7 +2829,7 @@
    "datum": "2026-12-13",
    "plek": false,
    "video": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-   "soort": "bezig"
+   "soort": "gepland"
   },
   {
    "datum": "2026-12-14",
@@ -2590,18 +2857,6 @@
   }
  ],
  "logboek": [
-  {
-   "tijd": "2026-12-10 23:11",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: 14 beelden fout; 14 beschrijvingen terug naar het origineel, nog één beeldcontrole",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-11 00:03",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (beeldcontrole: BEELDEN FOUT: 75/89 goedgekeurd, fout: ['004', '012', '014', '021', '024', '027', '030', '042', '044', '049', '055', '062',",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-11 00:04",
    "tekst": "bewaker: keten gestart voor londen-kerst-1843",
@@ -2673,20 +2928,21 @@
    "tekst": "londen-kerst-1843: geüpload https://youtu.be/jv5G8BiIx4s (privé, publiek 2026-12-13T20:00:00Z), kanaal Sleep Archives gecontroleerd",
    "fout": false,
    "klaar": true
-  }
- ],
- "fouten": [
-  {
-   "tijd": "2026-12-11 13:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 7 GB vrij (te weinig voor een video, ± 30 GB nodig)",
-   "fout": true
   },
   {
-   "tijd": "2026-12-11 13:33",
-   "tekst": "Zelfcontrole: Video 2026-12-13 (londen-kerst-1843): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
-   "fout": true
+   "tijd": "2026-12-11 13:42",
+   "tekst": "londen-kerst-1843: KLAAR",
+   "fout": false,
+   "klaar": true
+  },
+  {
+   "tijd": "2026-12-11 13:42",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-13 21:00",
+   "fout": false,
+   "klaar": false
   }
  ],
+ "fouten": [],
  "opgelost": [
   {
    "tijd": "2026-12-09 11:48",
@@ -3630,9 +3886,9 @@
    "datum": "2026-12-13",
    "reserve": false,
    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-   "status": "bezig (2026-12-11, routine-lokaal)",
-   "soort": "bezig",
-   "id": "",
+   "status": "klaar",
+   "soort": "gepland",
+   "id": "jv5G8BiIx4s",
    "afspeellijst": "reis",
    "opening": "voorwerp",
    "stappen": [
@@ -3640,9 +3896,9 @@
     true,
     true,
     true,
-    false
+    true
    ],
-   "gereed": 80,
+   "gereed": 100,
    "thumb": "thumbs/londen-kerst-1843.jpg"
   },
   {
@@ -4811,18 +5067,18 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 13:34",
+  "bijgewerkt": "2026-12-11 14:03",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 176375468,
+    "week": 175127911,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Thu 10-12": 9818694,
-     "Fri 04-12": 16336649,
+     "Fri 04-12": 15089091,
      "Wed 09-12": 9934758,
      "Fri 11-12": 152752,
      "Tue 08-12": 8092504
@@ -4849,7 +5105,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 21455,
+    "stap_kost": 20413,
     "naam": "oud",
     "week_reset": ""
    }
