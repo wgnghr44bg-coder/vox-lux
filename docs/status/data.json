@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 01:33",
+ "bijgewerkt": "2026-12-11 02:03",
  "kanalen": {
   "weken": [
    {
@@ -1915,7 +1915,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "23 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "21 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1930,7 +1930,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 01:33)"
+   "tekst": "draait nu (2026-12-11 02:03)"
   },
   {
    "naam": "Git",
@@ -1960,7 +1960,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 01:18: alles klopt"
+   "tekst": "laatste ronde 01:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1977,8 +1977,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 01:33",
-   "volgende": "2026-12-11 02:03"
+   "laatst": "2026-12-11 02:03",
+   "volgende": "2026-12-11 02:33"
   },
   "hype": {
    "aan": true,
@@ -1992,8 +1992,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 01:18",
-   "volgende": "2026-12-11 01:48"
+   "laatst": "2026-12-11 01:48",
+   "volgende": "2026-12-11 02:18"
   },
   "titels": {
    "aan": true,
@@ -2350,8 +2350,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 3,
-  "geheugen_mb": 789,
+  "bezig_procent": 28,
+  "geheugen_mb": 676,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2524,22 +2524,22 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-11 01:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 23 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-11 02:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 21 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 01:33",
+   "tijd": "2026-12-11 02:03",
    "tekst": "Zelfcontrole: Video 2026-12-13 (londen-kerst-1843): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 01:33",
+   "tijd": "2026-12-11 02:03",
    "tekst": "Zelfcontrole: Script kerst-loopgraven-1914:   - (nacht 2026-11-30)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 01:33",
+   "tijd": "2026-12-11 02:03",
    "tekst": "Zelfcontrole: Script troje: SCRIPT FOUT (1 punten) (nacht 2026-11-30)",
    "fout": true
   }
@@ -4474,7 +4474,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-10 23:25",
+  "bijgewerkt": "2026-12-11 01:37",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -4538,7 +4538,7 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-11"
    },
    {
     "map": "troje",
@@ -4550,7 +4550,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-11"
    },
    {
     "map": "kerst-loopgraven-1914",
@@ -4562,7 +4562,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-11"
    },
    {
     "map": "bethlehem",
@@ -4574,7 +4574,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-11"
    },
    {
     "map": "gettysburg-1863",
@@ -4614,7 +4614,7 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-11"
    },
    {
     "map": "mary-celeste-1872",
@@ -4632,7 +4632,7 @@
       "per_dag": 1180
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-11"
    },
    {
     "map": "rome-44-vc",
@@ -4650,7 +4650,7 @@
       "per_dag": 1115
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-11"
    },
    {
     "map": "dansplaag-1518",
@@ -4659,16 +4659,16 @@
     "fouten": [],
     "let_op": [],
     "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
-    "waarom": "bevat bekende naam, plaats en jaar; belooft inhoud direct",
+    "waarom": "gebruikt bekende naam, locatie en jaar; belooft inhoud direct",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-11"
    }
   ],
-  "model": "overgeslagen: kaart bezet"
+  "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 01:38",
+  "bijgewerkt": "2026-12-11 02:04",
   "accounts": [
    {
     "account": "hoofd",
@@ -4691,7 +4691,7 @@
    },
    {
     "account": "oud",
-    "5uur": 1496070,
+    "5uur": 1336236,
     "week": 49928884,
     "per_dag": {
      "Mon 07-12": 16141666,
