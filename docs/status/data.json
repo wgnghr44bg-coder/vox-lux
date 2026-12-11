@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 20:03",
+ "bijgewerkt": "2026-12-11 20:33",
  "kanalen": {
   "weken": [
    {
@@ -2138,7 +2138,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 20:03)"
+   "tekst": "draait nu (2026-12-11 20:33)"
   },
   {
    "naam": "Git",
@@ -2158,7 +2158,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2175,8 +2175,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 20:03",
-   "volgende": "2026-12-11 20:33"
+   "laatst": "2026-12-11 20:33",
+   "volgende": "2026-12-11 21:03"
   },
   "hype": {
    "aan": true,
@@ -2185,13 +2185,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-11 19:10",
-   "volgende": "2026-12-11 20:10"
+   "laatst": "2026-12-11 20:10",
+   "volgende": "2026-12-11 21:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 19:48",
-   "volgende": "2026-12-11 20:18"
+   "laatst": "2026-12-11 20:18",
+   "volgende": "2026-12-11 20:48"
   },
   "titels": {
    "aan": true,
@@ -2706,13 +2706,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-11 20:03",
+   "tijd": "2026-12-11 20:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 27 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 20:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-11 20:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4824,7 +4824,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 20:03",
+  "bijgewerkt": "2026-12-11 20:33",
   "accounts": [
    {
     "account": "hoofd",
@@ -4862,7 +4862,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 17528,
+    "stap_kost": 17078,
     "naam": "oud",
     "week_reset": ""
    }
