@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 22:33",
+ "bijgewerkt": "2026-12-11 23:03",
  "kanalen": {
   "weken": [
    {
@@ -2138,7 +2138,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 22:33)"
+   "tekst": "draait nu (2026-12-11 23:03)"
   },
   {
    "naam": "Git",
@@ -2158,7 +2158,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 22:18: alles klopt"
+   "tekst": "laatste ronde 22:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2175,8 +2175,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 22:33",
-   "volgende": "2026-12-11 23:03"
+   "laatst": "2026-12-11 23:03",
+   "volgende": "2026-12-11 23:33"
   },
   "hype": {
    "aan": true,
@@ -2190,8 +2190,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 22:18",
-   "volgende": "2026-12-11 22:48"
+   "laatst": "2026-12-11 22:48",
+   "volgende": "2026-12-11 23:18"
   },
   "titels": {
    "aan": true,
@@ -2239,7 +2239,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 68,
+    "views": 74,
     "verwerkt": "processed"
    },
    {
@@ -2284,7 +2284,7 @@
     "duur": "2:04:50",
     "privacy": "public",
     "publiceer": "2026-11-14T20:00:16Z",
-    "views": 23,
+    "views": 22,
     "verwerkt": "processed"
    },
    {
@@ -2293,7 +2293,7 @@
     "duur": "1:57:36",
     "privacy": "public",
     "publiceer": "2026-11-12T22:23:52Z",
-    "views": 83,
+    "views": 82,
     "verwerkt": "processed"
    },
    {
@@ -2529,8 +2529,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "muziek maken (Audio Engine W3)",
-   "stem inspreken (OmniVoice)",
+   "beelden en geluid samenvoegen",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2545,12 +2544,8 @@
    "stap": 4
   },
   {
-   "naam": "muziek maken (Audio Engine W3)",
+   "naam": "beelden en geluid samenvoegen",
    "stap": 4
-  },
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
@@ -2732,7 +2727,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-11 22:33",
+   "tijd": "2026-12-11 23:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 28 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
@@ -4845,19 +4840,19 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 22:34",
+  "bijgewerkt": "2026-12-11 23:04",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 168617602,
+    "week": 165318635,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sat 05-12": 54871903,
      "Sun 06-12": 38261306,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
-     "Fri 04-12": 8578783,
+     "Fri 04-12": 5279815,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
@@ -4873,8 +4868,8 @@
     "week": 51199522,
     "per_dag": {
      "Mon 07-12": 16141666,
-     "Fri 04-12": 0,
      "Fri 11-12": 1270639,
+     "Fri 04-12": 0,
      "Sat 05-12": 0,
      "Thu 10-12": 10720957,
      "Tue 08-12": 16448808,
@@ -4883,7 +4878,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 15432,
+    "stap_kost": 14517,
     "naam": "oud",
     "week_reset": ""
    }
