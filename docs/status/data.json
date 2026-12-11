@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 04:33",
+ "bijgewerkt": "2026-12-11 05:03",
  "kanalen": {
   "weken": [
    {
@@ -1915,7 +1915,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "14 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "13 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1930,7 +1930,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 04:33)"
+   "tekst": "draait nu (2026-12-11 05:03)"
   },
   {
    "naam": "Git",
@@ -1950,7 +1950,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:18: alles klopt"
+   "tekst": "laatste ronde 04:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1967,8 +1967,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 04:33",
-   "volgende": "2026-12-11 05:03"
+   "laatst": "2026-12-11 05:03",
+   "volgende": "2026-12-11 05:33"
   },
   "hype": {
    "aan": true,
@@ -1982,8 +1982,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 04:18",
-   "volgende": "2026-12-11 04:48"
+   "laatst": "2026-12-11 04:48",
+   "volgende": "2026-12-11 05:18"
   },
   "titels": {
    "aan": true,
@@ -1994,7 +1994,7 @@
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 27,
-  "views_totaal": 4888,
+  "views_totaal": 4901,
   "video_aantal": 21,
   "week": {
    "views": 295,
@@ -2316,8 +2316,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "muziek maken (Audio Engine W3)",
-   "stem inspreken (OmniVoice)",
+   "beelden en geluid samenvoegen",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2332,12 +2331,8 @@
    "stap": 4
   },
   {
-   "naam": "muziek maken (Audio Engine W3)",
+   "naam": "beelden en geluid samenvoegen",
    "stap": 4
-  },
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
@@ -2519,12 +2514,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-11 04:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 14 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-11 05:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 13 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 04:33",
+   "tijd": "2026-12-11 05:03",
    "tekst": "Zelfcontrole: Video 2026-12-13 (londen-kerst-1843): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4653,7 +4648,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 04:34",
+  "bijgewerkt": "2026-12-11 05:04",
   "accounts": [
    {
     "account": "hoofd",
@@ -4676,7 +4671,7 @@
    },
    {
     "account": "oud",
-    "5uur": 180931,
+    "5uur": 0,
     "week": 49928884,
     "per_dag": {
      "Mon 07-12": 16141666,
