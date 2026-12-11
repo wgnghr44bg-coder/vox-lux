@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 04:03",
+ "bijgewerkt": "2026-12-11 04:33",
  "kanalen": {
   "weken": [
    {
@@ -1646,7 +1646,7 @@
    {
     "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
     "map": "blackbeard-1718",
-    "detail": "",
+    "detail": "Video bouwen",
     "soort": "nu"
    }
   ],
@@ -1930,7 +1930,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-11 04:03)"
+   "tekst": "draait nu (2026-12-11 04:33)"
   },
   {
    "naam": "Git",
@@ -1950,7 +1950,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 03:48: alles klopt"
+   "tekst": "laatste ronde 04:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1967,8 +1967,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-11 04:03",
-   "volgende": "2026-12-11 04:33"
+   "laatst": "2026-12-11 04:33",
+   "volgende": "2026-12-11 05:03"
   },
   "hype": {
    "aan": true,
@@ -1977,13 +1977,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-11 03:10",
-   "volgende": "2026-12-11 04:10"
+   "laatst": "2026-12-11 04:10",
+   "volgende": "2026-12-11 05:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-11 03:48",
-   "volgende": "2026-12-11 04:18"
+   "laatst": "2026-12-11 04:18",
+   "volgende": "2026-12-11 04:48"
   },
   "titels": {
    "aan": true,
@@ -2022,7 +2022,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 9,
+    "views": 12,
     "verwerkt": "processed"
    },
    {
@@ -2285,7 +2285,7 @@
   "geplande": 1,
   "runs": {
    "goed": 0,
-   "totaal": 12,
+   "totaal": 11,
    "procent": 0
   },
   "fouten": 2,
@@ -2303,23 +2303,50 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": -1,
+ "stap": 4,
  "huidig": {
   "map": "blackbeard-1718",
   "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
   "datum": "2027-08-14",
   "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": -1,
-  "stapnaam": "",
+  "stap": 4,
+  "stapnaam": "Video bouwen",
   "voortgang": null,
-  "detail": "",
-  "taken": [],
+  "detail": "bezig",
+  "taken": [
+   "routine zonder Claude",
+   "video bouwen",
+   "muziek maken (Audio Engine W3)",
+   "stem inspreken (OmniVoice)",
+   "video samenvoegen (ffmpeg)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "routine zonder Claude",
+   "stap": 0
+  },
+  {
+   "naam": "video bouwen",
+   "stap": 4
+  },
+  {
+   "naam": "muziek maken (Audio Engine W3)",
+   "stap": 4
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 26,
-  "geheugen_mb": 780,
+  "bezig_procent": 27,
+  "geheugen_mb": 727,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2406,30 +2433,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-10 04:49",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-10 04:57",
-   "tekst": "routine-lokaal: londen-kerst-1843: thumbnail v3 lukte niet (alle beelden afgekeurd), oude stijl",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-10 04:58",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-10 04:59",
-   "tekst": "bewaker: keten gestart voor troje",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-10 04:59",
    "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
@@ -2488,16 +2491,40 @@
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 04:10",
+   "tekst": "bewaker: keten gestart voor londen-kerst-1843",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 04:10",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken voor 2026-12-13 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 04:17",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Saint Paul's Cathedral' (beeld 004)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 04:17",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE londen-kerst-1843: geen kenmerken voor 'Windsor Castle' (beeld 077)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-11 04:03",
+   "tijd": "2026-12-11 04:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 14 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-11 04:03",
+   "tijd": "2026-12-11 04:33",
    "tekst": "Zelfcontrole: Video 2026-12-13 (londen-kerst-1843): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4626,11 +4653,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-11 04:03",
+  "bijgewerkt": "2026-12-11 04:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 125641,
+    "5uur": 0,
     "week": 193247067,
     "per_dag": {
      "Mon 07-12": 38906903,
@@ -4649,7 +4676,7 @@
    },
    {
     "account": "oud",
-    "5uur": 369818,
+    "5uur": 180931,
     "week": 49928884,
     "per_dag": {
      "Mon 07-12": 16141666,
