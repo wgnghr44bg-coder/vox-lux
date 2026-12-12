@@ -1,4 +1,5 @@
 Rustige versie (eigenaar 12 dec: "gaat snel, kijk naar het voorbeeld, stuk langzamer"):
 python tools/merge_video.py merge/konijn-patrick --woord merge/konijn-patrick/patrick.wav --stappen 0,1,2,3,4,5,7,8 --r0 34 --zwaarte 1500 --spawn 3.0 --magneet 0.5 --seed 9
+KORT (eigenaar 12 dec: "duurt lang 1 min", stem zwaarder/langzamer): python tools/merge_video.py merge/konijn-patrick --woord merge/konijn-patrick/patrick.wav --stappen 0,1,2,3,4,5,7,8 --r0 34 --zwaarte 2200 --spawn 6 --magneet 0.6 --seed 2 --sec 42 --einde 3   (haas op 31,6 s, video 34,6 s, stemtraag 1.2)
 Tijdlijn: stap 4 op 9 s, stap 5 op 17 s, stap 6 op 31 s, haas op 57 s, video 59,7 s (zoals het voorbeeld).
 Eerst --test met een paar seeds: kies er een waarbij de laatste stap tussen 54 en 58 s komt.

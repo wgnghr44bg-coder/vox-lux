@@ -20,6 +20,7 @@ BUIS = 46                          # halve breedte van de buis
 R0, GROEI = 27, 1.355              # straal kleinste object, groei per stap
 ZWAARTE = 2600                     # zwaartekracht (lager = rustiger vallen)
 EINDE = 2.6                        # seconden na het grootste object
+STEM_TRAAG = 1.2                   # per stap zoveel trager/dieper (1.115 = mild)
 SPAWNS = []                        # tijden waarop een object uit de buis valt (voor de wachtrij)
 MAGNEET, MAGNEET_BEREIK = 0.0, 3.0  # aantrekking tussen gelijke objecten (deel van de zwaartekracht)
 
@@ -161,9 +162,9 @@ def maak_geluid(woord, samen, duur, n_niv, uit):
     w, _ = sf.read(str(tmp))
     versies = {}
     for niv in range(1, n_niv):
-        snel = 1.0 / (1.115 ** (niv - 1))                 # langzamer + dieper (zoals een bandje dat vertraagt)
-        bas = 2 + 1.6 * niv                                # zwaarder
-        luid = -6 + 0.9 * niv                              # harder
+        snel = 1.0 / (STEM_TRAAG ** (niv - 1))            # langzamer + dieper (zoals een bandje dat vertraagt)
+        bas = 2 + 2.6 * niv                                # zwaarder
+        luid = -8 + 1.3 * niv                              # harder
         p = uit.parent / f"_v{niv}.wav"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-af",
                         f"asetrate={int(sr*snel)},aresample={sr},bass=g={bas:.1f}:f=160,volume={luid:.1f}dB", str(p)], check=True)
@@ -250,10 +251,13 @@ def main():
     ap.add_argument("--spawn", type=float, default=5.4); ap.add_argument("--test", action="store_true")
     ap.add_argument("--stappen", help="welke plaatjes, bv. 0,1,2,3,4,5,7,8 (standaard alle)")
     ap.add_argument("--r0", type=float, default=27); ap.add_argument("--groei", type=float, default=1.355)
+    ap.add_argument("--stemtraag", type=float, default=1.2); ap.add_argument("--einde", type=float, default=2.6)
     ap.add_argument("--zwaarte", type=float, default=2600); ap.add_argument("--magneet", type=float, default=0.0)
     a = ap.parse_args()
     global R0, GROEI, ZWAARTE, STAPPEN, MAGNEET
     R0, GROEI, ZWAARTE, MAGNEET = a.r0, a.groei, a.zwaarte, a.magneet
+    global STEM_TRAAG, EINDE
+    STEM_TRAAG, EINDE = a.stemtraag, a.einde
     map_ = Path(a.map)
     STAPPEN = [int(x) for x in a.stappen.split(",")] if a.stappen else sorted(int(f.stem[1:]) for f in (map_ / "afbeeldingen").glob("k*.png"))
     n_niv = len(STAPPEN)
