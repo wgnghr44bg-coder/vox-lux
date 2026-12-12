@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12 07:33",
+ "bijgewerkt": "2026-12-12 08:03",
  "kanalen": {
   "weken": [
    {
@@ -171,107 +171,107 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-11 20:00",
+  "bijgewerkt": "2026-12-12 08:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": 0.8,
-    "groot": false,
-    "grens": 2.5
-   },
-   {
-    "naam": "Nasdaq",
-    "pct": 1.4,
-    "groot": false,
-    "grens": 2.5
-   },
-   {
-    "naam": "Dow Jones",
     "pct": 0.3,
     "groot": false,
     "grens": 2.5
    },
    {
+    "naam": "Nasdaq",
+    "pct": 1.1,
+    "groot": false,
+    "grens": 2.5
+   },
+   {
+    "naam": "Dow Jones",
+    "pct": -0.3,
+    "groot": false,
+    "grens": 2.5
+   },
+   {
     "naam": "Nvidia",
-    "pct": 1.8,
+    "pct": 1.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.2,
+    "pct": -0.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -0.0,
+    "pct": -0.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -1.6,
+    "pct": -1.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": 1.1,
+    "pct": 1.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 5.3,
+    "pct": 5.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": 0.9,
+    "pct": 0.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 9.1,
+    "pct": 8.7,
     "groot": true,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": -0.2,
+    "pct": -0.5,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": 0.1,
+    "pct": -0.1,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": 0.6,
+    "pct": -0.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": -0.2,
+    "pct": 1.4,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": -5.6,
+    "pct": -5.8,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.0,
+    "pct": -0.1,
     "groot": false,
     "grens": 4
    }
@@ -284,7 +284,7 @@
      "koers"
     ],
     "wat": [
-     "+9.1% op één dag (geen nieuws erover)"
+     "+8.7% op één dag (geen nieuws erover)"
     ],
     "koppen": [],
     "groot": false
@@ -308,6 +308,24 @@
     "groot": false
    },
    {
+    "onderwerp": "Meta",
+    "punten": 3,
+    "bronnen": [
+     "CNBC"
+    ],
+    "wat": [
+     "record"
+    ],
+    "koppen": [
+     {
+      "titel": "Meta soars in a tough week for the market. What's going right there",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html"
+     }
+    ],
+    "groot": false
+   },
+   {
     "onderwerp": "Olie",
     "punten": 2,
     "bronnen": [
@@ -324,10 +342,28 @@
      }
     ],
     "groot": false
+   },
+   {
+    "onderwerp": "Nvidia",
+    "punten": 2,
+    "bronnen": [
+     "MarketWatch"
+    ],
+    "wat": [
+     "cijfers"
+    ],
+    "koppen": [
+     {
+      "titel": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
+     }
+    ],
+    "groot": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 115
+  "aantal_koppen": 91
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-11 15:55",
@@ -2148,7 +2184,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "21 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "20 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2163,7 +2199,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-12 07:33)"
+   "tekst": "draait nu (2026-12-12 08:03)"
   },
   {
    "naam": "Git",
@@ -2183,7 +2219,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 07:18: alles klopt"
+   "tekst": "laatste ronde 07:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2200,8 +2236,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-12 07:33",
-   "volgende": "2026-12-12 08:03"
+   "laatst": "2026-12-12 08:03",
+   "volgende": "2026-12-12 08:33"
   },
   "hype": {
    "aan": true,
@@ -2215,8 +2251,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-12 07:18",
-   "volgende": "2026-12-12 07:48"
+   "laatst": "2026-12-12 07:48",
+   "volgende": "2026-12-12 08:18"
   },
   "titels": {
    "aan": true,
@@ -2264,7 +2300,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 126,
+    "views": 119,
     "verwerkt": "processed"
    },
    {
@@ -2318,7 +2354,7 @@
     "duur": "1:57:36",
     "privacy": "public",
     "publiceer": "2026-11-12T22:23:52Z",
-    "views": 84,
+    "views": 85,
     "verwerkt": "processed"
    },
    {
@@ -2573,7 +2609,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 26,
+  "bezig_procent": 27,
   "geheugen_mb": 718,
   "totaal_mb": 8192
  },
@@ -2747,8 +2783,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-12 07:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 21 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-12 08:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 20 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -4860,24 +4896,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-12 07:34",
+  "bijgewerkt": "2026-12-12 08:03",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 149643816,
+    "week": 149223473,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sat 05-12": 44476900,
+     "Sat 05-12": 44056556,
      "Sun 06-12": 38261306,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Wed 09-12": 9934758,
-     "Tue 08-12": 8092504
+     "Tue 08-12": 8092504,
+     "Sat 12-12": 0
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 9547,
+    "stap_kost": 0,
     "naam": "hoofd",
     "week_reset": ""
    },
@@ -4897,7 +4934,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 7421,
+    "stap_kost": 4853,
     "naam": "oud",
     "week_reset": ""
    }
