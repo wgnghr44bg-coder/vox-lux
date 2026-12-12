@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12 16:33",
+ "bijgewerkt": "2026-12-12 17:03",
  "kanalen": {
   "weken": [
    {
@@ -96,7 +96,7 @@
         "datum": "2026-12-12",
         "tijd": "17:00",
         "titel": "16 What If Scenarios That Would Change Your Life",
-        "stand": "gepland",
+        "stand": "online",
         "youtube": "kRq_1UpvVco"
        }
       ]
@@ -2210,7 +2210,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-12 16:33)"
+   "tekst": "draait nu (2026-12-12 17:03)"
   },
   {
    "naam": "Git",
@@ -2230,7 +2230,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 16:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 16:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2247,8 +2247,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-12 16:33",
-   "volgende": "2026-12-12 17:03"
+   "laatst": "2026-12-12 17:03",
+   "volgende": "2026-12-12 17:33"
   },
   "hype": {
    "aan": true,
@@ -2262,8 +2262,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-12 16:18",
-   "volgende": "2026-12-12 16:48"
+   "laatst": "2026-12-12 16:48",
+   "volgende": "2026-12-12 17:18"
   },
   "titels": {
    "aan": true,
@@ -2778,13 +2778,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-12 16:33",
+   "tijd": "2026-12-12 17:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 13 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-12 16:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-12 17:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4896,25 +4896,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-12 16:34",
+  "bijgewerkt": "2026-12-12 17:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 12836346,
-    "week": 132461072,
+    "5uur": 12968269,
+    "week": 132482805,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sun 06-12": 38261306,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
-     "Sat 05-12": 14457809,
-     "Sat 12-12": 12836346,
+     "Sat 05-12": 14347619,
+     "Sat 12-12": 12968269,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27487,
+    "stap_kost": 27359,
     "naam": "hoofd",
     "week_reset": ""
    },
@@ -4926,10 +4926,10 @@
      "Mon 07-12": 16141666,
      "Fri 11-12": 1270639,
      "Thu 10-12": 10720957,
+     "Sat 12-12": 0,
      "Tue 08-12": 16448808,
      "Sun 06-12": 590994,
      "Wed 09-12": 6026457,
-     "Sat 12-12": 0,
      "Sat 05-12": 0
     },
     "script_kost": 0,
