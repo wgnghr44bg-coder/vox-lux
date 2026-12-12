@@ -177,22 +177,22 @@ def maak_geluid(woord, samen, duur, n_niv, uit):
                     f"asetrate={int(sr/1.115**(n_niv))},aresample={sr},bass=g={4+1.6*n_niv:.1f}:f=140,volume={-5+0.9*n_niv:.1f}dB",
                     str(p)], check=True)
     vfin, _ = sf.read(str(p))
-    # Alleen geluid op het moment van samensmelten (eigenaar 12 dec): elke samensmelting speelt het woord
-    # in de versie van het nieuwe object, precies op het beeldje waarop het ontstaat. Komt er een nieuwe
-    # samensmelting terwijl het vorige woord nog klinkt, dan kapt die het vorige af (klikvrij).
-    mix = np.zeros(int((duur + 3) * sr))
+    # Elke samensmelting start het woord precies op het beeldje van de flits, in de versie van het nieuwe
+    # object (grotere stap = trager, dieper, zwaarder). Het woord herhaalt tot de volgende samensmelting,
+    # die het hard afkapt: zo klinkt de stem door (voorbeeld: 8% stilte) maar verandert hij bij elke samensmelting.
+    mix = np.zeros(int((duur + 3) * sr)); n_tot = len(mix)
     gebeurt = sorted(samen)
     for k, (t, niv, _, _) in enumerate(gebeurt):
-        i = int(round(t * FPS)) * sr // FPS                 # precies op het beeldje van de flits
-        v = versies[niv]
-        n = len(v)
-        if k + 1 < len(gebeurt):
-            j = int(round(gebeurt[k + 1][0] * FPS)) * sr // FPS
-            n = min(n, max(j - i, 0))
-        if n <= 0: continue
-        stuk = v[:n].copy()
-        if n < len(v): stuk[-min(256, n):] *= np.linspace(1, 0, min(256, n))
-        mix[i:i + n] = stuk
+        i = int(round(t * FPS)) * sr // FPS
+        j = int(round(gebeurt[k + 1][0] * FPS)) * sr // FPS if k + 1 < len(gebeurt) else n_tot
+        v = versies[niv]; pos = i
+        while pos < j:
+            n = min(len(v), j - pos)
+            stuk = v[:n].copy()
+            if n < len(v): stuk[-min(256, n):] *= np.linspace(1, 0, min(256, n))
+            mix[pos:pos + n] = stuk
+            pos += n + int(0.06 * sr)
+            if k + 1 == len(gebeurt): break                 # finale: één keer, helemaal uit
     mix = mix[: int(duur * sr)]
     mix /= max(1e-6, np.abs(mix).max()) / 0.9
     sf.write(str(uit), mix, sr)
@@ -211,35 +211,48 @@ def render(map_, keyframes, samen, n_niv, wav, uit):
     for f, objs in enumerate(keyframes):
         im = bg.copy()
         laag = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(laag)
-        voor = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dv = ImageDraw.Draw(voor)
+        voor = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dv = ImageDraw.Draw(voor); fl = None
         for f0, niv, x, y in flitsen:
-            age = f - f0
-            if 0 <= age < 18:
-                k = age / 18; r = straal(niv) * (1 + k * 0.9); a = int(255 * (1 - k) ** 1.5)
-                # felle gloedbol achter het nieuwe object
-                d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 235, 190, a // 2))
-                d.ellipse((x - r * 1.15, y - r * 1.15, x + r * 1.15, y + r * 1.15), outline=(255, 255, 255, a), width=6)
-                rnd = random.Random(f0 * 131 + niv)
-                for _ in range(14):                       # sterretjes die naar buiten vliegen
-                    hoek = rnd.uniform(0, 2 * math.pi); afst = straal(niv) * (0.8 + k * rnd.uniform(1.0, 2.2))
-                    sx, sy = x + math.cos(hoek) * afst, y + math.sin(hoek) * afst; sr_ = 3 + 4 * (1 - k)
-                    dv.ellipse((sx - sr_, sy - sr_, sx + sr_, sy + sr_), fill=(255, 250, 220, a))
+            age = f - f0; duur_f = 26 if niv < n_niv - 1 else 40
+            if 0 <= age < duur_f:
+                k = age / duur_f; r = straal(niv); a = int(255 * (1 - k) ** 1.3)
+                kern = r * (0.95 - 0.5 * k)
+                d.ellipse((x - kern, y - kern, x + kern, y + kern), fill=(255, 245, 225, int(a * 0.85)))
+                groot = 1.2 + k * 2.4                                   # ringen dijen ver uit (voorbeeld: tot ~3x)
+                for nr, f_ in enumerate((1.0, 0.72)):                   # twee dunne ringen
+                    rr = r * groot * f_
+                    dv.ellipse((x - rr, y - rr, x + rr, y + rr), outline=(255, 235, 200, int(a * (0.9 - nr * 0.35))), width=2)
+                rr = r * groot
+                for q in range(8):                                      # lichtparels op de buitenste ring
+                    h = q / 8 * 2 * math.pi + niv
+                    px, py = x + math.cos(h) * rr, y + math.sin(h) * rr; pr = 3 + 2 * (1 - k)
+                    d.ellipse((px - pr * 4, py - pr * 4, px + pr * 4, py + pr * 4), fill=(255, 240, 210, a // 2))
+                    dv.ellipse((px - pr, py - pr, px + pr, py + pr), fill=(255, 255, 245, a))
+                if niv == n_niv - 1:                                    # finale: gouden gloed vanuit de haas
+                    fa = 230 * (1 - k) ** 2.2
+                    if fl is None: fl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                    df = ImageDraw.Draw(fl)
+                    for st in range(10):
+                        rad = 1100 * (1 - st / 10)
+                        df.ellipse((x - rad, y - rad, x + rad, y + rad), fill=(255, 215, 140, int(fa * (st + 1) / 10 * 0.32)))
         # wachtrij in de buis: konijntjes die op hun beurt wachten en mee zakken
         ytop = CY - math.sqrt(R * R - BUIS * BUIS); t = f / FPS
         nxt = next((x for x in SPAWNS if x > t), None)
         if nxt is not None:
             prv = max([x for x in SPAWNS if x <= t], default=0.0)
             vooruit = 1 - (nxt - t) / max(nxt - prv, 1e-3)
-            s0 = sprites[0]; tussen = straal(0) * 2.25
+            s0 = sprites[0]; tussen = straal(0) * 2.02
             for q in range(14):
                 qy = ytop - straal(0) - 2 - (q + 1) * tussen + vooruit * tussen
                 if qy < -s0.height: break
                 im.paste(s0, (int(CX - s0.width / 2), int(qy - s0.height / 2)), s0)
-        gloed = laag.filter(ImageFilter.GaussianBlur(18))
+        gloed = laag.filter(ImageFilter.GaussianBlur(22))
         im.paste(gloed, (0, 0), gloed)
         for x, y, niv in sorted(objs, key=lambda o: o[2]):
             s = sprites[niv]; im.paste(s, (int(x - s.width / 2), int(y - s.height / 2)), s)
         vg = voor.filter(ImageFilter.GaussianBlur(2)); im.paste(vg, (0, 0), vg); im.paste(voor, (0, 0), voor)
+        if fl is not None:                                  # zachte gouden gloed over alles (geen ringen zichtbaar)
+            fl = fl.resize((W // 8, H // 8)).filter(ImageFilter.GaussianBlur(12)).resize((W, H), Image.BILINEAR); im.paste(fl, (0, 0), fl)
         ff.stdin.write(im.tobytes())
     ff.stdin.close(); ff.wait()
 
