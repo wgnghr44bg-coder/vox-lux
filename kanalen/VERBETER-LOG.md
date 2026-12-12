@@ -2,6 +2,11 @@
 
 De regisseur zet hier elke wissel (oud -> nieuw, reden, Studio-advies) en na 48 uur of het hielp. Nieuwste bovenaan.
 
+## 2026-12-12 (account nieuw, sessie met eigenaar)
+- **Sleep A/B-test Londen 1843 (jv5G8BiIx4s) gezet:** Studio > A/B-tests > Alleen thumbnail: 1 = ganzen (thumbnail-v3, keten), 2 = St Paul's (londen-2-stpauls), 3 = Scrooge met persoon (londen-3-scrooge). Studio: "Test is nog niet gestart, begint zodra de video in aanmerking komt" (publicatie zo 13 dec 21:00). Kan dus wel bij een geplande video.
+- Waarom te laat: de eenmalige taak van vr 11 dec 12:30 liep vóór de upload (13:31); za was de Sleep-Chrome niet verbonden.
+- Eigenaar 12 dec: "maak tot die tijd voor elke sleep video een test tot we de uitslagen binnen krijgen van de eerste testen". Lopend: Pearl Harbor 7v6ibNyBaRw, Ice Age z1E4tQDqMG0 (sinds 10 dec, uitslag ±24 dec), Londen 1843.
+
 ## 2026-12-09 (regisseur, account oud)
 - Geen nieuwe aanpassingen: de zwakke video's (Doodle lang X2XBgv2z2zY, Odd Towns zee2 _Y2Zvp2-91E) zijn al 1 keer aangepast (max 1x).
 - **Na ±24 u:** Doodle X2XBgv2z2zY (titel 8 dec + thumbnail 8 dec) nog 8 weergaven: tot nu toe hielp het niet (48 u-oordeel morgen).
