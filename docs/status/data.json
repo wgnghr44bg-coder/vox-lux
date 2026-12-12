@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12 23:05",
+ "bijgewerkt": "2026-12-12 23:33",
  "kanalen": {
   "weken": [
    {
@@ -180,170 +180,255 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-12 20:00",
+  "bijgewerkt": "2026-12-06 12:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": 0.3,
+    "pct": -1.5,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": 1.1,
+    "pct": -2.4,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": -0.3,
+    "pct": -0.8,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": 1.6,
+    "pct": -7.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.8,
+    "pct": -0.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -0.4,
+    "pct": -3.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -1.2,
+    "pct": -2.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": 1.0,
+    "pct": -1.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 5.9,
+    "pct": -0.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": 0.4,
+    "pct": -3.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 8.7,
-    "groot": true,
+    "pct": -7.8,
+    "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": -0.5,
+    "pct": 1.3,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -0.1,
+    "pct": -1.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -0.4,
+    "pct": 0.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": 1.5,
+    "pct": 4.4,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": -5.8,
+    "pct": -1.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": -0.1,
+    "pct": 0.3,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Broadcom",
-    "punten": 5,
-    "bronnen": [
-     "koers"
-    ],
-    "wat": [
-     "+8.7% op één dag (geen nieuws erover)"
-    ],
-    "koppen": [],
-    "groot": false
-   },
-   {
-    "onderwerp": "Olie",
-    "punten": 2,
+    "onderwerp": "Nvidia",
+    "punten": 3,
     "bronnen": [
      "CNBC"
     ],
     "wat": [
-     "cijfers"
+     "record"
     ],
     "koppen": [
      {
-      "titel": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "titel": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
       "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+      "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
      }
     ],
     "groot": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 89
+  "aantal_koppen": 60
  },
  "yt_swan": {
-  "bijgewerkt": "2026-12-12 15:55",
+  "bijgewerkt": "2026-12-06 08:10",
   "uren": 48,
-  "aantal_videos": 287,
+  "aantal_videos": 283,
   "onderwerpen": [
    {
     "onderwerp": "billionaire",
-    "views_per_uur": 116191,
+    "views_per_uur": 210583,
     "kanalen": 19,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "She Tried to Act Like a Billionaire at a 5-Star Hotel 😂🥂 (Sylheti Factwala, 700,287 views in 36 u)",
-     "Her Billionaire Husband Expected Her to Beg. She Signed the Divorce Papers Instead (Legend Hope, 226,667 views in 25 u)",
-     "4 Billionaire Brothers Checked the School Cameras—Froze When They Saw Their Sister Being Humiliated! (LifeFrame Stories, 392,570 views in 46 u)"
+     "I'm a private chef for a billionaire, and tonight he asked me to taste everything first. (Joet, 1,072,189 views in 20 u)",
+     "A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie (Fate Comes Back, 628,368 views in 15 u)",
+     "N3on meets his billionaire boss with iggy 😳 (ClipsDon, 462,548 views in 30 u)"
+    ]
+   },
+   {
+    "onderwerp": "bitcoin",
+    "views_per_uur": 205317,
+    "kanalen": 24,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [
+     "2026-11-28: Bitcoin Just Lost Half Its Value. Here's Who Is Selling",
+     "2026-11-28: Short: Bitcoin Fell Below $60,000. Here's Who Is Selling"
+    ],
+    "voorbeelden": [
+     "Bitcoin Crashes To $41K: Is $33K Next? My BTC Buys Down 10%, Here Are My Next Ones (Live Account) (Gareth Soloway, 134,787 views in 7 u)",
+     "DIRECTO: BITCOIN se desploma este sábado más de un 7% (Negocios TV, 144,872 views in 8 u)",
+     "Bitcoin Crash: क्या Quantum Computing से खतरे में है आपका Bitcoin? (Pushkar Raj Thakur: Stock Market Educator 📈, 204,568 views in 15 u)"
+    ]
+   },
+   {
+    "onderwerp": "first",
+    "views_per_uur": 70729,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "I'm a private chef for a billionaire, and tonight he asked me to taste everything first. (Joet, 1,072,189 views in 20 u)",
+     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 688,016 views in 45 u)",
+     "🔴 First Trade Live Updates: Stock Market | RBI MPC Meeting | Repo Rate | Brent Crude | CNBC Awaaz (CNBC Awaaz., 98,052 views in 47 u)"
+    ]
+   },
+   {
+    "onderwerp": "billionaires",
+    "views_per_uur": 68885,
+    "kanalen": 5,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "How Fast Do India's Billionaires Earn ₹1 Crore? (Crazy Facts Hindi, 519,188 views in 25 u)",
+     "Warren Buffett’s son issues call to action for other billionaires (ABC News, 608,051 views in 41 u)",
+     "“Millionaires don’t use astrology, billionaires do” (filspixel, 428,101 views in 34 u)"
+    ]
+   },
+   {
+    "onderwerp": "poor",
+    "views_per_uur": 63179,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie (Fate Comes Back, 628,368 views in 15 u)",
+     "Poor Janitor Saves a Billionaire’s Deaf Son, Unaware His Evil Fiancée Is Behind It All! | Full Movie (Axis Studio, 189,211 views in 16 u)",
+     "Alone on Christmas, a Single Billionaire Dad Sees a Poor Mom Counting Coins — Everything Shifts (Heartbound Justice, 440,893 views in 41 u)"
+    ]
+   },
+   {
+    "onderwerp": "movie",
+    "views_per_uur": 59177,
+    "kanalen": 4,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie (Fate Comes Back, 628,368 views in 15 u)",
+     "Poor Janitor Saves a Billionaire’s Deaf Son, Unaware His Evil Fiancée Is Behind It All! | Full Movie (Axis Studio, 189,211 views in 16 u)",
+     "A BILLIONAIRE’s Grandma Chose the WAITRESS! | Full Movie 4K (Touching Movies, 84,609 views in 19 u)"
+    ]
+   },
+   {
+    "onderwerp": "trump",
+    "views_per_uur": 52184,
+    "kanalen": 6,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [
+     "2026-11-25: Jensen Huang Is Back. How Trump Brought Him Back to Nvidia"
+    ],
+    "voorbeelden": [
+     "What’s Really Happening With Trump’s Economy (Christmas Crisis) (Philip DeFranco, 885,803 views in 37 u)",
+     "‘Completely wrong’: Econ expert torches Trump’s economic lies after a 'shocking' jobs report (MS NOW, 365,713 views in 27 u)",
+     "BREAKING: Fox News PANICS as Trump economy COLLAPSES (Pondering Politics, 190,133 views in 40 u)"
+    ]
+   },
+   {
+    "onderwerp": "december",
+    "views_per_uur": 49311,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [
+     "2026-12-07: SpaceX Stock Just Fell Below Its IPO Price. December 8 Could Make It Worse"
+    ],
+    "voorbeelden": [
+     "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 6 December | Breaking (ABP NEWS, 238,746 views in 7 u)",
+     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 688,016 views in 45 u)"
     ]
    },
    {
     "onderwerp": "nvidia",
-    "views_per_uur": 80148,
-    "kanalen": 9,
-    "in_nieuws": false,
-    "sterk": false,
+    "views_per_uur": 46961,
+    "kanalen": 11,
+    "in_nieuws": true,
+    "sterk": true,
     "al_gedaan": [
      "2026-11-19: The Man Who Built NVIDIA Just Walked Away",
      "2026-11-19: Short: Nvidia Lost $1 Trillion While Making Record Money",
@@ -351,1094 +436,851 @@
      "2026-11-25: Short: Jensen Huang Is Back. Nvidia Added $1 Trillion in One Day"
     ],
     "voorbeelden": [
-     "Nvidia latest: Furious lawmakers, stock gains wiped out, Cabinet feud (CNN, 586,377 views in 18 u)",
-     "Nvidia’s chips are propping up the stock market, so of course Trump is propping up Jensen Huang (The Daily Show, 530,033 views in 44 u)",
-     "Massive Nvidia Stock Rout Erases Gains From Huang’s Return | Receipts Live (The Bulwark, 173,282 views in 20 u)"
-    ]
-   },
-   {
-    "onderwerp": "latest",
-    "views_per_uur": 63013,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Nvidia latest: Furious lawmakers, stock gains wiped out, Cabinet feud (CNN, 586,377 views in 18 u)",
-     "Gold Loan Borrowers: What Happens When Pledged Gold Value Falls | Latest Updates | DAR FOCUS (DAR FOCUS Tech , 404,715 views in 26 u)",
-     "Reko Diq Update | Pakistan Mining Project | Latest News | 08 AM HEADLINES 12 Dec (Aaj News, 92,799 views in 11 u)"
-    ]
-   },
-   {
-    "onderwerp": "layoffs",
-    "views_per_uur": 61944,
-    "kanalen": 4,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "It Turns Out Layoffs Have Consequences (How Money Works, 1,187,731 views in 25 u)",
-     "Disney Just Publicly HUMILIATED Jimmy Kimmel…Announces Massive Layoffs and Budget Cuts (Benny Johnson, 111,159 views in 12 u)",
-     "🚨 H-1B Salary Hike Finalized: Visa Holders-க்கு நல்லதா? Layoffs அதிகமாகுமா? (America's Lifestyle With RJ, 51,081 views in 24 u)"
-    ]
-   },
-   {
-    "onderwerp": "updates",
-    "views_per_uur": 60796,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 11th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 613,430 views in 28 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | India-EU FTA |11th December 2026 (CNBC Awaaz., 684,491 views in 38 u)",
-     "Gold Loan Borrowers: What Happens When Pledged Gold Value Falls | Latest Updates | DAR FOCUS (DAR FOCUS Tech , 404,715 views in 26 u)"
-    ]
-   },
-   {
-    "onderwerp": "december",
-    "views_per_uur": 59460,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [
-     "2026-12-07: SpaceX Stock Just Fell Below Its IPO Price. December 8 Could Make It Worse"
-    ],
-    "voorbeelden": [
-     "First Trade 11th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 613,430 views in 28 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | India-EU FTA |11th December 2026 (CNBC Awaaz., 684,491 views in 38 u)",
-     "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 12 December | Breaking (ABP NEWS, 271,375 views in 16 u)"
-    ]
-   },
-   {
-    "onderwerp": "fed",
-    "views_per_uur": 54042,
-    "kanalen": 12,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk (All-In Podcast, 256,810 views in 13 u)",
-     "GOLD, SILVER, COMMODITIES, STOCKS ALL CRASH, TRUMP BLAMES FED  – w/ Peter Schiff (Mario Nawfal, 141,197 views in 22 u)",
-     "Fed Raises Rates - $2.3 TRILLION WIPED OUT — These Stocks Are WINNING (Valuetainment, 235,260 views in 40 u)"
-    ]
-   },
-   {
-    "onderwerp": "consequences",
-    "views_per_uur": 53419,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "It Turns Out Layoffs Have Consequences (How Money Works, 1,187,731 views in 25 u)",
-     "‘UNNECESSARY HARD TIMES AHEAD’: Steve Forbes warns of economic consequences from rate hikes (Fox Business, 151,541 views in 30 u)"
-    ]
-   },
-   {
-    "onderwerp": "trump",
-    "views_per_uur": 50175,
-    "kanalen": 8,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [
-     "2026-11-25: Jensen Huang Is Back. How Trump Brought Him Back to Nvidia"
-    ],
-    "voorbeelden": [
-     "Nvidia’s chips are propping up the stock market, so of course Trump is propping up Jensen Huang (The Daily Show, 530,033 views in 44 u)",
-     "Trump ERUPTS over 18-month maximum sentence after brutal subway killing (Fox Business, 243,664 views in 22 u)",
-     "IRAN IN CRISIS: Regime bracing for UNREST as Trump hints at strikes (Fox News, 390,776 views in 43 u)"
+     "Nvidia Just Shook Wall Street With One SEC Notice (Farzad, 39,166 views in 4 u)",
+     "Nvidia & Bitcoin crashen: Was jetzt? Darum ist es bald vorbei // BRIEFING (Mario Lochner, 193,223 views in 23 u)",
+     "Nvidia announces internal investigation into former executive over export control (NBC News, 161,409 views in 32 u)"
     ]
    },
    {
     "onderwerp": "gold",
-    "views_per_uur": 45824,
-    "kanalen": 10,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Gold Loan Borrowers: What Happens When Pledged Gold Value Falls | Latest Updates | DAR FOCUS (DAR FOCUS Tech , 404,715 views in 26 u)",
-     "GOLD, SILVER, COMMODITIES, STOCKS ALL CRASH, TRUMP BLAMES FED  – w/ Peter Schiff (Mario Nawfal, 141,197 views in 22 u)",
-     "Gold Investors కి నిర్మలమ్మ నుండి Bumper Offer | Swiggy Stock ఇప్పటినుండి 50% పెరగనున్నదా? (Money Purse { మనీ పర్స్ }, 115,216 views in 25 u)"
-    ]
-   },
-   {
-    "onderwerp": "gains",
-    "views_per_uur": 41625,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Nvidia latest: Furious lawmakers, stock gains wiped out, Cabinet feud (CNN, 586,377 views in 18 u)",
-     "Massive Nvidia Stock Rout Erases Gains From Huang’s Return | Receipts Live (The Bulwark, 173,282 views in 20 u)"
-    ]
-   },
-   {
-    "onderwerp": "11th december",
-    "views_per_uur": 39875,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 11th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 613,430 views in 28 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | India-EU FTA |11th December 2026 (CNBC Awaaz., 684,491 views in 38 u)"
-    ]
-   },
-   {
-    "onderwerp": "ipo",
-    "views_per_uur": 39833,
+    "views_per_uur": 46311,
     "kanalen": 9,
     "in_nieuws": false,
     "sterk": false,
-    "al_gedaan": [
-     "2026-11-20: Short: Anthropic Just Had the Biggest IPO Ever",
-     "2026-12-07: SpaceX Stock Just Fell Below Its IPO Price. December 8 Could Make It Worse",
-     "2026-12-07: Short: SpaceX Stock Fell Below Its $135 IPO Price"
-    ],
+    "al_gedaan": [],
     "voorbeelden": [
-     "OYO IPO Review: ₹23,000 Crore Valuation! Opportunity or Risk? | CA Rahul Malodia (CA Rahul Malodia, 51,782 views in 5 u)",
-     "Tata Sons IPO का बड़ा Twist! 2027 में Listing होगी या फिर लगेगा Brake? (Dr. Mukul Agrawal : Stock Market Coach, 143,955 views in 27 u)",
-     "RELIANCE'S ₹16,371 CR SETTLEMENT | TATA SONS IPO ROW | SWIGGY SHARES SURGE – DEC 12, MARKET NEWS (Aism India, 51,407 views in 11 u)"
+     "LIVE: Gold & Silver Prices | Today Stock Market Updates | కుప్పకూలుతున్న బంగారం... | Zee News (Zee Telugu News, 104,597 views in 13 u)",
+     "🟢 GOLD BIG MOVE COMING NEXT WEEK ? WHAT IS THE FACT & WHAT TO DO ? (Bitcoin Expert India, 81,399 views in 15 u)",
+     "Federal Reserve Interest Rate Impact on Gold | ఫెడ్ నిర్ణయంతో గోల్డ్‌లో మార్పులు! | 10TV (10TV News Telugu, 156,322 views in 29 u)"
     ]
    },
    {
-    "onderwerp": "wiped",
-    "views_per_uur": 38968,
-    "kanalen": 2,
+    "onderwerp": "life",
+    "views_per_uur": 45213,
+    "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Nvidia latest: Furious lawmakers, stock gains wiped out, Cabinet feud (CNN, 586,377 views in 18 u)",
-     "Fed Raises Rates - $2.3 TRILLION WIPED OUT — These Stocks Are WINNING (Valuetainment, 235,260 views in 40 u)"
+     "A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie (Fate Comes Back, 628,368 views in 15 u)",
+     "Federal Reserve Interest Rate Impact on Gold | ఫెడ్ నిర్ణయంతో గోల్డ్‌లో మార్పులు! | 10TV Life (10TV LIFE, 62,369 views in 28 u)",
+     "How Buying 2 Bitcoin Crashes Changed My Life (Now #3?) (Trade Travel Chill, 51,900 views in 23 u)"
     ]
    },
    {
-    "onderwerp": "india",
-    "views_per_uur": 38626,
-    "kanalen": 4,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | India-EU FTA |11th December 2026 (CNBC Awaaz., 684,491 views in 38 u)",
-     "The School Where India’s Richest Celebrities and Billionaires Send Their Kids! #shorts #viral (Sahil Untold, 244,394 views in 24 u)",
-     "PM Modi Says India Is World's Top Five Economy, Highlights 7.9% GDP Growth at Toronto Diaspora Event (ANI News, 72,348 views in 12 u)"
-    ]
-   },
-   {
-    "onderwerp": "recession",
-    "views_per_uur": 37003,
+    "onderwerp": "jobs",
+    "views_per_uur": 44799,
     "kanalen": 6,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk (All-In Podcast, 256,810 views in 13 u)",
-     "HOUSING MARKET FREEZE: WORST Since Great Recession (Breaking Points, 409,322 views in 46 u)",
-     "US Market Crash Explained: AI Stocks, Gold-Silver Fall, US Inflation and Global Recession Fears (Zee Business, 89,121 views in 36 u)"
+     "‘Completely wrong’: Econ expert torches Trump’s economic lies after a 'shocking' jobs report (MS NOW, 365,713 views in 27 u)",
+     "Mike Rowe REVEALS what trade he’d learn right now amid skilled jobs demand (Fox Business, 425,467 views in 35 u)",
+     "BREAKING: US Economy Unexpectedly Loses Jobs | Receipts LIVE (The Bulwark, 216,877 views in 37 u)"
     ]
    },
    {
-    "onderwerp": "headlines",
-    "views_per_uur": 36474,
+    "onderwerp": "changed life",
+    "views_per_uur": 42977,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 12 December | Breaking (ABP NEWS, 271,375 views in 16 u)",
-     "Reko Diq Update | Pakistan Mining Project | Latest News | 08 AM HEADLINES 12 Dec (Aaj News, 92,799 views in 11 u)",
-     "Reko Diq Incident Latest Update | Pakistanis | Big Announcement | 08 PM HEADLINES 11 DEC 2026 (Aaj News, 137,919 views in 24 u)"
+     "A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie (Fate Comes Back, 628,368 views in 15 u)",
+     "How Buying 2 Bitcoin Crashes Changed My Life (Now #3?) (Trade Travel Chill, 51,900 views in 23 u)"
     ]
    },
    {
-    "onderwerp": "risk",
-    "views_per_uur": 35120,
+    "onderwerp": "bank",
+    "views_per_uur": 37546,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "'MASSIVE COLLAPSE': Major bank failure could be HUGE warning of what's to come (Fox Business, 439,316 views in 14 u)",
+     "Why Bank Nifty Rallied After RBI's 50 BPS Repo Rate Hike! (Abhishek Kar, 284,701 views in 44 u)"
+    ]
+   },
+   {
+    "onderwerp": "christmas",
+    "views_per_uur": 34545,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "What’s Really Happening With Trump’s Economy (Christmas Crisis) (Philip DeFranco, 885,803 views in 37 u)",
+     "Alone on Christmas, a Single Billionaire Dad Sees a Poor Mom Counting Coins — Everything Shifts (Heartbound Justice, 440,893 views in 41 u)"
+    ]
+   },
+   {
+    "onderwerp": "updates",
+    "views_per_uur": 34204,
     "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk (All-In Podcast, 256,810 views in 13 u)",
-     "OYO IPO Review: ₹23,000 Crore Valuation! Opportunity or Risk? | CA Rahul Malodia (CA Rahul Malodia, 51,782 views in 5 u)",
-     "OYO IPO: Should You Invest or Avoid? Anil Singhvi's Complete Risk-Reward Breakdown (Zee Business, 98,915 views in 34 u)"
+     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 688,016 views in 45 u)",
+     "LIVE: Gold & Silver Prices | Today Stock Market Updates | కుప్పకూలుతున్న బంగారం... | Zee News (Zee Telugu News, 104,597 views in 13 u)",
+     "LIVE: Gold & Silver Prices | Today Stock Market Updates | ఒక్కసారిగా.. కుప్పకూలిన బంగారం | Zee News (Zee Telugu News, 137,665 views in 41 u)"
     ]
    },
    {
-    "onderwerp": "anthropic",
-    "views_per_uur": 35063,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [
-     "2026-11-20: Anthropic Warned About the End of Humanity. Then It Raised $81 Billion",
-     "2026-11-20: Short: Anthropic Just Had the Biggest IPO Ever"
-    ],
-    "voorbeelden": [
-     "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk (All-In Podcast, 256,810 views in 13 u)",
-     "CNBC Today On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update (SEBI Experts, 176,227 views in 27 u)",
-     "CNBC Today On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update (SEBI Experts, 93,510 views in 21 u)"
-    ]
-   },
-   {
-    "onderwerp": "hikes",
-    "views_per_uur": 29876,
-    "kanalen": 3,
+    "onderwerp": "trade",
+    "views_per_uur": 33803,
+    "kanalen": 4,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk (All-In Podcast, 256,810 views in 13 u)",
-     "‘UNNECESSARY HARD TIMES AHEAD’: Steve Forbes warns of economic consequences from rate hikes (Fox Business, 151,541 views in 30 u)",
-     "LIVE : ఫెడ్ రేట్ ఎఫెక్ట్ బంగారం రేట్లు ఫసక్! | US Federal Reserve Hikes Interest Rates | 10TV (10TV News Telugu, 110,227 views in 22 u)"
+     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 688,016 views in 45 u)",
+     "Mike Rowe REVEALS what trade he’d learn right now amid skilled jobs demand (Fox Business, 425,467 views in 35 u)",
+     "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz (CNBC Awaaz., 81,795 views in 37 u)"
+    ]
+   },
+   {
+    "onderwerp": "quantum",
+    "views_per_uur": 30340,
+    "kanalen": 4,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Bitcoin Crash: क्या Quantum Computing से खतरे में है आपका Bitcoin? (Pushkar Raj Thakur: Stock Market Educator 📈, 204,568 views in 15 u)",
+     "Bitcoin 41,600 Par Crash! Quantum Computer Ka Asli Sach (Abhishek Kar, 206,500 views in 25 u)",
+     "Why Bitcoin Crashed to $41,000 | US Government Warning & Quantum Computing Risk | Bitcoin News (Neeraj joshi, 119,206 views in 18 u)"
+    ]
+   },
+   {
+    "onderwerp": "zee",
+    "views_per_uur": 29897,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 688,016 views in 45 u)",
+     "LIVE: Gold & Silver Prices | Today Stock Market Updates | కుప్పకూలుతున్న బంగారం... | Zee News (Zee Telugu News, 104,597 views in 13 u)",
+     "LIVE: Gold & Silver Prices | Today Stock Market Updates | ఒక్కసారిగా.. కుప్పకూలిన బంగారం | Zee News (Zee Telugu News, 137,665 views in 41 u)"
+    ]
+   },
+   {
+    "onderwerp": "but",
+    "views_per_uur": 29158,
+    "kanalen": 5,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Australia is 'flirting with a potential recession' but it's already here for some | 7.30 (ABC News In-depth, 82,094 views in 7 u)",
+     "😱💕She was his fake girlfriend!  But the billionaire’s ex was jealous #shorts #billionaireromance (Tales Never Told, 476,288 views in 45 u)",
+     "Bitcoin Just CRASHED… But Everyone Is Missing Something HUGE! (Ross Givens, 94,471 views in 36 u)"
     ]
    }
   ],
   "top_videos": [
    {
-    "id": "2zsPXbWKMwE",
-    "titel": "It Turns Out Layoffs Have Consequences",
-    "kanaal": "How Money Works",
-    "views": 1187731,
-    "per_uur": 48435,
-    "uren_oud": 25,
-    "short": false
-   },
-   {
-    "id": "-ACnV417mzA",
-    "titel": "Nvidia latest: Furious lawmakers, stock gains wiped out, Cabinet feud",
-    "kanaal": "CNN",
-    "views": 586377,
-    "per_uur": 33074,
-    "uren_oud": 18,
-    "short": false
-   },
-   {
-    "id": "BZ0XRgY_kO8",
-    "titel": "First Trade 11th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
-    "kanaal": "Zee Business",
-    "views": 613430,
-    "per_uur": 21716,
-    "uren_oud": 28,
-    "short": false
-   },
-   {
-    "id": "TAqFLDkMIgQ",
-    "titel": "Why the AI Boom Is Facing a Reckoning | The Palki Sharma Show | IGR",
-    "kanaal": "India Global Review",
-    "views": 441114,
-    "per_uur": 20440,
-    "uren_oud": 22,
-    "short": false
-   },
-   {
-    "id": "6wnC6cTiHW0",
-    "titel": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
-    "kanaal": "All-In Podcast",
-    "views": 256810,
-    "per_uur": 19951,
-    "uren_oud": 13,
-    "short": false
-   },
-   {
-    "id": "Q6X8ADhb1jI",
-    "titel": "She Tried to Act Like a Billionaire at a 5-Star Hotel 😂🥂",
-    "kanaal": "Sylheti Factwala",
-    "views": 700287,
-    "per_uur": 19559,
-    "uren_oud": 36,
+    "id": "Q-00ebBNbN4",
+    "titel": "I'm a private chef for a billionaire, and tonight he asked me to taste everything first.",
+    "kanaal": "Joet",
+    "views": 1072189,
+    "per_uur": 53174,
+    "uren_oud": 20,
     "short": true
    },
    {
-    "id": "RIizf_kwzXs",
-    "titel": "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Business News | India-EU FTA |11th December 2026",
-    "kanaal": "CNBC Awaaz.",
-    "views": 684491,
-    "per_uur": 18159,
-    "uren_oud": 38,
+    "id": "4xM0u0HeYxw",
+    "titel": "A Poor Boy Scratched a Billionaire’s $350K Shoes — His Sister Changed His Life | Full Movie",
+    "kanaal": "Fate Comes Back",
+    "views": 628368,
+    "per_uur": 40763,
+    "uren_oud": 15,
     "short": false
    },
    {
-    "id": "6oP2wjcxvKk",
-    "titel": "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 12 December | Breaking",
+    "id": "BVE9qZqFWqU",
+    "titel": "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 6 December | Breaking",
     "kanaal": "ABP NEWS",
-    "views": 271375,
-    "per_uur": 16743,
-    "uren_oud": 16,
+    "views": 238746,
+    "per_uur": 33858,
+    "uren_oud": 7,
     "short": false
    },
    {
-    "id": "Lc80LUYgtTM",
-    "titel": "Gold Loan Borrowers: What Happens When Pledged Gold Value Falls | Latest Updates | DAR FOCUS",
-    "kanaal": "DAR FOCUS Tech ",
-    "views": 404715,
-    "per_uur": 15512,
-    "uren_oud": 26,
-    "short": true
-   },
-   {
-    "id": "xsg55fLIM_U",
-    "titel": "Nvidia’s chips are propping up the stock market, so of course Trump is propping up Jensen Huang",
-    "kanaal": "The Daily Show",
-    "views": 530033,
-    "per_uur": 12079,
-    "uren_oud": 44,
-    "short": true
-   },
-   {
-    "id": "eDDj-0BGTz4",
-    "titel": "തുഴ ഒടിഞ്ഞു, പിന്നാലെ വള്ളം മറിഞ്ഞു, പ്രദീപിനെ കണ്ടെത്താനായി തിരച്ചില്‍ | Boat Photoshoot Mishap",
-    "kanaal": "Mathrubhumi News",
-    "views": 328100,
-    "per_uur": 11839,
-    "uren_oud": 28,
-    "short": true
-   },
-   {
-    "id": "zaB1dAAfl6Y",
-    "titel": "Rising Inflation & AI Collapse Fears! Is a Global Market Crash Coming? By Ankit Avasthi Sir।",
-    "kanaal": "Ankit Avasthi Insights",
-    "views": 329327,
-    "per_uur": 11696,
-    "uren_oud": 28,
-    "short": false
-   },
-   {
-    "id": "msI5QSMLlLI",
-    "titel": "🔴LIVE: அதல பாதாளத்திற்கு செல்லப் போகும் தங்கம் விலை | Federal Reserve Interest Rate | Sun News",
-    "kanaal": "Sun News",
-    "views": 536563,
-    "per_uur": 11365,
-    "uren_oud": 47,
-    "short": false
-   },
-   {
-    "id": "B8ZvUSTSBic",
-    "titel": "Trump ERUPTS over 18-month maximum sentence after brutal subway killing",
+    "id": "DgNRusub0AY",
+    "titel": "'MASSIVE COLLAPSE': Major bank failure could be HUGE warning of what's to come",
     "kanaal": "Fox Business",
-    "views": 243664,
-    "per_uur": 11119,
-    "uren_oud": 22,
+    "views": 439316,
+    "per_uur": 31032,
+    "uren_oud": 14,
     "short": false
    },
    {
-    "id": "o3nCzBEqWjI",
-    "titel": "OYO IPO Review: ₹23,000 Crore Valuation! Opportunity or Risk? | CA Rahul Malodia",
-    "kanaal": "CA Rahul Malodia",
-    "views": 51782,
-    "per_uur": 10787,
-    "uren_oud": 5,
-    "short": false
-   },
-   {
-    "id": "yBG4vjd1OvI",
-    "titel": "The Stock Market Crash Will Be Worse Than You Think…",
-    "kanaal": "Neal K. Shah",
-    "views": 160815,
-    "per_uur": 10370,
-    "uren_oud": 16,
-    "short": false
-   },
-   {
-    "id": "dMp5-gqQpoU",
-    "titel": "The School Where India’s Richest Celebrities and Billionaires Send Their Kids! #shorts #viral",
-    "kanaal": "Sahil Untold",
-    "views": 244394,
-    "per_uur": 10143,
-    "uren_oud": 24,
+    "id": "VpqOfE3G1y4",
+    "titel": "“SK하이닉스, 미 뉴욕주 반도체 공장 건설 계획 철회” / KBS 2026.12.05.",
+    "kanaal": "KBS News",
+    "views": 811375,
+    "per_uur": 24524,
+    "uren_oud": 33,
     "short": true
    },
    {
-    "id": "SoT1Sf6miIg",
-    "titel": "Israel New Prime Minister | Gadi Eisenkot | Government Change - Aaj News",
-    "kanaal": "Aaj News",
-    "views": 260950,
-    "per_uur": 9356,
-    "uren_oud": 28,
-    "short": true
-   },
-   {
-    "id": "4_9pxSXiffY",
-    "titel": "Disney Just Publicly HUMILIATED Jimmy Kimmel…Announces Massive Layoffs and Budget Cuts",
-    "kanaal": "Benny Johnson",
-    "views": 111159,
-    "per_uur": 9328,
-    "uren_oud": 12,
+    "id": "8nkCXrqWz50",
+    "titel": "What’s Really Happening With Trump’s Economy (Christmas Crisis)",
+    "kanaal": "Philip DeFranco",
+    "views": 885803,
+    "per_uur": 23834,
+    "uren_oud": 37,
     "short": false
    },
    {
-    "id": "e57ms-m0dtQ",
-    "titel": "IRAN IN CRISIS: Regime bracing for UNREST as Trump hints at strikes",
-    "kanaal": "Fox News",
-    "views": 390776,
-    "per_uur": 9106,
-    "uren_oud": 43,
+    "id": "KCmjoIyuhKw",
+    "titel": "Why the Yen is Crashing (Again)",
+    "kanaal": "TLDR News Global",
+    "views": 437017,
+    "per_uur": 21156,
+    "uren_oud": 21,
     "short": false
    },
    {
-    "id": "n35eCNqbJJU",
-    "titel": "Her Billionaire Husband Expected Her to Beg. She Signed the Divorce Papers Instead",
-    "kanaal": "Legend Hope",
-    "views": 226667,
-    "per_uur": 9100,
+    "id": "U4VxxXNtnTE",
+    "titel": "How Fast Do India's Billionaires Earn ₹1 Crore?",
+    "kanaal": "Crazy Facts Hindi",
+    "views": 519188,
+    "per_uur": 20924,
     "uren_oud": 25,
+    "short": true
+   },
+   {
+    "id": "HhDBsT6JZ0E",
+    "titel": "Bitcoin Crashes To $41K: Is $33K Next? My BTC Buys Down 10%, Here Are My Next Ones (Live Account)",
+    "kanaal": "Gareth Soloway",
+    "views": 134787,
+    "per_uur": 18187,
+    "uren_oud": 7,
     "short": false
    },
    {
-    "id": "nT_bsg0LObo",
-    "titel": "TRILLIONS AT STAKE: Progressives unveil SWEEPING new tax plan",
+    "id": "eJMvZD1TOAg",
+    "titel": "DIRECTO: BITCOIN se desploma este sábado más de un 7%",
+    "kanaal": "Negocios TV",
+    "views": 144872,
+    "per_uur": 17944,
+    "uren_oud": 8,
+    "short": false
+   },
+   {
+    "id": "CZg9yV4LmNM",
+    "titel": "N3on meets his billionaire boss with iggy 😳",
+    "kanaal": "ClipsDon",
+    "views": 462548,
+    "per_uur": 15573,
+    "uren_oud": 30,
+    "short": true
+   },
+   {
+    "id": "DcAUVSP78fQ",
+    "titel": "First Trade 4th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
+    "kanaal": "Zee Business",
+    "views": 688016,
+    "per_uur": 15453,
+    "uren_oud": 45,
+    "short": false
+   },
+   {
+    "id": "FP3nNQ7A9uM",
+    "titel": "Warren Buffett’s son issues call to action for other billionaires",
+    "kanaal": "ABC News",
+    "views": 608051,
+    "per_uur": 14944,
+    "uren_oud": 41,
+    "short": true
+   },
+   {
+    "id": "pSGteX91PfA",
+    "titel": "주식 나락간 영상 일본까지 수출된 스트리머",
+    "kanaal": "우정잉",
+    "views": 403906,
+    "per_uur": 14342,
+    "uren_oud": 28,
+    "short": false
+   },
+   {
+    "id": "8EMLBcLuPJk",
+    "titel": "‘Completely wrong’: Econ expert torches Trump’s economic lies after a 'shocking' jobs report",
+    "kanaal": "MS NOW",
+    "views": 365713,
+    "per_uur": 13756,
+    "uren_oud": 27,
+    "short": false
+   },
+   {
+    "id": "qWfV1qrob1E",
+    "titel": "Bitcoin Crash: क्या Quantum Computing से खतरे में है आपका Bitcoin?",
+    "kanaal": "Pushkar Raj Thakur: Stock Market Educator 📈",
+    "views": 204568,
+    "per_uur": 13489,
+    "uren_oud": 15,
+    "short": true
+   },
+   {
+    "id": "zn-E_xZc3YI",
+    "titel": "“Millionaires don’t use astrology, billionaires do”",
+    "kanaal": "filspixel",
+    "views": 428101,
+    "per_uur": 12717,
+    "uren_oud": 34,
+    "short": true
+   },
+   {
+    "id": "uNVb_-civF4",
+    "titel": "Mike Rowe REVEALS what trade he’d learn right now amid skilled jobs demand",
     "kanaal": "Fox Business",
-    "views": 165111,
-    "per_uur": 8966,
+    "views": 425467,
+    "per_uur": 12099,
+    "uren_oud": 35,
+    "short": false
+   },
+   {
+    "id": "NqWgUb9f9N4",
+    "titel": "Poor Janitor Saves a Billionaire’s Deaf Son, Unaware His Evil Fiancée Is Behind It All! | Full Movie",
+    "kanaal": "Axis Studio",
+    "views": 189211,
+    "per_uur": 11705,
+    "uren_oud": 16,
+    "short": false
+   },
+   {
+    "id": "z1ZaQSCFMr4",
+    "titel": "Bitcoin Crash, F-16 Shot Down near Iran, San Antonio ICE Shooting - LIVE Breaking News Coverage",
+    "kanaal": "Agenda-Free TV",
+    "views": 302894,
+    "per_uur": 11546,
+    "uren_oud": 26,
+    "short": false
+   },
+   {
+    "id": "qsZ5559AoNw",
+    "titel": "How Germany Destroyed Its Own Economy | Germany's Economic Collapse Reason Explained | The Blueprint",
+    "kanaal": "Firstpost",
+    "views": 203802,
+    "per_uur": 11515,
     "uren_oud": 18,
     "short": false
    },
    {
-    "id": "FbSIUj1h2jg",
-    "titel": "HOUSING MARKET FREEZE: WORST Since Great Recession",
-    "kanaal": "Breaking Points",
-    "views": 409322,
-    "per_uur": 8915,
-    "uren_oud": 46,
-    "short": false
-   },
-   {
-    "id": "fI9QSkRPf-g",
-    "titel": "Reko Diq Update | Pakistan Mining Project | Latest News | 08 AM HEADLINES 12 Dec",
-    "kanaal": "Aaj News",
-    "views": 92799,
-    "per_uur": 8574,
+    "id": "21Xm_HvnmuI",
+    "titel": "“I WILL NOT ANSWER ANYMORE!” VP Sara Duterte Refuses to Answer Risa Hontiveros | N18G",
+    "kanaal": "moneycontrol",
+    "views": 121128,
+    "per_uur": 11473,
     "uren_oud": 11,
     "short": false
    },
    {
-    "id": "EsHKy2K3OR8",
-    "titel": "4 Billionaire Brothers Checked the School Cameras—Froze When They Saw Their Sister Being Humiliated!",
-    "kanaal": "LifeFrame Stories",
-    "views": 392570,
-    "per_uur": 8555,
-    "uren_oud": 46,
+    "id": "ejlRgBpiJjY",
+    "titel": "Australia is 'flirting with a potential recession' but it's already here for some | 7.30",
+    "kanaal": "ABC News In-depth",
+    "views": 82094,
+    "per_uur": 11455,
+    "uren_oud": 7,
     "short": false
+   },
+   {
+    "id": "qW-PicBnUs4",
+    "titel": "Bitcoin Keeps CRASHING!",
+    "kanaal": "Coin Bureau",
+    "views": 287377,
+    "per_uur": 11154,
+    "uren_oud": 26,
+    "short": true
+   },
+   {
+    "id": "lSmU2QVR_ds",
+    "titel": "Bitcoin Crash Reason",
+    "kanaal": "Sagar Sinha ",
+    "views": 214840,
+    "per_uur": 10906,
+    "uren_oud": 20,
+    "short": true
    }
   ],
   "kanalen_zoals_wij": [
    {
-    "id": "2zsPXbWKMwE",
-    "titel": "It Turns Out Layoffs Have Consequences",
-    "kanaal": "How Money Works",
-    "views": 1187731,
-    "uren_oud": 25,
-    "per_uur": 48435,
-    "keer_gewoon": 37.8,
-    "uitschieter": true
-   },
-   {
-    "id": "JQqLCcgOxfo",
-    "titel": "The Temu Situation Gets Worse…",
-    "kanaal": "Logically Answered",
-    "views": 204978,
-    "uren_oud": 19,
-    "per_uur": 10842,
-    "keer_gewoon": 25.0,
-    "uitschieter": true
-   },
-   {
     "id": "7jWv2pUEPwU",
     "titel": "I Bought A $12K Home Near Hiroshima, Japan",
     "kanaal": "CNBC Make It",
-    "views": 1351695,
-    "uren_oud": 168,
-    "per_uur": 8050,
-    "keer_gewoon": 6.1,
+    "views": 452672,
+    "uren_oud": 16,
+    "per_uur": 28017,
+    "keer_gewoon": 15.5,
     "uitschieter": true
    },
    {
-    "id": "W7kGc3RzpDM",
-    "titel": "liquidated.",
-    "kanaal": "Meet Kevin",
-    "views": 182290,
-    "uren_oud": 20,
-    "per_uur": 9102,
-    "keer_gewoon": 6.0,
-    "uitschieter": true
-   },
-   {
-    "id": "hMJfxEyXGuQ",
-    "titel": "BREAKING: The Federal Reserve Just Broke The Stock Market",
-    "kanaal": "Graham Stephan",
-    "views": 712721,
-    "uren_oud": 66,
-    "per_uur": 10757,
-    "keer_gewoon": 4.9,
-    "uitschieter": true
-   },
-   {
-    "id": "QUsAt3BaAKQ",
-    "titel": "New U.S. Permitting Law Could Accelerate Energy Projects. What’s The Trade-Off?",
-    "kanaal": "CNBC",
-    "views": 305353,
-    "uren_oud": 47,
-    "per_uur": 6440,
-    "keer_gewoon": 3.7,
-    "uitschieter": true
-   },
-   {
-    "id": "wmrDPz2UxVE",
-    "titel": "How Norway Is Defending Its Arctic Territory From Russia | WSJ",
-    "kanaal": "The Wall Street Journal",
-    "views": 476891,
-    "uren_oud": 93,
-    "per_uur": 5105,
-    "keer_gewoon": 3.2,
-    "uitschieter": true
-   },
-   {
-    "id": "Z2zbs_j1z_g",
-    "titel": "EMERGENCY UPLOAD: Bitcoin Going To \"Zero\"",
-    "kanaal": "Graham Stephan",
-    "views": 1022292,
-    "uren_oud": 143,
-    "per_uur": 7167,
-    "keer_gewoon": 3.2,
-    "uitschieter": true
-   },
-   {
-    "id": "vA8_S9J3dKI",
-    "titel": "Cars Got Huge For A Really Dumb Reason",
+    "id": "1oST4qkZCZQ",
+    "titel": "When You Burn Through $2.7 Billion...The Collapse of CharacterAI",
     "kanaal": "Logically Answered",
-    "views": 150302,
-    "uren_oud": 114,
-    "per_uur": 1319,
-    "keer_gewoon": 3.0,
+    "views": 121392,
+    "uren_oud": 35,
+    "per_uur": 3452,
+    "keer_gewoon": 11.0,
     "uitschieter": true
    },
    {
-    "id": "DLXD36Rx5tw",
-    "titel": "The UNTHINKABLE is About to Happen to Stocks (Emergency Update)",
-    "kanaal": "Meet Kevin",
-    "views": 170237,
-    "uren_oud": 38,
-    "per_uur": 4423,
+    "id": "T0RtxzsT9j8",
+    "titel": "Japan's $63 Billion Plan to Hide Inflation",
+    "kanaal": "Economics Explained",
+    "views": 363723,
+    "uren_oud": 40,
+    "per_uur": 9142,
+    "keer_gewoon": 9.3,
+    "uitschieter": true
+   },
+   {
+    "id": "HogW-SBsYE4",
+    "titel": "Volkswagen is in Serious Crisis",
+    "kanaal": "ColdFusion",
+    "views": 1277190,
+    "uren_oud": 137,
+    "per_uur": 9308,
+    "keer_gewoon": 7.2,
+    "uitschieter": true
+   },
+   {
+    "id": "-3FrLOvXHY8",
+    "titel": "The Only Economic Variable That Matters (to most people)",
+    "kanaal": "How Money Works",
+    "views": 488891,
+    "uren_oud": 137,
+    "per_uur": 3560,
+    "keer_gewoon": 4.2,
+    "uitschieter": true
+   },
+   {
+    "id": "Z-rVf-35xZA",
+    "titel": "The World's Fastest-Growing Economy Is Really Weird",
+    "kanaal": "Economics Explained",
+    "views": 485055,
+    "uren_oud": 158,
+    "per_uur": 3070,
+    "keer_gewoon": 3.1,
+    "uitschieter": true
+   },
+   {
+    "id": "21c-okOvav8",
+    "titel": "Airbnb Hosts Are (Finally) Getting What They Deserve...",
+    "kanaal": "Logically Answered",
+    "views": 102136,
+    "uren_oud": 112,
+    "per_uur": 915,
     "keer_gewoon": 2.9,
     "uitschieter": true
    },
    {
-    "id": "I8buV4e5Fus",
-    "titel": "What North Korea’s Massive Hacker Army Reveals About the Regime | WSJ",
-    "kanaal": "The Wall Street Journal",
-    "views": 132571,
-    "uren_oud": 45,
-    "per_uur": 2919,
-    "keer_gewoon": 1.8,
-    "uitschieter": false
+    "id": "mEjs368IjXE",
+    "titel": "I’m Selling My $3M House…What Happened",
+    "kanaal": "Graham Stephan",
+    "views": 525002,
+    "uren_oud": 130,
+    "per_uur": 4033,
+    "keer_gewoon": 2.8,
+    "uitschieter": true
    },
    {
-    "id": "jh7NmSAP4s0",
-    "titel": "Stock Market: The Last Catalyst",
+    "id": "Zzcr9IICcc0",
+    "titel": "Firing the CEO of Nvidia Again | 10Q Scandal",
     "kanaal": "Meet Kevin",
-    "views": 51837,
-    "uren_oud": 22,
-    "per_uur": 2308,
-    "keer_gewoon": 1.5,
-    "uitschieter": false
+    "views": 147397,
+    "uren_oud": 33,
+    "per_uur": 4486,
+    "keer_gewoon": 2.2,
+    "uitschieter": true
    },
    {
-    "id": "5hGmTgGonhE",
-    "titel": "The Stock Market Crash Resumes.",
+    "id": "C5YY9jr2gv0",
+    "titel": "The Economy JUST Sh*t its Pants.",
     "kanaal": "Meet Kevin",
-    "views": 82610,
+    "views": 157111,
     "uren_oud": 41,
-    "per_uur": 2035,
-    "keer_gewoon": 1.3,
+    "per_uur": 3820,
+    "keer_gewoon": 1.9,
     "uitschieter": false
    },
    {
-    "id": "-6l9j7431kM",
-    "titel": "HOLY SH*T NVIDIA'S SCANDAL FILING IS OUT",
+    "id": "EkH78V3b4tU",
+    "titel": "NSA *JUST* Warned: Banks & Crypto are Screwed [Cryptography Breach]",
     "kanaal": "Meet Kevin",
-    "views": 117375,
+    "views": 192826,
     "uren_oud": 61,
-    "per_uur": 1918,
-    "keer_gewoon": 1.3,
-    "uitschieter": false
-   },
-   {
-    "id": "8dM7PMkYHnc",
-    "titel": "The Fed *JUST* F**Ked Christmas!",
-    "kanaal": "Meet Kevin",
-    "views": 124262,
-    "uren_oud": 65,
-    "per_uur": 1901,
-    "keer_gewoon": 1.2,
-    "uitschieter": false
-   },
-   {
-    "id": "eL4JATet7x4",
-    "titel": "The Autism-Therapy Company That Billed $30K for 70 Minutes | WSJ",
-    "kanaal": "The Wall Street Journal",
-    "views": 195655,
-    "uren_oud": 122,
-    "per_uur": 1605,
-    "keer_gewoon": 1.0,
-    "uitschieter": false
-   },
-   {
-    "id": "wBegdodZOZw",
-    "titel": "The FOMC *Live* Rate Hike | Warsh Rug Pull",
-    "kanaal": "Meet Kevin",
-    "views": 101099,
-    "uren_oud": 66,
-    "per_uur": 1525,
-    "keer_gewoon": 1.0,
-    "uitschieter": false
-   },
-   {
-    "id": "OonYW--7ddA",
-    "titel": "Ah F**K.... Elon......",
-    "kanaal": "Meet Kevin",
-    "views": 133615,
-    "uren_oud": 88,
-    "per_uur": 1514,
-    "keer_gewoon": 1.0,
-    "uitschieter": false
-   },
-   {
-    "id": "RJyjJRVJUlI",
-    "titel": "The Bitcoin Singularity Is Here",
-    "kanaal": "Andrei Jikh",
-    "views": 1566990,
-    "uren_oud": 93,
-    "per_uur": 16817,
-    "keer_gewoon": 1.0,
-    "uitschieter": false
-   },
-   {
-    "id": "V_JGGLLJllc",
-    "titel": "well then...",
-    "kanaal": "Meet Kevin",
-    "views": 67991,
-    "uren_oud": 47,
-    "per_uur": 1439,
-    "keer_gewoon": 0.9,
-    "uitschieter": false
-   },
-   {
-    "id": "UX6YN8XmRHw",
-    "titel": "Jensen *Indictment* | The Nvidia Situation is WORSENING",
-    "kanaal": "Meet Kevin",
-    "views": 125988,
-    "uren_oud": 93,
-    "per_uur": 1355,
-    "keer_gewoon": 0.9,
-    "uitschieter": false
-   },
-   {
-    "id": "UCrXtuFJh1A",
-    "titel": "The Hidden Risks Of A Stock Market That Never Closes",
-    "kanaal": "CNBC",
-    "views": 174474,
-    "uren_oud": 120,
-    "per_uur": 1455,
-    "keer_gewoon": 0.8,
-    "uitschieter": false
-   },
-   {
-    "id": "rhFseaMGK5k",
-    "titel": "What I Saw Inside Warren Buffett’s World in Omaha",
-    "kanaal": "The Wall Street Journal",
-    "views": 125810,
-    "uren_oud": 120,
-    "per_uur": 1048,
-    "keer_gewoon": 0.7,
-    "uitschieter": false
-   },
-   {
-    "id": "FejhvoqHO3s",
-    "titel": "Watch BEFORE the Fed.",
-    "kanaal": "Meet Kevin",
-    "views": 60917,
-    "uren_oud": 71,
-    "per_uur": 863,
-    "keer_gewoon": 0.6,
-    "uitschieter": false
-   },
-   {
-    "id": "oQbYRBdcMes",
-    "titel": "the stock market has people's panties all twisted up",
-    "kanaal": "Meet Kevin",
-    "views": 52602,
-    "uren_oud": 71,
-    "per_uur": 743,
-    "keer_gewoon": 0.5,
-    "uitschieter": false
-   },
-   {
-    "id": "gU_BWBtrafw",
-    "titel": "BACK FROM VACATION: GREEN BABY",
-    "kanaal": "Meet Kevin",
-    "views": 56854,
-    "uren_oud": 94,
-    "per_uur": 607,
-    "keer_gewoon": 0.4,
+    "per_uur": 3187,
+    "keer_gewoon": 1.6,
     "uitschieter": false
    },
    {
     "id": "TGFUb6w1hCo",
     "titel": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most?",
     "kanaal": "CNBC",
-    "views": 82835,
-    "uren_oud": 168,
-    "per_uur": 493,
+    "views": 35366,
+    "uren_oud": 16,
+    "per_uur": 2188,
+    "keer_gewoon": 1.4,
+    "uitschieter": false
+   },
+   {
+    "id": "ssUZt1-YgQY",
+    "titel": "Why Russia Wants to Cut Kyiv in Two | WSJ",
+    "kanaal": "The Wall Street Journal",
+    "views": 194291,
+    "uren_oud": 84,
+    "per_uur": 2321,
+    "keer_gewoon": 1.3,
+    "uitschieter": false
+   },
+   {
+    "id": "orstkXlS7dg",
+    "titel": "wtf is happening",
+    "kanaal": "Meet Kevin",
+    "views": 71354,
+    "uren_oud": 34,
+    "per_uur": 2098,
+    "keer_gewoon": 1.0,
+    "uitschieter": false
+   },
+   {
+    "id": "zzBBWzF1LVs",
+    "titel": "We need to Talk about Tesla (and SpaceX).",
+    "kanaal": "Meet Kevin",
+    "views": 102787,
+    "uren_oud": 51,
+    "per_uur": 2009,
+    "keer_gewoon": 1.0,
+    "uitschieter": false
+   },
+   {
+    "id": "KTWsGgTx93c",
+    "titel": "I'm SHOCKED by the Jensen Congressional Hearing.",
+    "kanaal": "Meet Kevin",
+    "views": 113429,
+    "uren_oud": 57,
+    "per_uur": 2006,
+    "keer_gewoon": 1.0,
+    "uitschieter": false
+   },
+   {
+    "id": "RofloZ7-vqM",
+    "titel": "Jensen Screwed Us.",
+    "kanaal": "Meet Kevin",
+    "views": 170697,
+    "uren_oud": 85,
+    "per_uur": 2003,
+    "keer_gewoon": 1.0,
+    "uitschieter": false
+   },
+   {
+    "id": "zzKlEGCLXvc",
+    "titel": "The Crash Is The Plan",
+    "kanaal": "Andrei Jikh",
+    "views": 1635966,
+    "uren_oud": 131,
+    "per_uur": 12473,
+    "keer_gewoon": 1.0,
+    "uitschieter": false
+   },
+   {
+    "id": "EEy0N9HwZgo",
+    "titel": "Jensen Testifies.",
+    "kanaal": "Meet Kevin",
+    "views": 84369,
+    "uren_oud": 60,
+    "per_uur": 1396,
+    "keer_gewoon": 0.7,
+    "uitschieter": false
+   },
+   {
+    "id": "UCoZt1sCgjA",
+    "titel": "The First Domino *JUST* Fell.",
+    "kanaal": "Meet Kevin",
+    "views": 144274,
+    "uren_oud": 113,
+    "per_uur": 1272,
+    "keer_gewoon": 0.6,
+    "uitschieter": false
+   },
+   {
+    "id": "fEd-Zo4SooU",
+    "titel": "The Cult $3K Hit That Upended Watchmaking’s Boldest Brand | WSJ Coveted",
+    "kanaal": "The Wall Street Journal",
+    "views": 127877,
+    "uren_oud": 132,
+    "per_uur": 971,
+    "keer_gewoon": 0.5,
+    "uitschieter": false
+   },
+   {
+    "id": "wLjIgUSuHrI",
+    "titel": "The Stock Market & Jensen.",
+    "kanaal": "Meet Kevin",
+    "views": 52853,
+    "uren_oud": 87,
+    "per_uur": 610,
     "keer_gewoon": 0.3,
     "uitschieter": false
    },
    {
-    "id": "jP-uYXFmZlE",
-    "titel": "How a WSJ Report on Autism-Therapy Billing Led to a Congressional Probe",
+    "id": "BWfcEVgggfc",
+    "titel": "Santa Green & Marvell Earnings",
+    "kanaal": "Meet Kevin",
+    "views": 49511,
+    "uren_oud": 106,
+    "per_uur": 468,
+    "keer_gewoon": 0.2,
+    "uitschieter": false
+   },
+   {
+    "id": "T9tN5Pev0PA",
+    "titel": "How the Office Became One of the Worst Places to Actually Do Work",
     "kanaal": "The Wall Street Journal",
-    "views": 4167,
-    "uren_oud": 62,
-    "per_uur": 67,
-    "keer_gewoon": 0.0,
+    "views": 14728,
+    "uren_oud": 132,
+    "per_uur": 112,
+    "keer_gewoon": 0.1,
     "uitschieter": false
    }
   ]
  },
  "nl_hype": {
-  "bijgewerkt": "2026-12-12 16:05",
+  "bijgewerkt": "2026-12-06 08:20",
   "markt": [
    {
     "naam": "AEX",
-    "pct": -0.6,
+    "pct": 0.1,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "ASML",
-    "pct": 2.5,
+    "pct": -2.3,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Shell",
-    "pct": -5.0,
+    "pct": -0.4,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "ING",
-    "pct": -2.9,
+    "pct": -1.5,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Adyen",
-    "pct": -1.0,
+    "pct": 0.5,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Prosus",
-    "pct": 2.5,
+    "pct": 0.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Unilever",
-    "pct": 0.8,
+    "pct": 1.4,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "Ahold Delhaize",
-    "pct": 1.9,
+    "pct": 1.7,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "Heineken",
-    "pct": 0.4,
+    "pct": 1.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Philips",
-    "pct": 0.8,
+    "pct": 1.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "ABN AMRO",
-    "pct": -3.1,
+    "pct": -2.7,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "BESI",
-    "pct": 1.1,
+    "pct": -2.9,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Bitcoin",
-    "pct": 2.6,
+    "pct": 1.8,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "S&P 500",
-    "pct": 0.3,
+    "pct": -1.5,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": 1.1,
+    "pct": -2.4,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": -0.3,
+    "pct": -0.8,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": 1.6,
+    "pct": -7.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.8,
+    "pct": -0.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -0.4,
+    "pct": -3.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -1.2,
+    "pct": -2.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": 1.0,
+    "pct": -1.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 5.9,
+    "pct": -0.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": 0.4,
+    "pct": -3.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 8.7,
-    "groot": true,
+    "pct": -7.8,
+    "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": -0.5,
+    "pct": 1.3,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -0.1,
+    "pct": -1.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -0.4,
+    "pct": 0.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Olie",
-    "pct": -5.8,
+    "pct": -1.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": -0.1,
+    "pct": 0.3,
     "groot": false,
     "grens": 4
    }
   ],
   "nieuws": [
    {
-    "onderwerp": "Broadcom",
-    "punten": 10,
+    "onderwerp": "Bitcoin",
+    "punten": 5,
     "bronnen": [
-     "koers"
+     "FD"
     ],
     "wat": [
-     "+8.7% op één dag"
+     "daling"
     ],
-    "koppen": [],
-    "groot": true
+    "koppen": [
+     {
+      "titel": "Bitcoin zakt verder weg na zorgen over versleuteling",
+      "bron": "FD",
+      "link": "https://fd.nl/financiele-markten/1621631/binance-trekt-10-mln-uit-voor-betere-beveiliging-van-cryptobedrijven"
+     }
+    ],
+    "groot": false
    },
    {
     "onderwerp": "Chips",
     "punten": 4,
     "bronnen": [
-     "nu.nl"
+     "FD"
     ],
     "wat": [
      "overname/deal"
     ],
     "koppen": [
      {
-      "titel": "Limburg wijst overnamebod Schiphol voor noodlijdend Maastricht Airport af",
-      "bron": "nu.nl",
-      "link": "https://www.nu.nl/economie/6419591/limburg-wijst-overnamebod-schiphol-voor-noodlijdend-maastricht-airport-af.html"
+      "titel": "Elvis leeft. Hij verkoopt chips",
+      "bron": "FD",
+      "link": "https://fd.nl/opinie/1621523/elvis-leeft-hij-verkoopt-chips"
      }
     ],
     "groot": false
    },
    {
-    "onderwerp": "Schiphol",
-    "punten": 4,
+    "onderwerp": "Nvidia",
+    "punten": 2,
     "bronnen": [
-     "nu.nl"
+     "FD"
     ],
     "wat": [
-     "overname/deal"
+     "cijfers"
     ],
     "koppen": [
      {
-      "titel": "Limburg wijst overnamebod Schiphol voor noodlijdend Maastricht Airport af",
-      "bron": "nu.nl",
-      "link": "https://www.nu.nl/economie/6419591/limburg-wijst-overnamebod-schiphol-voor-noodlijdend-maastricht-airport-af.html"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Huizenmarkt",
-    "punten": 4,
-    "bronnen": [
-     "nu.nl"
-    ],
-    "wat": [
-     "overname/deal"
-    ],
-    "koppen": [
-     {
-      "titel": "Kabinet trekt bijna half miljard uit voor bouw van 55.000 woningen",
-      "bron": "nu.nl",
-      "link": "https://www.nu.nl/economie/6419572/kabinet-trekt-bijna-half-miljard-uit-voor-bouw-van-55000-woningen.html"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Kabinet",
-    "punten": 4,
-    "bronnen": [
-     "nu.nl"
-    ],
-    "wat": [
-     "overname/deal"
-    ],
-    "koppen": [
-     {
-      "titel": "Kabinet trekt bijna half miljard uit voor bouw van 55.000 woningen",
-      "bron": "nu.nl",
-      "link": "https://www.nu.nl/economie/6419572/kabinet-trekt-bijna-half-miljard-uit-voor-bouw-van-55000-woningen.html"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "ABN AMRO",
-    "punten": 4,
-    "bronnen": [
-     "nu.nl"
-    ],
-    "wat": [
-     "rente/economie"
-    ],
-    "koppen": [
-     {
-      "titel": "ABN AMRO verhoogt spaarrente, vooral wie spaargeld vastzet krijgt meer",
-      "bron": "nu.nl",
-      "link": "https://www.nu.nl/economie/6419508/abn-amro-verhoogt-spaarrente-vooral-wie-spaargeld-vastzet-krijgt-meer.html"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Rente",
-    "punten": 4,
-    "bronnen": [
-     "nu.nl"
-    ],
-    "wat": [
-     "rente/economie"
-    ],
-    "koppen": [
-     {
-      "titel": "ABN AMRO verhoogt spaarrente, vooral wie spaargeld vastzet krijgt meer",
-      "bron": "nu.nl",
-      "link": "https://www.nu.nl/economie/6419508/abn-amro-verhoogt-spaarrente-vooral-wie-spaargeld-vastzet-krijgt-meer.html"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "AI",
-    "punten": 3,
-    "bronnen": [
-     "nu.nl"
-    ],
-    "wat": [
-     "ontslagen"
-    ],
-    "koppen": [
-     {
-      "titel": "AI pakt volgens Randstad-topman geen banen af, maar creëert juist werk",
-      "bron": "nu.nl",
-      "link": "https://www.nu.nl/economie/6419541/ai-pakt-volgens-randstad-topman-geen-banen-af-maar-creeert-juist-werk.html"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Energie",
-    "punten": 3,
-    "bronnen": [
-     "NOS"
-    ],
-    "wat": [
-     "prijzen"
-    ],
-    "koppen": [
-     {
-      "titel": "Tarieven vaste energiecontracten gedaald, variabele contracten juist duurder",
-      "bron": "NOS",
-      "link": "https://nos.nl/l/2643347"
+      "titel": "Nvidia mist door schandaal rond ceo Huang deadline voor kwartaalcijfers",
+      "bron": "FD",
+      "link": "https://fd.nl/financiele-markten/1621750/nvidia-mist-deadline-voor-kwartaalcijfers-door-schandaal"
      }
     ],
     "groot": false
@@ -1446,466 +1288,378 @@
   ],
   "kanalen_zoals_wij": [
    {
-    "id": "VG78rLifXUM",
-    "titel": "Oekraïne heeft rusland figuurlijk bij de strot",
+    "id": "iGEJ8uBKUZQ",
+    "titel": "De situatie in Noord-Oekraïne, rond Sumy",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 71446,
-    "uren_oud": 29,
-    "per_uur": 2459,
-    "keer_gewoon": 11.8,
+    "views": 53484,
+    "uren_oud": 21,
+    "per_uur": 2488,
+    "keer_gewoon": 19.6,
     "uitschieter": true
    },
    {
-    "id": "_r5OitbueuA",
-    "titel": "WAT JIJ GELUK NOEMT IS 20 JAAR DISCIPLINE",
+    "id": "J8hbO2qmaRc",
+    "titel": "Oekraïne operatie Whale is eindelijk openbaar gemaakt",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 58304,
+    "uren_oud": 39,
+    "per_uur": 1491,
+    "keer_gewoon": 11.7,
+    "uitschieter": true
+   },
+   {
+    "id": "OBdt03XGVBo",
+    "titel": "BITCOIN BLIJFT VERDER CRASHEN",
     "kanaal": "Focuss Op Financiën",
-    "views": 725,
-    "uren_oud": 3,
-    "per_uur": 235,
-    "keer_gewoon": 7.1,
+    "views": 12488,
+    "uren_oud": 43,
+    "per_uur": 288,
+    "keer_gewoon": 9.0,
     "uitschieter": true
    },
    {
-    "id": "CZQwHETKYL8",
-    "titel": "MEER BITCOIN GEKOCHT + RENTE NOG VERDER OMHOOG...",
-    "kanaal": "Focuss Op Financiën",
-    "views": 9045,
-    "uren_oud": 51,
-    "per_uur": 177,
-    "keer_gewoon": 5.4,
+    "id": "o158TTAunYs",
+    "titel": "Bitcoin Crasht 40K.... Totale Paniek Of Een Sinterklaas Cadeautje?",
+    "kanaal": "DoopieCash",
+    "views": 32869,
+    "uren_oud": 20,
+    "per_uur": 1643,
+    "keer_gewoon": 8.6,
     "uitschieter": true
    },
    {
-    "id": "eVrYK07wVuY",
-    "titel": "TOP 3 AANDELEN OM TE KOPEN - DECEMBER 2026",
-    "kanaal": "Geld op Geld",
-    "views": 9246,
-    "uren_oud": 141,
-    "per_uur": 65,
-    "keer_gewoon": 5.0,
-    "uitschieter": true
-   },
-   {
-    "id": "Zib22N6vdEY",
-    "titel": "MIJN AANDELEN PORTFOLIO STRATEGIE - VAN €0 NAAR €40K ging met BELEGGEN IN AANDELEN",
+    "id": "5HxpSHH7Zgc",
+    "titel": "AANDELEN PORTFOLIO UPDATE NOVEMBER - PORTFOLIO INGESTORT?!",
     "kanaal": "Investeren doe je zo",
-    "views": 2300,
-    "uren_oud": 150,
-    "per_uur": 15,
-    "keer_gewoon": 5.0,
+    "views": 4268,
+    "uren_oud": 166,
+    "per_uur": 26,
+    "keer_gewoon": 6.5,
     "uitschieter": true
    },
    {
-    "id": "tsw1R6Q0xpg",
-    "titel": "Putin wordt keer op keer voorgelogen",
+    "id": "BDt3DuwZ92c",
+    "titel": "De verliescijfers van Rusland zijn schokkend te noemen",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 50013,
-    "uren_oud": 69,
-    "per_uur": 725,
+    "views": 35094,
+    "uren_oud": 46,
+    "per_uur": 757,
+    "keer_gewoon": 6.0,
+    "uitschieter": true
+   },
+   {
+    "id": "P5tpAutd8YQ",
+    "titel": "MARKT IS GEVAARLIJKER DAN OOIT!",
+    "kanaal": "DoopieCash",
+    "views": 37313,
+    "uren_oud": 37,
+    "per_uur": 999,
+    "keer_gewoon": 5.2,
+    "uitschieter": true
+   },
+   {
+    "id": "_OjqEriNWww",
+    "titel": "De situatie aan het front in Oekraïne",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 60127,
+    "uren_oud": 117,
+    "per_uur": 514,
+    "keer_gewoon": 4.0,
+    "uitschieter": true
+   },
+   {
+    "id": "fgYcX66Cix4",
+    "titel": "Wat als Rusland besluit kernwapens in te zetten",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 82421,
+    "uren_oud": 165,
+    "per_uur": 499,
+    "keer_gewoon": 3.9,
+    "uitschieter": true
+   },
+   {
+    "id": "lGGb0FCv3dI",
+    "titel": "DIT GAAT RICHTING BEPALEN VOOR AANDELEN!",
+    "kanaal": "Geld op Geld",
+    "views": 6942,
+    "uren_oud": 110,
+    "per_uur": 63,
+    "keer_gewoon": 3.7,
+    "uitschieter": true
+   },
+   {
+    "id": "IliYdDaYMk8",
+    "titel": "TOP 5 WAARDEVOLLE LESSEN VAN WARREN BUFFETT DIE IK VOOR ALTIJD ZAL ONTHOUDEN",
+    "kanaal": "Investeren doe je zo",
+    "views": 1161,
+    "uren_oud": 85,
+    "per_uur": 14,
     "keer_gewoon": 3.5,
     "uitschieter": true
    },
    {
-    "id": "CjNE0KlnvbI",
-    "titel": "Is Dit De Bodem Voor Aandelen? | Kerst Special DoopieCash X Spieren Voor Spieren.",
-    "kanaal": "DoopieCash",
-    "views": 11108,
-    "uren_oud": 19,
-    "per_uur": 587,
-    "keer_gewoon": 3.3,
+    "id": "vokyUiUBS6o",
+    "titel": "WAT IK VAN WARREN BUFFETT HEB GELEERD (RIP 1930-2026)",
+    "kanaal": "Geld op Geld",
+    "views": 4515,
+    "uren_oud": 84,
+    "per_uur": 54,
+    "keer_gewoon": 3.2,
     "uitschieter": true
    },
    {
-    "id": "jDQjLtbt0eA",
-    "titel": "BELEGGERS HOUDEN HUN ADEM IN...",
+    "id": "RJMZ72GW80o",
+    "titel": "BITCOIN DOOMSDAY! AI Kraakt Versleuteling.... Extra Live Update!",
+    "kanaal": "DoopieCash",
+    "views": 30785,
+    "uren_oud": 68,
+    "per_uur": 450,
+    "keer_gewoon": 2.4,
+    "uitschieter": true
+   },
+   {
+    "id": "iJVzNXzCwlw",
+    "titel": "Sentiment Van De Dag.... \"Einde Verhaal Voor Bitcoin\"",
+    "kanaal": "DoopieCash",
+    "views": 24450,
+    "uren_oud": 59,
+    "per_uur": 414,
+    "keer_gewoon": 2.2,
+    "uitschieter": true
+   },
+   {
+    "id": "OXTqx2OQgZU",
+    "titel": "WARREN BUFFETT OVERLEDEN: DE BESTE BELEGGER ALLER TIJDEN",
     "kanaal": "Focuss Op Financiën",
-    "views": 10696,
-    "uren_oud": 99,
-    "per_uur": 108,
-    "keer_gewoon": 3.3,
-    "uitschieter": true
-   },
-   {
-    "id": "aVUCC1bgMSE",
-    "titel": "Onenigheid Over Nvidia: Waar Liggen NU De Kansen In AI-aandelen? | De Aandeelhouder Podcast Afl. 310",
-    "kanaal": "DeAandeelHouder TV",
-    "views": 10194,
-    "uren_oud": 30,
-    "per_uur": 339,
-    "keer_gewoon": 3.1,
-    "uitschieter": true
-   },
-   {
-    "id": "oGZTA_mHM1Q",
-    "titel": "BITCOIN $40.000: VANAF DIT PUNT GA IK VERKOPEN",
-    "kanaal": "Focuss Op Financiën",
-    "views": 13488,
-    "uren_oud": 147,
-    "per_uur": 92,
-    "keer_gewoon": 2.8,
-    "uitschieter": true
-   },
-   {
-    "id": "99GZYjD3ww4",
-    "titel": "Ai Voorspelt Bitcoin Prijs 2027! | Kerst Special DoopieCash X Spieren Voor Spieren.",
-    "kanaal": "DoopieCash",
-    "views": 17145,
-    "uren_oud": 42,
-    "per_uur": 408,
-    "keer_gewoon": 2.3,
-    "uitschieter": true
-   },
-   {
-    "id": "G40qFoABUcw",
-    "titel": "Waarom maakte Oekraïne operatie Whale nu bekend?",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 66484,
-    "uren_oud": 149,
-    "per_uur": 446,
-    "keer_gewoon": 2.1,
-    "uitschieter": true
-   },
-   {
-    "id": "eoH8sehGaOw",
-    "titel": "Kerst Special: DoopieCash Platinum! DoopieCash X Spieren Voor Spieren!",
-    "kanaal": "DoopieCash",
-    "views": 16981,
-    "uren_oud": 67,
-    "per_uur": 254,
-    "keer_gewoon": 1.4,
-    "uitschieter": false
-   },
-   {
-    "id": "iZo19PPLg3k",
-    "titel": "Kerst Special Kick Off! DoopieCash X Spieren Voor Spieren!",
-    "kanaal": "DoopieCash",
-    "views": 22513,
-    "uren_oud": 115,
-    "per_uur": 196,
-    "keer_gewoon": 1.1,
-    "uitschieter": false
-   },
-   {
-    "id": "AJm3laC4AoM",
-    "titel": "Kerst Special: Beginnen Met Traden Q&A! DoopieCash X Spieren Voor Spieren!",
-    "kanaal": "DoopieCash",
-    "views": 16063,
+    "views": 5875,
     "uren_oud": 91,
-    "per_uur": 177,
-    "keer_gewoon": 1.0,
-    "uitschieter": false
+    "per_uur": 64,
+    "keer_gewoon": 2.0,
+    "uitschieter": true
    },
    {
-    "id": "_tfNZBURlZE",
-    "titel": "Nvidia & de Fed: Waarom Deze Dagen Cruciaal zijn | Beurs Update",
-    "kanaal": "DeAandeelHouder TV",
-    "views": 7913,
-    "uren_oud": 73,
-    "per_uur": 109,
-    "keer_gewoon": 1.0,
-    "uitschieter": false
-   },
-   {
-    "id": "snCMmvxkDvo",
-    "titel": "Het rentebesluit van de Fed is heel mooi",
+    "id": "b4dmKePBNd0",
+    "titel": "Opperbevelwisseling pakte voor Oekraïne heel goed uit",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 9628,
-    "uren_oud": 53,
-    "per_uur": 183,
-    "keer_gewoon": 0.9,
+    "views": 40850,
+    "uren_oud": 167,
+    "per_uur": 244,
+    "keer_gewoon": 1.9,
     "uitschieter": false
    },
    {
-    "id": "z6QbkIkxL3Q",
-    "titel": "Is Vopak Na 55% Koerswinst Nog Aantrekkelijk Gewaardeerd? | CFO Talk (English Subtitles)",
-    "kanaal": "DeAandeelHouder TV",
-    "views": 5624,
-    "uren_oud": 76,
-    "per_uur": 74,
-    "keer_gewoon": 0.7,
-    "uitschieter": false
-   },
-   {
-    "id": "idEaQqQNRmM",
-    "titel": "HET KAN NIET! De politiek heeft GEFAALD | DoopieCash Podcast",
+    "id": "lg_-W1o8kaE",
+    "titel": "BITCOIN NIET DE JUISTE ASSET voor onze DDCA SERIE? (zwaar onder water)",
     "kanaal": "DoopieCash",
-    "views": 16353,
-    "uren_oud": 149,
-    "per_uur": 110,
-    "keer_gewoon": 0.6,
+    "views": 26952,
+    "uren_oud": 85,
+    "per_uur": 316,
+    "keer_gewoon": 1.7,
     "uitschieter": false
    },
    {
-    "id": "j8fHDAUxK9I",
-    "titel": "Over interessante laaggewaardeerde aandelen",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 4916,
-    "uren_oud": 48,
-    "per_uur": 103,
-    "keer_gewoon": 0.5,
+    "id": "TvhAmRaMB9w",
+    "titel": "DECEMBER DE ALLESBEPALENDE MAAND VOOR AANDELEN?",
+    "kanaal": "Focuss Op Financiën",
+    "views": 6753,
+    "uren_oud": 139,
+    "per_uur": 48,
+    "keer_gewoon": 1.5,
+    "uitschieter": false
+   },
+   {
+    "id": "YnK8j942g_Q",
+    "titel": "Bitcoin Uitbraak Aanstaande! Prijsactie Liegt Niet!",
+    "kanaal": "DoopieCash",
+    "views": 20404,
+    "uren_oud": 107,
+    "per_uur": 191,
+    "keer_gewoon": 1.0,
+    "uitschieter": false
+   },
+   {
+    "id": "3J_P4rC7n2U",
+    "titel": "Zo Werkt Een Overnamebod Op Jouw Aandelen | De Aandeelhouder Podcast Afl. 309",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 9459,
+    "uren_oud": 46,
+    "per_uur": 204,
+    "keer_gewoon": 1.0,
     "uitschieter": false
    }
   ],
-  "groot": [
-   "Broadcom"
-  ],
-  "aantal_koppen": 58,
+  "groot": [],
+  "aantal_koppen": 23,
   "youtube": [
    {
-    "onderwerp": "kerst",
-    "views_per_uur": 2668,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "voorbeelden": [
-     "12 uur Live! Kerst Special DoopieCash X Spieren Voor Spieren. (DoopieCash - Traden & Investeren, 10,642 views)",
-     "Is Dit De Bodem Voor Aandelen? | Kerst Special DoopieCash X Spieren Voor Spieren. (DoopieCash - Traden & Investeren, 11,108 views)",
-     "Deze december lijkt op Kerst 2018 (DeAandeelHouder TV, 1,360 views)"
-    ]
-   },
-   {
-    "onderwerp": "nvidia",
-    "views_per_uur": 441,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "voorbeelden": [
-     "Onenigheid Over Nvidia: Waar Liggen NU De Kansen In AI-aandelen? | De Aandeelhouder Podcast Afl. 310 (DeAandeelHouder TV, 10,194 views)",
-     "Nvidia wordt Big Brother: klanten worden strenger gemonitord | BNR Beurs (BNR Beurs, 1,807 views)",
-     "Dit formulier kan Nvidia pijn doen (DeAandeelHouder TV, 965 views)"
-    ]
-   },
-   {
-    "onderwerp": "interessante",
-    "views_per_uur": 116,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "voorbeelden": [
-     "Over interessante laaggewaardeerde aandelen (Tom Lassing - Beursbox, 4,916 views)",
-     "4 INTERESSANTE NIET-AI AANDELEN (leren investeren, 352 views)"
-    ]
-   },
-   {
-    "onderwerp": "huizenmarkt",
-    "views_per_uur": 95,
-    "kanalen": 3,
-    "in_nieuws": true,
-    "sterk": true,
-    "voorbeelden": [
-     "Helpt vergrijzing de huizenmarkt (Teenmag, 3,191 views)",
-     "Wat Gebeurt Er Met De Huizenmarkt Als De Babyboomers Er Niet Meer Zijn? (RP0009, 801 views)",
-     "Jongeren en de huizenmarkt (Mintenize, 2 views)"
-    ]
-   },
-   {
-    "onderwerp": "december",
-    "views_per_uur": 47,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "voorbeelden": [
-     "Deze december lijkt op Kerst 2018 (DeAandeelHouder TV, 1,360 views)",
-     "Toine Manders over box 3 op het Paraguay Congres, 19 december | Project Paraguay (Project Paraguay, 86 views)"
-    ]
-   },
-   {
-    "onderwerp": "huizen",
-    "views_per_uur": 34,
-    "kanalen": 2,
-    "in_nieuws": true,
-    "sterk": false,
-    "voorbeelden": [
-     "Huizen in prijs verlaagd in Haarlem | week 50 (Huisverklikker, 179 views)",
-     "Huizen in prijs verlaagd in Amsterdam | afgelopen maand (Huisverklikker, 151 views)",
-     "Huizen in prijs verlaagd in Nijmegen | afgelopen maand (Huisverklikker, 118 views)"
-    ]
-   },
-   {
-    "onderwerp": "box",
-    "views_per_uur": 27,
+    "onderwerp": "ooit",
+    "views_per_uur": 1044,
     "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "Dankzij mijn VIP (1) status bij OKX kreeg ik vandaag deze toffe gift box! #beleggen #Bitcoin #Crypto (eenrijkerleven, 1,313 views)",
-     "Nieuwe box 3: miljonair betaalt €0. Tot ze dit doet 😳 (DeKleineBelegger, 161 views)",
-     "Toine Manders over box 3 op het Paraguay Congres, 19 december | Project Paraguay (Project Paraguay, 86 views)"
+     "MARKT IS GEVAARLIJKER DAN OOIT! (DoopieCash - Traden & Investeren, 37,313 views)",
+     "Grootste fusie ooit? Musk wil het alleen over 'lichaamssappen' hebben | BNR Beurs (BNR Beurs, 1,391 views)",
+     "\"Wat is uw risicoprofiel?\" – de meest Hollandse klant ooit #shorts (GeldKoppie, 428 views)"
+    ]
+   },
+   {
+    "onderwerp": "grootste",
+    "views_per_uur": 57,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Grootste fusie ooit? Musk wil het alleen over 'lichaamssappen' hebben | BNR Beurs (BNR Beurs, 1,391 views)",
+     "Mijn grootste fout op de beurs (Rowan Nijboer, 1,224 views)"
     ]
    },
    {
     "onderwerp": "dividend",
-    "views_per_uur": 25,
-    "kanalen": 2,
+    "views_per_uur": 36,
+    "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "💰 De uitdagingen van dividend beleggen 💰 (Beleggen met Thomas, 1,037 views)",
-     "dividend uit 26 verschillende aandelen (Dividend Community, 513 views)"
-    ]
-   },
-   {
-    "onderwerp": "stap",
-    "views_per_uur": 5,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "voorbeelden": [
-     "€20.000 beleggen in 2027? Zo zou ik het aanpakken (stap voor stap) (Tijd Voor Aandelen, 221 views)",
-     "We zitten altijd in een bubbel, dus diversifieer en stap op tijd uit (Fundstructuring, 140 views)"
-    ]
-   },
-   {
-    "onderwerp": "asml",
-    "views_per_uur": 0,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "voorbeelden": [
-     "ASML −2% door Amerikaanse chipwet, Fed verhoogt rente (Koersradar, 0 views)",
-     "ASML uitgelegd: €54 miljoen winst per dag (en Amerika wil het stoppen) (Geld Uitgelegd, 5 views)"
+     "ASR keerde 4,1 miljard dividend uit (DeAandeelHouder TV, 1,137 views)",
+     "Dividend uit 24 verschillende aandelen (Dividend Community, 671 views)",
+     "Zo houd je je dividend veilig! (Beleggen met Thomas, 296 views)"
     ]
    }
   ],
   "top_videos": [
    {
-    "id": "STEg4V8xR9E",
-    "titel": "12 uur Live! Kerst Special DoopieCash X Spieren Voor Spieren.",
+    "id": "P5tpAutd8YQ",
+    "titel": "MARKT IS GEVAARLIJKER DAN OOIT!",
     "kanaal": "DoopieCash - Traden & Investeren",
-    "views": 10642,
-    "per_uur": 2036,
-    "uren_oud": 5
+    "views": 37313,
+    "per_uur": 1000,
+    "uren_oud": 37
    },
    {
-    "id": "CjNE0KlnvbI",
-    "titel": "Is Dit De Bodem Voor Aandelen? | Kerst Special DoopieCash X Spieren Voor Spieren.",
-    "kanaal": "DoopieCash - Traden & Investeren",
-    "views": 11108,
-    "per_uur": 587,
-    "uren_oud": 19
+    "id": "OBdt03XGVBo",
+    "titel": "BITCOIN BLIJFT VERDER CRASHEN",
+    "kanaal": "Focuss Op Financiën",
+    "views": 12488,
+    "per_uur": 288,
+    "uren_oud": 43
    },
    {
-    "id": "aVUCC1bgMSE",
-    "titel": "Onenigheid Over Nvidia: Waar Liggen NU De Kansen In AI-aandelen? | De Aandeelhouder Podcast Afl. 310",
+    "id": "3J_P4rC7n2U",
+    "titel": "Zo Werkt Een Overnamebod Op Jouw Aandelen | De Aandeelhouder Podcast Afl. 309",
     "kanaal": "DeAandeelHouder TV",
-    "views": 10194,
-    "per_uur": 339,
-    "uren_oud": 30
+    "views": 9459,
+    "per_uur": 204,
+    "uren_oud": 46
    },
    {
-    "id": "GdtU8zOJ-EY",
-    "titel": "🚀 De Nieuwe Politiek Live • Econoom Ramautarsing levert kritiek op economie Suriname",
-    "kanaal": "D-TV Express",
-    "views": 5409,
-    "per_uur": 223,
-    "uren_oud": 24
+    "id": "u2T78oD4KsU",
+    "titel": "Hoeveel geld heb je nodig om nooit meer te werken? #shorts #fire #beleggen #pensioen #geld",
+    "kanaal": "Robb",
+    "views": 3208,
+    "per_uur": 196,
+    "uren_oud": 16
    },
    {
-    "id": "j8fHDAUxK9I",
-    "titel": "Over interessante laaggewaardeerde aandelen",
+    "id": "9-DeI7rSVmM",
+    "titel": "Tech is nu goedkoper dan 'veilige' aandelen: wat betekent dat?",
+    "kanaal": "Corné van Zeijl",
+    "views": 5022,
+    "per_uur": 79,
+    "uren_oud": 63
+   },
+   {
+    "id": "L3vUPTNuFLQ",
+    "titel": "Is dit een kansrijke belegging?",
+    "kanaal": "Holland Gold",
+    "views": 1641,
+    "per_uur": 73,
+    "uren_oud": 22
+   },
+   {
+    "id": "Ht6xtvLjDoo",
+    "titel": "In gesprek met Jack Hoogland over Buffett, rente, AI aandelen",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 4916,
-    "per_uur": 103,
-    "uren_oud": 48
+    "views": 4679,
+    "per_uur": 73,
+    "uren_oud": 64
    },
    {
-    "id": "_OjCyH8VBek",
-    "titel": "Nvidia wordt Big Brother: klanten worden strenger gemonitord | BNR Beurs",
-    "kanaal": "BNR Beurs",
-    "views": 1807,
-    "per_uur": 80,
+    "id": "4mFpZ4vKenk",
+    "titel": "“Twitter-aandeel” Vistry crasht 75%",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 1178,
+    "per_uur": 55,
+    "uren_oud": 21
+   },
+   {
+    "id": "D1Treilh0k4",
+    "titel": "De coronacrisis veranderde mijn kijk op dividendbeleggen",
+    "kanaal": "Dividend Community",
+    "views": 1077,
+    "per_uur": 46,
     "uren_oud": 23
    },
    {
-    "id": "yFOkbHd24Lg",
-    "titel": "Helpt vergrijzing de huizenmarkt",
-    "kanaal": "Teenmag",
-    "views": 3191,
-    "per_uur": 67,
-    "uren_oud": 48
-   },
-   {
-    "id": "MfEIh7ENjio",
-    "titel": "Broadcom lacht doemdenkers uit in hun gezicht: niks te merken van AI-vertraging | BNR Beurs",
-    "kanaal": "BNR Beurs",
-    "views": 1866,
-    "per_uur": 57,
-    "uren_oud": 33
-   },
-   {
-    "id": "b7f6HZq73sE",
-    "titel": "Warren Buffett zit vol tegenstellingen",
-    "kanaal": "BeursTalk",
-    "views": 1123,
-    "per_uur": 47,
-    "uren_oud": 24
-   },
-   {
-    "id": "FsTdLosFfH0",
-    "titel": "Deze december lijkt op Kerst 2018",
-    "kanaal": "DeAandeelHouder TV",
-    "views": 1360,
-    "per_uur": 45,
-    "uren_oud": 30
-   },
-   {
-    "id": "h1gtUbJilX4",
-    "titel": "Wat Gebeurt Er Met De Huizenmarkt Als De Babyboomers Er Niet Meer Zijn?",
-    "kanaal": "RP0009",
-    "views": 801,
-    "per_uur": 28,
-    "uren_oud": 28
-   },
-   {
-    "id": "pbbyXABXRGA",
-    "titel": "Het trucje achter de CoreWeave-deal",
-    "kanaal": "DeAandeelHouder TV",
-    "views": 602,
-    "per_uur": 26,
-    "uren_oud": 23
-   },
-   {
-    "id": "V4MYKyKGgPY",
-    "titel": "Dit formulier kan Nvidia pijn doen",
-    "kanaal": "DeAandeelHouder TV",
-    "views": 965,
-    "per_uur": 22,
+    "id": "QNoO3THC1NM",
+    "titel": "3 Fors Gedaalde ETF’s tot -50% (December 2026): de dip kopen in deze ETF of niet?",
+    "kanaal": "Jorik Vermeulen | Happy Investors",
+    "views": 1726,
+    "per_uur": 39,
     "uren_oud": 44
    },
    {
-    "id": "Fx391g3W8hs",
-    "titel": "Meesman: 3 mln indexen, 50.000 aandelen ▶️ @7DTV",
-    "kanaal": "7DTV Shorts",
-    "views": 1005,
-    "per_uur": 19,
-    "uren_oud": 52
+    "id": "ltcrpnGXrqU",
+    "titel": "Grootste fusie ooit? Musk wil het alleen over 'lichaamssappen' hebben | BNR Beurs",
+    "kanaal": "BNR Beurs",
+    "views": 1391,
+    "per_uur": 37,
+    "uren_oud": 38
    },
    {
-    "id": "bH7evLVHCiU",
-    "titel": "Wat was de beste én slechtste belegging van redacteur Igor?",
-    "kanaal": "IEX",
-    "views": 923,
-    "per_uur": 18,
-    "uren_oud": 50
+    "id": "YF4Jd4sCDNc",
+    "titel": "Amerikaanse beurs straks 23 uur open",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 1555,
+    "per_uur": 37,
+    "uren_oud": 42
+   },
+   {
+    "id": "PRJ1XQVDNAU",
+    "titel": "Jouw beleggingsportefeuille vs. de rest",
+    "kanaal": "BeleggenmetMartijn",
+    "views": 1286,
+    "per_uur": 36,
+    "uren_oud": 36
+   },
+   {
+    "id": "jC_i4Zwe9hI",
+    "titel": "WH selfinvest Freestoxx goudaandeel analyse",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 1354,
+    "per_uur": 34,
+    "uren_oud": 40
+   },
+   {
+    "id": "vnJrEo2vQIo",
+    "titel": "Jensen Huang onder vuur in Washington | BNR Beurs",
+    "kanaal": "BNR Beurs",
+    "views": 1101,
+    "per_uur": 22,
+    "uren_oud": 49
    }
   ]
  },
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "",
+    "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
+    "map": "kerst-loopgraven-1914",
+    "detail": "Beelden maken · 89%",
     "soort": "nu"
    }
   ],
   "daarna": [
-   {
-    "wanneer": "na Blackbeard",
-    "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
-    "map": "kerst-loopgraven-1914",
-    "detail": "keten maakt de video voor zo 20-12 21:00"
-   },
    {
     "wanneer": "na Kerst",
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
@@ -2177,7 +1931,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "15 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "14 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2192,12 +1946,12 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-12 23:03)"
+   "tekst": "draait nu (2026-12-12 23:33)"
   },
   {
    "naam": "Git",
    "ok": true,
-   "tekst": "alles gepusht"
+   "tekst": "vastgelopen rebase gevonden en veilig opgelost (wijzigingen bewaard als stash)"
   },
   {
    "naam": "Video 2026-12-13 (londen-kerst-1843)",
@@ -2212,7 +1966,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 22:48: alles klopt"
+   "tekst": "laatste ronde 23:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2229,8 +1983,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-12 23:03",
-   "volgende": "2026-12-12 23:33"
+   "laatst": "2026-12-12 23:33",
+   "volgende": "2026-12-13 00:03"
   },
   "hype": {
    "aan": true,
@@ -2239,18 +1993,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-12 22:10",
-   "volgende": "2026-12-12 23:10"
+   "laatst": "2026-12-12 23:10",
+   "volgende": "2026-12-13 00:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-12 22:48",
-   "volgende": "2026-12-12 23:18"
+   "laatst": "2026-12-12 23:18",
+   "volgende": "2026-12-12 23:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-12 21:25",
-   "volgende": "2026-12-12 23:25"
+   "laatst": "2026-12-12 23:25",
+   "volgende": "2026-12-13 01:25"
   }
  },
  "kanaal": {
@@ -2552,10 +2306,10 @@
   "geplande": 2,
   "runs": {
    "goed": 1,
-   "totaal": 12,
-   "procent": 8
+   "totaal": 11,
+   "procent": 9
   },
-  "fouten": 1,
+  "fouten": 2,
   "zelfcontrole": {
    "goed": 11,
    "totaal": 12
@@ -2570,23 +2324,45 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": -1,
+ "stap": 2,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": -1,
-  "stapnaam": "",
-  "voortgang": null,
-  "detail": "",
-  "taken": [],
+  "map": "kerst-loopgraven-1914",
+  "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
+  "datum": "2026-12-20",
+  "thumb": "thumbs/kerst-loopgraven-1914.jpg",
+  "stap": 2,
+  "stapnaam": "Beelden maken",
+  "voortgang": 89,
+  "detail": "79 van 89 beelden",
+  "taken": [
+   "routine zonder Claude",
+   "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stem inspreken (OmniVoice)",
+   "beelden maken (ComfyUI)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "routine zonder Claude",
+   "stap": 0
+  },
+  {
+   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stap": 2
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  },
+  {
+   "naam": "beelden maken (ComfyUI)",
+   "stap": 2
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 98,
-  "geheugen_mb": 7018,
+  "bezig_procent": 3,
+  "geheugen_mb": 4869,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2673,6 +2449,42 @@
  ],
  "logboek": [
   {
+   "tijd": "2026-12-11 13:42",
+   "tekst": "londen-kerst-1843: KLAAR",
+   "fout": false,
+   "klaar": true
+  },
+  {
+   "tijd": "2026-12-11 13:42",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-13 21:00",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 14:48",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 15:48",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijk",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 22:10",
+   "tekst": "bewaker: keten gestart voor troje",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-11 22:10",
+   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
    "tijd": "2026-12-11 22:17",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
    "fout": false,
@@ -2719,52 +2531,40 @@
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
-  },
-  {
-   "tijd": "2026-12-12 11:48",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-12 12:48",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijk",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-12 22:11",
-   "tekst": "bewaker: keten gestart voor kerst-loopgraven-1914",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-12 22:11",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken voor 2026-12-20 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-12 22:18",
-   "tekst": "sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-12 22:18",
-   "tekst": "sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijke",
-   "fout": false,
-   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-12 23:05",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 15 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-12 10:25",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-12 23:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 14 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
  "opgelost": [
+  {
+   "tijd": "2026-12-10 04:29",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 04:44",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-10 04:58",
+   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
   {
    "tijd": "2026-12-10 10:52",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
@@ -2792,24 +2592,6 @@
   {
    "tijd": "2026-12-12 04:13",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-12 10:25",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-12 11:48",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-12 12:48",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijk",
    "fout": true,
    "klaar": false
   }
@@ -4694,7 +4476,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-12 21:25",
+  "bijgewerkt": "2026-12-12 23:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -4754,7 +4536,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-11"
+    "bekeken": ""
    },
    {
     "map": "kerst-loopgraven-1914",
@@ -4766,7 +4548,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-11"
+    "bekeken": ""
    },
    {
     "map": "bethlehem",
@@ -4778,7 +4560,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-11"
+    "bekeken": ""
    },
    {
     "map": "gettysburg-1863",
@@ -4818,7 +4600,7 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": "2026-12-11"
+    "bekeken": ""
    },
    {
     "map": "mary-celeste-1872",
@@ -4836,7 +4618,7 @@
       "per_dag": 1180
      }
     ],
-    "bekeken": "2026-12-11"
+    "bekeken": ""
    },
    {
     "map": "rome-44-vc",
@@ -4854,7 +4636,7 @@
       "per_dag": 1115
      }
     ],
-    "bekeken": "2026-12-11"
+    "bekeken": ""
    },
    {
     "map": "dansplaag-1518",
@@ -4862,35 +4644,35 @@
     "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
     "fouten": [],
     "let_op": [],
-    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
-    "waarom": "gebruikt bekende naam, locatie en jaar; belooft inhoud direct",
+    "voorstel": "",
+    "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-11"
+    "bekeken": ""
    }
   ],
-  "model": "niet nodig"
+  "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-12 23:12",
+  "bijgewerkt": "2026-12-12 23:37",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 8720996,
-    "week": 127340605,
+    "5uur": 8295952,
+    "week": 127570679,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sun 06-12": 38261306,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
-     "Sat 12-12": 21933286,
+     "Sat 12-12": 22291149,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504,
-     "Sat 05-12": 240402
+     "Sat 05-12": 112614
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26813,
+    "stap_kost": 26760,
     "naam": "hoofd",
     "week_reset": ""
    },
