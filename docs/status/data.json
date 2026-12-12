@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 00:03",
+ "bijgewerkt": "2026-12-13 00:33",
  "kanalen": {
   "weken": [
    {
@@ -1937,7 +1937,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "18 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "24 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1952,12 +1952,12 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 00:03)"
+   "tekst": "draait nu (2026-12-13 00:33)"
   },
   {
    "naam": "Git",
    "ok": true,
-   "tekst": "alles gepusht"
+   "tekst": "vastgelopen rebase gevonden en veilig opgelost (wijzigingen bewaard als stash)"
   },
   {
    "naam": "Video 2026-12-13 (londen-kerst-1843)",
@@ -1972,7 +1972,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:48: alles klopt"
+   "tekst": "laatste ronde 00:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1989,8 +1989,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 00:03",
-   "volgende": "2026-12-13 00:33"
+   "laatst": "2026-12-13 00:33",
+   "volgende": "2026-12-13 01:03"
   },
   "hype": {
    "aan": true,
@@ -1999,13 +1999,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-12 23:10",
-   "volgende": "2026-12-13 00:10"
+   "laatst": "2026-12-13 00:10",
+   "volgende": "2026-12-13 01:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-12 23:48",
-   "volgende": "2026-12-13 00:18"
+   "laatst": "2026-12-13 00:18",
+   "volgende": "2026-12-13 00:48"
   },
   "titels": {
    "aan": true,
@@ -2310,7 +2310,7 @@
    "totaal": 11,
    "procent": 9
   },
-  "fouten": 2,
+  "fouten": 1,
   "zelfcontrole": {
    "goed": 11,
    "totaal": 12
@@ -2357,8 +2357,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 100,
-  "geheugen_mb": 3763,
+  "bezig_procent": 63,
+  "geheugen_mb": 6800,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2445,18 +2445,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-11 13:42",
-   "tekst": "londen-kerst-1843: KLAAR",
-   "fout": false,
-   "klaar": true
-  },
-  {
-   "tijd": "2026-12-11 13:42",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-13 21:00",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-11 14:48",
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
@@ -2527,28 +2515,28 @@
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 00:30",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: 12 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 004, 012, 014, 021, 024, 027, 042, 044, 055, 062, 070",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 00:30",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 3 beelden lijken op een ander beeld (024, 044, 050), nieuwe maken",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-12 10:25",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-13 00:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 18 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-13 00:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 24 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-10 04:29",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-10 04:44",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
@@ -2587,6 +2575,12 @@
   },
   {
    "tijd": "2026-12-12 04:13",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-12 10:25",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
@@ -4472,7 +4466,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-12 23:25",
+  "bijgewerkt": "2026-12-06 13:31",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -4519,8 +4513,24 @@
     "voorstel": "",
     "waarom": "",
     "youtube": "",
-    "concurrent": [],
-    "bekeken": ""
+    "concurrent": [
+     {
+      "titel": "Weird Things Rich Victorian Women Did Every Day | History for Sleep",
+      "kanaal": "Sleepy Lost World",
+      "per_dag": 3203
+     },
+     {
+      "titel": "The Room Rented for One Year | A Cozy Victorian Sleep Story",
+      "kanaal": "Sleepy Victorian",
+      "per_dag": 1599
+     },
+     {
+      "titel": "The Stranger Who Stayed in a Yorkshire Village | Cozy Victorian Sleep Story",
+      "kanaal": "The Quiet Inn",
+      "per_dag": 1520
+     }
+    ],
+    "bekeken": "2026-12-03"
    },
    {
     "map": "troje",
@@ -4532,7 +4542,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-03"
    },
    {
     "map": "kerst-loopgraven-1914",
@@ -4544,7 +4554,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-03"
    },
    {
     "map": "bethlehem",
@@ -4556,19 +4566,19 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-03"
    },
    {
-    "map": "gettysburg-1863",
+    "map": "dansplaag-1518",
     "datum": "2026-12-27",
-    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
+    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
     "fouten": [],
     "let_op": [],
-    "voorstel": "",
-    "waarom": "",
+    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
+    "waarom": "bevat bekende naam, plaats en jaar; belooft inhoud direct",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-03"
    },
    {
     "map": "boeren-winter-1300",
@@ -4596,7 +4606,7 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": ""
+    "bekeken": "2026-12-03"
    },
    {
     "map": "mary-celeste-1872",
@@ -4614,7 +4624,7 @@
       "per_dag": 1180
      }
     ],
-    "bekeken": ""
+    "bekeken": "2026-12-03"
    },
    {
     "map": "rome-44-vc",
@@ -4632,30 +4642,18 @@
       "per_dag": 1115
      }
     ],
-    "bekeken": ""
-   },
-   {
-    "map": "dansplaag-1518",
-    "datum": "2027-01-10",
-    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-03"
    }
   ],
-  "model": "overgeslagen: kaart bezet"
+  "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 00:07",
+  "bijgewerkt": "2026-12-13 00:37",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 8068401,
-    "week": 127953267,
+    "5uur": 7573745,
+    "week": 128312340,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sun 06-12": 38261306,
@@ -4663,11 +4661,12 @@
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
      "Wed 09-12": 9934758,
+     "Sun 13-12": 359073,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26745,
+    "stap_kost": 26820,
     "naam": "hoofd",
     "week_reset": ""
    },
