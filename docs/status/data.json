@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12 04:33",
+ "bijgewerkt": "2026-12-12 05:03",
  "kanalen": {
   "weken": [
    {
@@ -2163,7 +2163,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-12 04:33)"
+   "tekst": "draait nu (2026-12-12 05:03)"
   },
   {
    "naam": "Git",
@@ -2183,7 +2183,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:18: alles klopt"
+   "tekst": "laatste ronde 04:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2200,8 +2200,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-12 04:33",
-   "volgende": "2026-12-12 05:03"
+   "laatst": "2026-12-12 05:03",
+   "volgende": "2026-12-12 05:33"
   },
   "hype": {
    "aan": true,
@@ -2215,8 +2215,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-12 04:18",
-   "volgende": "2026-12-12 04:48"
+   "laatst": "2026-12-12 04:48",
+   "volgende": "2026-12-12 05:18"
   },
   "titels": {
    "aan": true,
@@ -2264,7 +2264,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 93,
+    "views": 98,
     "verwerkt": "processed"
    },
    {
@@ -2490,7 +2490,7 @@
     "id": "7v6ibNyBaRw",
     "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
     "duur": "2:07:05",
-    "views": 183,
+    "views": 178,
     "uren": 13
    },
    {
@@ -2549,8 +2549,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "muziek maken (Audio Engine W3)",
-   "stem inspreken (OmniVoice)",
+   "beelden en geluid samenvoegen",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2565,12 +2564,8 @@
    "stap": 4
   },
   {
-   "naam": "muziek maken (Audio Engine W3)",
+   "naam": "beelden en geluid samenvoegen",
    "stap": 4
-  },
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
@@ -2752,7 +2747,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-12 04:33",
+   "tijd": "2026-12-12 05:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 21 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
@@ -4865,7 +4860,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-12 04:34",
+  "bijgewerkt": "2026-12-12 05:04",
   "accounts": [
    {
     "account": "hoofd",
