@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12 12:03",
+ "bijgewerkt": "2026-12-12 12:33",
  "kanalen": {
   "weken": [
    {
@@ -90,7 +90,16 @@
      },
      {
       "datum": "2026-12-12",
-      "items": []
+      "items": [
+       {
+        "kanaal": "Market Doodle",
+        "datum": "2026-12-12",
+        "tijd": "17:00",
+        "titel": "16 What If Scenarios That Would Change Your Life",
+        "stand": "gepland",
+        "youtube": "kRq_1UpvVco"
+       }
+      ]
      },
      {
       "datum": "2026-12-13",
@@ -2244,7 +2253,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "19 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "18 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2259,7 +2268,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-12 12:03)"
+   "tekst": "draait nu (2026-12-12 12:33)"
   },
   {
    "naam": "Git",
@@ -2279,7 +2288,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 11:48: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 12:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2296,8 +2305,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-12 12:03",
-   "volgende": "2026-12-12 12:33"
+   "laatst": "2026-12-12 12:33",
+   "volgende": "2026-12-12 13:03"
   },
   "hype": {
    "aan": true,
@@ -2306,13 +2315,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-12 11:10",
-   "volgende": "2026-12-12 12:10"
+   "laatst": "2026-12-12 12:10",
+   "volgende": "2026-12-12 13:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-12 11:48",
-   "volgende": "2026-12-12 12:18"
+   "laatst": "2026-12-12 12:18",
+   "volgende": "2026-12-12 12:48"
   },
   "titels": {
    "aan": true,
@@ -2647,8 +2656,8 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 27,
-  "geheugen_mb": 753,
+  "bezig_procent": 9,
+  "geheugen_mb": 913,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2827,13 +2836,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-12 12:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 19 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-12 12:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 18 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-12 12:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 11:48: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-12 12:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 12:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4945,25 +4954,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-12 12:03",
+  "bijgewerkt": "2026-12-12 12:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 0,
-    "week": 132206192,
+    "5uur": 3174952,
+    "week": 134022985,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sat 05-12": 27039275,
+     "Sat 05-12": 25681117,
      "Sun 06-12": 38261306,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Wed 09-12": 9934758,
-     "Tue 08-12": 8092504,
-     "Sat 12-12": 0
+     "Sat 12-12": 3174952,
+     "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 0,
+    "stap_kost": 19843,
     "naam": "hoofd",
     "week_reset": ""
    },
