@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12 09:03",
+ "bijgewerkt": "2026-12-12 09:33",
  "kanalen": {
   "weken": [
    {
@@ -2250,7 +2250,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "20 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "23 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -2265,7 +2265,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-12 09:03)"
+   "tekst": "draait nu (2026-12-12 09:33)"
   },
   {
    "naam": "Git",
@@ -2285,7 +2285,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 08:48: alles klopt"
+   "tekst": "laatste ronde 09:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2302,8 +2302,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-12 09:03",
-   "volgende": "2026-12-12 09:33"
+   "laatst": "2026-12-12 09:33",
+   "volgende": "2026-12-12 10:03"
   },
   "hype": {
    "aan": true,
@@ -2312,18 +2312,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-12 08:10",
-   "volgende": "2026-12-12 09:10"
+   "laatst": "2026-12-12 09:10",
+   "volgende": "2026-12-12 10:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-12 08:48",
-   "volgende": "2026-12-12 09:18"
+   "laatst": "2026-12-12 09:18",
+   "volgende": "2026-12-12 09:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-12 07:25",
-   "volgende": "2026-12-12 09:25"
+   "laatst": "2026-12-12 09:25",
+   "volgende": "2026-12-12 11:25"
   }
  },
  "kanaal": {
@@ -2651,7 +2651,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beweging en hoofdstuktitels",
+   "16mm-look",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2666,7 +2666,7 @@
    "stap": 4
   },
   {
-   "naam": "beweging en hoofdstuktitels",
+   "naam": "16mm-look",
    "stap": 4
   },
   {
@@ -2676,7 +2676,7 @@
  ],
  "videokaart": {
   "bezig_procent": 27,
-  "geheugen_mb": 718,
+  "geheugen_mb": 721,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2849,8 +2849,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-12 09:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 20 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-12 09:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 23 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -4422,10 +4422,10 @@
     true,
     true,
     true,
-    false,
+    true,
     false
    ],
-   "gereed": 60,
+   "gereed": 80,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -4784,7 +4784,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-12 08:30",
+  "bijgewerkt": "2026-12-12 09:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -4962,15 +4962,15 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-12 09:03",
+  "bijgewerkt": "2026-12-12 09:35",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 147462607,
+    "week": 147351455,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sat 05-12": 42295691,
+     "Sat 05-12": 42184539,
      "Sun 06-12": 38261306,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
