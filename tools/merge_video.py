@@ -186,7 +186,7 @@ def maak_geluid(woord, samen, duur, n_niv, uit):
 # ---------- beeld renderen ----------
 def render(map_, keyframes, samen, n_niv, wav, uit):
     bg = decor()
-    sprites = {k: sprite(map_ / "afbeeldingen" / f"k{k}.png", straal(k)) for k in range(n_niv)}
+    sprites = {k: sprite(map_ / "afbeeldingen" / f"k{k}.png", straal(k) * (1.18 if k == n_niv - 1 else 1)) for k in range(n_niv)}   # finale iets groter
     flitsen = [(int(t * FPS), niv, x, y) for t, niv, x, y in samen]
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", str(wav), "-c:v", "libx264", "-preset", "medium", "-crf", "19",
