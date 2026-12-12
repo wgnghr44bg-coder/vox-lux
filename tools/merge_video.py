@@ -21,6 +21,7 @@ R0, GROEI = 27, 1.355              # straal kleinste object, groei per stap
 ZWAARTE = 2600                     # zwaartekracht (lager = rustiger vallen)
 EINDE = 2.6                        # seconden na het grootste object
 STEM_TRAAG = 1.2                   # per stap zoveel trager/dieper (1.115 = mild)
+STEM_START = 0.7                   # snelheid van het woord bij de eerste stap (voorbeeld: al lang, 1+ s)
 SPAWNS = []                        # tijden waarop een object uit de buis valt (voor de wachtrij)
 MAGNEET, MAGNEET_BEREIK = 0.0, 3.0  # aantrekking tussen gelijke objecten (deel van de zwaartekracht)
 
@@ -162,7 +163,7 @@ def maak_geluid(woord, samen, duur, n_niv, uit):
     w, _ = sf.read(str(tmp))
     versies = {}
     for niv in range(1, n_niv):
-        snel = 1.0 / (STEM_TRAAG ** (niv - 1))            # langzamer + dieper (zoals een bandje dat vertraagt)
+        snel = STEM_START / (STEM_TRAAG ** (niv - 1))     # langzamer + dieper (zoals een bandje dat vertraagt)
         bas = 2 + 2.6 * niv                                # zwaarder
         luid = -8 + 1.3 * niv                              # harder
         p = uit.parent / f"_v{niv}.wav"
@@ -177,22 +178,19 @@ def maak_geluid(woord, samen, duur, n_niv, uit):
                     f"asetrate={int(sr/1.115**(n_niv))},aresample={sr},bass=g={4+1.6*n_niv:.1f}:f=140,volume={-5+0.9*n_niv:.1f}dB",
                     str(p)], check=True)
     vfin, _ = sf.read(str(p))
-    # Elke samensmelting start het woord precies op het beeldje van de flits, in de versie van het nieuwe
-    # object (grotere stap = trager, dieper, zwaarder). Het woord herhaalt tot de volgende samensmelting,
-    # die het hard afkapt: zo klinkt de stem door (voorbeeld: 8% stilte) maar verandert hij bij elke samensmelting.
+    # Zoals het voorbeeld (eigenaar-mp3 onder de flitsen gelegd, 12 dec): elke samensmelting knipt het geluid
+    # hard af en start het woord opnieuw, precies op de flits. Het woord klinkt één keer (lang: 1-3+ s);
+    # komt er geen nieuwe samensmelting, dan klinkt het uit en is het stil.
     mix = np.zeros(int((duur + 3) * sr)); n_tot = len(mix)
     gebeurt = sorted(samen)
     for k, (t, niv, _, _) in enumerate(gebeurt):
         i = int(round(t * FPS)) * sr // FPS
         j = int(round(gebeurt[k + 1][0] * FPS)) * sr // FPS if k + 1 < len(gebeurt) else n_tot
-        v = versies[niv]; pos = i
-        while pos < j:
-            n = min(len(v), j - pos)
-            stuk = v[:n].copy()
-            if n < len(v): stuk[-min(256, n):] *= np.linspace(1, 0, min(256, n))
-            mix[pos:pos + n] = stuk
-            pos += n + int(0.06 * sr)
-            if k + 1 == len(gebeurt): break                 # finale: één keer, helemaal uit
+        v = versies[niv]; n = min(len(v), j - i, n_tot - i)
+        if n <= 0: continue
+        stuk = v[:n].copy()
+        if n < len(v): stuk[-min(128, n):] *= np.linspace(1, 0, min(128, n))
+        mix[i:i + n] = stuk
     mix = mix[: int(duur * sr)]
     mix /= max(1e-6, np.abs(mix).max()) / 0.9
     sf.write(str(uit), mix, sr)
@@ -264,13 +262,13 @@ def main():
     ap.add_argument("--spawn", type=float, default=5.4); ap.add_argument("--test", action="store_true")
     ap.add_argument("--stappen", help="welke plaatjes, bv. 0,1,2,3,4,5,7,8 (standaard alle)")
     ap.add_argument("--r0", type=float, default=27); ap.add_argument("--groei", type=float, default=1.355)
-    ap.add_argument("--stemtraag", type=float, default=1.2); ap.add_argument("--einde", type=float, default=2.6)
+    ap.add_argument("--stemtraag", type=float, default=1.2); ap.add_argument("--stemstart", type=float, default=0.7); ap.add_argument("--einde", type=float, default=2.6)
     ap.add_argument("--zwaarte", type=float, default=2600); ap.add_argument("--magneet", type=float, default=0.0)
     a = ap.parse_args()
     global R0, GROEI, ZWAARTE, STAPPEN, MAGNEET
     R0, GROEI, ZWAARTE, MAGNEET = a.r0, a.groei, a.zwaarte, a.magneet
-    global STEM_TRAAG, EINDE
-    STEM_TRAAG, EINDE = a.stemtraag, a.einde
+    global STEM_TRAAG, EINDE, STEM_START
+    STEM_TRAAG, EINDE, STEM_START = a.stemtraag, a.einde, a.stemstart
     map_ = Path(a.map)
     STAPPEN = [int(x) for x in a.stappen.split(",")] if a.stappen else sorted(int(f.stem[1:]) for f in (map_ / "afbeeldingen").glob("k*.png"))
     n_niv = len(STAPPEN)
