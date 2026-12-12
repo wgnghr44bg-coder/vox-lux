@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12 02:03",
+ "bijgewerkt": "2026-12-12 02:33",
  "kanalen": {
   "weken": [
    {
@@ -2163,7 +2163,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-12 02:03)"
+   "tekst": "draait nu (2026-12-12 02:33)"
   },
   {
    "naam": "Git",
@@ -2183,7 +2183,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 01:48: alles klopt"
+   "tekst": "laatste ronde 02:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2200,8 +2200,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-12 02:03",
-   "volgende": "2026-12-12 02:33"
+   "laatst": "2026-12-12 02:33",
+   "volgende": "2026-12-12 03:03"
   },
   "hype": {
    "aan": true,
@@ -2210,13 +2210,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-12 01:10",
-   "volgende": "2026-12-12 02:10"
+   "laatst": "2026-12-12 02:10",
+   "volgende": "2026-12-12 03:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-12 01:48",
-   "volgende": "2026-12-12 02:18"
+   "laatst": "2026-12-12 02:18",
+   "volgende": "2026-12-12 02:48"
   },
   "titels": {
    "aan": true,
@@ -2230,7 +2230,7 @@
   "views_totaal": 4941,
   "video_aantal": 21,
   "week": {
-   "views": 266,
+   "views": 260,
    "uren": 26,
    "abonnees": 0
   },
@@ -2264,7 +2264,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 79,
+    "views": 93,
     "verwerkt": "processed"
    },
    {
@@ -2449,7 +2449,7 @@
    },
    {
     "dag": "2026-12-07",
-    "views": 106,
+    "views": 100,
     "abonnees": 0
    },
    {
@@ -2464,7 +2464,7 @@
    }
   ],
   "maand": {
-   "views": 2174,
+   "views": 2168,
    "uren": 413,
    "abonnees": 10
   },
@@ -2474,7 +2474,7 @@
    "abonnees": 10
   },
   "jaar": {
-   "views": 5575,
+   "views": 5569,
    "uren": 1040,
    "abonnees": 27
   },
@@ -2747,7 +2747,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-12 02:03",
+   "tijd": "2026-12-12 02:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 28 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
@@ -4860,7 +4860,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-12 02:03",
+  "bijgewerkt": "2026-12-12 02:34",
   "accounts": [
    {
     "account": "hoofd",
