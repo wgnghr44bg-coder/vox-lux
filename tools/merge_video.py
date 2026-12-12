@@ -167,34 +167,31 @@ def maak_geluid(woord, samen, duur, n_niv, uit):
         p = uit.parent / f"_v{niv}.wav"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-af",
                         f"asetrate={int(sr*snel)},aresample={sr},bass=g={bas:.1f}:f=160,volume={luid:.1f}dB", str(p)], check=True)
-        versies[niv], _ = sf.read(str(p))
+        v_, _ = sf.read(str(p))
+        start = max(0, int(np.argmax(np.abs(v_) > 0.05 * np.abs(v_).max())) - int(0.004 * sr))
+        versies[niv] = v_[start:]                         # stilte vooraan weg: geluid valt precies op de flits
     # extra trage versie voor de finale
     p = uit.parent / "_vfin.wav"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-af",
                     f"asetrate={int(sr/1.115**(n_niv))},aresample={sr},bass=g={4+1.6*n_niv:.1f}:f=140,volume={-5+0.9*n_niv:.1f}dB",
                     str(p)], check=True)
     vfin, _ = sf.read(str(p))
-    # Zoals in het voorbeeld: de stem loopt bijna doorlopend. Hij herhaalt het woord in de versie van het
-    # grootste object dat er nu is; elke samensmelting tot (bijna) die grootte kapt hem hard af en begint opnieuw.
-    mix = np.zeros(int((duur + 2) * sr)); n_tot = len(mix)
-    gebeurt = sorted(samen); gi = 0; maxniv = 0
-    i, pauze = int(0.4 * sr), int(0.05 * sr)
-    finale_t = next((t for t, niv, _, _ in gebeurt if niv == n_niv - 1), None)
-    while i < n_tot:
-        t = i / sr
-        while gi < len(gebeurt) and gebeurt[gi][0] <= t + 1e-3:
-            maxniv = max(maxniv, gebeurt[gi][1]); gi += 1
-        if maxniv == 0: i = int(math.ceil(gebeurt[0][0] * sr)) + 1 if gebeurt else n_tot; continue
-        v = vfin if (finale_t is not None and t > finale_t + 0.05 and maxniv == n_niv - 1 and t > finale_t + len(versies[maxniv]) / sr) else versies[maxniv]
-        n = min(len(v), n_tot - i)
-        # afkappen bij de volgende samensmelting die groot genoeg is
-        for t2, niv2, _, _ in gebeurt[gi:]:
-            j = int(t2 * sr)
-            if j >= i + n: break
-            if niv2 >= maxniv and j > i + int(0.5 * sr): n = j - i; break      # alleen een nieuwe grootste kapt af
-        mix[i:i + n] = v[:n] * np.linspace(1, 1, n)
-        if n < len(v): mix[i + n - 64:i + n] *= np.linspace(1, 0, 64)      # klikvrij afkappen
-        i += n + (pauze if n == len(v) else 0)
+    # Alleen geluid op het moment van samensmelten (eigenaar 12 dec): elke samensmelting speelt het woord
+    # in de versie van het nieuwe object, precies op het beeldje waarop het ontstaat. Komt er een nieuwe
+    # samensmelting terwijl het vorige woord nog klinkt, dan kapt die het vorige af (klikvrij).
+    mix = np.zeros(int((duur + 3) * sr))
+    gebeurt = sorted(samen)
+    for k, (t, niv, _, _) in enumerate(gebeurt):
+        i = int(round(t * FPS)) * sr // FPS                 # precies op het beeldje van de flits
+        v = versies[niv]
+        n = len(v)
+        if k + 1 < len(gebeurt):
+            j = int(round(gebeurt[k + 1][0] * FPS)) * sr // FPS
+            n = min(n, max(j - i, 0))
+        if n <= 0: continue
+        stuk = v[:n].copy()
+        if n < len(v): stuk[-min(256, n):] *= np.linspace(1, 0, min(256, n))
+        mix[i:i + n] = stuk
     mix = mix[: int(duur * sr)]
     mix /= max(1e-6, np.abs(mix).max()) / 0.9
     sf.write(str(uit), mix, sr)
