@@ -801,3 +801,13 @@ ValueError: empty separator)
 - 2026-12-11 22:18 sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
 - 2026-12-11 22:18 sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)
 - 2026-12-12 04:13 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
+- 2026-12-12 04:14 bewaker: keten gestart voor troje
+- 2026-12-12 04:14 routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)
+- 2026-12-12 04:21 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
+
+- 2026-12-12 Doodle-hype: What If You Became Natsuki Subaru? (138501 views/uur)
+
+- 2026-12-12 Doodle-hype: What If You Grew Up in 100x Gravity? (87708 views/uur)
+
+- 2026-12-12 Doodle-hype: What If You Built A Fox With Nine Tails!? 😳🦊 (68929 views/uur)
+- 2026-12-12 10:25 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
