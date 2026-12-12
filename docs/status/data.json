@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12 17:33",
+ "bijgewerkt": "2026-12-12 18:03",
  "kanalen": {
   "weken": [
    {
@@ -2210,7 +2210,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-12 17:33)"
+   "tekst": "draait nu (2026-12-12 18:03)"
   },
   {
    "naam": "Git",
@@ -2230,7 +2230,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 17:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 17:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2247,8 +2247,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-12 17:33",
-   "volgende": "2026-12-12 18:03"
+   "laatst": "2026-12-12 18:03",
+   "volgende": "2026-12-12 18:33"
   },
   "hype": {
    "aan": true,
@@ -2262,8 +2262,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-12 17:18",
-   "volgende": "2026-12-12 17:48"
+   "laatst": "2026-12-12 17:48",
+   "volgende": "2026-12-12 18:18"
   },
   "titels": {
    "aan": true,
@@ -2274,7 +2274,7 @@
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 28,
-  "views_totaal": 4989,
+  "views_totaal": 5067,
   "video_aantal": 21,
   "week": {
    "views": 260,
@@ -2778,13 +2778,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-12 17:33",
+   "tijd": "2026-12-12 18:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 13 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-12 17:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 17:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-12 18:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 17:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4896,25 +4896,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-12 17:34",
+  "bijgewerkt": "2026-12-12 18:03",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 9913072,
-    "week": 132488429,
+    "5uur": 9755316,
+    "week": 132506572,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sun 06-12": 38261306,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
-     "Sat 05-12": 14233489,
-     "Sat 12-12": 13088023,
+     "Sat 05-12": 14127366,
+     "Sat 12-12": 13212290,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27267,
+    "stap_kost": 27186,
     "naam": "hoofd",
     "week_reset": ""
    },
