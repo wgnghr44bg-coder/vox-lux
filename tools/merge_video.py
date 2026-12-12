@@ -18,6 +18,10 @@ W, H, FPS = 1080, 1920, 30
 CX, CY, R = 540, 1080, 480          # cirkel
 BUIS = 46                          # halve breedte van de buis
 R0, GROEI = 27, 1.355              # straal kleinste object, groei per stap
+ZWAARTE = 2600                     # zwaartekracht (lager = rustiger vallen)
+EINDE = 2.6                        # seconden na het grootste object
+SPAWNS = []                        # tijden waarop een object uit de buis valt (voor de wachtrij)
+MAGNEET, MAGNEET_BEREIK = 0.0, 3.0  # aantrekking tussen gelijke objecten (deel van de zwaartekracht)
 
 
 def straal(k): return R0 * GROEI ** k
@@ -66,7 +70,7 @@ def decor():
 
 # ---------- simulatie ----------
 def bouw_ruimte():
-    sp = pymunk.Space(); sp.gravity = (0, 2600); sp.damping = 0.92
+    sp = pymunk.Space(); sp.gravity = (0, ZWAARTE); sp.damping = 0.92
     open_hoek = math.asin(BUIS / R)
     pts = []
     for i in range(181):
@@ -108,10 +112,23 @@ def simuleer(n_niv, sec, seed=7, spawn_ps=5.4):
     for f in range(int(sec * FPS)):
         if finale is None and t >= volgende:
             # alleen laten vallen als de buis-ingang vrij is
-            vrij = all(not (abs(s.body.position.x - CX) < BUIS and s.body.position.y < 60) for s in bollen)
+            ytop = CY - math.sqrt(R * R - BUIS * BUIS)
+            vrij = all(not (abs(s.body.position.x - CX) < BUIS and s.body.position.y < ytop + straal(0) * 1.3) for s in bollen)
             if vrij:
-                maak(0, CX + random.uniform(-6, 6), -40, (0, 900))
+                maak(0, CX + random.uniform(-8, 8), ytop - straal(0) - 2, (random.uniform(-260, 260), 0.2 * ZWAARTE))
+                SPAWNS.append(t)
                 volgende = t + 1 / spawn_ps
+        # zachte 'magneet' tussen dezelfde objecten, zodat ze elkaar vinden (minder losse restjes)
+        lijst = list(bollen.items())
+        for ia in range(len(lijst)):
+            sa, na = lijst[ia]
+            for ib in range(ia + 1, len(lijst)):
+                sb, nb = lijst[ib]
+                if na != nb or na >= n_niv - 1: continue
+                d = sb.body.position - sa.body.position; afst = d.length
+                if 1 < afst < MAGNEET_BEREIK * straal(na) * 2:
+                    kr = d / afst * MAGNEET * sa.body.mass * ZWAARTE
+                    sa.body.apply_force_at_local_point(tuple(kr)); sb.body.apply_force_at_local_point(tuple(-kr))
         for _ in range(sub):
             sp.step(dt / sub)
             gedaan = set()
@@ -126,13 +143,13 @@ def simuleer(n_niv, sec, seed=7, spawn_ps=5.4):
                 dx, dy = x - CX, y - CY; dist = math.hypot(dx, dy); rr = straal(niv)
                 if y > CY - R + 10 and dist + rr > R - 4:
                     k = (R - 4 - rr) / max(dist, 1); x, y = CX + dx * k, CY + dy * k
-                maak(niv, x, y, v)
+                maak(niv, x, y, (v[0] + random.uniform(-90, 90), v[1]))   # klein zetje: geen rechte toren
                 samen.append((t, niv, x, y))
                 if niv == n_niv - 1 and finale is None: finale = t
             te_mergen.clear()
         t += dt
         keyframes.append([(s.body.position.x, s.body.position.y, bollen[s]) for s in bollen])
-        if finale is not None and t > finale + 4.5: break
+        if finale is not None and t > finale + EINDE: break
     return keyframes, samen, finale
 
 
@@ -174,7 +191,7 @@ def maak_geluid(woord, samen, duur, n_niv, uit):
         for t2, niv2, _, _ in gebeurt[gi:]:
             j = int(t2 * sr)
             if j >= i + n: break
-            if niv2 >= max(maxniv - 1, 1) and j > i + int(0.18 * sr): n = j - i; break
+            if niv2 >= maxniv and j > i + int(0.5 * sr): n = j - i; break      # alleen een nieuwe grootste kapt af
         mix[i:i + n] = v[:n] * np.linspace(1, 1, n)
         if n < len(v): mix[i + n - 64:i + n] *= np.linspace(1, 0, 64)      # klikvrij afkappen
         i += n + (pauze if n == len(v) else 0)
@@ -186,7 +203,7 @@ def maak_geluid(woord, samen, duur, n_niv, uit):
 # ---------- beeld renderen ----------
 def render(map_, keyframes, samen, n_niv, wav, uit):
     bg = decor()
-    sprites = {k: sprite(map_ / "afbeeldingen" / f"k{k}.png", straal(k) * (1.18 if k == n_niv - 1 else 1)) for k in range(n_niv)}   # finale iets groter
+    sprites = {k: sprite(map_ / "afbeeldingen" / f"k{STAPPEN[k]}.png", straal(k) * (1.18 if k == n_niv - 1 else 1)) for k in range(n_niv)}   # finale iets groter
     flitsen = [(int(t * FPS), niv, x, y) for t, niv, x, y in samen]
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", str(wav), "-c:v", "libx264", "-preset", "medium", "-crf", "19",
@@ -196,16 +213,35 @@ def render(map_, keyframes, samen, n_niv, wav, uit):
     for f, objs in enumerate(keyframes):
         im = bg.copy()
         laag = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(laag)
+        voor = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dv = ImageDraw.Draw(voor)
         for f0, niv, x, y in flitsen:
             age = f - f0
-            if 0 <= age < 10:
-                r = straal(niv) * (1 + age * 0.09); a = int(200 * (1 - age / 10))
-                d.ellipse((x - r, y - r, x + r, y + r), outline=(255, 255, 255, a), width=5)
-                d.ellipse((x - r * .6, y - r * .6, x + r * .6, y + r * .6), fill=(255, 240, 200, a // 3))
-        gloed = laag.filter(ImageFilter.GaussianBlur(10))
+            if 0 <= age < 18:
+                k = age / 18; r = straal(niv) * (1 + k * 0.9); a = int(255 * (1 - k) ** 1.5)
+                # felle gloedbol achter het nieuwe object
+                d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 235, 190, a // 2))
+                d.ellipse((x - r * 1.15, y - r * 1.15, x + r * 1.15, y + r * 1.15), outline=(255, 255, 255, a), width=6)
+                rnd = random.Random(f0 * 131 + niv)
+                for _ in range(14):                       # sterretjes die naar buiten vliegen
+                    hoek = rnd.uniform(0, 2 * math.pi); afst = straal(niv) * (0.8 + k * rnd.uniform(1.0, 2.2))
+                    sx, sy = x + math.cos(hoek) * afst, y + math.sin(hoek) * afst; sr_ = 3 + 4 * (1 - k)
+                    dv.ellipse((sx - sr_, sy - sr_, sx + sr_, sy + sr_), fill=(255, 250, 220, a))
+        # wachtrij in de buis: konijntjes die op hun beurt wachten en mee zakken
+        ytop = CY - math.sqrt(R * R - BUIS * BUIS); t = f / FPS
+        nxt = next((x for x in SPAWNS if x > t), None)
+        if nxt is not None:
+            prv = max([x for x in SPAWNS if x <= t], default=0.0)
+            vooruit = 1 - (nxt - t) / max(nxt - prv, 1e-3)
+            s0 = sprites[0]; tussen = straal(0) * 2.25
+            for q in range(14):
+                qy = ytop - straal(0) - 2 - (q + 1) * tussen + vooruit * tussen
+                if qy < -s0.height: break
+                im.paste(s0, (int(CX - s0.width / 2), int(qy - s0.height / 2)), s0)
+        gloed = laag.filter(ImageFilter.GaussianBlur(18))
+        im.paste(gloed, (0, 0), gloed)
         for x, y, niv in sorted(objs, key=lambda o: o[2]):
             s = sprites[niv]; im.paste(s, (int(x - s.width / 2), int(y - s.height / 2)), s)
-        im.paste(gloed, (0, 0), gloed); im.paste(laag, (0, 0), laag)
+        vg = voor.filter(ImageFilter.GaussianBlur(2)); im.paste(vg, (0, 0), vg); im.paste(voor, (0, 0), voor)
         ff.stdin.write(im.tobytes())
     ff.stdin.close(); ff.wait()
 
@@ -215,8 +251,15 @@ def main():
     ap.add_argument("map"); ap.add_argument("--woord", required=True)
     ap.add_argument("--sec", type=float, default=62); ap.add_argument("--seed", type=int, default=7)
     ap.add_argument("--spawn", type=float, default=5.4); ap.add_argument("--test", action="store_true")
+    ap.add_argument("--stappen", help="welke plaatjes, bv. 0,1,2,3,4,5,7,8 (standaard alle)")
+    ap.add_argument("--r0", type=float, default=27); ap.add_argument("--groei", type=float, default=1.355)
+    ap.add_argument("--zwaarte", type=float, default=2600); ap.add_argument("--magneet", type=float, default=0.0)
     a = ap.parse_args()
-    map_ = Path(a.map); n_niv = len(list((map_ / "afbeeldingen").glob("k*.png")))
+    global R0, GROEI, ZWAARTE, STAPPEN, MAGNEET
+    R0, GROEI, ZWAARTE, MAGNEET = a.r0, a.groei, a.zwaarte, a.magneet
+    map_ = Path(a.map)
+    STAPPEN = [int(x) for x in a.stappen.split(",")] if a.stappen else sorted(int(f.stem[1:]) for f in (map_ / "afbeeldingen").glob("k*.png"))
+    n_niv = len(STAPPEN)
     kf, samen, finale = simuleer(n_niv, a.sec, a.seed, a.spawn)
     per = {}
     for t, niv, _, _ in samen: per.setdefault(niv, t)
