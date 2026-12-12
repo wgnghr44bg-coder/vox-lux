@@ -27,6 +27,7 @@ def run(*a): subprocess.run(["ffmpeg", "-y", "-v", "error", *a], check=True, cwd
 def duur(f): return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)]))
 ENC = ["-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
 (M / "seg").mkdir(exist_ok=True)
+import shutil; shutil.copy("C:/Windows/Fonts/impact.ttf", M / "font.ttf")  # niet in git (Windows-lettertype)
 # titelkaart: wazig beeld uit de best bekeken short + tekst
 run("-ss", "6", "-i", str(D / "short-respawn/short-respawn.mp4"), "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", str(TITEL_S),
     "-filter_complex",
