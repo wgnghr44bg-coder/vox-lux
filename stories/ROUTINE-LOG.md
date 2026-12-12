@@ -793,3 +793,11 @@ ValueError: empty separator)
 - 2026-12-11 13:31 londen-kerst-1843: geüpload https://youtu.be/jv5G8BiIx4s (privé, publiek 2026-12-13T20:00:00Z), kanaal Sleep Archives gecontroleerd
 - 2026-12-11 13:42 londen-kerst-1843: KLAAR
 - 2026-12-11 13:42 routine-lokaal: londen-kerst-1843: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-13 21:00
+- 2026-12-11 14:48 sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
+- 2026-12-11 15:48 sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-11 22:10 bewaker: keten gestart voor troje
+- 2026-12-11 22:10 routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)
+- 2026-12-11 22:17 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
+- 2026-12-11 22:18 sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten
+- 2026-12-11 22:18 sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-12 04:13 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
