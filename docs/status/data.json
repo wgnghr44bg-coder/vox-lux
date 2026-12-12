@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12 23:33",
+ "bijgewerkt": "2026-12-13 00:03",
  "kanalen": {
   "weken": [
    {
@@ -109,7 +109,7 @@
         "datum": "2026-12-13",
         "tijd": "21:00",
         "titel": "A Quiet Christmas Eve in Victorian London, 1843",
-        "stand": "gepland",
+        "stand": "online",
         "youtube": "jv5G8BiIx4s"
        }
       ]
@@ -1655,13 +1655,19 @@
    {
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
-    "detail": "Beelden maken · 89%",
+    "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
     "wanneer": "na Kerst",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
+    "detail": "keten maakt de video voor do 17-12 21:00"
+   },
+   {
+    "wanneer": "na Troje",
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
     "detail": "keten maakt de video voor do 24-12 21:00"
@@ -1669,19 +1675,11 @@
   ],
   "publicaties": [
    {
-    "datum": "2026-12-12",
-    "dag": "za",
-    "titel": "—",
-    "map": "",
-    "stand": "geen video (te weinig tijd om er nog een te maken)",
-    "kleur": "zacht"
-   },
-   {
     "datum": "2026-12-13",
     "dag": "zo",
     "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
     "map": "londen-kerst-1843",
-    "stand": "staat klaar op YouTube",
+    "stand": "online",
     "kleur": "goed"
    },
    {
@@ -1746,6 +1744,14 @@
     "titel": "—",
     "map": "",
     "stand": "vrije plek: de routine kiest een onderwerp",
+    "kleur": "zacht"
+   },
+   {
+    "datum": "2027-01-03",
+    "dag": "zo",
+    "titel": "Life Aboard the Mary Celeste, November 1872 | History for Sleep",
+    "map": "mary-celeste-1872",
+    "stand": "script klaar, video volgt",
     "kleur": "zacht"
    }
   ],
@@ -1931,7 +1937,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "14 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "18 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1946,12 +1952,12 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-12 23:33)"
+   "tekst": "draait nu (2026-12-13 00:03)"
   },
   {
    "naam": "Git",
    "ok": true,
-   "tekst": "vastgelopen rebase gevonden en veilig opgelost (wijzigingen bewaard als stash)"
+   "tekst": "alles gepusht"
   },
   {
    "naam": "Video 2026-12-13 (londen-kerst-1843)",
@@ -1966,7 +1972,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:18: alles klopt"
+   "tekst": "laatste ronde 23:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1983,8 +1989,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-12 23:33",
-   "volgende": "2026-12-13 00:03"
+   "laatst": "2026-12-13 00:03",
+   "volgende": "2026-12-13 00:33"
   },
   "hype": {
    "aan": true,
@@ -1998,8 +2004,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-12 23:18",
-   "volgende": "2026-12-12 23:48"
+   "laatst": "2026-12-12 23:48",
+   "volgende": "2026-12-13 00:18"
   },
   "titels": {
    "aan": true,
@@ -2013,13 +2019,13 @@
   "views_totaal": 5067,
   "video_aantal": 21,
   "week": {
-   "views": 303,
-   "uren": 43,
+   "views": 286,
+   "uren": 41,
    "abonnees": 1
   },
   "vorige_week": {
-   "views": 619,
-   "uren": 132,
+   "views": 539,
+   "uren": 114,
    "abonnees": 2
   },
   "recent": [
@@ -2115,11 +2121,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-14",
-    "views": 88,
-    "abonnees": 0
-   },
    {
     "dag": "2026-11-15",
     "views": 68,
@@ -2252,14 +2253,14 @@
    }
   ],
   "maand": {
-   "views": 2211,
-   "uren": 430,
+   "views": 2123,
+   "uren": 411,
    "abonnees": 11
   },
   "vorige_maand": {
-   "views": 2412,
-   "uren": 575,
-   "abonnees": 10
+   "views": 2466,
+   "uren": 583,
+   "abonnees": 9
   },
   "jaar": {
    "views": 5612,
@@ -2271,8 +2272,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1385,
-    "uren": 249
+    "views": 1324,
+    "uren": 240
    },
    {
     "id": "7v6ibNyBaRw",
@@ -2296,10 +2297,10 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 14.7,
+   "tempo_uren_per_dag": 14.2,
    "tempo_abonnees_per_dag": 0.39,
-   "datum_uren": "2027-07-01",
-   "datum_abonnees": "2033-09-21"
+   "datum_uren": "2027-07-08",
+   "datum_abonnees": "2033-09-22"
   }
  },
  "kpi": {
@@ -2332,13 +2333,12 @@
   "thumb": "thumbs/kerst-loopgraven-1914.jpg",
   "stap": 2,
   "stapnaam": "Beelden maken",
-  "voortgang": 89,
-  "detail": "79 van 89 beelden",
+  "voortgang": 99,
+  "detail": "89 van 89 beelden",
   "taken": [
    "routine zonder Claude",
    "beeldcontrole (Qwen2.5-VL + CLIP)",
-   "stem inspreken (OmniVoice)",
-   "beelden maken (ComfyUI)"
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2354,15 +2354,11 @@
   {
    "naam": "stem inspreken (OmniVoice)",
    "stap": -1
-  },
-  {
-   "naam": "beelden maken (ComfyUI)",
-   "stap": 2
   }
  ],
  "videokaart": {
-  "bezig_procent": 3,
-  "geheugen_mb": 4869,
+  "bezig_procent": 100,
+  "geheugen_mb": 3763,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2405,16 +2401,10 @@
  "gpu_slot": false,
  "week": [
   {
-   "datum": "2026-12-12",
-   "plek": true,
-   "video": "",
-   "soort": "vrij"
-  },
-  {
    "datum": "2026-12-13",
    "plek": false,
    "video": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-   "soort": "gepland"
+   "soort": "online"
   },
   {
    "datum": "2026-12-14",
@@ -2445,6 +2435,12 @@
    "plek": false,
    "video": "",
    "soort": ""
+  },
+  {
+   "datum": "2026-12-19",
+   "plek": true,
+   "video": "",
+   "soort": "vrij"
   }
  ],
  "logboek": [
@@ -2541,8 +2537,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-12 23:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 14 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-13 00:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 18 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -3395,11 +3391,11 @@
    "stappen": [
     true,
     true,
-    false,
+    true,
     false,
     false
    ],
-   "gereed": 40,
+   "gereed": 60,
    "thumb": "thumbs/kerst-loopgraven-1914.jpg"
   },
   {
@@ -3490,7 +3486,7 @@
    "reserve": false,
    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
    "status": "klaar",
-   "soort": "gepland",
+   "soort": "online",
    "id": "jv5G8BiIx4s",
    "afspeellijst": "reis",
    "opening": "voorwerp",
@@ -4654,25 +4650,24 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-12 23:37",
+  "bijgewerkt": "2026-12-13 00:07",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 8295952,
-    "week": 127570679,
+    "5uur": 8068401,
+    "week": 127953267,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sun 06-12": 38261306,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
-     "Sat 12-12": 22291149,
+     "Sat 12-12": 22786351,
      "Wed 09-12": 9934758,
-     "Tue 08-12": 8092504,
-     "Sat 05-12": 112614
+     "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26760,
+    "stap_kost": 26745,
     "naam": "hoofd",
     "week_reset": ""
    },
@@ -4687,8 +4682,7 @@
      "Thu 10-12": 10720957,
      "Tue 08-12": 16448808,
      "Sun 06-12": 590994,
-     "Wed 09-12": 6026457,
-     "Sat 05-12": 0
+     "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
