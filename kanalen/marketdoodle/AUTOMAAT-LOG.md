@@ -163,3 +163,13 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 - TikTok JA: Browser 1 = @marketdoodle (uniqueId gecontroleerd), 720p, ingepland 9 dec 16:30 (GMT+1), AI-label aan, #whatif #funny #screentime #animation (7717247826631085315). TikTok-lessen: nog leeg.
 - Lessen toegepast: 1 (kern in zin 1), 7+10 (eindvraag 2 woorden), 11 (jij gooit de telefoon weg), 13 (geen geld na geld/respawn), 14 (reset uitgelegd), 15 (eindvraag over iets nieuws), 7 dec rustige lijn. Experiment deze week geldt alleen de lange video van za 12 dec.
 - Controle gisteren: qTNbQnMl2Mk openbaar op Market Doodle (3.324 views), AI-label opnieuw bevestigd via API. Register (youtube + tiktok) en beeldbank bijgewerkt.
+
+## 2026-12-12 12:10-12:50 (automaat-2, account NIEUW) - verzamelvideo "16 What If Scenarios That Would Change Your Life"
+- Claim: DOEN (account nieuw, 5 uur 5%, week 1%). Vrijdag 11 dec waren short (Understand Every Language) en verzamelvideo uitgesteld (weeklimiet op beide accounts). API: niets ingepland voor vandaag.
+- Short niet ingehaald: zaterdag = geen Doodle-short (focusregel 8 dec), max 1 short per dag; in het dagplan gevraagd hem op ma 14 dec te plannen.
+- Verzamelvideo gemaakt (alleen ffmpeg, `video-verzamel1/maak_verzamel.py`): titelkaart 6 s + 16 eigen openbare What If-shorts, meeste views eerst (Respawn 4.945 ... $1 Every Second 1.075). Niet erin: Shark (3D-stijl), How $1,000 (geen What If), See How Much Everyone Earns (geen zekere lokale mp4), lange video's. 11:00 min, 1920x1080, short in het midden + wazige vergrote achtergrond, nummer N/16 links.
+- Controles: -14,0 LUFS / piek -1,5 dB; tekstregels alles goed; beeldcontrole 440 beelden (110 bladen via 10 mozaieken bekeken) 0 fouten; poort `--beeld`: BEELD: GOED. Gelijkwachter niet nodig (eigen shorts).
+- Thumbnail nieuw: 3 panelen (leeuw knuffelen, APPROVED-lambo, -90% SALE ENDS: NEVER) + gele balk "16 WHAT IFS"; eerst afgesneden labels en ondertitels gezien en weggesneden.
+- YouTube kRq_1UpvVco privé, publishAt 2026-12-12T16:00Z (17:00 NL), kanaal Market Doodle (API), AI-label via videos.update (containsSyntheticMedia true teruggegeven), thumbnail gezet. Hoofdstukken met links naar alle 16 shorts in de beschrijving.
+- TikTok: nee (lange liggende verzamelvideo; TikTok-stap geldt voor de shorts).
+- Controle laatste uploads: nV7gkvVlwow (9 dec) openbaar op Market Doodle. Register bijgewerkt.
