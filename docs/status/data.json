@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12 05:03",
+ "bijgewerkt": "2026-12-12 05:33",
  "kanalen": {
   "weken": [
    {
@@ -2163,7 +2163,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-12 05:03)"
+   "tekst": "draait nu (2026-12-12 05:33)"
   },
   {
    "naam": "Git",
@@ -2183,7 +2183,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:48: alles klopt"
+   "tekst": "laatste ronde 05:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2200,8 +2200,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-12 05:03",
-   "volgende": "2026-12-12 05:33"
+   "laatst": "2026-12-12 05:33",
+   "volgende": "2026-12-12 06:03"
   },
   "hype": {
    "aan": true,
@@ -2210,18 +2210,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-12 04:10",
-   "volgende": "2026-12-12 05:10"
+   "laatst": "2026-12-12 05:10",
+   "volgende": "2026-12-12 06:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-12 04:48",
-   "volgende": "2026-12-12 05:18"
+   "laatst": "2026-12-12 05:18",
+   "volgende": "2026-12-12 05:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-12 03:25",
-   "volgende": "2026-12-12 05:25"
+   "laatst": "2026-12-12 05:25",
+   "volgende": "2026-12-12 07:25"
   }
  },
  "kanaal": {
@@ -2573,7 +2573,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 27,
+  "bezig_procent": 26,
   "geheugen_mb": 718,
   "totaal_mb": 8192
  },
@@ -2747,7 +2747,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-12 05:03",
+   "tijd": "2026-12-12 05:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 21 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
@@ -4682,7 +4682,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-12 03:25",
+  "bijgewerkt": "2026-12-12 05:25",
   "titels": [
    {
     "map": "ijstijd-20000-vc",
@@ -4860,7 +4860,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-12 05:04",
+  "bijgewerkt": "2026-12-12 05:34",
   "accounts": [
    {
     "account": "hoofd",
