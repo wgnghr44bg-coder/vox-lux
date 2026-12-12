@@ -4,6 +4,15 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 
 
 
+## 2026-12-12 12:10-12:45 (account nieuw, -2-taak; claim DOEN; verbruik 5% 5 uur / 1% week, vernieuwd 10:00)
+- **Gisteren mislukt:** vr 11 dec kwam er NIETS online: Doodle-short (Every Language), Doodle-verzamelvideo en Towns-gift-short bleven liggen (weeklimiet oud 99%, nieuw 100%). Inhaal: verzamelvideo vandaag 17:00, Language-short naar ma 14 dec, gift-short = reserve/zo.
+- **Market Doodle:** verzamelvideo 17:00 (inhaal). Geen short (za). Studio niet gevraagd (Doodle-browser niet verbonden).
+- **Odd Little Towns:** lang 18:00 gta6nacht (zin 0 herschrijven + kijkerstest), short 20:00 "one sneeze locks you inside until spring". Ask Studio: griep-onderwerp nr. 1 (niche 144k/u), maar "except me"-vorm niet (al 1x deze week). Sneeuw-short 55,21% bleef kijken, daling 0:10-0:30 en aan het eind -> hook strakker, midden sneller. Tijd houden.
+- **Sleep Archives:** zo 13 dec Londen 1843 ingepland (API ok). A/B-test Londen niet gezet: alleen Browser 1 (Odd Little Towns) verbonden -> ma 14 dec. Troje (do 17) opnieuw maken 2x gestopt op montage-controles; oude versie blijft.
+- **Controles (API):** alle uploads t/m 10 dec op het goede kanaal, openbaar op tijd, titels zonder #. Geen zwakke video's 24-72 u (Screen Time 2.108, sneeuw 1.478, Scott 150 lang). AI-label niet leesbaar via de API.
+- **Chrome:** alleen Browser 1 verbonden (Odd Little Towns + How). Doodle- en Sleep-Studio niet bereikbaar.
+
+
 ## 2026-12-11 07:30-08:15 (account oud, terminal)
 - **Verbruik:** in de terminal niet te lezen; laatste meting oud week 97% (10 dec 21:18, reset zo 13 dec 21:00), nieuw week reset za 12 dec 10:00. Daarom zuinig: alleen Ask Studio voor Market Doodle.
 - **Market Doodle:** short 16:30 "What If You Could Understand Every Language? 🌍" (Ask Studio nr. 1: niche-video 1,67 mln in 48 u; geen geld/game/telefoon deze week). Screen Time 2.102, 62,1% bleef kijken (boven normaal); enige daling in de laatste 4 s -> einde strakker. 16:30 houden. Plus verzamelvideo voor za 17:00 (vrijdag-run). Geen zoektermen (kanaal te nieuw).
