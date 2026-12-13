@@ -117,3 +117,18 @@ Next topics:
   - "The real man behind The 13th Warrior".
 - Before choosing a topic, check that the famous name or thing has high search volume NOW: YouTube search and HYPE-NU.
   - Choose the topic with the biggest known name plus a surprising twist.
+
+## Hype measurement 13 Dec 2026 (shorts, last 30 days, YouTube API)
+Median views of the top 15:
+
+| Topic | Median views |
+|---|---|
+| Titanic | 3.1M |
+| Napoleon | 2.4M |
+| Roman Empire | 1.0M |
+| Cleopatra | 344k |
+| Vikings | 172k |
+
+- New hype: Blue Eye Samurai season 2 trailer (Netflix), new Pompeii finds in the news, and "Titanic sails again".
+- **Shorts:** use the big names (Titanic, Napoleon, Rome) more often. Vikings work for the long videos (niche scan) but are weaker as shorts.
+- **Measure:** YouTube search API quota is 100 units per search. Spread searches out, or use yt-dlp search (tools/niche_scan_breed.zoek) plus videos.list.
