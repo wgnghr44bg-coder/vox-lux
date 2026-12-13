@@ -817,3 +817,7 @@ ValueError: empty separator)
 - 2026-12-13 00:58 routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)
 - 2026-12-13 01:11 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
 - 2026-12-13 07:21 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
+- 2026-12-13 07:22 bewaker: keten gestart voor troje
+- 2026-12-13 07:22 routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)
+- 2026-12-13 07:28 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
+- 2026-12-13 14:06 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
