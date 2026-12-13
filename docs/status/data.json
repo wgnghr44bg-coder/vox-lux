@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 00:03",
+ "bijgewerkt": "2026-12-14 00:33",
  "kanalen": {
   "weken": [
    {
@@ -1595,7 +1595,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Beelden maken · 41%",
+    "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
@@ -1856,7 +1856,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "14 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "24 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1871,7 +1871,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 00:03)"
+   "tekst": "draait nu (2026-12-14 00:33)"
   },
   {
    "naam": "Git",
@@ -1886,7 +1886,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:48: alles klopt"
+   "tekst": "laatste ronde 00:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1903,8 +1903,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 00:03",
-   "volgende": "2026-12-14 00:33"
+   "laatst": "2026-12-14 00:33",
+   "volgende": "2026-12-14 01:03"
   },
   "hype": {
    "aan": true,
@@ -1913,13 +1913,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-13 23:10",
-   "volgende": "2026-12-14 00:10"
+   "laatst": "2026-12-14 00:10",
+   "volgende": "2026-12-14 01:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 23:48",
-   "volgende": "2026-12-14 00:18"
+   "laatst": "2026-12-14 00:18",
+   "volgende": "2026-12-14 00:48"
   },
   "titels": {
    "aan": true,
@@ -2247,11 +2247,12 @@
   "thumb": "",
   "stap": 2,
   "stapnaam": "Beelden maken",
-  "voortgang": 41,
-  "detail": "33 van 80 beelden",
+  "voortgang": 99,
+  "detail": "80 van 80 beelden",
   "taken": [
    "routine zonder Claude",
-   "beelden maken (ComfyUI)"
+   "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2261,13 +2262,17 @@
    "stap": 0
   },
   {
-   "naam": "beelden maken (ComfyUI)",
+   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
    "stap": 2
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 5,
-  "geheugen_mb": 4841,
+  "bezig_procent": 90,
+  "geheugen_mb": 7100,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2446,18 +2451,12 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-14 00:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 14 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-14 00:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 24 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-11 00:03",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (beeldcontrole: BEELDEN FOUT: 75/89 goedgekeurd, fout: ['004', '012', '014', '021', '024', '027', '030', '042', '044', '049', '055', '062',",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-11 14:48",
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
@@ -2677,11 +2676,11 @@
    "stappen": [
     true,
     false,
-    false,
+    true,
     false,
     false
    ],
-   "gereed": 20,
+   "gereed": 40,
    "thumb": ""
   },
   {
@@ -4554,11 +4553,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 00:07",
+  "bijgewerkt": "2026-12-14 00:37",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6830406,
+    "5uur": 6701401,
     "week": 114814661,
     "per_dag": {
      "Mon 07-12": 38906903,
@@ -4571,7 +4570,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28646,
+    "stap_kost": 28595,
     "naam": "hoofd",
     "week_reset": ""
    },
