@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 16:03",
+ "bijgewerkt": "2026-12-13 16:33",
  "kanalen": {
   "weken": [
    {
@@ -1100,7 +1100,7 @@
   ]
  },
  "nl_hype": {
-  "bijgewerkt": "2026-12-13 08:20",
+  "bijgewerkt": "2026-12-13 16:05",
   "markt": [
    {
     "naam": "AEX",
@@ -1176,7 +1176,7 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": 1.9,
+    "pct": 0.8,
     "groot": false,
     "grens": 10
    },
@@ -1325,166 +1325,184 @@
      }
     ],
     "groot": false
+   },
+   {
+    "onderwerp": "Unilever",
+    "punten": 2,
+    "bronnen": [
+     "FD"
+    ],
+    "wat": [
+     "cijfers"
+    ],
+    "koppen": [
+     {
+      "titel": "Hogere winstmarges Unilever blijven uit, ondanks koerswijziging",
+      "bron": "FD",
+      "link": "https://fd.nl/bedrijfsleven/1621378/hogere-winstmarges-unilever-blijven-uit-ondanks-koerswijziging"
+     }
+    ],
+    "groot": false
    }
   ],
   "kanalen_zoals_wij": [
    {
+    "id": "h5jCqNElvNQ",
+    "titel": "AANDELEN DALEN HARD... 7 KOOPKANSEN!",
+    "kanaal": "Geld op Geld",
+    "views": 2316,
+    "uren_oud": 5,
+    "per_uur": 464,
+    "keer_gewoon": 30.9,
+    "uitschieter": true
+   },
+   {
+    "id": "D2wy8gWLn4c",
+    "titel": "IK GA ÉÉN VAN MIJN AANDELEN VERKOPEN... (EN 1 KOPEN!)",
+    "kanaal": "Investeren doe je zo",
+    "views": 665,
+    "uren_oud": 6,
+    "per_uur": 119,
+    "keer_gewoon": 29.8,
+    "uitschieter": true
+   },
+   {
     "id": "STEg4V8xR9E",
     "titel": "12 uur Live! Kerst Special DoopieCash X Spieren Voor Spieren.",
     "kanaal": "DoopieCash",
-    "views": 27922,
-    "uren_oud": 13,
-    "per_uur": 2222,
-    "keer_gewoon": 12.9,
+    "views": 28728,
+    "uren_oud": 20,
+    "per_uur": 1414,
+    "keer_gewoon": 7.4,
     "uitschieter": true
    },
    {
-    "id": "VG78rLifXUM",
-    "titel": "Oekraïne heeft rusland figuurlijk bij de strot",
+    "id": "7HkpUD9DORw",
+    "titel": "Hoe zit het met de oostwaartse NAVO uitbreiding",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 81527,
-    "uren_oud": 45,
-    "per_uur": 1799,
-    "keer_gewoon": 9.3,
-    "uitschieter": true
-   },
-   {
-    "id": "Bz62x3_k4Mc",
-    "titel": "12 uur Live! Kerst Special DoopieCash X Spieren Voor Spieren. #2",
-    "kanaal": "DoopieCash",
-    "views": 14145,
-    "uren_oud": 9,
-    "per_uur": 1572,
-    "keer_gewoon": 9.1,
+    "views": 16903,
+    "uren_oud": 7,
+    "per_uur": 2267,
+    "keer_gewoon": 7.2,
     "uitschieter": true
    },
    {
     "id": "_r5OitbueuA",
     "titel": "WAT JIJ GELUK NOEMT IS 20 JAAR DISCIPLINE",
     "kanaal": "Focuss Op Financiën",
-    "views": 3891,
-    "uren_oud": 19,
-    "per_uur": 201,
-    "keer_gewoon": 6.5,
+    "views": 4946,
+    "uren_oud": 27,
+    "per_uur": 183,
+    "keer_gewoon": 5.9,
     "uitschieter": true
    },
    {
-    "id": "Zib22N6vdEY",
-    "titel": "MIJN AANDELEN PORTFOLIO STRATEGIE - VAN €0 NAAR €40K ging met BELEGGEN IN AANDELEN",
-    "kanaal": "Investeren doe je zo",
-    "views": 2325,
-    "uren_oud": 166,
-    "per_uur": 14,
-    "keer_gewoon": 4.7,
+    "id": "x7M2_-AhUHA",
+    "titel": "BOX 3 en CRYPTO: Wat Staat Ons ALLEMAAL te Wachten?",
+    "kanaal": "DoopieCash",
+    "views": 5612,
+    "uren_oud": 5,
+    "per_uur": 1103,
+    "keer_gewoon": 5.8,
+    "uitschieter": true
+   },
+   {
+    "id": "VG78rLifXUM",
+    "titel": "Oekraïne heeft rusland figuurlijk bij de strot",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 84620,
+    "uren_oud": 53,
+    "per_uur": 1595,
+    "keer_gewoon": 5.0,
+    "uitschieter": true
+   },
+   {
+    "id": "Bz62x3_k4Mc",
+    "titel": "12 uur Live! Kerst Special DoopieCash X Spieren Voor Spieren. #2",
+    "kanaal": "DoopieCash",
+    "views": 15674,
+    "uren_oud": 17,
+    "per_uur": 936,
+    "keer_gewoon": 4.9,
     "uitschieter": true
    },
    {
     "id": "CZQwHETKYL8",
     "titel": "MEER BITCOIN GEKOCHT + RENTE NOG VERDER OMHOOG...",
     "kanaal": "Focuss Op Financiën",
-    "views": 9331,
-    "uren_oud": 67,
-    "per_uur": 139,
-    "keer_gewoon": 4.5,
+    "views": 9453,
+    "uren_oud": 75,
+    "per_uur": 126,
+    "keer_gewoon": 4.1,
     "uitschieter": true
    },
    {
     "id": "eVrYK07wVuY",
     "titel": "TOP 3 AANDELEN OM TE KOPEN - DECEMBER 2026",
     "kanaal": "Geld op Geld",
-    "views": 9334,
-    "uren_oud": 158,
-    "per_uur": 59,
-    "keer_gewoon": 4.5,
+    "views": 9369,
+    "uren_oud": 165,
+    "per_uur": 57,
+    "keer_gewoon": 3.8,
     "uitschieter": true
    },
    {
     "id": "jDQjLtbt0eA",
     "titel": "BELEGGERS HOUDEN HUN ADEM IN...",
     "kanaal": "Focuss Op Financiën",
-    "views": 10726,
-    "uren_oud": 115,
-    "per_uur": 93,
-    "keer_gewoon": 3.0,
-    "uitschieter": true
-   },
-   {
-    "id": "tsw1R6Q0xpg",
-    "titel": "Putin wordt keer op keer voorgelogen",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 50341,
-    "uren_oud": 85,
-    "per_uur": 591,
-    "keer_gewoon": 3.0,
-    "uitschieter": true
-   },
-   {
-    "id": "oGZTA_mHM1Q",
-    "titel": "BITCOIN $40.000: VANAF DIT PUNT GA IK VERKOPEN",
-    "kanaal": "Focuss Op Financiën",
-    "views": 13525,
-    "uren_oud": 163,
-    "per_uur": 83,
-    "keer_gewoon": 2.7,
+    "views": 10744,
+    "uren_oud": 123,
+    "per_uur": 87,
+    "keer_gewoon": 2.8,
     "uitschieter": true
    },
    {
     "id": "aVUCC1bgMSE",
     "titel": "Onenigheid Over Nvidia: Waar Liggen NU De Kansen In AI-aandelen? | De Aandeelhouder Podcast Afl. 310",
     "kanaal": "DeAandeelHouder TV",
-    "views": 11471,
-    "uren_oud": 46,
-    "per_uur": 248,
-    "keer_gewoon": 2.1,
-    "uitschieter": true
+    "views": 12142,
+    "uren_oud": 54,
+    "per_uur": 224,
+    "keer_gewoon": 1.9,
+    "uitschieter": false
    },
    {
-    "id": "G40qFoABUcw",
-    "titel": "Waarom maakte Oekraïne operatie Whale nu bekend?",
+    "id": "tsw1R6Q0xpg",
+    "titel": "Putin wordt keer op keer voorgelogen",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 66589,
-    "uren_oud": 165,
-    "per_uur": 403,
-    "keer_gewoon": 2.1,
-    "uitschieter": true
+    "views": 50481,
+    "uren_oud": 93,
+    "per_uur": 543,
+    "keer_gewoon": 1.7,
+    "uitschieter": false
    },
    {
     "id": "CjNE0KlnvbI",
     "titel": "Is Dit De Bodem Voor Aandelen? | Kerst Special DoopieCash X Spieren Voor Spieren.",
     "kanaal": "DoopieCash",
-    "views": 11748,
-    "uren_oud": 35,
-    "per_uur": 334,
-    "keer_gewoon": 1.9,
+    "views": 12056,
+    "uren_oud": 43,
+    "per_uur": 281,
+    "keer_gewoon": 1.5,
     "uitschieter": false
    },
    {
     "id": "99GZYjD3ww4",
     "titel": "Ai Voorspelt Bitcoin Prijs 2027! | Kerst Special DoopieCash X Spieren Voor Spieren.",
     "kanaal": "DoopieCash",
-    "views": 17349,
-    "uren_oud": 58,
-    "per_uur": 298,
-    "keer_gewoon": 1.7,
+    "views": 17450,
+    "uren_oud": 66,
+    "per_uur": 264,
+    "keer_gewoon": 1.4,
     "uitschieter": false
    },
    {
     "id": "eoH8sehGaOw",
     "titel": "Kerst Special: DoopieCash Platinum! DoopieCash X Spieren Voor Spieren!",
     "kanaal": "DoopieCash",
-    "views": 17168,
-    "uren_oud": 83,
-    "per_uur": 206,
-    "keer_gewoon": 1.2,
-    "uitschieter": false
-   },
-   {
-    "id": "iZo19PPLg3k",
-    "titel": "Kerst Special Kick Off! DoopieCash X Spieren Voor Spieren!",
-    "kanaal": "DoopieCash",
-    "views": 22574,
-    "uren_oud": 131,
-    "per_uur": 172,
+    "views": 17302,
+    "uren_oud": 91,
+    "per_uur": 190,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -1492,39 +1510,39 @@
     "id": "lyDJ6qiSVyc",
     "titel": "5 Nederlandse Aandelen Met Potentieel Voor 2027 | Expert Talk",
     "kanaal": "DeAandeelHouder TV",
-    "views": 3840,
-    "uren_oud": 32,
+    "views": 4766,
+    "uren_oud": 40,
     "per_uur": 119,
     "keer_gewoon": 1.0,
+    "uitschieter": false
+   },
+   {
+    "id": "iZo19PPLg3k",
+    "titel": "Kerst Special Kick Off! DoopieCash X Spieren Voor Spieren!",
+    "kanaal": "DoopieCash",
+    "views": 22609,
+    "uren_oud": 139,
+    "per_uur": 163,
+    "keer_gewoon": 0.9,
     "uitschieter": false
    },
    {
     "id": "AJm3laC4AoM",
     "titel": "Kerst Special: Beginnen Met Traden Q&A! DoopieCash X Spieren Voor Spieren!",
     "kanaal": "DoopieCash",
-    "views": 16142,
-    "uren_oud": 107,
-    "per_uur": 151,
-    "keer_gewoon": 0.9,
+    "views": 16196,
+    "uren_oud": 115,
+    "per_uur": 141,
+    "keer_gewoon": 0.7,
     "uitschieter": false
    },
    {
     "id": "_tfNZBURlZE",
     "titel": "Nvidia & de Fed: Waarom Deze Dagen Cruciaal zijn | Beurs Update",
     "kanaal": "DeAandeelHouder TV",
-    "views": 8048,
-    "uren_oud": 89,
-    "per_uur": 91,
-    "keer_gewoon": 0.8,
-    "uitschieter": false
-   },
-   {
-    "id": "snCMmvxkDvo",
-    "titel": "Het rentebesluit van de Fed is heel mooi",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 9882,
-    "uren_oud": 69,
-    "per_uur": 143,
+    "views": 8081,
+    "uren_oud": 97,
+    "per_uur": 84,
     "keer_gewoon": 0.7,
     "uitschieter": false
    }
@@ -1533,8 +1551,231 @@
    "Broadcom"
   ],
   "aantal_koppen": 29,
-  "youtube": [],
-  "top_videos": []
+  "youtube": [
+   {
+    "onderwerp": "huizenmarkt",
+    "views_per_uur": 2668,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "De Huizenmarkt koelt af. Wat betekent dat voor de huizenprijzen en jouw hypotheek? (Madelon Vos, 10,358 views)",
+     "Wat Gebeurt Er Met De Huizenmarkt Als De Babyboomers Er Niet Meer Zijn? (RP0009, 3,885 views)",
+     "Helpt vergrijzing de huizenmarkt (Teenmag, 4,585 views)"
+    ]
+   },
+   {
+    "onderwerp": "huizenprijzen",
+    "views_per_uur": 2530,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "De Huizenmarkt koelt af. Wat betekent dat voor de huizenprijzen en jouw hypotheek? (Madelon Vos, 10,358 views)",
+     "Huizenprijzen 2027: Langzamer onbetaalbaar | De Scheve Kop (De Scheve Kop, 20 views)"
+    ]
+   },
+   {
+    "onderwerp": "kerst",
+    "views_per_uur": 309,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Is Dit De Bodem Voor Aandelen? | Kerst Special DoopieCash X Spieren Voor Spieren. (DoopieCash - Traden & Investeren, 12,056 views)",
+     "Deze december lijkt op Kerst 2018 (DeAandeelHouder TV, 1,489 views)"
+    ]
+   },
+   {
+    "onderwerp": "kost",
+    "views_per_uur": 182,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Oud bericht kost Nvidia even 225 miljard (DeAandeelHouder TV, 1,069 views)",
+     "Deze ene zin kost beleggers veel geld #shorts (Rogier Masselink, 205 views)"
+    ]
+   },
+   {
+    "onderwerp": "interessante",
+    "views_per_uur": 87,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Over interessante laaggewaardeerde aandelen (Tom Lassing - Beursbox, 5,368 views)",
+     "4 INTERESSANTE NIET-AI AANDELEN (leren investeren, 617 views)"
+    ]
+   },
+   {
+    "onderwerp": "buffett",
+    "views_per_uur": 62,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Buffett kon wat bijna niemand kon (DeAandeelHouder TV, 858 views)",
+     "Warren Buffett zit vol tegenstellingen (BeursTalk, 1,208 views)"
+    ]
+   },
+   {
+    "onderwerp": "huizen",
+    "views_per_uur": 60,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Huizen in prijs verlaagd in Woerden | afgelopen maand (Huisverklikker, 178 views)",
+     "Huizen in prijs verlaagd in Maassluis | afgelopen maand (Huisverklikker, 155 views)",
+     "Huizen in prijs verlaagd in Amsterdam | afgelopen maand (Huisverklikker, 166 views)"
+    ]
+   },
+   {
+    "onderwerp": "etf's",
+    "views_per_uur": 24,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Van aandelen naar ETF's | Joren Heyndrickx (Business Bouwers, 499 views)",
+     "Waarom ETF's voor de meeste mensen beter zijn dan losse aandelen (Rowan Nijboer, 432 views)"
+    ]
+   },
+   {
+    "onderwerp": "mensen",
+    "views_per_uur": 6,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Waarom ETF's voor de meeste mensen beter zijn dan losse aandelen (Rowan Nijboer, 432 views)",
+     "Waarom beleggen mensen? Stap voor stap, deel 1 (Uwbeurs, 17 views)"
+    ]
+   }
+  ],
+  "top_videos": [
+   {
+    "id": "6hpsLjRoPPk",
+    "titel": "De Huizenmarkt koelt af. Wat betekent dat voor de huizenprijzen en jouw hypotheek?",
+    "kanaal": "Madelon Vos",
+    "views": 10358,
+    "per_uur": 2529,
+    "uren_oud": 4
+   },
+   {
+    "id": "h5jCqNElvNQ",
+    "titel": "AANDELEN DALEN HARD... 7 KOOPKANSEN!",
+    "kanaal": "Geld op Geld",
+    "views": 2316,
+    "per_uur": 465,
+    "uren_oud": 5
+   },
+   {
+    "id": "CjNE0KlnvbI",
+    "titel": "Is Dit De Bodem Voor Aandelen? | Kerst Special DoopieCash X Spieren Voor Spieren.",
+    "kanaal": "DoopieCash - Traden & Investeren",
+    "views": 12056,
+    "per_uur": 281,
+    "uren_oud": 43
+   },
+   {
+    "id": "aVUCC1bgMSE",
+    "titel": "Onenigheid Over Nvidia: Waar Liggen NU De Kansen In AI-aandelen? | De Aandeelhouder Podcast Afl. 310",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 12142,
+    "per_uur": 225,
+    "uren_oud": 54
+   },
+   {
+    "id": "ztI9QMjUL8I",
+    "titel": "Oud bericht kost Nvidia even 225 miljard",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 1069,
+    "per_uur": 178,
+    "uren_oud": 6
+   },
+   {
+    "id": "lyDJ6qiSVyc",
+    "titel": "5 Nederlandse Aandelen Met Potentieel Voor 2027 | Expert Talk",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 4766,
+    "per_uur": 119,
+    "uren_oud": 40
+   },
+   {
+    "id": "D2wy8gWLn4c",
+    "titel": "IK GA ÉÉN VAN MIJN AANDELEN VERKOPEN... (EN 1 KOPEN!)",
+    "kanaal": "Investeren doe je zo",
+    "views": 647,
+    "per_uur": 116,
+    "uren_oud": 6
+   },
+   {
+    "id": "deknrEd0eE8",
+    "titel": "Analyse goud royalty aandeel voor Freestoxx",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 173,
+    "per_uur": 83,
+    "uren_oud": 2
+   },
+   {
+    "id": "h1gtUbJilX4",
+    "titel": "Wat Gebeurt Er Met De Huizenmarkt Als De Babyboomers Er Niet Meer Zijn?",
+    "kanaal": "RP0009",
+    "views": 3885,
+    "per_uur": 75,
+    "uren_oud": 52
+   },
+   {
+    "id": "j8fHDAUxK9I",
+    "titel": "Over interessante laaggewaardeerde aandelen",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 5368,
+    "per_uur": 75,
+    "uren_oud": 72
+   },
+   {
+    "id": "yFOkbHd24Lg",
+    "titel": "Helpt vergrijzing de huizenmarkt",
+    "kanaal": "Teenmag",
+    "views": 4585,
+    "per_uur": 64,
+    "uren_oud": 72
+   },
+   {
+    "id": "v9nIv00orV8",
+    "titel": "Buffett kon wat bijna niemand kon",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 858,
+    "per_uur": 37,
+    "uren_oud": 23
+   },
+   {
+    "id": "FsTdLosFfH0",
+    "titel": "Deze december lijkt op Kerst 2018",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 1489,
+    "per_uur": 28,
+    "uren_oud": 54
+   },
+   {
+    "id": "b7f6HZq73sE",
+    "titel": "Warren Buffett zit vol tegenstellingen",
+    "kanaal": "BeursTalk",
+    "views": 1208,
+    "per_uur": 25,
+    "uren_oud": 48
+   },
+   {
+    "id": "hKKlrxhFWNw",
+    "titel": "Van aandelen naar ETF's | Joren Heyndrickx",
+    "kanaal": "Business Bouwers",
+    "views": 499,
+    "per_uur": 18,
+    "uren_oud": 28
+   }
+  ]
  },
  "werkplanning": {
   "nu": [
@@ -1823,7 +2064,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "23 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "25 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1838,12 +2079,12 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 16:03)"
+   "tekst": "draait nu (2026-12-13 16:33)"
   },
   {
    "naam": "Git",
-   "ok": true,
-   "tekst": "alles gepusht"
+   "ok": false,
+   "tekst": "1 commit(s) nog niet gepusht"
   },
   {
    "naam": "Video 2026-12-13 (londen-kerst-1843)",
@@ -1858,7 +2099,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 15:48: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 16:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1875,8 +2116,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 16:03",
-   "volgende": "2026-12-13 16:33"
+   "laatst": "2026-12-13 16:33",
+   "volgende": "2026-12-13 17:03"
   },
   "hype": {
    "aan": true,
@@ -1885,13 +2126,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-13 15:10",
-   "volgende": "2026-12-13 16:10"
+   "laatst": "2026-12-13 16:10",
+   "volgende": "2026-12-13 17:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 15:48",
-   "volgende": "2026-12-13 16:18"
+   "laatst": "2026-12-13 16:18",
+   "volgende": "2026-12-13 16:48"
   },
   "titels": {
    "aan": true,
@@ -1939,7 +2180,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 183,
+    "views": 182,
     "verwerkt": "processed"
    },
    {
@@ -1948,7 +2189,7 @@
     "duur": "2:07:05",
     "privacy": "public",
     "publiceer": "2026-12-06T20:00:16Z",
-    "views": 186,
+    "views": 185,
     "verwerkt": "processed"
    },
    {
@@ -2193,12 +2434,12 @@
   "geplande": 2,
   "runs": {
    "goed": 1,
-   "totaal": 13,
-   "procent": 8
+   "totaal": 14,
+   "procent": 7
   },
-  "fouten": 3,
+  "fouten": 4,
   "zelfcontrole": {
-   "goed": 10,
+   "goed": 9,
    "totaal": 12
   }
  },
@@ -2227,7 +2468,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 27,
-  "geheugen_mb": 4093,
+  "geheugen_mb": 3144,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2314,12 +2555,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-12 04:14",
-   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-12 04:21",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
    "fout": false,
@@ -2396,33 +2631,38 @@
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 16:18",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijk",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 15:18",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "tijd": "2026-12-13 16:18",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijk",
    "fout": true,
    "klaar": false
   },
   {
-   "tijd": "2026-12-13 16:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 23 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-13 16:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 25 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-13 16:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:48: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-13 16:33",
+   "tekst": "Zelfcontrole: Git: 1 commit(s) nog niet gepusht",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-13 16:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-11 00:03",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (beeldcontrole: BEELDEN FOUT: 75/89 goedgekeurd, fout: ['004', '012', '014', '021', '024', '027', '030', '042', '044', '049', '055', '062',",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-11 14:48",
    "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
@@ -2462,6 +2702,12 @@
   {
    "tijd": "2026-12-13 14:06",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 15:18",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
    "klaar": false
   }
@@ -4512,25 +4758,25 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 16:06",
+  "bijgewerkt": "2026-12-13 16:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 8264596,
-    "week": 119044149,
+    "5uur": 9118894,
+    "week": 118826345,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sun 06-12": 15803528,
+     "Sun 06-12": 14620712,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
-     "Sun 13-12": 13548660,
+     "Sun 13-12": 14513671,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26420,
+    "stap_kost": 26620,
     "naam": "hoofd",
     "week_reset": ""
    },
