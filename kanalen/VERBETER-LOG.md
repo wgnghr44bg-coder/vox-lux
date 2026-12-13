@@ -2,6 +2,9 @@
 
 De regisseur zet hier elke wissel (oud -> nieuw, reden, Studio-advies) en na 48 uur of het hielp. Nieuwste bovenaan.
 
+## 2026-12-13 (regisseur, account nieuw)
+- **Sleep A/B-test Gettysburg 1863 (4i-gOILazVQ, zo 27 dec) gezet:** Alleen thumbnail: 1 = keten (soldaten op straat, GETTYSBURG 1863), 2 = kanon in kruitdamp zonder persoon (stories/gettysburg-1863/thumbtest/gettysburg-2.jpg), 3 = Union-soldaat van voren (gettysburg-3.jpg). Studio: "Komt niet in aanmerking" tot publicatie. Nog in te halen: Scott 9MScU0VBy30.
+
 ## 2026-12-12 (account nieuw, sessie met eigenaar)
 - **Sleep A/B-test Londen 1843 (jv5G8BiIx4s) gezet:** Studio > A/B-tests > Alleen thumbnail: 1 = ganzen (thumbnail-v3, keten), 2 = St Paul's (londen-2-stpauls), 3 = Scrooge met persoon (londen-3-scrooge). Studio: "Test is nog niet gestart, begint zodra de video in aanmerking komt" (publicatie zo 13 dec 21:00). Kan dus wel bij een geplande video.
 - Waarom te laat: de eenmalige taak van vr 11 dec 12:30 liep vóór de upload (13:31); za was de Sleep-Chrome niet verbonden.

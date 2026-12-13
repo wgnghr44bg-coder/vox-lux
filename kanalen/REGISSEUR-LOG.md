@@ -4,6 +4,13 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 
 
 
+## 2026-12-13 07:40-08:05 (account nieuw, -2-taak; claim DOEN; verbruik nieuw 3% 5 uur / 23% week; oud 99% week, vernieuwt vanavond 21:00)
+- **Gisteren:** alles gelukt: Towns sneeze-short Fyrsj6TXX6k (1.321 views na 12 u, 62% bleef kijken, gemiddeld 51%), Towns reserve-verzamelvideo pWT-RoBprYw, Doodle-verzamelvideo kRq_1UpvVco. Gift-short van 11 dec nooit gemaakt -> vandaag.
+- **Odd Little Towns:** short 20:00 "In this town, your Christmas gift face stays forever". Ask Studio (Browser 1, authuser=4): kandidaat 1 (gift-face) beste, titel + eerste zin met regel + gevolg; 20:00 houden; wending eerder (0:20-0:25). Groeiers niche 48 u: "What If You Grew Up in 100x Gravity?" 2,6 mln, "What If You Could Pass Any Test Without Studying?" 388k.
+- **Sleep Archives:** Londen 1843 vanavond 21:00 (ingepland, test staat). A/B-test Gettysburg gezet (Browser 3 = Sleep): kanon-versie 1x afgekeurd (auto + paal) en opnieuw gemaakt, paaltje weggepoetst. Volgende: Scott.
+- **Market Doodle:** niets (zondag). **BlackswanVault:** gepauzeerd.
+- **Fouten:** hype_nu.py en API-controles gaven 429 (YouTube-quota op tot ±09:00 NL). Upload-controles van gisteren dus alleen via planning + Studio-dashboard; morgen via de API nakijken.
+
 ## 2026-12-12 12:10-12:45 (account nieuw, -2-taak; claim DOEN; verbruik 5% 5 uur / 1% week, vernieuwd 10:00)
 - **Gisteren mislukt:** vr 11 dec kwam er NIETS online: Doodle-short (Every Language), Doodle-verzamelvideo en Towns-gift-short bleven liggen (weeklimiet oud 99%, nieuw 100%). Inhaal: verzamelvideo vandaag 17:00, Language-short naar ma 14 dec, gift-short = reserve/zo.
 - **Market Doodle:** verzamelvideo 17:00 (inhaal). Geen short (za). Studio niet gevraagd (Doodle-browser niet verbonden).
