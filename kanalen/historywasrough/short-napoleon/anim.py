@@ -130,6 +130,12 @@ def veld(t):
     fig(img, bx, by, 480 * z, t, rr, BER, "steek", kijk=1 if not schrik else -1, armL=(100, 95) if not sw else (230, 280), armR=(-10, -20) if wijs else ((-50, -100) if sw else (80, 85)))
     if t > T[11][0] - 0.2: zweep(ImageDraw.Draw(img), bx, by, 480 * z, t + 0.4, rr)
     konijnen(img, w2s, z, ren if open_ else -3, rr) if ren > 0 else konijnen(img, w2s, z, -1 if open_ else -3, rr)
+    if T[9][0] - 0.2 < t < T[11][0]:                     # zin 9: springen tegen zijn benen op
+        dd = ImageDraw.Draw(img)
+        for k in range(7):
+            ph = k * 0.9; h = abs(math.sin(t * 6 + ph)) * 230 * z
+            sx, sy = w2s(220 + k * 28, 1500)
+            konijn(dd, sx, sy - h, 27 * z, 1 if k < 4 else -1, KL[k % 5], 0, 0)
     a = min(1, max(0, (t - T[4][0] - 1.2) / 0.4)) * (1 - min(1, max(0, (t - T[5][0]) / 0.4)))
     if a: label(img, "Berthier", bx + 120, by - 480 * z * 1.25, a, rr, (bx + 20, by - 480 * z * 1.05), groot=64)
     a = min(1, max(0, (t - T[8][0]) / 0.3))
@@ -156,31 +162,61 @@ def vlot(t):
     return img
 
 
+def binnen_raam(img, box, teken):
+    """teken iets op een laag en laat alleen het deel binnen het raam (box) zien: zo zit het IN de koets"""
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); teken(lay)
+    m = Image.new("L", img.size, 0); ImageDraw.Draw(m).rectangle(box, fill=255)
+    img.paste(lay, (0, 0), Image.composite(lay.getchannel("A"), Image.new("L", img.size, 0), m))
+
+
 def koets(t):
-    img, w2s, z = cam("koets", t, S[3], EIND, 1.0, 1.08, 0.7); rr = boil(t)
-    lt = t - S[3]; deur = (790, 1460)
-    u = min(1, lt / 2.0); x = 120 + (deur[0] - 120) * u
-    nx, ny = w2s(x, deur[1])
-    binnen = lt > 2.0
-    fig(img, nx, ny, 470 * z, t, rr, NAP, "steek", kijk=1 if not binnen else -1, loop=(lt * 2.2) % 1 if not binnen else 0,
-        armL=(230, 290) if not binnen else (100, 95), armR=(-50, -100) if not binnen else ((-30, -60) if t > T[17][0] else (80, 85)))
-    d = ImageDraw.Draw(img); g = random.Random(9); lijst = []
+    img, w2s, z = cam("koets", t, S[3] + 2.0, S[3] + 3.6, 1.0, 1.55, 0.78); rr = boil(t)
+    lt = t - S[3]; d = ImageDraw.Draw(img)
+    DEUR = (420, 980, 545, 1295); GROND = 1440
+    deur_open = lt > 1.9
+    if deur_open:                                            # deur open: donker interieur + opengeslagen deur
+        a0, a1 = w2s(DEUR[0], DEUR[1]), w2s(DEUR[2], DEUR[3])
+        d.rectangle((a0[0], a0[1], a1[0], a1[1]), fill=(40, 22, 22), outline=INK, width=4)
+        d.rectangle((a0[0] + 8, a0[1] + 120 * z, a1[0] - 8, a0[1] + 190 * z), fill=(140, 50, 50))   # rode bank
+        q = [w2s(DEUR[0], DEUR[1]), w2s(DEUR[0] - 95, DEUR[1] + 25), w2s(DEUR[0] - 95, DEUR[3] - 10), w2s(DEUR[0], DEUR[3])]
+        d.polygon(wob(q, rr, 1.5), fill=(28, 28, 32), outline=(200, 160, 60))
+    # Napoleon: rent naar de deur, stapt in, zit daarna achter het linkerraam
+    if lt < 2.0:
+        u = lt / 2.0; x = 60 + (480 - 60) * u; nx, ny = w2s(x, GROND)
+        fig(img, nx, ny, 470 * z, t, rr, NAP, "steek", kijk=1, loop=(lt * 2.4) % 1, armL=(230, 290), armR=(-50, -100))
+    elif lt < 2.7:
+        u = (lt - 2.0) / 0.7; nx, ny = w2s(482, GROND - 160 * u)
+        s_ = 470 * z * (1 - 0.25 * u)
+        binnen_raam(img, (0, 0, W, w2s(0, DEUR[3])[1] + (1 - u) * 400), lambda L: fig(L, nx, ny, s_, t, rr, NAP, "steek", kijk=1, armL=(200, 230), armR=(-60, -110)))
+    else:
+        r0, r1 = w2s(325, 998), w2s(390, 1112); hx = (r0[0] + r1[0]) / 2
+        schrik = math.sin(t * 7) > 0
+        binnen_raam(img, (r0[0], r0[1], r1[0], r1[1]),
+                    lambda L: fig(L, hx + math.sin(t * 5) * 6, r0[1] + 50 * z + 0.848 * 190 * z, 190 * z, t, rr, NAP, "steek", kijk=1 if schrik else -1, armL=(230, 280), armR=(-50, -100)))
+    # konijnen: rennen achter hem aan; een deel springt door de open deur naar binnen
+    g = random.Random(9); lijst = []
     for n in range(45):
-        v = g.uniform(0.8, 1.5); w = g.uniform(0, 1.5); ph = g.uniform(0, 6); kl = KL[n % 5]
-        uu = max(0, lt - w) * v / 2.4
-        if n < 12 and uu > 1:                        # springen de koets in
-            if uu > 1.4: continue
-            q = (uu - 1) / 0.4; bx = deur[0] - 60 + q * 60; by = deur[1] - math.sin(q * math.pi) * 200 - q * 120
+        v = g.uniform(0.8, 1.5); w = g.uniform(0.2, 1.6); ph = g.uniform(0, 6); kl = KL[n % 5]; ex = g.uniform(0, 420); ey = g.uniform(-30, 200)
+        uu = max(0, lt - w) * v / 2.2
+        if n < 12 and deur_open and uu > 1:
+            q = min(1, (uu - 1) / 0.35 - n * 0.04)
+            if q >= 1: continue
+            if q < 0: q = 0
+            bx = 380 + (482 - 380) * q; by = GROND - math.sin(q * math.pi) * 260 - q * 230
         else:
-            uu = min(1, uu); bx = -80 + (deur[0] - 160 - g.uniform(0, 520) + 80) * uu; by = deur[1] + g.uniform(-40, 230)
-        lijst.append((by, bx, kl, ph, n))
-    for by, bx, kl, ph, n in sorted(lijst):
+            uu = min(1, uu); bx = -80 + (400 - ex + 80) * uu; by = GROND + ey
+        lijst.append((by, bx, kl, ph))
+    for by, bx, kl, ph in sorted(lijst):
         sx, sy = w2s(bx, by); konijn(d, sx, sy, 26 * z, 1, kl, lt, ph)
+    if t > T[14][0] + 1.2:                                   # konijnen zitten nu ook IN de koets (rechterraam)
+        r0, r1 = w2s(558, 995), w2s(645, 1130)
+        binnen_raam(img, (r0[0], r0[1], r1[0], r1[1]),
+                    lambda L: [konijn(ImageDraw.Draw(L), r0[0] + 28 + k * 34, r1[1] - 18, 24 * z, -1, KL[k], t, k) for k in range(3)])
     a = min(1, max(0, (t - T[16][0]) / 0.4)) * (1 - min(1, max(0, (t - T[17][0]) / 0.3)))
-    if a: label(img, "tame farm rabbits", 540, 620, a, rr, groot=74); label(img, "food?", 330, 1250, a, rr, groot=70)
+    if a: label(img, "tame farm rabbits", 540, 660, a, rr, groot=74); label(img, "food?", 260, 1300, a, rr, groot=70)
     for n, dx in enumerate((-260, 0, 260)):
         a = min(1, max(0, (t - T[18][0] - n * 0.3) / 0.3))
-        if a: label(img, "?", 540 + dx, 640 + 12 * math.sin(t * 3 + n), a, rr, groot=150)
+        if a: label(img, "?", 540 + dx, 700 + 12 * math.sin(t * 3 + n), a, rr, groot=150)
     return img
 
 
@@ -235,7 +271,7 @@ def frame(t):
 if __name__ == "__main__":
     (HIER / "video").mkdir(exist_ok=True)
     if "--still" in sys.argv:
-        ts = [3.5, 9.5, 14.0, 17.5, 21.5, 26.5, 31.0, 37.0, 41.0, 48.0]
+        ts = [31.0, 40.5, 41.6, 42.2, 43.5, 45.0, 48.0, 53.0, 57.0, 22.0]
         ims = [frame(t).resize((216, 384)) for t in ts]; o = Image.new("RGB", (1080, 768))
         for n, im in enumerate(ims): o.paste(im, ((n % 5) * 216, (n // 5) * 384))
         o.save(HIER / "video/stills.jpg"); raise SystemExit

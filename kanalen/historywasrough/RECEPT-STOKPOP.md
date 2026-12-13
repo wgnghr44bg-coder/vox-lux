@@ -161,3 +161,6 @@ Median views of the top 15:
   - At most 4 words at a time; the word being spoken turns yellow (255,214,64).
   - Word timings come from faster-whisper (whisper-venv) on the voice.
   - Example: kanalen/historywasrough/short-napoleon/anim.py (ondertitel/titel).
+- **What is said must also HAPPEN in the image** (owner, 13 Dec: "moet hij niet in de koets zitten").
+  - Check every sentence against its frames. If the voice says "he ran for his carriage, rabbits jumped in after him", then the viewer must see him get in and sit inside, and see the rabbits jump in.
+  - Use binnen_raam() in short-napoleon/anim.py to show figures inside a vehicle or building.
