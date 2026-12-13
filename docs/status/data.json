@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 06:03",
+ "bijgewerkt": "2026-12-13 06:33",
  "kanalen": {
   "weken": [
    {
@@ -1943,7 +1943,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "25 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "28 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1958,7 +1958,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 06:03)"
+   "tekst": "draait nu (2026-12-13 06:33)"
   },
   {
    "naam": "Git",
@@ -1978,7 +1978,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 05:48: alles klopt"
+   "tekst": "laatste ronde 06:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1995,8 +1995,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 06:03",
-   "volgende": "2026-12-13 06:33"
+   "laatst": "2026-12-13 06:33",
+   "volgende": "2026-12-13 07:03"
   },
   "hype": {
    "aan": true,
@@ -2005,13 +2005,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-13 05:10",
-   "volgende": "2026-12-13 06:10"
+   "laatst": "2026-12-13 06:10",
+   "volgende": "2026-12-13 07:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 05:48",
-   "volgende": "2026-12-13 06:18"
+   "laatst": "2026-12-13 06:18",
+   "volgende": "2026-12-13 06:48"
   },
   "titels": {
    "aan": true,
@@ -2344,7 +2344,8 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "tikjes weghalen"
+   "16mm-look",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2358,13 +2359,17 @@
    "stap": 4
   },
   {
-   "naam": "tikjes weghalen",
+   "naam": "16mm-look",
    "stap": 4
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
   }
  ],
  "videokaart": {
   "bezig_procent": 26,
-  "geheugen_mb": 453,
+  "geheugen_mb": 461,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2537,8 +2542,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 06:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 25 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-13 06:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 28 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -4104,10 +4109,10 @@
     true,
     true,
     true,
-    false,
+    true,
     false
    ],
-   "gereed": 60,
+   "gereed": 80,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -4632,11 +4637,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 06:05",
+  "bijgewerkt": "2026-12-13 06:37",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 737440,
+    "5uur": 0,
     "week": 129749156,
     "per_dag": {
      "Mon 07-12": 38906903,
