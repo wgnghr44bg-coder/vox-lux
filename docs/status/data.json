@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 00:33",
+ "bijgewerkt": "2026-12-13 01:03",
  "kanalen": {
   "weken": [
    {
@@ -1653,21 +1653,21 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
-    "map": "kerst-loopgraven-1914",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
     "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Kerst",
-    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-    "map": "troje",
-    "detail": "keten maakt de video voor do 17-12 21:00"
+    "wanneer": "na Troje",
+    "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
+    "map": "kerst-loopgraven-1914",
+    "detail": "keten maakt de video voor zo 20-12 21:00"
    },
    {
-    "wanneer": "na Troje",
+    "wanneer": "na Kerst",
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
     "detail": "keten maakt de video voor do 24-12 21:00"
@@ -1937,27 +1937,27 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "24 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "14 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
-   "ok": true,
-   "tekst": "laatste keer goed (2026-11-10 09:00)"
+   "ok": false,
+   "tekst": "niet gevonden"
   },
   {
    "naam": "Taak 'scriptgenerator'",
-   "ok": true,
-   "tekst": "laatste keer goed (2026-11-09 06:00)"
+   "ok": false,
+   "tekst": "niet gevonden"
   },
   {
    "naam": "Taak 'dashboard'",
-   "ok": true,
-   "tekst": "draait nu (2026-12-13 00:33)"
+   "ok": false,
+   "tekst": "niet gevonden"
   },
   {
    "naam": "Git",
    "ok": true,
-   "tekst": "vastgelopen rebase gevonden en veilig opgelost (wijzigingen bewaard als stash)"
+   "tekst": "alles gepusht"
   },
   {
    "naam": "Video 2026-12-13 (londen-kerst-1843)",
@@ -1972,7 +1972,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 00:18: alles klopt"
+   "tekst": "laatste ronde 00:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1989,8 +1989,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 00:33",
-   "volgende": "2026-12-13 01:03"
+   "laatst": "2026-12-13 01:03",
+   "volgende": "2026-12-13 01:33"
   },
   "hype": {
    "aan": true,
@@ -1999,13 +1999,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-13 00:10",
-   "volgende": "2026-12-13 01:10"
+   "laatst": "2026-12-13 01:10",
+   "volgende": "2026-12-13 02:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 00:18",
-   "volgende": "2026-12-13 00:48"
+   "laatst": "2026-12-13 00:48",
+   "volgende": "2026-12-13 01:18"
   },
   "titels": {
    "aan": true,
@@ -2310,9 +2310,9 @@
    "totaal": 11,
    "procent": 9
   },
-  "fouten": 1,
+  "fouten": 5,
   "zelfcontrole": {
-   "goed": 11,
+   "goed": 8,
    "totaal": 12
   }
  },
@@ -2327,14 +2327,14 @@
  ],
  "stap": 2,
  "huidig": {
-  "map": "kerst-loopgraven-1914",
-  "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
-  "datum": "2026-12-20",
-  "thumb": "thumbs/kerst-loopgraven-1914.jpg",
+  "map": "troje",
+  "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+  "datum": "2026-12-17",
+  "thumb": "thumbs/troje.jpg",
   "stap": 2,
   "stapnaam": "Beelden maken",
   "voortgang": 99,
-  "detail": "89 van 89 beelden",
+  "detail": "83 van 83 beelden",
   "taken": [
    "routine zonder Claude",
    "beeldcontrole (Qwen2.5-VL + CLIP)",
@@ -2357,8 +2357,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 63,
-  "geheugen_mb": 6800,
+  "bezig_procent": 26,
+  "geheugen_mb": 451,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2445,18 +2445,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-11 14:48",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-11 15:48",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijk",
-   "fout": true,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-11 22:10",
    "tekst": "bewaker: keten gestart voor troje",
    "fout": false,
@@ -2517,22 +2505,55 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-13 00:30",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: 12 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 004, 012, 014, 021, 024, 027, 042, 044, 055, 062, 070",
+   "tijd": "2026-12-13 00:40",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: 3 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 024, 044, 050",
    "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-13 00:30",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 3 beelden lijken op een ander beeld (024, 044, 050), nieuwe maken",
+   "tijd": "2026-12-13 00:57",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 00:58",
+   "tekst": "bewaker: keten gestart voor troje",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 00:58",
+   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 00:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 24 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-13 00:57",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 01:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 14 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-13 01:03",
+   "tekst": "Zelfcontrole: Taak 'routine': niet gevonden",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-13 01:03",
+   "tekst": "Zelfcontrole: Taak 'scriptgenerator': niet gevonden",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-13 01:03",
+   "tekst": "Zelfcontrole: Taak 'dashboard': niet gevonden",
    "fout": true
   }
  ],
@@ -4095,7 +4116,7 @@
    "datum": "2026-12-17",
    "reserve": false,
    "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-   "status": "bezig (2026-12-12, routine-lokaal)",
+   "status": "bezig (2026-12-13, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "oudheid",
@@ -4648,12 +4669,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 00:37",
+  "bijgewerkt": "2026-12-13 01:12",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 7573745,
-    "week": 128312340,
+    "5uur": 7098358,
+    "week": 129121341,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sun 06-12": 38261306,
@@ -4661,12 +4682,12 @@
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
      "Wed 09-12": 9934758,
-     "Sun 13-12": 359073,
+     "Sun 13-12": 1168074,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26820,
+    "stap_kost": 27037,
     "naam": "hoofd",
     "week_reset": ""
    },
