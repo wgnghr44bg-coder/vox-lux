@@ -153,3 +153,11 @@ Median views of the top 15:
 - **Tense moments:** more movement and more figures (panic, running, pointing).
 - **Prompts:** ComfyUI backgrounds may now also contain the scene itself (a sinking ship, an iceberg, a full lifeboat seen from afar). Our stick figures are the main characters in front of them.
 - **Check before upload:** look at a still from every sentence. Can you tell WHAT is happening without sound? If not, add more.
+
+## Shorts: title and subtitles (owner, 13 Dec)
+- **Title:** shown only in the first ~3 seconds (fading out at 2.8-3.3 s), never for the whole video.
+- **Subtitles:** the same as Market Doodle.
+  - UPPERCASE, Segoe UI Bold 58, white with a black outline of 6, at y=1600.
+  - At most 4 words at a time; the word being spoken turns yellow (255,214,64).
+  - Word timings come from faster-whisper (whisper-venv) on the voice.
+  - Example: kanalen/historywasrough/short-napoleon/anim.py (ondertitel/titel).

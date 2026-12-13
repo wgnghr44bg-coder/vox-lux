@@ -114,7 +114,7 @@ def veld(t):
         fig(img, x, y, 520 * z, t, rr, NAP, "steek", kijk=-1, loop=(t * 2.2) % 1, armL=(230, 280), armR=(-50, -100))
         konijnen(img, w2s, z, 2.0 + t * 0.15, rr)
         a = min(1, max(0, (t - 0.5) / 0.4))
-        if a: label(img, "1807", 820, 560, a, rr, groot=110)
+        if a: label(img, "1807", 820, 620, a, rr, groot=110)
         return img
     img, w2s, z = cam("veld", t, S[2], S[3], 1.0, 1.1, 0.75)
     open_ = t > T[5][0] + 0.3; ren = t - T[7][0] + 0.3
@@ -184,6 +184,42 @@ def koets(t):
     return img
 
 
+# ---- ondertitels zoals Market Doodle (eigenaar 13 dec): HOOFDLETTERS, max 4 woorden, woord dat klinkt = geel ----
+import json
+from PIL import ImageFont
+FB, FS = "C:/Windows/Fonts/seguibl.ttf", "C:/Windows/Fonts/segoeuib.ttf"
+GEEL = (255, 214, 64)
+SW = json.load(open(HIER / "woorden.json", encoding="utf-8"))
+ZIN = {}
+for w in SW: ZIN.setdefault(w[0], []).append(w)
+FSUB = ImageFont.truetype(FS, 58)
+
+
+def ondertitel(img, t):
+    zi = [z for z in ZIN if T[z][0] - 0.05 <= t <= T[z][1] + 0.25]
+    if not zi: return
+    ws = ZIN[zi[-1]]; d = ImageDraw.Draw(img); stukken, cur = [], []
+    for w in ws:
+        if cur and sum(d.textlength(v[1].upper() + " ", font=FSUB) for v in cur + [w]) > W - 60: stukken.append(cur); cur = []
+        cur.append(w)
+        if len(cur) >= 4 or w[1][-1:] in ".?!,:": stukken.append(cur); cur = []
+    if cur: stukken.append(cur)
+    stuk = next((q for q in stukken if t <= q[-1][3] + 0.1), stukken[-1])
+    br = sum(d.textlength(w[1].upper() + " ", font=FSUB) for w in stuk); x = W / 2 - br / 2
+    for w in stuk:
+        d.text((x, 1600), w[1].upper(), font=FSUB, fill=GEEL if w[2] <= t <= w[3] + 0.05 else (255, 255, 255), stroke_width=6, stroke_fill=(0, 0, 0))
+        x += d.textlength(w[1].upper() + " ", font=FSUB)
+
+
+def titel(img, t):                              # alleen de eerste seconden in beeld
+    a = 1 if t < 2.8 else max(0, 1 - (t - 2.8) / 0.5)
+    if a <= 0: return
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    for tekst, y, gr, kl in (("NAPOLEON WAS DEFEATED", 300, 78, (255, 255, 255)), ("BY RABBITS", 400, 104, GEEL)):
+        d.text((W / 2, y), tekst, font=ImageFont.truetype(FB, gr), fill=kl + (int(255 * a),), anchor="mm", stroke_width=7, stroke_fill=(0, 0, 0, int(255 * a)))
+    img.alpha_composite(lay)
+
+
 SC = [veld, vlot, veld, koets]
 
 
@@ -191,6 +227,7 @@ def frame(t):
     i = max(j for j, a in enumerate(S) if a <= t)
     img = SC[i](t)
     if i and S[i] <= t < S[i] + 0.4: img = Image.blend(SC[i - 1](S[i] - 0.01), img, (t - S[i]) / 0.4)
+    titel(img, t); ondertitel(img, t)
     if t > EIND - 0.8: img = Image.blend(img, Image.new("RGBA", img.size, (14, 12, 12, 255)), (t - EIND + 0.8) / 0.8)
     return img.convert("RGB")
 
