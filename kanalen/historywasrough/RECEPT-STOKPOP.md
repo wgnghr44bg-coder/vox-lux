@@ -218,3 +218,11 @@ The automatic checks were tested on 13 Dec: they catch the old mistakes (title t
   - "Watch next: <link>" when there is one;
   - then 3-4 hashtags.
 - No long source text in shorts. Keep sources in the long videos (briefly).
+
+## Description of LONG videos (owner, 13 Dec: "Lange video's is beschrijving anders ja")
+Like the big history channels (Kurzgesagt, Kings and Generals):
+1. **2-3 sentences:** the hook (strongest fact) plus what you will see. Put the most important search words in the first line.
+2. **Chapters:** "0:00 Intro" followed by one chapter for every 3-5 minutes, with a short, catchy chapter title.
+3. **Sources:** 3-6 real sources, kept short (book/author/year or museum/website). Add "Where the evidence runs out, we say so."
+4. **"Watch next"** with a related video or short.
+5. **"The illustrations are made for this channel."** plus 3-5 hashtags.
