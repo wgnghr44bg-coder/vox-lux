@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 19:33",
+ "bijgewerkt": "2026-12-13 20:03",
  "kanalen": {
   "weken": [
    {
@@ -180,7 +180,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-13 15:45",
+  "bijgewerkt": "2026-12-13 20:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -268,7 +268,7 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": 0.6,
+    "pct": 0.7,
     "groot": false,
     "grens": 10
    },
@@ -318,7 +318,7 @@
    }
   ],
   "groot": [],
-  "aantal_koppen": 61
+  "aantal_koppen": 65
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-13 15:55",
@@ -2079,7 +2079,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 19:33)"
+   "tekst": "draait nu (2026-12-13 20:03)"
   },
   {
    "naam": "Git",
@@ -2099,7 +2099,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2116,8 +2116,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 19:33",
-   "volgende": "2026-12-13 20:03"
+   "laatst": "2026-12-13 20:03",
+   "volgende": "2026-12-13 20:33"
   },
   "hype": {
    "aan": true,
@@ -2131,8 +2131,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 19:18",
-   "volgende": "2026-12-13 19:48"
+   "laatst": "2026-12-13 19:48",
+   "volgende": "2026-12-13 20:18"
   },
   "titels": {
    "aan": true,
@@ -2216,7 +2216,7 @@
     "duur": "2:10:23",
     "privacy": "public",
     "publiceer": "2026-11-17T20:00:19Z",
-    "views": 91,
+    "views": 92,
     "verwerkt": "processed"
    },
    {
@@ -2431,7 +2431,7 @@
   }
  },
  "kpi": {
-  "geplande": 2,
+  "geplande": 1,
   "runs": {
    "goed": 1,
    "totaal": 14,
@@ -2467,7 +2467,7 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 27,
+  "bezig_procent": 26,
   "geheugen_mb": 3060,
   "totaal_mb": 8192
  },
@@ -2647,13 +2647,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-13 19:33",
+   "tijd": "2026-12-13 20:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 20 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-13 19:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-13 20:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4753,25 +4753,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 19:34",
+  "bijgewerkt": "2026-12-13 20:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 7252166,
-    "week": 115716172,
+    "5uur": 7271193,
+    "week": 115308352,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sun 13-12": 18421299,
+     "Sun 13-12": 18555512,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
-     "Sun 06-12": 7602912,
+     "Sun 06-12": 7060878,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28017,
+    "stap_kost": 27940,
     "naam": "hoofd",
     "week_reset": ""
    },
