@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 10:33",
+ "bijgewerkt": "2026-12-13 11:03",
  "kanalen": {
   "weken": [
    {
@@ -1813,7 +1813,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 10:33)"
+   "tekst": "draait nu (2026-12-13 11:03)"
   },
   {
    "naam": "Git",
@@ -1833,7 +1833,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 10:18: alles klopt"
+   "tekst": "laatste ronde 10:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1850,8 +1850,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 10:33",
-   "volgende": "2026-12-13 11:03"
+   "laatst": "2026-12-13 11:03",
+   "volgende": "2026-12-13 11:33"
   },
   "hype": {
    "aan": true,
@@ -1865,8 +1865,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 10:18",
-   "volgende": "2026-12-13 10:48"
+   "laatst": "2026-12-13 10:48",
+   "volgende": "2026-12-13 11:18"
   },
   "titels": {
    "aan": true,
@@ -2397,18 +2397,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 10:33",
+   "tijd": "2026-12-13 11:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 24 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-10 10:52",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-11 00:03",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (beeldcontrole: BEELDEN FOUT: 75/89 goedgekeurd, fout: ['004', '012', '014', '021', '024', '027', '030', '042', '044', '049', '055', '062',",
@@ -4498,25 +4492,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 10:35",
+  "bijgewerkt": "2026-12-13 11:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3372542,
-    "week": 124104598,
+    "5uur": 3488175,
+    "week": 124114324,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sun 06-12": 29244206,
+     "Sun 06-12": 29138299,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
      "Wed 09-12": 9934758,
-     "Sun 13-12": 5168431,
+     "Sun 13-12": 5284064,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26053,
+    "stap_kost": 26015,
     "naam": "hoofd",
     "week_reset": ""
    },
