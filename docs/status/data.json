@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 09:03",
+ "bijgewerkt": "2026-12-13 09:33",
  "kanalen": {
   "weken": [
    {
@@ -1798,7 +1798,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "24 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "25 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1813,7 +1813,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 09:03)"
+   "tekst": "draait nu (2026-12-13 09:33)"
   },
   {
    "naam": "Git",
@@ -1833,7 +1833,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 08:48: alles klopt"
+   "tekst": "laatste ronde 09:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1850,8 +1850,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 09:03",
-   "volgende": "2026-12-13 09:33"
+   "laatst": "2026-12-13 09:33",
+   "volgende": "2026-12-13 10:03"
   },
   "hype": {
    "aan": true,
@@ -1860,18 +1860,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-13 08:10",
-   "volgende": "2026-12-13 09:10"
+   "laatst": "2026-12-13 09:10",
+   "volgende": "2026-12-13 10:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 08:48",
-   "volgende": "2026-12-13 09:18"
+   "laatst": "2026-12-13 09:18",
+   "volgende": "2026-12-13 09:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-13 07:25",
-   "volgende": "2026-12-13 09:25"
+   "laatst": "2026-12-13 09:25",
+   "volgende": "2026-12-13 11:25"
   }
  },
  "kanaal": {
@@ -2199,7 +2199,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beelden en geluid samenvoegen",
+   "beweging en hoofdstuktitels",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2214,7 +2214,7 @@
    "stap": 4
   },
   {
-   "naam": "beelden en geluid samenvoegen",
+   "naam": "beweging en hoofdstuktitels",
    "stap": 4
   },
   {
@@ -2224,7 +2224,7 @@
  ],
  "videokaart": {
   "bezig_procent": 26,
-  "geheugen_mb": 4583,
+  "geheugen_mb": 4857,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2397,8 +2397,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 09:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 24 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-13 09:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 25 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -4332,7 +4332,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-13 08:30",
+  "bijgewerkt": "2026-12-13 09:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4498,25 +4498,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 09:05",
+  "bijgewerkt": "2026-12-13 09:35",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1667936,
-    "week": 126467491,
+    "5uur": 2078449,
+    "week": 125673896,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sun 06-12": 33311705,
+     "Sun 06-12": 32107597,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
      "Wed 09-12": 9934758,
-     "Sun 13-12": 3463826,
+     "Sun 13-12": 3874338,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26623,
+    "stap_kost": 26449,
     "naam": "hoofd",
     "week_reset": ""
    },
