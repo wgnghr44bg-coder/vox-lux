@@ -226,3 +226,11 @@ Like the big history channels (Kurzgesagt, Kings and Generals):
 3. **Sources:** 3-6 real sources, kept short (book/author/year or museum/website). Add "Where the evidence runs out, we say so."
 4. **"Watch next"** with a related video or short.
 5. **"The illustrations are made for this channel."** plus 3-5 hashtags.
+- **Checked against Kings and Generals (4.2M subs), 13 Dec** (video tlODYUe1eLo, 4,100 characters). Their order is:
+  1. one LONG paragraph packed with search words (people, places, battles);
+  2. links to related videos and playlists;
+  3. credits (script/voice/music);
+  4. 20 chapters with catchy titles;
+  5. "Sources:" with ONE link to a document holding the source list;
+  6. 3 hashtags.
+- **For us:** the first paragraph is longer (4-8 sentences, full of names and places) instead of 2-3 sentences. Keep the sources short in the description itself; there is no separate document yet.
