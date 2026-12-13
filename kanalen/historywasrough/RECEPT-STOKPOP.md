@@ -182,3 +182,17 @@ Every animation (short and long) has these checks built in, following the patter
    - Is the full screen used with no borders?
 3. **Zoomed stills** of hands, feet and important actions.
 4. Only then send it to the owner. Nothing goes online without "ja" from the owner.
+5. **Owner's eye check (owner, 13 Dec: "zorg dat niet meer gebeurt dat er controles komen"; the owner should NOT have to find errors).** Before sending, look at zoomed frames at phone size of:
+   - **Every self-drawn object:** does it look like what it should be? A cage is a wooden crate with a lid, bars and depth, not a flat block. A whip is in the hand.
+   - **Every background object we change or draw on:** it stays complete. No flat colour blocks over a carriage, house or ship. Draw openings, doors and windows so the object stays whole, then draw it closed again.
+   - **Overlap:** figures do not overlap props (feet through a crate, arm through a wall).
+   - **This list of earlier owner remarks:**
+     - standing on water;
+     - floating whip;
+     - floating text;
+     - carriage half gone;
+     - flat crates;
+     - not getting into the carriage;
+     - border around the image;
+     - title on screen too long.
+   - Fix everything you find yourself first. Send only when you would not have any remarks yourself.

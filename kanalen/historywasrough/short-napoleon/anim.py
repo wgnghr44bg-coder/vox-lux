@@ -110,7 +110,7 @@ R = random.Random(4)
 KON = []
 for n in range(140):
     hok = n % 3
-    KON.append(dict(start=(720 + hok * 130 + R.uniform(-40, 40), 1520 + R.uniform(-20, 30)), doel=(R.uniform(20, 620), R.uniform(1360, 1720)),
+    KON.append(dict(start=(680 + hok * 125 + R.uniform(-35, 35), 1600 + R.uniform(0, 40)), doel=(R.uniform(20, 620), R.uniform(1360, 1720)),
                     v=R.uniform(0.6, 1.6), ph=R.uniform(0, 6), kl=KL[n % 5], r=R.uniform(20, 30), wacht=R.uniform(0, 2.2), zichtbaar=n < 25))
 
 
@@ -119,7 +119,7 @@ def konijnen(img, w2s, z, t, rr):
     d = ImageDraw.Draw(img); lijst = []
     for k in KON:
         if t < 0:
-            if not k["zichtbaar"] or t < -2.6: continue
+            continue                                  # dicht: de konijnen zitten IN de kisten (getekend door hokken)
             x, y = k["start"][0] + math.sin(k["ph"]) * 30, k["start"][1] + 40; kijk = -1; tt = 0
         else:
             u = max(0, t - k["wacht"]) * k["v"] / 2.2
@@ -134,13 +134,36 @@ def konijnen(img, w2s, z, t, rr):
         sx, sy = w2s(x, y); konijn(d, sx, sy, k["r"] * z, kijk, k["kl"], tt, k["ph"])
 
 
-def hokken(img, w2s, z, open_):
+HOUT, HOUT_D, HOUT_L, BINNEN = (168, 122, 70), (118, 82, 45), (196, 152, 98), (46, 32, 24)
+
+
+def hokken(img, w2s, z, open_t, t, rr):
+    """drie houten konijnenkisten: deksel, zijkant, spijlen met konijnen erachter; voorklep valt open (open_t = sec sinds openen, <0 = dicht)"""
     d = ImageDraw.Draw(img)
     for h in range(3):
-        x, y = w2s(720 + h * 130, 1560)
-        d.rectangle((x - 55 * z, y - 80 * z, x + 55 * z, y), fill=(150, 110, 60), outline=INK, width=4)
-        for k in (-25, 0, 25): d.line((x + k * z, y - 80 * z, x + k * z, y), fill=INK, width=3)
-        if open_: d.polygon([(x - 55 * z, y), (x + 55 * z, y), (x + 70 * z, y + 30 * z), (x - 70 * z, y + 30 * z)], fill=(150, 110, 60), outline=INK)
+        x, y = w2s(680 + h * 125, 1575); bw, bh, dp = 118 * z, 100 * z, 34 * z
+        L, R, T_, B = x - bw / 2, x + bw / 2, y - bh, y
+        d.ellipse((L - 10 * z, B - 10 * z, R + dp + 14 * z, B + 14 * z), fill=(70, 90, 50))                       # schaduw
+        d.polygon([(L, T_), (R, T_), (R + dp, T_ - dp * 0.7), (L + dp, T_ - dp * 0.7)], fill=HOUT_L, outline=INK)   # deksel
+        d.polygon([(R, T_), (R + dp, T_ - dp * 0.7), (R + dp, B - dp * 0.7), (R, B)], fill=HOUT_D, outline=INK)     # zijkant
+        for k in (1, 2): d.line((R + dp * k / 3, T_ - dp * 0.7 * k / 3, R + dp * k / 3, B - dp * 0.7 * k / 3), fill=INK, width=2)
+        d.rectangle((L, T_, R, B), fill=BINNEN, outline=INK, width=4)                                             # donker binnen
+        hop = open_t >= 0
+        for k in range(2):                                                                                         # konijnen binnen
+            kx = L + bw * (0.3 + 0.4 * k) + (math.sin(t * 2 + h + k) * 6 * z)
+            konijn(d, kx, B - 16 * z, 23 * z, -1 if k == 0 else 1, KL[(h + k) % 5], t if hop else 0, h + k)
+        u = 0 if open_t < 0 else min(1, open_t / 0.5)                                                              # voorklep
+        if u < 1:
+            top = T_ + (B - T_) * u * 0.98
+            for q in range(6):                                                                                     # spijlen
+                xx = L + 8 * z + q * (bw - 16 * z) / 5; d.line((xx, top, xx, B), fill=HOUT, width=max(4, int(7 * z)))
+            d.rectangle((L, top - 6 * z, R, top + 6 * z), fill=HOUT, outline=INK, width=2)
+            d.rectangle((L, B - 10 * z, R, B), fill=HOUT, outline=INK, width=2)
+        else:                                                                                                      # klep ligt plat als plankje
+            d.polygon([(L, B), (R, B), (R - 10 * z, B + 28 * z), (L - 14 * z, B + 28 * z)], fill=HOUT, outline=INK)
+            for q in range(1, 5): d.line((L + q * bw / 5, B, L + q * bw / 5 - 3 * z, B + 28 * z), fill=HOUT_D, width=3)
+        d.rectangle((L, T_, R, B), outline=INK, width=4)
+        for cx in (L, R): d.line((cx, T_, cx, B), fill=HOUT_D, width=max(5, int(9 * z)))                          # hoekstijlen
 
 
 def veld(t):
@@ -153,18 +176,18 @@ def veld(t):
         a = min(1, max(0, (t - 0.5) / 0.4))
         if a: label(img, "1807", 820, 620, a, rr, groot=110)
         return img
-    img, w2s, z = cam("veld", t, S[2], S[3], 1.0, 1.1, 0.75)
+    img, w2s, z = cam("veld", t, S[2], S[3], 1.0, 1.04, 0.75)
     open_ = t > T[5][0] + 0.3; ren = t - T[7][0] + 0.3
-    hokken(img, w2s, z, open_)
+    hokken(img, w2s, z, (t - T[5][0] - 0.3) if open_ else -1, t, rr)
     sw = ren > 1.5
-    jx, jy = w2s(110, 1420); staat("veld", 110, 1420, "jager", t); staat("veld", 300, 1490, "Napoleon", t); staat("veld", 590, 1510, "Berthier", t)
+    jx, jy = w2s(110, 1420); staat("veld", 110, 1420, "jager", t); staat("veld", 300, 1490, "Napoleon", t); staat("veld", 555, 1510, "Berthier", t)
     zw = t > T[11][0] - 0.2
     fig(img, jx, jy, 430 * z, t, rr, JAG, "pet", kijk=1, armL=(100, 95), armR=zwaai(t) if zw else ((-40, -60) if sw else (80, 85)))
     if zw: zweep(ImageDraw.Draw(img), jx, jy, 430 * z, t, rr, zwaai(t))
     nx, ny = w2s(300, 1490); schrik = ren > 0
     fig(img, nx + (math.sin(t * 30) * 4 if sw else 0), ny, 520 * z, t, rr, NAP, "steek", kijk=1,
         armL=(230, 290) if schrik else (100, 95), armR=(-50, -100) if schrik else (80, 85))
-    bx, by = w2s(590, 1510); wijs = T[4][0] < t < T[5][1] + 0.5
+    bx, by = w2s(555, 1510); wijs = T[4][0] < t < T[5][1] + 0.5
     fig(img, bx, by, 480 * z, t, rr, BER, "steek", kijk=1 if not schrik else -1, armL=(100, 95) if not sw else (230, 280), armR=zwaai(t + 0.4) if zw else ((-10, -20) if wijs else ((-50, -100) if sw else (80, 85))))
     if zw: zweep(ImageDraw.Draw(img), bx, by, 480 * z, t + 0.4, rr, zwaai(t + 0.4))
     konijnen(img, w2s, z, ren if open_ else -3, rr) if ren > 0 else konijnen(img, w2s, z, -1 if open_ else -3, rr)
@@ -208,60 +231,87 @@ def binnen_raam(img, box, teken):
     img.paste(lay, (0, 0), Image.composite(lay.getchannel("A"), Image.new("L", img.size, 0), m))
 
 
+DEUR_POLY = [(424, 992), (541, 992), (541, 1258), (522, 1286), (482, 1296), (442, 1286), (424, 1258)]
+RAAM_L, RAAM_R = (325, 998, 390, 1112), (558, 995, 645, 1130)
+
+
+def _masker(poly_of_box):
+    m = Image.new("L", (W, H), 0); dm = ImageDraw.Draw(m)
+    (dm.polygon if isinstance(poly_of_box, list) else dm.rectangle)(poly_of_box, fill=255); return m
+
+
+M_DEUR, M_RAAM_L, M_RAAM_R = _masker(DEUR_POLY), _masker(RAAM_L), _masker(RAAM_R)
+DEURPANEEL = BG["koets"].crop((420, 985, 546, 1300)).convert("RGBA")
+
+
+def in_masker(base, m, teken):
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); teken(lay)
+    base.paste(lay, (0, 0), Image.composite(lay.getchannel("A"), Image.new("L", (W, H), 0), m))
+
+
 def koets(t):
-    img, w2s, z = cam("koets", t, S[3] + 2.0, S[3] + 3.6, 1.0, 1.55, 0.78); rr = boil(t)
-    lt = t - S[3]; d = ImageDraw.Draw(img)
-    DEUR = (420, 980, 545, 1295); GROND_Y = 1440
-    deur_open = lt > 1.9
-    if deur_open:                                            # deur open: donker interieur + opengeslagen deur
-        a0, a1 = w2s(DEUR[0], DEUR[1]), w2s(DEUR[2], DEUR[3])
-        d.rectangle((a0[0], a0[1], a1[0], a1[1]), fill=(40, 22, 22), outline=INK, width=4)
-        d.rectangle((a0[0] + 8, a0[1] + 120 * z, a1[0] - 8, a0[1] + 190 * z), fill=(140, 50, 50))   # rode bank
-        q = [w2s(DEUR[0], DEUR[1]), w2s(DEUR[0] - 95, DEUR[1] + 25), w2s(DEUR[0] - 95, DEUR[3] - 10), w2s(DEUR[0], DEUR[3])]
-        d.polygon(wob(q, rr, 1.5), fill=(28, 28, 32), outline=(200, 160, 60))
-    # Napoleon: rent naar de deur, stapt in, zit daarna achter het linkerraam
-    if lt < 2.0:
-        u = lt / 2.0; x = 60 + (480 - 60) * u; nx, ny = w2s(x, GROND_Y); staat("koets", x, GROND_Y, "Napoleon", t)
-        fig(img, nx, ny, 470 * z, t, rr, NAP, "steek", kijk=1, loop=(lt * 2.4) % 1, armL=(230, 290), armR=(-50, -100))
-    elif lt < 2.7:
-        u = (lt - 2.0) / 0.7; nx, ny = w2s(482, GROND_Y - 160 * u)
-        s_ = 470 * z * (1 - 0.25 * u)
-        binnen_raam(img, (0, 0, W, w2s(0, DEUR[3])[1] + (1 - u) * 400), lambda L: fig(L, nx, ny, s_, t, rr, NAP, "steek", kijk=1, armL=(200, 230), armR=(-60, -110)))
-    else:
-        r0, r1 = w2s(325, 998), w2s(390, 1112); hx = (r0[0] + r1[0]) / 2
+    """koets blijft heel: de deur zwaait open (scharnier links), binnen zie je Napoleon en de konijnen, daarna gaat hij weer dicht"""
+    lt = t - S[3]; rr = boil(t); GROND_Y = 1440
+    base = BG["koets"].convert("RGBA").copy()
+    OPEN0, DICHT = 1.9, T[15][0] - S[3]
+    deur = 0 if lt < OPEN0 else (min(1, (lt - OPEN0) / 0.35) if lt < DICHT else max(0, 1 - (lt - DICHT) / 0.35))
+    zit = lt > 2.7
+    def napoleon_zit(L, x, voet, s_):
         schrik = math.sin(t * 7) > 0
-        binnen_raam(img, (r0[0], r0[1], r1[0], r1[1]),
-                    lambda L: fig(L, hx + math.sin(t * 5) * 6, r0[1] + 50 * z + 0.848 * 190 * z, 190 * z, t, rr, NAP, "steek", kijk=1 if schrik else -1, armL=(230, 280), armR=(-50, -100)))
-    # konijnen: rennen achter hem aan; een deel springt door de open deur naar binnen
-    g = random.Random(9); lijst = []
-    for n in range(45):
-        v = g.uniform(0.8, 1.5); w = g.uniform(0.2, 1.6); ph = g.uniform(0, 6); kl = KL[n % 5]; ex = g.uniform(0, 420); ey = g.uniform(-30, 200)
-        uu = max(0, lt - w) * v / 2.2
-        if n < 12 and deur_open and uu > 1:
-            q = min(1, (uu - 1) / 0.35 - n * 0.04)
+        fig(L, x + math.sin(t * 5) * 4, voet, s_, t, rr, NAP, "steek", kijk=1 if schrik else -1, armL=(230, 280), armR=(-50, -100))
+    if deur > 0:                                                      # deuropening: donker interieur met rode bank
+        def binnenkant(L):
+            dl = ImageDraw.Draw(L); dl.polygon(DEUR_POLY, fill=(52, 30, 28)); dl.rectangle((424, 1150, 541, 1200), fill=(150, 52, 48), outline=INK)
+            dl.rectangle((424, 1200, 541, 1300), fill=(70, 36, 32))
+            if zit: napoleon_zit(L, 482, 1062 + 0.848 * 230, 230)
+            n_in = 0 if lt < T[14][0] - S[3] + 0.6 else min(3, int((lt - (T[14][0] - S[3] + 0.6)) / 0.4) + 1)
+            for k in range(n_in): konijn(dl, 445 + k * 38, 1190, 20, 1, KL[k], t, k)
+        in_masker(base, M_DEUR, binnenkant)
+        w = int(126 * (1 - 0.62 * deur)) or 1                         # deurpaneel zwaait naar links open (perspectief: smaller)
+        paneel = DEURPANEEL.resize((w, 315), Image.BICUBIC); sch = int(18 * deur)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); lay.paste(paneel, (424 - w, 985 + sch // 2))
+        ImageDraw.Draw(lay).rectangle((424 - w, 985 + sch // 2, 424, 1300 + sch // 2), outline=(200, 160, 60), width=3)
+        base.alpha_composite(lay)
+    if lt >= DICHT and zit:                                           # deur weer dicht: Napoleon achter het linkerraam, konijnen achter het rechterraam
+        in_masker(base, M_RAAM_L, lambda L: napoleon_zit(L, 357, 1050 + 0.848 * 190 - 0.16 * 190 * 0.2, 190))
+        in_masker(base, M_RAAM_R, lambda L: [konijn(ImageDraw.Draw(L), 580 + k * 30, 1112, 22, -1, KL[k], t, k) for k in range(3)])
+    # camera
+    u = min(1, max(0, (lt - 2.0) / 1.6)); u = u * u * (3 - 2 * u); z = 1.0 + 0.55 * u
+    cw, ch = W / z, H / z; cx, cy = (W - cw) * 0.5, (H - ch) * 0.78
+    img = base.crop((int(cx), int(cy), int(cx + cw), int(cy + ch))).resize((W, H), Image.BICUBIC)
+    w2s = lambda x, y: ((x - cx) * z, (y - cy) * z)
+    if lt < 2.0:                                                      # rent naar de deur
+        uu = lt / 2.0; x = 60 + (482 - 60) * uu; nx, ny = w2s(x, GROND_Y); staat("koets", x, GROND_Y, "Napoleon", t)
+        fig(img, nx, ny, 470 * z, t, rr, NAP, "steek", kijk=1, loop=(lt * 2.4) % 1, armL=(230, 290), armR=(-50, -100))
+    elif lt < 2.7:                                                    # stapt in: verdwijnt door de deuropening
+        uu = (lt - 2.0) / 0.7; nx, ny = w2s(482, GROND_Y - 150 * uu); s_ = 470 * z * (1 - 0.35 * uu)
+        o0 = w2s(424, 992); o1 = w2s(541, 1300)
+        m = Image.new("L", (W, H), 255); ImageDraw.Draw(m).rectangle((0, 0, W, o1[1] - (o1[1] - o0[1]) * uu * 0.9), fill=255)
+        ImageDraw.Draw(m).rectangle((0, o1[1] - (o1[1] - o0[1]) * uu * 0.9, W, H), fill=255)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); fig(lay, nx, ny, s_, t, rr, NAP, "steek", kijk=1, armL=(200, 230), armR=(-60, -110))
+        lay.putalpha(Image.eval(lay.getchannel("A"), lambda v: int(v * (1 - max(0, uu - 0.6) / 0.4))))
+        img.alpha_composite(lay)
+    d = ImageDraw.Draw(img); g = random.Random(9); lijst = []
+    for n in range(45):                                               # konijnen rennen erachteraan; 12 springen door de open deur
+        v = g.uniform(0.8, 1.5); w0 = g.uniform(0.2, 1.6); ph = g.uniform(0, 6); kl = KL[n % 5]; ex = g.uniform(0, 420); ey = g.uniform(-30, 200)
+        uu = max(0, lt - w0) * v / 2.2
+        if n < 12 and deur > 0.5 and uu > 1:
+            q = (uu - 1) / 0.35 - n * 0.04
             if q >= 1: continue
-            if q < 0: q = 0
-            bx = 380 + (482 - 380) * q; by = GROND_Y - math.sin(q * math.pi) * 260 - q * 230
+            q = max(0, q); bx = 380 + (482 - 380) * q; by = GROND_Y - math.sin(q * math.pi) * 260 - q * 230
         else:
             uu = min(1, uu); bx = -80 + (400 - ex + 80) * uu; by = GROND_Y + ey
         lijst.append((by, bx, kl, ph))
     for by, bx, kl, ph in sorted(lijst):
         sx, sy = w2s(bx, by); konijn(d, sx, sy, 26 * z, 1, kl, lt, ph)
-    if t > T[14][0] + 1.2:                                   # konijnen zitten nu ook IN de koets (rechterraam)
-        r0, r1 = w2s(558, 995), w2s(645, 1130)
-        binnen_raam(img, (r0[0], r0[1], r1[0], r1[1]),
-                    lambda L: [konijn(ImageDraw.Draw(L), r0[0] + 28 + k * 34, r1[1] - 18, 24 * z, -1, KL[k], t, k) for k in range(3)])
     a = min(1, max(0, (t - T[16][0]) / 0.4)) * (1 - min(1, max(0, (t - T[17][0] - 0.5) / 0.3)))
-    if a:                                                    # zin 16: de konijnen denken aan eten (wortel), zonder tekst
+    if a:                                                             # zin 16: konijnen denken aan eten (wortel), zonder tekst
         lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(lay); A_ = int(255 * a)
-        for (cx, cy, rb) in ((190, 1440, 14), (240, 1370, 22)): dl.ellipse((cx - rb, cy - rb, cx + rb, cy + rb), fill=(255, 255, 255, A_), outline=INK + (A_,), width=4)
+        for (qx, qy, rb) in ((190, 1440, 14), (240, 1370, 22)): dl.ellipse((qx - rb, qy - rb, qx + rb, qy + rb), fill=(255, 255, 255, A_), outline=INK + (A_,), width=4)
         bx, by = 340, 1230; dl.ellipse((bx - 120, by - 85, bx + 120, by + 85), fill=(255, 255, 255, A_), outline=INK + (A_,), width=5)
         dl.polygon([(bx - 70, by - 20), (bx + 60, by - 2), (bx - 70, by + 22)], fill=(240, 130, 40, A_), outline=INK + (A_,))
         for k in (-14, 0, 14): dl.line((bx - 70, by, bx - 105, by + k * 2 - 4), fill=(70, 150, 60, A_), width=8)
         img.alpha_composite(lay)
-    for n, dx in enumerate((-260, 0, 260)):
-        a = min(1, max(0, (t - T[18][0] - n * 0.3) / 0.3))
-        if a: label(img, "?", 540 + dx, 700 + 12 * math.sin(t * 3 + n), a, rr, groot=150)
     return img
 
 
