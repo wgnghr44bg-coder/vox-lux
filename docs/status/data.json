@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 07:03",
+ "bijgewerkt": "2026-12-13 07:33",
  "kanalen": {
   "weken": [
    {
@@ -1655,7 +1655,7 @@
    {
     "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
     "map": "blackbeard-1718",
-    "detail": "Video bouwen",
+    "detail": "Stem (B1)",
     "soort": "nu"
    }
   ],
@@ -1943,7 +1943,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "25 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "24 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1958,7 +1958,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 07:03)"
+   "tekst": "draait nu (2026-12-13 07:33)"
   },
   {
    "naam": "Git",
@@ -1978,7 +1978,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 06:48: alles klopt"
+   "tekst": "laatste ronde 07:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1995,8 +1995,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 07:03",
-   "volgende": "2026-12-13 07:33"
+   "laatst": "2026-12-13 07:33",
+   "volgende": "2026-12-13 08:03"
   },
   "hype": {
    "aan": true,
@@ -2005,18 +2005,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-13 06:10",
-   "volgende": "2026-12-13 07:10"
+   "laatst": "2026-12-13 07:10",
+   "volgende": "2026-12-13 08:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 06:48",
-   "volgende": "2026-12-13 07:18"
+   "laatst": "2026-12-13 07:18",
+   "volgende": "2026-12-13 07:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-13 05:25",
-   "volgende": "2026-12-13 07:25"
+   "laatst": "2026-12-13 07:25",
+   "volgende": "2026-12-13 09:25"
   }
  },
  "kanaal": {
@@ -2331,21 +2331,21 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": 3,
  "huidig": {
   "map": "blackbeard-1718",
   "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
   "datum": "2027-08-14",
   "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
+  "stap": 3,
+  "stapnaam": "Stem (B1)",
   "voortgang": null,
   "detail": "bezig",
   "taken": [
    "routine zonder Claude",
-   "video bouwen",
-   "16mm-look",
-   "video samenvoegen (ffmpeg)"
+   "tekstcontrole",
+   "tekstcontrole (Whisper)",
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2355,21 +2355,21 @@
    "stap": 0
   },
   {
-   "naam": "video bouwen",
-   "stap": 4
+   "naam": "tekstcontrole",
+   "stap": 3
   },
   {
-   "naam": "16mm-look",
-   "stap": 4
+   "naam": "tekstcontrole (Whisper)",
+   "stap": 3
   },
   {
-   "naam": "video samenvoegen (ffmpeg)",
+   "naam": "stem inspreken (OmniVoice)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 26,
-  "geheugen_mb": 463,
+  "bezig_procent": 50,
+  "geheugen_mb": 2379,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2456,30 +2456,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-11 22:10",
-   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-11 22:17",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-11 22:18",
-   "tekst": "sitecontrole: opgelost: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-11 22:18",
-   "tekst": "sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijke",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-12 04:13",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
@@ -2538,12 +2514,36 @@
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 07:21",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 07:22",
+   "tekst": "bewaker: keten gestart voor troje",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 07:22",
+   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 07:28",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 07:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 25 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-13 07:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 24 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -2587,6 +2587,12 @@
   {
    "tijd": "2026-12-13 00:57",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 07:21",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -4109,10 +4115,10 @@
     true,
     true,
     true,
-    true,
+    false,
     false
    ],
-   "gereed": 80,
+   "gereed": 60,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -4471,7 +4477,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-13 05:25",
+  "bijgewerkt": "2026-12-13 07:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4634,28 +4640,28 @@
     "bekeken": "2026-12-13"
    }
   ],
-  "model": "niet nodig"
+  "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 07:07",
+  "bijgewerkt": "2026-12-13 07:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 0,
-    "week": 129749156,
+    "5uur": 165862,
+    "week": 129788075,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sun 06-12": 38261306,
+     "Sun 06-12": 38134363,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
      "Wed 09-12": 9934758,
-     "Sun 13-12": 1795889,
+     "Sun 13-12": 1961751,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27223,
+    "stap_kost": 27196,
     "naam": "hoofd",
     "week_reset": ""
    },
@@ -4670,6 +4676,7 @@
      "Thu 10-12": 10720957,
      "Tue 08-12": 16448808,
      "Sun 06-12": 590994,
+     "Sun 13-12": 0,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
