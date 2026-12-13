@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 20:33",
+ "bijgewerkt": "2026-12-13 21:03",
  "kanalen": {
   "weken": [
    {
@@ -2079,7 +2079,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 20:33)"
+   "tekst": "draait nu (2026-12-13 21:03)"
   },
   {
    "naam": "Git",
@@ -2099,7 +2099,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2116,8 +2116,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 20:33",
-   "volgende": "2026-12-13 21:03"
+   "laatst": "2026-12-13 21:03",
+   "volgende": "2026-12-13 21:33"
   },
   "hype": {
    "aan": true,
@@ -2131,8 +2131,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 20:18",
-   "volgende": "2026-12-13 20:48"
+   "laatst": "2026-12-13 20:48",
+   "volgende": "2026-12-13 21:18"
   },
   "titels": {
    "aan": true,
@@ -2144,10 +2144,10 @@
   "naam": "Sleep Archives",
   "abonnees": 28,
   "views_totaal": 5098,
-  "video_aantal": 21,
+  "video_aantal": 22,
   "week": {
-   "views": 286,
-   "uren": 41,
+   "views": 421,
+   "uren": 59,
    "abonnees": 1
   },
   "vorige_week": {
@@ -2169,8 +2169,8 @@
     "id": "jv5G8BiIx4s",
     "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
     "duur": "2:00:46",
-    "privacy": "private",
-    "publiceer": "2026-12-13T20:00:00Z",
+    "privacy": "public",
+    "publiceer": "2026-12-13T20:00:11Z",
     "views": 0,
     "verwerkt": "processed"
    },
@@ -2377,11 +2377,16 @@
     "dag": "2026-12-10",
     "views": 45,
     "abonnees": 1
+   },
+   {
+    "dag": "2026-12-11",
+    "views": 135,
+    "abonnees": 0
    }
   ],
   "maand": {
-   "views": 2123,
-   "uren": 411,
+   "views": 2258,
+   "uren": 430,
    "abonnees": 11
   },
   "vorige_maand": {
@@ -2390,8 +2395,8 @@
    "abonnees": 9
   },
   "jaar": {
-   "views": 5612,
-   "uren": 1058,
+   "views": 5747,
+   "uren": 1077,
    "abonnees": 28
   },
   "top": [
@@ -2406,27 +2411,27 @@
     "id": "7v6ibNyBaRw",
     "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
     "duur": "2:07:05",
-    "views": 182,
-    "uren": 13
+    "views": 183,
+    "uren": 14
    },
    {
-    "id": "KU6eoe5vy-U",
-    "titel": "The First Thanksgiving, Plymouth 1621 | History for Sleep",
-    "duur": "2:06:10",
-    "views": 135,
-    "uren": 39
+    "id": "9MScU0VBy30",
+    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "duur": "2:02:43",
+    "views": 154,
+    "uren": 30
    }
   ],
   "partner": {
-   "uren": 1057,
+   "uren": 1076,
    "uren_doel": 4000,
    "abonnees": 28,
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 14.2,
+   "tempo_uren_per_dag": 14.9,
    "tempo_abonnees_per_dag": 0.39,
-   "datum_uren": "2027-07-08",
+   "datum_uren": "2027-06-28",
    "datum_abonnees": "2033-09-22"
   }
  },
@@ -2647,13 +2652,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-13 20:33",
+   "tijd": "2026-12-13 21:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 20 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-13 20:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-13 21:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4753,25 +4758,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 20:34",
+  "bijgewerkt": "2026-12-13 21:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6104508,
-    "week": 113887798,
+    "5uur": 5255449,
+    "week": 113296280,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sun 13-12": 18666577,
+     "Sun 13-12": 18775611,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
-     "Sun 06-12": 5529260,
+     "Sun 06-12": 4828708,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27696,
+    "stap_kost": 27420,
     "naam": "hoofd",
     "week_reset": ""
    },
