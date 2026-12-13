@@ -196,3 +196,18 @@ Every animation (short and long) has these checks built in, following the patter
      - border around the image;
      - title on screen too long.
    - Fix everything you find yourself first. Send only when you would not have any remarks yourself.
+
+## REQUIRED TOOLKIT: tools/stokpop/controle.py (owner, 13 Dec)
+Every new History video (short and long) uses `from stokpop.controle import Controle, hand`. See the example in short-napoleon/anim.py.
+
+**Automatic checks.** The render stops with exit 2 and the video may NOT be sent while any of these fail:
+- someone is not on the ground (C.grond and C.staat);
+- text is outside the image or too close to the edge (C.tekst), and subtitles are too wide;
+- a figure is partly out of frame (C.figuur);
+- the image is almost still for more than 6 s.
+
+**After that:**
+- Look at the check sheet (C.controleblad).
+- Go through NA_TE_LOPEN (the list in controle.py), zoomed in at phone size.
+
+The automatic checks were tested on 13 Dec: they catch the old mistakes (title too wide, Napoleon on the water, figure out of frame).

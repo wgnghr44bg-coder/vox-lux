@@ -5,6 +5,8 @@ from PIL import Image, ImageDraw
 HIER = Path(__file__).parent
 sys.path.insert(0, str(HIER.parents[2] / "geschiedenis" / "proef-volga2"))
 import anim as A
+sys.path.insert(0, str(HIER.parents[2] / "tools"))
+from stokpop.controle import Controle
 W, H, FPS, INK = 1080, 1920, 30, A.INK
 boil, wob, poppetje = A.boil, A.wob, A.poppetje
 T = {int(r.split("\t")[0]): (float(r.split("\t")[1]), float(r.split("\t")[2])) for r in (HIER / "voice-times.tsv").read_text(encoding="utf-8").splitlines()[1:]}
@@ -37,7 +39,8 @@ def cam(naam, t, t0, t1, z0, z1, fy=0.6, fx=0.5):
 GROND = {"veld": [(-300, 1150), (1400, 1150), (1400, 2100), (-300, 2100)],
          "koets": [(-300, 1380), (1400, 1380), (1400, 2100), (-300, 2100)],
          "vlot": [(205, 1195), (345, 1250), (530, 1305), (800, 1290), (950, 1322), (640, 1350)]}
-FOUTEN = set()
+C = Controle(1080, 1920)
+FOUTEN = C.FOUTEN
 
 
 def binnen(p, poly):
@@ -47,8 +50,11 @@ def binnen(p, poly):
     return c
 
 
+for _sc, _p in GROND.items(): C.grond(_sc, _p)
+
+
 def staat(scene, wx, wy, wie, t):
-    if not binnen((wx, wy), GROND[scene]): FOUTEN.add(f"{wie} staat niet op de grond in '{scene}' (wereld {wx:.0f},{wy:.0f}) rond t={t:.1f}s")
+    C.staat(scene, wx, wy, wie, t)
 
 
 def steek(img, x, y, s, kijk=1, kl=(25, 25, 30)):      # bicorne (steek) van Napoleon
@@ -337,6 +343,7 @@ def ondertitel(img, t):
     if cur: stukken.append(cur)
     stuk = next((q for q in stukken if t <= q[-1][3] + 0.1), stukken[-1])
     br = sum(d.textlength(w[1].upper() + " ", font=FSUB) for w in stuk); x = W / 2 - br / 2
+    if br > W - 48: C.fout(f"ondertitel te breed rond t={t:.1f}s: {' '.join(w[1] for w in stuk)}")
     for w in stuk:
         d.text((x, 1600), w[1].upper(), font=FSUB, fill=GEEL if w[2] <= t <= w[3] + 0.05 else (255, 255, 255), stroke_width=6, stroke_fill=(0, 0, 0))
         x += d.textlength(w[1].upper() + " ", font=FSUB)
@@ -346,8 +353,8 @@ def titel(img, t):                              # alleen de eerste seconden in b
     a = 1 if t < 2.8 else max(0, 1 - (t - 2.8) / 0.5)
     if a <= 0: return
     lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    for tekst, y, gr, kl in (("NAPOLEON WAS DEFEATED", 300, 78, (255, 255, 255)), ("BY RABBITS", 400, 104, GEEL)):
-        d.text((W / 2, y), tekst, font=ImageFont.truetype(FB, gr), fill=kl + (int(255 * a),), anchor="mm", stroke_width=7, stroke_fill=(0, 0, 0, int(255 * a)))
+    for tekst, y, gr, kl in (("NAPOLEON WAS DEFEATED", 300, 64, (255, 255, 255)), ("BY RABBITS", 395, 96, GEEL)):
+        C.tekst(d, (W / 2, y), tekst, ImageFont.truetype(FB, gr), "mm", t, fill=kl + (int(255 * a),), stroke_width=7, stroke_fill=(0, 0, 0, int(255 * a)))
     img.alpha_composite(lay)
 
 
@@ -379,9 +386,5 @@ if __name__ == "__main__":
         ims = [frame(t).resize((216, 384)) for t in ts]; o = Image.new("RGB", (1080, 768))
         for n, im in enumerate(ims): o.paste(im, ((n % 5) * 216, (n // 5) * 384))
         o.save(HIER / "video/stills.jpg"); raise SystemExit
-    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                          "-c:v", "libx264", "-crf", "20", "-pix_fmt", "yuv420p", str(HIER / "video/stil.mp4")], stdin=subprocess.PIPE)
-    for n in range(int(EIND * FPS)): p.stdin.write(frame(n / FPS).tobytes())
-    p.stdin.close(); p.wait(); print("beeld klaar", EIND)
-    if FOUTEN: print("CONTROLE FOUT:", *sorted(FOUTEN), sep="\n  "); raise SystemExit(2)
-    print("controle: iedereen staat op de grond")
+    zinnen = [(T[z][0], T[z][1], " ".join(w[1] for w in ZIN.get(z, []))) for z in sorted(T)]
+    C.render(frame, EIND, FPS, HIER / "video/stil.mp4", zinnen, HIER / "video/controleblad.jpg")
