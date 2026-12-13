@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 14:03",
+ "bijgewerkt": "2026-12-13 14:33",
  "kanalen": {
   "weken": [
    {
@@ -1490,15 +1490,15 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-    "map": "troje",
-    "detail": "Controles",
+    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+    "map": "blackbeard-1718",
+    "detail": "",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Troje",
+    "wanneer": "na Blackbeard",
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
     "detail": "keten maakt de video voor zo 20-12 21:00"
@@ -1774,7 +1774,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "21 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "23 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1789,7 +1789,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 14:03)"
+   "tekst": "draait nu (2026-12-13 14:33)"
   },
   {
    "naam": "Git",
@@ -1809,7 +1809,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 13:48: alles klopt"
+   "tekst": "laatste ronde 14:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1826,8 +1826,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 14:03",
-   "volgende": "2026-12-13 14:33"
+   "laatst": "2026-12-13 14:33",
+   "volgende": "2026-12-13 15:03"
   },
   "hype": {
    "aan": true,
@@ -1836,13 +1836,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-13 13:10",
-   "volgende": "2026-12-13 14:10"
+   "laatst": "2026-12-13 14:10",
+   "volgende": "2026-12-13 15:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 13:48",
-   "volgende": "2026-12-13 14:18"
+   "laatst": "2026-12-13 14:18",
+   "volgende": "2026-12-13 14:48"
   },
   "titels": {
    "aan": true,
@@ -1926,7 +1926,7 @@
     "duur": "2:10:23",
     "privacy": "public",
     "publiceer": "2026-11-17T20:00:19Z",
-    "views": 90,
+    "views": 91,
     "verwerkt": "processed"
    },
    {
@@ -2144,10 +2144,10 @@
   "geplande": 2,
   "runs": {
    "goed": 1,
-   "totaal": 11,
-   "procent": 9
+   "totaal": 12,
+   "procent": 8
   },
-  "fouten": 1,
+  "fouten": 2,
   "zelfcontrole": {
    "goed": 11,
    "totaal": 12
@@ -2162,48 +2162,23 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 5,
+ "stap": -1,
  "huidig": {
-  "map": "troje",
-  "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-  "datum": "2026-12-17",
-  "thumb": "thumbs/troje.jpg",
-  "stap": 5,
-  "stapnaam": "Controles",
+  "map": "blackbeard-1718",
+  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+  "datum": "2027-08-14",
+  "thumb": "thumbs/blackbeard-1718.jpg",
+  "stap": -1,
+  "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [
-   "routine zonder Claude",
-   "video bouwen",
-   "kwaliteitscontrole",
-   "video samenvoegen (ffmpeg)"
-  ],
-  "eind": {
-   "klaar": "2026-12-13 14:06",
-   "youtube": "2026-12-13 14:26"
-  }
+  "taken": [],
+  "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "routine zonder Claude",
-   "stap": 0
-  },
-  {
-   "naam": "video bouwen",
-   "stap": 4
-  },
-  {
-   "naam": "kwaliteitscontrole",
-   "stap": 5
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
-   "stap": -1
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 26,
-  "geheugen_mb": 4248,
+  "geheugen_mb": 4231,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2290,12 +2265,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-12 04:13",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-12 04:14",
    "tekst": "bewaker: keten gestart voor troje",
    "fout": false,
@@ -2372,12 +2341,24 @@
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 14:06",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 14:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 21 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-13 14:06",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 14:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 23 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -4471,25 +4452,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 14:07",
+  "bijgewerkt": "2026-12-13 14:35",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 7550985,
-    "week": 121442461,
+    "5uur": 7366600,
+    "week": 120544250,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sun 06-12": 20735689,
+     "Sun 06-12": 19683156,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
+     "Sun 13-12": 11169132,
      "Wed 09-12": 9934758,
-     "Sun 13-12": 11014810,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26069,
+    "stap_kost": 26074,
     "naam": "hoofd",
     "week_reset": ""
    },
