@@ -106,3 +106,14 @@ Next topics:
 - The first image must move or change within 1 second.
 - Shorts end with a question for the viewer ("Would you have gone ashore?"). Long videos end with a twist plus a question.
 - Before the voice is made, check: would someone who knows nothing about this keep watching after sentence 1? If not, rewrite it.
+
+## Topics people already know (owner, 13 Dec: "bekende titels met hype ... ik weet niet wie bjarni is")
+- The title and the first sentence ALWAYS contain something viewers already know:
+  - famous people: Columbus, Cleopatra, Napoleon, Genghis Khan, Julius Caesar, Ragnar/Vikings;
+  - famous events and things: Titanic, the pyramids, the Black Death, Pompeii, the Romans, the Middle Ages;
+  - current hype: films, series and games such as Vikings/Valhalla, Gladiator, The Last Kingdom, Assassin's Creed, plus news finds.
+- An unknown person (such as Bjarni or Ibn Fadlan) is NEVER the title. Show them through something famous:
+  - "The Viking who beat Columbus to America";
+  - "The real man behind The 13th Warrior".
+- Before choosing a topic, check that the famous name or thing has high search volume NOW: YouTube search and HYPE-NU.
+  - Choose the topic with the biggest known name plus a surprising twist.
