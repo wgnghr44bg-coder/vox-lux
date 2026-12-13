@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 03:33",
+ "bijgewerkt": "2026-12-13 04:03",
  "kanalen": {
   "weken": [
    {
@@ -1943,7 +1943,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "27 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "26 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1958,7 +1958,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 03:33)"
+   "tekst": "draait nu (2026-12-13 04:03)"
   },
   {
    "naam": "Git",
@@ -1978,7 +1978,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 03:18: alles klopt"
+   "tekst": "laatste ronde 03:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1995,8 +1995,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 03:33",
-   "volgende": "2026-12-13 04:03"
+   "laatst": "2026-12-13 04:03",
+   "volgende": "2026-12-13 04:33"
   },
   "hype": {
    "aan": true,
@@ -2010,8 +2010,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 03:18",
-   "volgende": "2026-12-13 03:48"
+   "laatst": "2026-12-13 03:48",
+   "volgende": "2026-12-13 04:18"
   },
   "titels": {
    "aan": true,
@@ -2022,7 +2022,7 @@
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 28,
-  "views_totaal": 5067,
+  "views_totaal": 5074,
   "video_aantal": 21,
   "week": {
    "views": 286,
@@ -2368,7 +2368,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 27,
+  "bezig_procent": 26,
   "geheugen_mb": 453,
   "totaal_mb": 8192
  },
@@ -2542,8 +2542,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 03:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 27 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-13 04:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 26 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -4643,11 +4643,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 03:34",
+  "bijgewerkt": "2026-12-13 04:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3534906,
+    "5uur": 2773001,
     "week": 129749156,
     "per_dag": {
      "Mon 07-12": 38906903,
