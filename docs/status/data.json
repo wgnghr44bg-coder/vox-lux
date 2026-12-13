@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 15:03",
+ "bijgewerkt": "2026-12-13 15:33",
  "kanalen": {
   "weken": [
    {
@@ -1789,7 +1789,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 15:03)"
+   "tekst": "draait nu (2026-12-13 15:33)"
   },
   {
    "naam": "Git",
@@ -1808,8 +1808,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": true,
-   "tekst": "laatste ronde 14:48: alles klopt"
+   "ok": false,
+   "tekst": "laatste ronde 15:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1826,8 +1826,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 15:03",
-   "volgende": "2026-12-13 15:33"
+   "laatst": "2026-12-13 15:33",
+   "volgende": "2026-12-13 16:03"
   },
   "hype": {
    "aan": true,
@@ -1836,18 +1836,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-13 14:10",
-   "volgende": "2026-12-13 15:10"
+   "laatst": "2026-12-13 15:10",
+   "volgende": "2026-12-13 16:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 14:48",
-   "volgende": "2026-12-13 15:18"
+   "laatst": "2026-12-13 15:18",
+   "volgende": "2026-12-13 15:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-13 13:25",
-   "volgende": "2026-12-13 15:25"
+   "laatst": "2026-12-13 15:25",
+   "volgende": "2026-12-13 17:25"
   }
  },
  "kanaal": {
@@ -1926,7 +1926,7 @@
     "duur": "2:10:23",
     "privacy": "public",
     "publiceer": "2026-11-17T20:00:19Z",
-    "views": 90,
+    "views": 91,
     "verwerkt": "processed"
    },
    {
@@ -2144,12 +2144,12 @@
   "geplande": 2,
   "runs": {
    "goed": 1,
-   "totaal": 12,
+   "totaal": 13,
    "procent": 8
   },
-  "fouten": 2,
+  "fouten": 3,
   "zelfcontrole": {
-   "goed": 11,
+   "goed": 10,
    "totaal": 12
   }
  },
@@ -2177,8 +2177,8 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 27,
-  "geheugen_mb": 4230,
+  "bezig_procent": 26,
+  "geheugen_mb": 4670,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2266,12 +2266,6 @@
  "logboek": [
   {
    "tijd": "2026-12-12 04:14",
-   "tekst": "bewaker: keten gestart voor troje",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-12 04:14",
    "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
@@ -2347,18 +2341,29 @@
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 15:18",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 14:06",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "tijd": "2026-12-13 15:18",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
    "klaar": false
   },
   {
-   "tijd": "2026-12-13 15:03",
+   "tijd": "2026-12-13 15:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 24 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-13 15:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -2401,6 +2406,12 @@
   },
   {
    "tijd": "2026-12-13 07:21",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 14:06",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
@@ -4286,7 +4297,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-13 13:25",
+  "bijgewerkt": "2026-12-13 15:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4449,28 +4460,28 @@
     "bekeken": "2026-12-13"
    }
   ],
-  "model": "niet nodig"
+  "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 15:04",
+  "bijgewerkt": "2026-12-13 15:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6701792,
-    "week": 119024525,
+    "5uur": 7393637,
+    "week": 118759712,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sun 06-12": 18048244,
+     "Sun 06-12": 16505682,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
-     "Sun 13-12": 11284319,
+     "Sun 13-12": 12562068,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26037,
+    "stap_kost": 26334,
     "naam": "hoofd",
     "week_reset": ""
    },
