@@ -166,3 +166,19 @@ Median views of the top 15:
   - Use binnen_raam() in short-napoleon/anim.py to show figures inside a vehicle or building.
 - **No floating text in the image** (owner, 13 Dec): no labels such as "HUNDREDS", "food?" or names. Only the title in the first 3 s and the subtitles.
 - **Objects really sit IN the hand** (owner, 13 Dec, about the whip): compute the hand position with hand() (the same maths as poppetje), and let objects (whip, bottle, book) start exactly there and move along with the arm. Check with a zoomed-in still.
+
+## REQUIRED CHECK BEFORE SENDING (owner, 13 Dec: "Zet daar controle op dat alles zo goed loopt")
+Every animation (short and long) has these checks built in, following the pattern in short-napoleon/anim.py. Nothing goes to the owner until all of them pass:
+1. **Ground check (automatic):**
+   - Every scene has a GROND polygon: the floor, deck, raft or grass where people can stand.
+   - Every placed figure calls staat(scene, x, y, name).
+   - On a render with errors the script stops with exit code 2 ("CONTROLE FOUT"). Nobody stands on water, in the air or on a roof.
+   - Measure the polygons with a grid image (raster) of the background.
+2. **Check sheet (python anim.py --blad):** one image per sentence with the sentence underneath. Go through EVERY sentence:
+   - Does what is said visibly happen? (getting in, jumping, drinking, the reason)
+   - Are objects in the hand (hand())?
+   - Is there no floating text?
+   - Are no figures cut off?
+   - Is the full screen used with no borders?
+3. **Zoomed stills** of hands, feet and important actions.
+4. Only then send it to the owner. Nothing goes online without "ja" from the owner.

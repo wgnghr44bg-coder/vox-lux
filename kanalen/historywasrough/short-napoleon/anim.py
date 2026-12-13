@@ -26,11 +26,29 @@ def label(img, tekst, x, y, a, rr, pijl=None, groot=46):
     img.alpha_composite(lay)
 
 
-def cam(naam, t, t0, t1, z0, z1, fy=0.6):
+def cam(naam, t, t0, t1, z0, z1, fy=0.6, fx=0.5):
     u = min(1, max(0, (t - t0) / (t1 - t0))); u = u * u * (3 - 2 * u); z = z0 + (z1 - z0) * u
-    cw, ch = W / z, H / z; cx, cy = (W - cw) / 2, (H - ch) * fy
+    cw, ch = W / z, H / z; cx, cy = (W - cw) * fx, (H - ch) * fy
     img = BG[naam].crop((int(cx), int(cy), int(cx + cw), int(cy + ch))).resize((W, H), Image.BICUBIC).convert("RGBA")
     return img, (lambda x, y: ((x - cx) * z, (y - cy) * z)), z
+
+
+# ---- CONTROLE: staat iedereen op de grond / het dek? (eigenaar 13 dec: "op het raft staat hij ook op het water") ----
+GROND = {"veld": [(-300, 1150), (1400, 1150), (1400, 2100), (-300, 2100)],
+         "koets": [(-300, 1380), (1400, 1380), (1400, 2100), (-300, 2100)],
+         "vlot": [(205, 1195), (345, 1250), (530, 1305), (800, 1290), (950, 1322), (640, 1350)]}
+FOUTEN = set()
+
+
+def binnen(p, poly):
+    x, y = p; c = False
+    for (x1, y1), (x2, y2) in zip(poly, poly[1:] + poly[:1]):
+        if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1 + 1e-9) + x1: c = not c
+    return c
+
+
+def staat(scene, wx, wy, wie, t):
+    if not binnen((wx, wy), GROND[scene]): FOUTEN.add(f"{wie} staat niet op de grond in '{scene}' (wereld {wx:.0f},{wy:.0f}) rond t={t:.1f}s")
 
 
 def steek(img, x, y, s, kijk=1, kl=(25, 25, 30)):      # bicorne (steek) van Napoleon
@@ -129,7 +147,7 @@ def veld(t):
     rr = boil(t)
     if t < S[1]:                                   # haak: Napoleon rent, golf konijnen erachter
         img, w2s, z = cam("veld", t, 0, S[1], 1.15, 1.05, 0.75)
-        x, y = w2s(380, 1500)
+        x, y = w2s(380, 1500); staat("veld", 380, 1500, "Napoleon", t)
         fig(img, x, y, 520 * z, t, rr, NAP, "steek", kijk=-1, loop=(t * 2.2) % 1, armL=(230, 280), armR=(-50, -100))
         konijnen(img, w2s, z, 2.0 + t * 0.15, rr)
         a = min(1, max(0, (t - 0.5) / 0.4))
@@ -139,7 +157,7 @@ def veld(t):
     open_ = t > T[5][0] + 0.3; ren = t - T[7][0] + 0.3
     hokken(img, w2s, z, open_)
     sw = ren > 1.5
-    jx, jy = w2s(110, 1420)
+    jx, jy = w2s(110, 1420); staat("veld", 110, 1420, "jager", t); staat("veld", 300, 1490, "Napoleon", t); staat("veld", 590, 1510, "Berthier", t)
     zw = t > T[11][0] - 0.2
     fig(img, jx, jy, 430 * z, t, rr, JAG, "pet", kijk=1, armL=(100, 95), armR=zwaai(t) if zw else ((-40, -60) if sw else (80, 85)))
     if zw: zweep(ImageDraw.Draw(img), jx, jy, 430 * z, t, rr, zwaai(t))
@@ -165,8 +183,9 @@ def veld(t):
 
 
 def vlot(t):
-    img, w2s, z = cam("vlot", t, S[1], S[2], 1.55, 1.7, 0.92); rr = boil(t)
-    nx, ny = w2s(430, 1345); ax, ay = w2s(690, 1345)
+    img, w2s, z = cam("vlot", t, S[1], S[2], 1.55, 1.7, 0.9, 0.62); rr = boil(t)
+    staat("vlot", 610, 1325, "Napoleon", t); staat("vlot", 830, 1314, "tsaar", t)
+    nx, ny = w2s(610, 1325); ax, ay = w2s(830, 1314)
     hand = T[2][0] < t < T[3][0]
     fig(img, nx, ny, 330 * z, t, rr, NAP, "steek", kijk=1, armL=(100, 95), armR=(10, 0) if hand else (80, 85))
     fig(img, ax, ay, 340 * z, t, rr, ALEX, None, (200, 160, 90), kijk=-1, armL=(170, 180) if hand else (100, 95), armR=(80, 85))
@@ -192,7 +211,7 @@ def binnen_raam(img, box, teken):
 def koets(t):
     img, w2s, z = cam("koets", t, S[3] + 2.0, S[3] + 3.6, 1.0, 1.55, 0.78); rr = boil(t)
     lt = t - S[3]; d = ImageDraw.Draw(img)
-    DEUR = (420, 980, 545, 1295); GROND = 1440
+    DEUR = (420, 980, 545, 1295); GROND_Y = 1440
     deur_open = lt > 1.9
     if deur_open:                                            # deur open: donker interieur + opengeslagen deur
         a0, a1 = w2s(DEUR[0], DEUR[1]), w2s(DEUR[2], DEUR[3])
@@ -202,10 +221,10 @@ def koets(t):
         d.polygon(wob(q, rr, 1.5), fill=(28, 28, 32), outline=(200, 160, 60))
     # Napoleon: rent naar de deur, stapt in, zit daarna achter het linkerraam
     if lt < 2.0:
-        u = lt / 2.0; x = 60 + (480 - 60) * u; nx, ny = w2s(x, GROND)
+        u = lt / 2.0; x = 60 + (480 - 60) * u; nx, ny = w2s(x, GROND_Y); staat("koets", x, GROND_Y, "Napoleon", t)
         fig(img, nx, ny, 470 * z, t, rr, NAP, "steek", kijk=1, loop=(lt * 2.4) % 1, armL=(230, 290), armR=(-50, -100))
     elif lt < 2.7:
-        u = (lt - 2.0) / 0.7; nx, ny = w2s(482, GROND - 160 * u)
+        u = (lt - 2.0) / 0.7; nx, ny = w2s(482, GROND_Y - 160 * u)
         s_ = 470 * z * (1 - 0.25 * u)
         binnen_raam(img, (0, 0, W, w2s(0, DEUR[3])[1] + (1 - u) * 400), lambda L: fig(L, nx, ny, s_, t, rr, NAP, "steek", kijk=1, armL=(200, 230), armR=(-60, -110)))
     else:
@@ -222,9 +241,9 @@ def koets(t):
             q = min(1, (uu - 1) / 0.35 - n * 0.04)
             if q >= 1: continue
             if q < 0: q = 0
-            bx = 380 + (482 - 380) * q; by = GROND - math.sin(q * math.pi) * 260 - q * 230
+            bx = 380 + (482 - 380) * q; by = GROND_Y - math.sin(q * math.pi) * 260 - q * 230
         else:
-            uu = min(1, uu); bx = -80 + (400 - ex + 80) * uu; by = GROND + ey
+            uu = min(1, uu); bx = -80 + (400 - ex + 80) * uu; by = GROND_Y + ey
         lijst.append((by, bx, kl, ph))
     for by, bx, kl, ph in sorted(lijst):
         sx, sy = w2s(bx, by); konijn(d, sx, sy, 26 * z, 1, kl, lt, ph)
@@ -232,8 +251,14 @@ def koets(t):
         r0, r1 = w2s(558, 995), w2s(645, 1130)
         binnen_raam(img, (r0[0], r0[1], r1[0], r1[1]),
                     lambda L: [konijn(ImageDraw.Draw(L), r0[0] + 28 + k * 34, r1[1] - 18, 24 * z, -1, KL[k], t, k) for k in range(3)])
-    a = min(1, max(0, (t - T[16][0]) / 0.4)) * (1 - min(1, max(0, (t - T[17][0]) / 0.3)))
-    if a: label(img, "tame farm rabbits", 540, 660, a, rr, groot=74); label(img, "food?", 260, 1300, a, rr, groot=70)
+    a = min(1, max(0, (t - T[16][0]) / 0.4)) * (1 - min(1, max(0, (t - T[17][0] - 0.5) / 0.3)))
+    if a:                                                    # zin 16: de konijnen denken aan eten (wortel), zonder tekst
+        lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(lay); A_ = int(255 * a)
+        for (cx, cy, rb) in ((190, 1440, 14), (240, 1370, 22)): dl.ellipse((cx - rb, cy - rb, cx + rb, cy + rb), fill=(255, 255, 255, A_), outline=INK + (A_,), width=4)
+        bx, by = 340, 1230; dl.ellipse((bx - 120, by - 85, bx + 120, by + 85), fill=(255, 255, 255, A_), outline=INK + (A_,), width=5)
+        dl.polygon([(bx - 70, by - 20), (bx + 60, by - 2), (bx - 70, by + 22)], fill=(240, 130, 40, A_), outline=INK + (A_,))
+        for k in (-14, 0, 14): dl.line((bx - 70, by, bx - 105, by + k * 2 - 4), fill=(70, 150, 60, A_), width=8)
+        img.alpha_composite(lay)
     for n, dx in enumerate((-260, 0, 260)):
         a = min(1, max(0, (t - T[18][0] - n * 0.3) / 0.3))
         if a: label(img, "?", 540 + dx, 700 + 12 * math.sin(t * 3 + n), a, rr, groot=150)
@@ -290,6 +315,15 @@ def frame(t):
 
 if __name__ == "__main__":
     (HIER / "video").mkdir(exist_ok=True)
+    if "--blad" in sys.argv:                  # CONTROLEBLAD: per zin een beeld + de zin, om te checken dat het gebeurt
+        from PIL import ImageFont
+        f = ImageFont.truetype("C:/Windows/Fonts/segoeuib.ttf", 15); n = len(T); kol = 6; rij = (n + kol - 1) // kol
+        o = Image.new("RGB", (kol * 216, rij * 430), (255, 255, 255)); d = ImageDraw.Draw(o)
+        for k, z in enumerate(sorted(T)):
+            tt = (T[z][0] + T[z][1]) / 2; im = frame(tt).resize((216, 384)); x0, y0 = (k % kol) * 216, (k // kol) * 430
+            o.paste(im, (x0, y0)); tekst = " ".join(w[1] for w in ZIN.get(z, []))
+            d.multiline_text((x0 + 3, y0 + 386), "\n".join([tekst[i:i + 30] for i in range(0, len(tekst), 30)][:3]), font=f, fill=(0, 0, 0))
+        o.save(HIER / "video/controleblad.jpg"); print("FOUTEN:", sorted(FOUTEN) or "geen"); raise SystemExit
     if "--still" in sys.argv:
         ts = [2.0, 10.0, 36.0, 36.3, 36.6, 37.0, 38.5, 44.0, 49.0, 57.0]
         ims = [frame(t).resize((216, 384)) for t in ts]; o = Image.new("RGB", (1080, 768))
@@ -299,3 +333,5 @@ if __name__ == "__main__":
                           "-c:v", "libx264", "-crf", "20", "-pix_fmt", "yuv420p", str(HIER / "video/stil.mp4")], stdin=subprocess.PIPE)
     for n in range(int(EIND * FPS)): p.stdin.write(frame(n / FPS).tobytes())
     p.stdin.close(); p.wait(); print("beeld klaar", EIND)
+    if FOUTEN: print("CONTROLE FOUT:", *sorted(FOUTEN), sep="\n  "); raise SystemExit(2)
+    print("controle: iedereen staat op de grond")
