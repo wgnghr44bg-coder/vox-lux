@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 08:33",
+ "bijgewerkt": "2026-12-13 09:03",
  "kanalen": {
   "weken": [
    {
@@ -1798,7 +1798,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "25 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "24 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1813,7 +1813,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 08:33)"
+   "tekst": "draait nu (2026-12-13 09:03)"
   },
   {
    "naam": "Git",
@@ -1833,7 +1833,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 08:18: alles klopt"
+   "tekst": "laatste ronde 08:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1841,7 +1841,7 @@
   "routine": {
    "aan": false,
    "laatst": "2026-11-10 09:00",
-   "volgende": "2026-12-13 09:00"
+   "volgende": "2026-12-15 09:00"
   },
   "scriptgenerator": {
    "aan": false,
@@ -1850,8 +1850,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 08:33",
-   "volgende": "2026-12-13 09:03"
+   "laatst": "2026-12-13 09:03",
+   "volgende": "2026-12-13 09:33"
   },
   "hype": {
    "aan": true,
@@ -1865,8 +1865,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 08:18",
-   "volgende": "2026-12-13 08:48"
+   "laatst": "2026-12-13 08:48",
+   "volgende": "2026-12-13 09:18"
   },
   "titels": {
    "aan": true,
@@ -1914,7 +1914,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 158,
+    "views": 162,
     "verwerkt": "processed"
    },
    {
@@ -1968,7 +1968,7 @@
     "duur": "1:57:36",
     "privacy": "public",
     "publiceer": "2026-11-12T22:23:52Z",
-    "views": 86,
+    "views": 87,
     "verwerkt": "processed"
    },
    {
@@ -2223,8 +2223,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 27,
-  "geheugen_mb": 4570,
+  "bezig_procent": 26,
+  "geheugen_mb": 4583,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2397,8 +2397,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 08:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 25 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-13 09:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 24 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -4498,25 +4498,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 08:35",
+  "bijgewerkt": "2026-12-13 09:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1357570,
-    "week": 128192592,
+    "5uur": 1667936,
+    "week": 126467491,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sun 06-12": 35347172,
+     "Sun 06-12": 33311705,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
      "Wed 09-12": 9934758,
-     "Sun 13-12": 3153459,
+     "Sun 13-12": 3463826,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26715,
+    "stap_kost": 26623,
     "naam": "hoofd",
     "week_reset": ""
    },
