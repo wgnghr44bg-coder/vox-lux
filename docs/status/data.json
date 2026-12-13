@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 04:33",
+ "bijgewerkt": "2026-12-13 05:03",
  "kanalen": {
   "weken": [
    {
@@ -1958,7 +1958,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 04:33)"
+   "tekst": "draait nu (2026-12-13 05:03)"
   },
   {
    "naam": "Git",
@@ -1978,7 +1978,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:18: alles klopt"
+   "tekst": "laatste ronde 04:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1995,8 +1995,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 04:33",
-   "volgende": "2026-12-13 05:03"
+   "laatst": "2026-12-13 05:03",
+   "volgende": "2026-12-13 05:33"
   },
   "hype": {
    "aan": true,
@@ -2010,8 +2010,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 04:18",
-   "volgende": "2026-12-13 04:48"
+   "laatst": "2026-12-13 04:48",
+   "volgende": "2026-12-13 05:18"
   },
   "titels": {
    "aan": true,
@@ -2368,7 +2368,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 27,
+  "bezig_procent": 26,
   "geheugen_mb": 453,
   "totaal_mb": 8192
  },
@@ -2542,18 +2542,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 04:33",
+   "tijd": "2026-12-13 05:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 26 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-10 04:58",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-10 10:52",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
@@ -4643,11 +4637,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 04:34",
+  "bijgewerkt": "2026-12-13 05:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2291091,
+    "5uur": 1795889,
     "week": 129749156,
     "per_dag": {
      "Mon 07-12": 38906903,
