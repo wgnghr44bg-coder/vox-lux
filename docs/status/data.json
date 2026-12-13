@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 04:03",
+ "bijgewerkt": "2026-12-13 04:33",
  "kanalen": {
   "weken": [
    {
@@ -1958,7 +1958,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 04:03)"
+   "tekst": "draait nu (2026-12-13 04:33)"
   },
   {
    "naam": "Git",
@@ -1978,7 +1978,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 03:48: alles klopt"
+   "tekst": "laatste ronde 04:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1995,8 +1995,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 04:03",
-   "volgende": "2026-12-13 04:33"
+   "laatst": "2026-12-13 04:33",
+   "volgende": "2026-12-13 05:03"
   },
   "hype": {
    "aan": true,
@@ -2005,13 +2005,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-13 03:10",
-   "volgende": "2026-12-13 04:10"
+   "laatst": "2026-12-13 04:10",
+   "volgende": "2026-12-13 05:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 03:48",
-   "volgende": "2026-12-13 04:18"
+   "laatst": "2026-12-13 04:18",
+   "volgende": "2026-12-13 04:48"
   },
   "titels": {
    "aan": true,
@@ -2368,7 +2368,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 26,
+  "bezig_procent": 27,
   "geheugen_mb": 453,
   "totaal_mb": 8192
  },
@@ -2542,7 +2542,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 04:03",
+   "tijd": "2026-12-13 04:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 26 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
@@ -4643,11 +4643,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 04:04",
+  "bijgewerkt": "2026-12-13 04:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2773001,
+    "5uur": 2291091,
     "week": 129749156,
     "per_dag": {
      "Mon 07-12": 38906903,
