@@ -78,3 +78,16 @@ Next topics:
 - Description: chapters, sources, and "The illustrations are made for this channel".
 - Use tools/gitveilig.py to commit.
 - Log every run in kanalen/historywasrough/AUTOMAAT-LOG.md.
+
+## Getting better with every video (same as the other channels)
+- **Before each video:**
+  - Run the hype check: what is working NOW for small channels and in the news (see Hype).
+  - Read kanalen/historywasrough/STUDIO-ADVIES.md and the latest figures for our own videos: views, CTR, average view duration, where people drop off.
+- **Choose each new video with that in mind:**
+  - Take titles, thumbnails, hooks and pacing from what worked.
+  - Drop what didn't. Write it down in STUDIO-ADVIES.md, with the figures.
+- **Never the same:**
+  - Every video needs a new topic, a new hook and a different title shape.
+  - Use the gelijkwachter after the upload.
+  - Use the kijkerstest before the upload.
+- **Monday Studio round:** Ask Studio about History Was Rough as well, and add the advice to STUDIO-ADVIES.md.
