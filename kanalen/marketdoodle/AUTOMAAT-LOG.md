@@ -173,3 +173,8 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 - YouTube kRq_1UpvVco privé, publishAt 2026-12-12T16:00Z (17:00 NL), kanaal Market Doodle (API), AI-label via videos.update (containsSyntheticMedia true teruggegeven), thumbnail gezet. Hoofdstukken met links naar alle 16 shorts in de beschrijving.
 - TikTok: nee (lange liggende verzamelvideo; TikTok-stap geldt voor de shorts).
 - Controle laatste uploads: nV7gkvVlwow (9 dec) openbaar op Market Doodle. Register bijgewerkt.
+
+## 2026-12-13 08:45 (automaat-2, account NIEUW) - zondag, niets gemaakt
+- Claim: DOEN (account nieuw, 5 uur 11%, week 24%).
+- Zondag = geen Doodle-short (focusregel 8 dec: alleen ma/wo/vr). Dagplan heeft voor vandaag geen Market Doodle-regel. Verzamelvideo van za 12 dec (kRq_1UpvVco) was al klaar. Niets gemaakt of geüpload.
+- Volgende: ma 14 dec short (o.a. inhaal "Understand Every Language" van 11 dec, zie dagplan).
