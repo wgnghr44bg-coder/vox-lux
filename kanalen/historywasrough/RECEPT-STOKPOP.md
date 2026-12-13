@@ -1,0 +1,78 @@
+# History Was Rough — recipe for the new style (owner, 13 Dec 2026: "ik wil dat dit kanaal nu meegaat")
+
+This recipe REPLACES the old funny-shorts style. RECEPT.md is now history and no longer used.
+
+## Channel
+- YouTube **History Was Rough**, channel ID `UCJEbD33W5d_599WUlYeb00g`, token `~/.yt-glowtunnel.json` (with `YT_CLIENT_ID`/`YT_CLIENT_SECRET`).
+- Before anything goes public, check via the API that `snippet.channelId == UCJEbD33W5d_599WUlYeb00g`.
+- The channel is verified, so long uploads, custom thumbnails and related videos all work.
+- Branding was set on 13 Dec: banner, description and keywords. The profile picture stays as it is (owner's choice). The old knight short was deleted.
+
+## Rhythm
+- **Long video: 1 per week, Wednesday 18:00 NL**, 25-35 min (aim for 30), landscape 1920x1080.
+- **Shorts: 3 per week, Mon, Fri and Sun at 20:00 NL**, vertical 1080x1920, 45-70 s.
+  - Each short is the most exciting moment from that week's long video, ending on a cliffhanger.
+  - The long video is set as its 'Related video', and the description says "Full story: <link>".
+- **Production:** the automation runs on Monday and Tuesday. Monday covers script, voice, images and the engine. Tuesday covers render, checks, uploads (private + publishAt) and the 3 shorts.
+- **First long video: Wed 16 Dec 2026 18:00.** Topic: *The Arab Who Watched the Vikings* (Ibn Fadlan, 921-922, Baghdad → Khwarazm (winter) → Volga Bulgars → the Rus). This extends test geschiedenis/proef-volga2.
+
+## Style (owner approved on 13 Dec)
+- **Images:**
+  - Our OWN stick figures, drawn in code: round white head, dot eyes, thin ink lines, simple tunic.
+  - Headwear and beards show who is who: turban, Viking helmet WITHOUT horns, knight's helmet, crown, hood.
+  - Ink lines 'boil' slightly (8x per second) for a hand-drawn feel.
+- **Backgrounds:** ComfyUI Z-Image (free, local). Prompt base:
+  > hand-drawn storybook illustration, thin dark ink outlines, muted earthy watercolor colors, soft cream paper texture, simple flat shading, wide 16:9 composition, empty foreground ground area for characters, no people, no animals, no text, no letters
+
+  Tense scenes use cold, dark colours.
+- **Maps:** drawn in code on parchment, with a route as a red dotted line, a walking figure at the head of the route, and handwritten labels (Segoe Print Bold).
+- **Motion:**
+  - Figures walk, gesture, write, get startled, shiver and blink.
+  - The camera pushes or pans slowly.
+  - Snow or wind effects, labels with an arrow, and a soft 0.25-0.6 s transition between scenes.
+- **Engine:** start from `geschiedenis/proef-volga2/anim.py`. In the first run, turn it into a reusable module `tools/stokpop/` with:
+  - poppetje(), hats, kaart(), sneeuw(), label() and camera();
+  - scene templates: walk in, talk/point, write, trade, sail, startle, look around.
+  - Never use Wan or other AI video clips.
+- **Voice:** the OWNER'S OWN voice, `stem-eigen/eigenaar/detective-ref.wav`.
+  - Ref text: "Detective. Interesting. Because we have security footage showing your vehicle arriving at the victim's apartment just after."
+  - Settings: OmniVoice seed 7, speed 0.85, pause 600/1000/600 ms.
+  - The voice stays **EXACTLY THE SAME** in tense parts: no slowing down, no lower pitch, no darkening (owner, 13 Dec).
+- **Music** (made with tools/comfy/muziek_ace.py, free):
+  - Calm track: lute/cello folk underscore.
+  - Tense track: low cello ostinato, deep drums, wind.
+  - In tense parts, crossfade to the tense track over about 1.5 s, then back to calm afterwards.
+  - Music sits about 16 dB under the voice; final mix -14 LUFS.
+
+## Structure of a long video
+1. **Hook (0-30 s):** the strangest or most exciting moment, then the promise.
+2. **Chapters of 3-5 min**, each ending on an open question.
+3. **Something new every 30-60 s:** a map, a character, a figure, or a mood switch with the music.
+4. **The most exciting part at about 2/3 of the video.**
+5. **Ending with a twist**, plus a question for the comments.
+6. **Facts:** only real facts, with sources in the description. Where the evidence runs out, say so ("we don't know"). The title may be exciting; the content must not be made up.
+
+## Titles and thumbnails
+- **Title:** a find, place or person plus a mystery or extreme, under 50 characters. Example: "The Arab Who Watched the Vikings".
+- **Thumbnail:**
+  - one stick figure with a clear emotion;
+  - one big object (ship, treasure, frozen beard);
+  - at most 3 words;
+  - sketched background.
+
+## Hype
+Pick topics that tie in with what is happening now:
+- new archaeological finds in the news;
+- the season (Jan: Vikings in winter / Yule);
+- films, series and games;
+- what is working for small channels (see kanalen/NICHE-ALLES.md).
+
+Next topics:
+1. How Vikings Survived the Darkest Winter
+2. A Year in the Life of a Medieval Peasant
+
+## Upload
+- Upload private with publishAt, with the AI label (containsSyntheticMedia) and a thumbnail.
+- Description: chapters, sources, and "The illustrations are made for this channel".
+- Use tools/gitveilig.py to commit.
+- Log every run in kanalen/historywasrough/AUTOMAAT-LOG.md.
