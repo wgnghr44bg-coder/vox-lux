@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 07:33",
+ "bijgewerkt": "2026-12-13 08:03",
  "kanalen": {
   "weken": [
    {
@@ -180,133 +180,163 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-06 12:00",
+  "bijgewerkt": "2026-12-13 08:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": -1.5,
+    "pct": 0.3,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": -2.4,
+    "pct": 1.1,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": -0.8,
+    "pct": -0.3,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": -7.8,
+    "pct": 1.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.3,
+    "pct": -0.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -3.7,
+    "pct": -0.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -2.2,
+    "pct": -1.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": -1.6,
+    "pct": 1.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": -0.3,
+    "pct": 5.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": -3.3,
+    "pct": 0.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": -7.8,
-    "groot": false,
+    "pct": 8.7,
+    "groot": true,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 1.3,
+    "pct": -0.5,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -1.0,
+    "pct": -0.1,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": 0.6,
+    "pct": -0.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": 4.4,
+    "pct": 2.9,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": -1.4,
+    "pct": -5.8,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.3,
+    "pct": -0.1,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Nvidia",
-    "punten": 3,
+    "onderwerp": "Broadcom",
+    "punten": 5,
+    "bronnen": [
+     "koers"
+    ],
+    "wat": [
+     "+8.7% op één dag (geen nieuws erover)"
+    ],
+    "koppen": [],
+    "groot": false
+   },
+   {
+    "onderwerp": "Fed",
+    "punten": 4,
+    "bronnen": [
+     "MarketWatch"
+    ],
+    "wat": [
+     "rente/recessie"
+    ],
+    "koppen": [
+     {
+      "titel": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Olie",
+    "punten": 2,
     "bronnen": [
      "CNBC"
     ],
     "wat": [
-     "record"
+     "cijfers"
     ],
     "koppen": [
      {
-      "titel": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "titel": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
       "bron": "CNBC",
-      "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
+      "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
      }
     ],
     "groot": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 60
+  "aantal_koppen": 64
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-06 08:10",
@@ -1655,7 +1685,7 @@
    {
     "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
     "map": "blackbeard-1718",
-    "detail": "Stem (B1)",
+    "detail": "Video bouwen",
     "soort": "nu"
    }
   ],
@@ -1943,7 +1973,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "24 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "25 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1958,7 +1988,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 07:33)"
+   "tekst": "draait nu (2026-12-13 08:03)"
   },
   {
    "naam": "Git",
@@ -1978,7 +2008,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 07:18: alles klopt"
+   "tekst": "laatste ronde 07:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1995,8 +2025,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 07:33",
-   "volgende": "2026-12-13 08:03"
+   "laatst": "2026-12-13 08:03",
+   "volgende": "2026-12-13 08:33"
   },
   "hype": {
    "aan": true,
@@ -2010,8 +2040,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 07:18",
-   "volgende": "2026-12-13 07:48"
+   "laatst": "2026-12-13 07:48",
+   "volgende": "2026-12-13 08:18"
   },
   "titels": {
    "aan": true,
@@ -2331,21 +2361,21 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 3,
+ "stap": 4,
  "huidig": {
   "map": "blackbeard-1718",
   "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
   "datum": "2027-08-14",
   "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 3,
-  "stapnaam": "Stem (B1)",
+  "stap": 4,
+  "stapnaam": "Video bouwen",
   "voortgang": null,
   "detail": "bezig",
   "taken": [
    "routine zonder Claude",
-   "tekstcontrole",
-   "tekstcontrole (Whisper)",
-   "stem inspreken (OmniVoice)"
+   "video bouwen",
+   "beelden en geluid samenvoegen",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2355,21 +2385,21 @@
    "stap": 0
   },
   {
-   "naam": "tekstcontrole",
-   "stap": 3
+   "naam": "video bouwen",
+   "stap": 4
   },
   {
-   "naam": "tekstcontrole (Whisper)",
-   "stap": 3
+   "naam": "beelden en geluid samenvoegen",
+   "stap": 4
   },
   {
-   "naam": "stem inspreken (OmniVoice)",
+   "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 50,
-  "geheugen_mb": 2379,
+  "bezig_procent": 26,
+  "geheugen_mb": 4569,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2542,8 +2572,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 07:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 24 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-13 08:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 25 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -4643,25 +4673,25 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 07:34",
+  "bijgewerkt": "2026-12-13 08:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 165862,
-    "week": 129788075,
+    "5uur": 1250650,
+    "week": 128766638,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sun 06-12": 38134363,
+     "Sun 06-12": 36028137,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
      "Wed 09-12": 9934758,
-     "Sun 13-12": 1961751,
+     "Sun 13-12": 3046539,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27196,
+    "stap_kost": 26770,
     "naam": "hoofd",
     "week_reset": ""
    },
