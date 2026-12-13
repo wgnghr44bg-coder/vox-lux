@@ -9,3 +9,4 @@
 - 2026-12-13 21:52 (sessie, eigenaar): beide Bjarni-shorts VERWIJDERD (eigenaar: 'haal de Bjarne weg'). Nieuwe short ONLINE: 'He Survived the Titanic Because He Was Drunk?' https://youtu.be/GND_19hN2Lc (Charles Joughin; staand beeldvullend 1080x1920, eerste in die stijl; publiek 21:52, AI-label). Gebruikt: nachtdek, bakkerij-kombuis, kantelend dek, ijswater met klok, reddingssloep bij dageraad, koksmuts-poppetje.
 - 2026-12-13 22:15 (eigenaar): Titanic-short GND_19hN2Lc VERWIJDERD ('geen dubbele video's'). Volgende: nieuw hype-onderwerp, eerst laten zien, pas online na akkoord.
 - 2026-12-13 22:15 (sessie): Napoleon-short (konijnenjacht 1807) gemaakt, staand beeldvullend, veel actie; WACHT OP AKKOORD eigenaar, niet geüpload. Bestand kanalen/historywasrough/short-napoleon/video/napoleon.mp4.
+- 2026-12-13 23:00 (eigenaar 'Ja'): Napoleon-short OPENBAAR 'Napoleon Was Defeated by Rabbits' https://youtu.be/duFldNTHSlU (door tools/stokpop/controle.py, AI-label).
