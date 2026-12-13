@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 11:33",
+ "bijgewerkt": "2026-12-13 12:03",
  "kanalen": {
   "weken": [
    {
@@ -180,7 +180,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-13 08:00",
+  "bijgewerkt": "2026-12-13 12:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -268,7 +268,7 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": 2.9,
+    "pct": 0.1,
     "groot": false,
     "grens": 10
    },
@@ -315,28 +315,10 @@
      }
     ],
     "groot": false
-   },
-   {
-    "onderwerp": "Olie",
-    "punten": 2,
-    "bronnen": [
-     "CNBC"
-    ],
-    "wat": [
-     "cijfers"
-    ],
-    "koppen": [
-     {
-      "titel": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
-     }
-    ],
-    "groot": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 64
+  "aantal_koppen": 56
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-13 08:15",
@@ -1798,7 +1780,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "24 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "23 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1813,7 +1795,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 11:33)"
+   "tekst": "draait nu (2026-12-13 12:03)"
   },
   {
    "naam": "Git",
@@ -1833,7 +1815,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 11:18: alles klopt"
+   "tekst": "laatste ronde 11:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1850,8 +1832,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 11:33",
-   "volgende": "2026-12-13 12:03"
+   "laatst": "2026-12-13 12:03",
+   "volgende": "2026-12-13 12:33"
   },
   "hype": {
    "aan": true,
@@ -1865,8 +1847,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 11:18",
-   "volgende": "2026-12-13 11:48"
+   "laatst": "2026-12-13 11:48",
+   "volgende": "2026-12-13 12:18"
   },
   "titels": {
    "aan": true,
@@ -2223,8 +2205,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 27,
-  "geheugen_mb": 4739,
+  "bezig_procent": 26,
+  "geheugen_mb": 4513,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2397,8 +2379,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 11:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 24 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-13 12:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 23 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -4492,25 +4474,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 11:34",
+  "bijgewerkt": "2026-12-13 12:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3598888,
-    "week": 124084720,
+    "5uur": 3708736,
+    "week": 124066585,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sun 06-12": 28997981,
+     "Sun 06-12": 28869999,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
      "Wed 09-12": 9934758,
-     "Sun 13-12": 5394777,
+     "Sun 13-12": 5504625,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25973,
+    "stap_kost": 25931,
     "naam": "hoofd",
     "week_reset": ""
    },
