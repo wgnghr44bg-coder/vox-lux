@@ -141,3 +141,15 @@ Median views of the top 15:
   - lay out the figures, maps and camera for 9:16.
 - Never use the old method (landscape video on a blurred background).
 - Title and subtitles sit ON the image, with a dark outline so they stay readable.
+
+## More detail: SHOW what happens (owner, 13 Dec, after the Titanic short)
+"Er mag wel wat meer details in en wat meer in beeld laten zien van wat er speelt."
+- **Never just one figure standing in a background.** Every scene shows the action the voice describes.
+  - Several figures: crew, passengers, onlookers, each with their own pose and emotion.
+  - The events themselves: iceberg, ship breaking, lifeboats being lowered, people in the water, rescue.
+  - Props: chairs, bottles, ropes, lanterns, weapons, coins, food, and so on.
+- **Each sentence gets its own image or action.** If the voice says "he threw deck chairs", show deck chairs going overboard and splashing into the water.
+- **Small extra details:** breath in the cold, splashes, sparks, smoke, falling objects, stars or snow, background figures moving.
+- **Tense moments:** more movement and more figures (panic, running, pointing).
+- **Prompts:** ComfyUI backgrounds may now also contain the scene itself (a sinking ship, an iceberg, a full lifeboat seen from afar). Our stick figures are the main characters in front of them.
+- **Check before upload:** look at a still from every sentence. Can you tell WHAT is happening without sound? If not, add more.
