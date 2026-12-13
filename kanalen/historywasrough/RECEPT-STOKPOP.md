@@ -132,3 +132,12 @@ Median views of the top 15:
 - New hype: Blue Eye Samurai season 2 trailer (Netflix), new Pompeii finds in the news, and "Titanic sails again".
 - **Shorts:** use the big names (Titanic, Napoleon, Rome) more often. Vikings work for the long videos (niche scan) but are weaker as shorts.
 - **Measure:** YouTube search API quota is 100 units per search. Spread searches out, or use yt-dlp search (tools/niche_scan_breed.zoek) plus videos.list.
+
+## Shorts: full screen, no borders (owner, 13 Dec 2026)
+- The image fills the WHOLE 1080x1920 screen.
+- NO blurred bars, NO landscape strip in the middle, NO borders around the image.
+- Make shorts natively vertical:
+  - generate the backgrounds in portrait (Z-Image 768x1344 or 720x1280);
+  - lay out the figures, maps and camera for 9:16.
+- Never use the old method (landscape video on a blurred background).
+- Title and subtitles sit ON the image, with a dark outline so they stay readable.
