@@ -234,3 +234,19 @@ Like the big history channels (Kurzgesagt, Kings and Generals):
   5. "Sources:" with ONE link to a document holding the source list;
   6. 3 hashtags.
 - **For us:** the first paragraph is longer (4-8 sentences, full of names and places) instead of 2-3 sentences. Keep the sources short in the description itself; there is no separate document yet.
+- **Better example: channels with drawn figures (checked 13 Dec):**
+  - **History Matters** (1.9M; simple drawn figures, CLOSEST to our style):
+    - ONE paragraph of 4-6 sentences that asks the big question ("So why did he...?");
+    - then "watch this short and simple animated history documentary";
+    - Patreon names;
+    - 9 chapters;
+    - no source list.
+  - **OverSimplified** (9.7M; cartoon figures): sponsor, merch, socials, Patreon, 39 chapters.
+  - **Sam O'Nella** (4.8M; stick figures): mostly announcements plus a link to the source text.
+- **OUR FORMAT FOR LONG VIDEOS = History Matters style:**
+  1. one question paragraph (4-6 sentences, names and places, ending with the big question);
+  2. chapters;
+  3. "Sources:" with 2-4 short entries;
+  4. "Watch next";
+  5. "The illustrations are made for this channel.";
+  6. 3 hashtags.
