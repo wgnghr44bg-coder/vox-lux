@@ -211,3 +211,10 @@ Every new History video (short and long) uses `from stokpop.controle import Cont
 - Go through NA_TE_LOPEN (the list in controle.py), zoomed in at phone size.
 
 The automatic checks were tested on 13 Dec: they catch the old mistakes (title too wide, Napoleon on the water, figure out of frame).
+
+## Description: short, like Market Doodle (owner, 13 Dec)
+- Shorts:
+  - 1-2 sentences: the strongest fact plus a question with 👇;
+  - "Watch next: <link>" when there is one;
+  - then 3-4 hashtags.
+- No long source text in shorts. Keep sources in the long videos (briefly).
