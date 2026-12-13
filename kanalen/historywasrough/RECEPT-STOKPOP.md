@@ -8,12 +8,14 @@ This recipe REPLACES the old funny-shorts style. RECEPT.md is now history and no
 - The channel is verified, so long uploads, custom thumbnails and related videos all work.
 - Branding was set on 13 Dec: banner, description and keywords. The profile picture stays as it is (owner's choice). The old knight short was deleted.
 
-## Rhythm
-- **Long video: 1 per week, Wednesday 18:00 NL**, 25-35 min (aim for 30), landscape 1920x1080.
-- **Shorts: 3 per week, Mon, Fri and Sun at 20:00 NL**, vertical 1080x1920, 45-70 s.
-  - Each short is the most exciting moment from that week's long video, ending on a cliffhanger.
+## Rhythm (owner, 13 Dec: "history naar 2x lang")
+- **Long videos: 2 per week, Wednesday 18:00 and Sunday 18:00 NL**, 25-35 min (aim for 30), landscape 1920x1080.
+- **Shorts: 3 per week, Mon, Tue and Fri at 20:00 NL**, vertical 1080x1920, 45-70 s.
+  - Each short is the most exciting moment from the latest long video, ending on a cliffhanger.
   - The long video is set as its 'Related video', and the description says "Full story: <link>".
-- **Production:** the automation runs on Monday and Tuesday. Monday covers script, voice, images and the engine. Tuesday covers render, checks, uploads (private + publishAt) and the 3 shorts.
+- **Production:** Mon+Tue for the Wednesday video, Thu+Fri for the Sunday video.
+  - Day 1: script, voice, images and music.
+  - Day 2: render, checks and upload (private + publishAt), plus the shorts.
 - **First long video: Wed 16 Dec 2026 18:00.** Topic: *The Arab Who Watched the Vikings* (Ibn Fadlan, 921-922, Baghdad → Khwarazm (winter) → Volga Bulgars → the Rus). This extends test geschiedenis/proef-volga2.
 
 ## Style (owner approved on 13 Dec)
