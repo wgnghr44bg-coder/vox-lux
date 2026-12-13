@@ -16,6 +16,7 @@ JAG = dict(tuniek=(78, 98, 62), riem=(80, 60, 40)); ALEX = dict(tuniek=(225, 225
 
 
 def label(img, tekst, x, y, a, rr, pijl=None, groot=46):
+    return                                   # eigenaar 13 dec: geen losse teksten in beeld (alleen titel begin + ondertitels)
     if a <= 0: return
     lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
     if pijl:
@@ -51,10 +52,28 @@ def fig(img, x, y, s, t, rr, kl, hoed, baard=None, kijk=1, **kw):
     elif hoed == "pet": pet(img, x, y, s, kijk)
 
 
-def zweep(d, x, y, s, t, rr):
-    a = math.sin(t * 9) * 1.1; hx, hy = x + s * 0.22, y - s * 0.78
-    pts = [(hx + math.cos(a - 0.9 + k * 0.12) * s * 0.11 * k, hy - math.sin(a - 0.9 + k * 0.12) * s * 0.11 * k + math.sin(t * 20 + k) * 6) for k in range(7)]
-    d.line(wob(pts, rr, 1.5), fill=(70, 45, 25), width=6, joint="curve")
+def hand(x, y, s, t, arm, zij="R"):
+    """precies dezelfde rekensom als poppetje(): waar zit de hand (scherm)"""
+    a1, a2 = arm; ad = math.sin(t * 2.2) * s * 0.006; schouder = -s * 0.68 + ad
+    sx = s * 0.08 * (-1 if zij == "L" else 1)
+    ex, ey = sx + math.cos(math.radians(a1)) * s * 0.17, schouder + s * 0.02 + math.sin(math.radians(a1)) * s * 0.17
+    return x + ex + math.cos(math.radians(a2)) * s * 0.16, y + ey + math.sin(math.radians(a2)) * s * 0.16, a2
+
+
+def zwaai(t):                                  # arm die de zweep zwaait
+    w = math.sin(t * 7)
+    return (-45 + 30 * w, -80 + 45 * w)
+
+
+def zweep(d, x, y, s, t, rr, arm):
+    hx, hy, a2 = hand(x, y, s, t, arm)
+    d.line((hx, hy, hx + math.cos(math.radians(a2)) * s * 0.07, hy + math.sin(math.radians(a2)) * s * 0.07), fill=(60, 40, 20), width=9)   # handvat
+    bx, by = hx + math.cos(math.radians(a2)) * s * 0.07, hy + math.sin(math.radians(a2)) * s * 0.07
+    pts = [(bx, by)]
+    for k in range(1, 8):                      # koord volgt met vertraging: slingert achter de hand aan
+        hoek = math.radians(a2 + 25 * k * math.sin(t * 7 - k * 0.5))
+        bx += math.cos(hoek) * s * 0.06; by += math.sin(hoek) * s * 0.06 + k * 1.5; pts.append((bx, by))
+    d.line(wob(pts, rr, 1.2), fill=(70, 45, 25), width=7, joint="curve")
 
 
 def konijn(d, x, y, r, kijk, kl, t, ph):
@@ -121,14 +140,15 @@ def veld(t):
     hokken(img, w2s, z, open_)
     sw = ren > 1.5
     jx, jy = w2s(110, 1420)
-    fig(img, jx, jy, 430 * z, t, rr, JAG, "pet", kijk=1, armL=(100, 95), armR=(-40, -60) if sw else (80, 85))
-    if t > T[11][0] - 0.2: zweep(ImageDraw.Draw(img), jx, jy, 430 * z, t, rr)
+    zw = t > T[11][0] - 0.2
+    fig(img, jx, jy, 430 * z, t, rr, JAG, "pet", kijk=1, armL=(100, 95), armR=zwaai(t) if zw else ((-40, -60) if sw else (80, 85)))
+    if zw: zweep(ImageDraw.Draw(img), jx, jy, 430 * z, t, rr, zwaai(t))
     nx, ny = w2s(300, 1490); schrik = ren > 0
     fig(img, nx + (math.sin(t * 30) * 4 if sw else 0), ny, 520 * z, t, rr, NAP, "steek", kijk=1,
         armL=(230, 290) if schrik else (100, 95), armR=(-50, -100) if schrik else (80, 85))
     bx, by = w2s(590, 1510); wijs = T[4][0] < t < T[5][1] + 0.5
-    fig(img, bx, by, 480 * z, t, rr, BER, "steek", kijk=1 if not schrik else -1, armL=(100, 95) if not sw else (230, 280), armR=(-10, -20) if wijs else ((-50, -100) if sw else (80, 85)))
-    if t > T[11][0] - 0.2: zweep(ImageDraw.Draw(img), bx, by, 480 * z, t + 0.4, rr)
+    fig(img, bx, by, 480 * z, t, rr, BER, "steek", kijk=1 if not schrik else -1, armL=(100, 95) if not sw else (230, 280), armR=zwaai(t + 0.4) if zw else ((-10, -20) if wijs else ((-50, -100) if sw else (80, 85))))
+    if zw: zweep(ImageDraw.Draw(img), bx, by, 480 * z, t + 0.4, rr, zwaai(t + 0.4))
     konijnen(img, w2s, z, ren if open_ else -3, rr) if ren > 0 else konijnen(img, w2s, z, -1 if open_ else -3, rr)
     if T[9][0] - 0.2 < t < T[11][0]:                     # zin 9: springen tegen zijn benen op
         dd = ImageDraw.Draw(img)
@@ -271,7 +291,7 @@ def frame(t):
 if __name__ == "__main__":
     (HIER / "video").mkdir(exist_ok=True)
     if "--still" in sys.argv:
-        ts = [31.0, 40.5, 41.6, 42.2, 43.5, 45.0, 48.0, 53.0, 57.0, 22.0]
+        ts = [2.0, 10.0, 36.0, 36.3, 36.6, 37.0, 38.5, 44.0, 49.0, 57.0]
         ims = [frame(t).resize((216, 384)) for t in ts]; o = Image.new("RGB", (1080, 768))
         for n, im in enumerate(ims): o.paste(im, ((n % 5) * 216, (n // 5) * 384))
         o.save(HIER / "video/stills.jpg"); raise SystemExit

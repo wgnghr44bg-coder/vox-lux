@@ -164,3 +164,5 @@ Median views of the top 15:
 - **What is said must also HAPPEN in the image** (owner, 13 Dec: "moet hij niet in de koets zitten").
   - Check every sentence against its frames. If the voice says "he ran for his carriage, rabbits jumped in after him", then the viewer must see him get in and sit inside, and see the rabbits jump in.
   - Use binnen_raam() in short-napoleon/anim.py to show figures inside a vehicle or building.
+- **No floating text in the image** (owner, 13 Dec): no labels such as "HUNDREDS", "food?" or names. Only the title in the first 3 s and the subtitles.
+- **Objects really sit IN the hand** (owner, 13 Dec, about the whip): compute the hand position with hand() (the same maths as poppetje), and let objects (whip, bottle, book) start exactly there and move along with the arm. Check with a zoomed-in still.
