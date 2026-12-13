@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 01:03",
+ "bijgewerkt": "2026-12-13 01:33",
  "kanalen": {
   "weken": [
    {
@@ -1653,13 +1653,19 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-    "map": "troje",
-    "detail": "Beelden maken · 99%",
+    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+    "map": "blackbeard-1718",
+    "detail": "Video bouwen",
     "soort": "nu"
    }
   ],
   "daarna": [
+   {
+    "wanneer": "na Blackbeard",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
+    "detail": "keten maakt de video voor do 17-12 21:00"
+   },
    {
     "wanneer": "na Troje",
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
@@ -1937,27 +1943,27 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "14 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "26 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
-   "ok": false,
-   "tekst": "niet gevonden"
+   "ok": true,
+   "tekst": "laatste keer goed (2026-11-10 09:00)"
   },
   {
    "naam": "Taak 'scriptgenerator'",
-   "ok": false,
-   "tekst": "niet gevonden"
+   "ok": true,
+   "tekst": "laatste keer goed (2026-11-09 06:00)"
   },
   {
    "naam": "Taak 'dashboard'",
-   "ok": false,
-   "tekst": "niet gevonden"
+   "ok": true,
+   "tekst": "draait nu (2026-12-13 01:33)"
   },
   {
    "naam": "Git",
-   "ok": true,
-   "tekst": "alles gepusht"
+   "ok": false,
+   "tekst": "1 commit(s) nog niet gepusht"
   },
   {
    "naam": "Video 2026-12-13 (londen-kerst-1843)",
@@ -1972,7 +1978,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 00:48: alles klopt"
+   "tekst": "laatste ronde 01:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1989,8 +1995,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 01:03",
-   "volgende": "2026-12-13 01:33"
+   "laatst": "2026-12-13 01:33",
+   "volgende": "2026-12-13 02:03"
   },
   "hype": {
    "aan": true,
@@ -2004,13 +2010,13 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 00:48",
-   "volgende": "2026-12-13 01:18"
+   "laatst": "2026-12-13 01:18",
+   "volgende": "2026-12-13 01:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-12 23:25",
-   "volgende": "2026-12-13 01:25"
+   "laatst": "2026-12-13 01:25",
+   "volgende": "2026-12-13 03:25"
   }
  },
  "kanaal": {
@@ -2310,9 +2316,9 @@
    "totaal": 11,
    "procent": 9
   },
-  "fouten": 5,
+  "fouten": 2,
   "zelfcontrole": {
-   "goed": 8,
+   "goed": 10,
    "totaal": 12
   }
  },
@@ -2325,20 +2331,22 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 2,
+ "stap": 4,
  "huidig": {
-  "map": "troje",
-  "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-  "datum": "2026-12-17",
-  "thumb": "thumbs/troje.jpg",
-  "stap": 2,
-  "stapnaam": "Beelden maken",
-  "voortgang": 99,
-  "detail": "83 van 83 beelden",
+  "map": "blackbeard-1718",
+  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
+  "datum": "2027-08-14",
+  "thumb": "thumbs/blackbeard-1718.jpg",
+  "stap": 4,
+  "stapnaam": "Video bouwen",
+  "voortgang": null,
+  "detail": "bezig",
   "taken": [
    "routine zonder Claude",
-   "beeldcontrole (Qwen2.5-VL + CLIP)",
-   "stem inspreken (OmniVoice)"
+   "video bouwen",
+   "muziek maken (Audio Engine W3)",
+   "stem inspreken (OmniVoice)",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2348,16 +2356,24 @@
    "stap": 0
   },
   {
-   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
-   "stap": 2
+   "naam": "video bouwen",
+   "stap": 4
+  },
+  {
+   "naam": "muziek maken (Audio Engine W3)",
+   "stap": 4
   },
   {
    "naam": "stem inspreken (OmniVoice)",
    "stap": -1
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 26,
+  "bezig_procent": 27,
   "geheugen_mb": 451,
   "totaal_mb": 8192
  },
@@ -2446,12 +2462,6 @@
  "logboek": [
   {
    "tijd": "2026-12-11 22:10",
-   "tekst": "bewaker: keten gestart voor troje",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-11 22:10",
    "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
@@ -2527,43 +2537,27 @@
    "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 01:11",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 00:57",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-13 01:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 14 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-13 01:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 26 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-13 01:03",
-   "tekst": "Zelfcontrole: Taak 'routine': niet gevonden",
-   "fout": true
-  },
-  {
-   "tijd": "2026-12-13 01:03",
-   "tekst": "Zelfcontrole: Taak 'scriptgenerator': niet gevonden",
-   "fout": true
-  },
-  {
-   "tijd": "2026-12-13 01:03",
-   "tekst": "Zelfcontrole: Taak 'dashboard': niet gevonden",
+   "tijd": "2026-12-13 01:33",
+   "tekst": "Zelfcontrole: Git: 1 commit(s) nog niet gepusht",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-10 04:44",
-   "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-10 04:58",
    "tekst": "routine-lokaal: londen-kerst-1843: opnieuw maken GESTOPT (geen goede thumbnail); de oude versie blijft staan",
@@ -2603,6 +2597,12 @@
   {
    "tijd": "2026-12-12 10:25",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 00:57",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -4125,10 +4125,10 @@
     true,
     true,
     true,
-    true,
+    false,
     false
    ],
-   "gereed": 80,
+   "gereed": 60,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -4487,20 +4487,8 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-06 13:31",
+  "bijgewerkt": "2026-12-13 01:35",
   "titels": [
-   {
-    "map": "ijstijd-20000-vc",
-    "datum": "2026-11-28",
-    "titel": "How People Survived the Ice Age | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "op YouTube staat 'A Winter Night in the Ice Age, 20,000 BC | History for Sleep'",
-    "concurrent": [],
-    "bekeken": ""
-   },
    {
     "map": "pearl-harbor-1941",
     "datum": "2026-12-06",
@@ -4534,24 +4522,8 @@
     "voorstel": "",
     "waarom": "",
     "youtube": "",
-    "concurrent": [
-     {
-      "titel": "Weird Things Rich Victorian Women Did Every Day | History for Sleep",
-      "kanaal": "Sleepy Lost World",
-      "per_dag": 3203
-     },
-     {
-      "titel": "The Room Rented for One Year | A Cozy Victorian Sleep Story",
-      "kanaal": "Sleepy Victorian",
-      "per_dag": 1599
-     },
-     {
-      "titel": "The Stranger Who Stayed in a Yorkshire Village | Cozy Victorian Sleep Story",
-      "kanaal": "The Quiet Inn",
-      "per_dag": 1520
-     }
-    ],
-    "bekeken": "2026-12-03"
+    "concurrent": [],
+    "bekeken": ""
    },
    {
     "map": "troje",
@@ -4563,7 +4535,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-13"
    },
    {
     "map": "kerst-loopgraven-1914",
@@ -4575,7 +4547,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-13"
    },
    {
     "map": "bethlehem",
@@ -4587,19 +4559,19 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-13"
    },
    {
-    "map": "dansplaag-1518",
+    "map": "gettysburg-1863",
     "datum": "2026-12-27",
-    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
     "fouten": [],
     "let_op": [],
-    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
-    "waarom": "bevat bekende naam, plaats en jaar; belooft inhoud direct",
+    "voorstel": "",
+    "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "boeren-winter-1300",
@@ -4627,7 +4599,7 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-13"
    },
    {
     "map": "mary-celeste-1872",
@@ -4645,7 +4617,7 @@
       "per_dag": 1180
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-13"
    },
    {
     "map": "rome-44-vc",
@@ -4663,18 +4635,30 @@
       "per_dag": 1115
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-13"
+   },
+   {
+    "map": "dansplaag-1518",
+    "datum": "2027-01-10",
+    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "fouten": [],
+    "let_op": [],
+    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
+    "waarom": "bevat beroemde naam, plaats en jaar; belooft inhoud direct",
+    "youtube": "",
+    "concurrent": [],
+    "bekeken": "2026-12-13"
    }
   ],
-  "model": "niet nodig"
+  "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 01:12",
+  "bijgewerkt": "2026-12-13 01:36",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 7098358,
-    "week": 129121341,
+    "5uur": 7178396,
+    "week": 129749156,
     "per_dag": {
      "Mon 07-12": 38906903,
      "Sun 06-12": 38261306,
@@ -4682,12 +4666,12 @@
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
      "Wed 09-12": 9934758,
-     "Sun 13-12": 1168074,
+     "Sun 13-12": 1795889,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27037,
+    "stap_kost": 27223,
     "naam": "hoofd",
     "week_reset": ""
    },
