@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 05:03",
+ "bijgewerkt": "2026-12-13 05:33",
  "kanalen": {
   "weken": [
    {
@@ -1943,7 +1943,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "26 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "25 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1958,7 +1958,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 05:03)"
+   "tekst": "draait nu (2026-12-13 05:33)"
   },
   {
    "naam": "Git",
@@ -1978,7 +1978,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:48: alles klopt"
+   "tekst": "laatste ronde 05:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1995,8 +1995,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 05:03",
-   "volgende": "2026-12-13 05:33"
+   "laatst": "2026-12-13 05:33",
+   "volgende": "2026-12-13 06:03"
   },
   "hype": {
    "aan": true,
@@ -2005,18 +2005,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-13 04:10",
-   "volgende": "2026-12-13 05:10"
+   "laatst": "2026-12-13 05:10",
+   "volgende": "2026-12-13 06:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 04:48",
-   "volgende": "2026-12-13 05:18"
+   "laatst": "2026-12-13 05:18",
+   "volgende": "2026-12-13 05:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-13 03:25",
-   "volgende": "2026-12-13 05:25"
+   "laatst": "2026-12-13 05:25",
+   "volgende": "2026-12-13 07:25"
   }
  },
  "kanaal": {
@@ -2542,8 +2542,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 05:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 26 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-13 05:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 25 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -4471,7 +4471,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-13 03:25",
+  "bijgewerkt": "2026-12-13 05:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4637,11 +4637,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 05:04",
+  "bijgewerkt": "2026-12-13 05:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1795889,
+    "5uur": 1470998,
     "week": 129749156,
     "per_dag": {
      "Mon 07-12": 38906903,
