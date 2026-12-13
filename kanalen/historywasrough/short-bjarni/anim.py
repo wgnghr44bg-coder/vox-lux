@@ -10,7 +10,7 @@ W, H, FPS, INK, F = A.W, A.H, A.FPS, A.INK, A.F
 boil, wob, camera, poppetje, label, blob, pad = A.boil, A.wob, A.camera, A.poppetje, A.label, A.blob, A.pad
 T = {int(r.split("\t")[0]): (float(r.split("\t")[1]), float(r.split("\t")[2])) for r in (HIER / "voice-times.tsv").read_text(encoding="utf-8").splitlines()[1:]}
 S1, S2, S3, S4 = T[2][0] - 0.3, T[4][0] - 0.3, T[9][0] - 0.3, T[11][0] - 0.3
-EIND = T[12][1] + 1.3
+EIND = T[13][1] + 1.3
 BG = {n: Image.open(HIER / "afbeeldingen" / f"{n}.png").convert("RGB").resize((1280, 720)) for n in ("perkament", "mist", "kust", "haven")}
 BJ = dict(tuniek=(140, 62, 50), riem=(70, 50, 35)); BEMAN = dict(tuniek=(96, 112, 80), riem=(60, 45, 30)); LEIF = dict(tuniek=(70, 92, 132), riem=(150, 120, 60))
 GRIJS = (150, 150, 140)

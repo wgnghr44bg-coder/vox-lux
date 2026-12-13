@@ -98,3 +98,11 @@ Next topics:
   - Within one video, the same background or action may appear at most twice.
   - Always make new backgrounds; never reuse backgrounds from earlier videos.
   - After rendering, the gelijkwachter compares frames and the script with earlier videos. Too similar means change it first.
+
+## First sentence = the strongest fact (owner, 13 Dec: "is deze short pakkend")
+- The first sentence of every video and short is the most surprising fact or the contradiction.
+  - Example: "This Viking saw America five hundred years before Columbus, and he refused to set foot on it."
+- Never open with a year, "once upon a time", "in the year..." or background. Background comes after the hook.
+- The first image must move or change within 1 second.
+- Shorts end with a question for the viewer ("Would you have gone ashore?"). Long videos end with a twist plus a question.
+- Before the voice is made, check: would someone who knows nothing about this keep watching after sentence 1? If not, rewrite it.
