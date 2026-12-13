@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13T13:07:33+01:00",
+ "bijgewerkt": "2026-12-13T14:07:19+01:00",
  "kanalen": [
   {
    "id": "doodle",
@@ -111,9 +111,9 @@
      "tijd": "2026-12-27T20:00:00Z"
     }
    ],
-   "stap": "video",
-   "tekst": "Slaapvideo wordt gemaakt",
-   "sinds": "2026-12-13T13:07:33"
+   "stap": "wacht",
+   "tekst": "Rust. Maakt 's nachts 22:00-08:00",
+   "sinds": null
   },
   {
    "id": "towns",
@@ -130,7 +130,7 @@
      "titel": "In this town, one sneeze locks you inside until spring",
      "tijd": "2026-12-12T19:00:35Z",
      "id": "Fyrsj6TXX6k",
-     "views": 1324
+     "views": 1332
     },
     {
      "titel": "7 Odd Little Towns You Would Never Survive",
@@ -145,10 +145,15 @@
      "views": 1492
     }
    ],
-   "volgende": [],
+   "volgende": [
+    {
+     "titel": "In this town, your Christmas gift face stays forever",
+     "tijd": "2026-12-13T19:00:00Z"
+    }
+   ],
    "stap": "wacht",
-   "tekst": "Rust. Maakt elke dag 13:00",
-   "sinds": "2026-12-12T13:50:08"
+   "tekst": "In this town, your Christmas gift face stays forever staat klaar voor 20:00",
+   "sinds": "2026-12-13T13:53:19"
   },
   {
    "id": "uitleg",

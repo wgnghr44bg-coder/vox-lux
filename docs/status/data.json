@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 13:03",
+ "bijgewerkt": "2026-12-13 14:03",
  "kanalen": {
   "weken": [
    {
@@ -1490,19 +1490,13 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-    "map": "blackbeard-1718",
-    "detail": "Video bouwen",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
+    "detail": "Controles",
     "soort": "nu"
    }
   ],
   "daarna": [
-   {
-    "wanneer": "na Blackbeard",
-    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-    "map": "troje",
-    "detail": "keten maakt de video voor do 17-12 21:00"
-   },
    {
     "wanneer": "na Troje",
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
@@ -1780,7 +1774,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "18 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "21 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1795,7 +1789,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-13 13:03)"
+   "tekst": "draait nu (2026-12-13 14:03)"
   },
   {
    "naam": "Git",
@@ -1815,7 +1809,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 12:48: alles klopt"
+   "tekst": "laatste ronde 13:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1832,8 +1826,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-13 13:03",
-   "volgende": "2026-12-13 13:33"
+   "laatst": "2026-12-13 14:03",
+   "volgende": "2026-12-13 14:33"
   },
   "hype": {
    "aan": true,
@@ -1842,18 +1836,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-13 12:10",
-   "volgende": "2026-12-13 13:10"
+   "laatst": "2026-12-13 13:10",
+   "volgende": "2026-12-13 14:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-13 12:48",
-   "volgende": "2026-12-13 13:18"
+   "laatst": "2026-12-13 13:48",
+   "volgende": "2026-12-13 14:18"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-13 11:25",
-   "volgende": "2026-12-13 13:25"
+   "laatst": "2026-12-13 13:25",
+   "volgende": "2026-12-13 15:25"
   }
  },
  "kanaal": {
@@ -2168,23 +2162,26 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": 5,
  "huidig": {
-  "map": "blackbeard-1718",
-  "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
-  "datum": "2027-08-14",
-  "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
+  "map": "troje",
+  "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+  "datum": "2026-12-17",
+  "thumb": "thumbs/troje.jpg",
+  "stap": 5,
+  "stapnaam": "Controles",
   "voortgang": null,
-  "detail": "bezig",
+  "detail": "",
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "16mm-look",
+   "kwaliteitscontrole",
    "video samenvoegen (ffmpeg)"
   ],
-  "eind": null
+  "eind": {
+   "klaar": "2026-12-13 14:06",
+   "youtube": "2026-12-13 14:26"
+  }
  },
  "nu_bezig": [
   {
@@ -2196,8 +2193,8 @@
    "stap": 4
   },
   {
-   "naam": "16mm-look",
-   "stap": 4
+   "naam": "kwaliteitscontrole",
+   "stap": 5
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
@@ -2206,7 +2203,7 @@
  ],
  "videokaart": {
   "bezig_procent": 26,
-  "geheugen_mb": 4514,
+  "geheugen_mb": 4248,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2379,8 +2376,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 13:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 18 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-13 14:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 21 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -4308,7 +4305,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-13 11:25",
+  "bijgewerkt": "2026-12-13 13:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4474,25 +4471,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-13 13:07",
+  "bijgewerkt": "2026-12-13 14:07",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2702570,
-    "week": 121218355,
+    "5uur": 7550985,
+    "week": 121442461,
     "per_dag": {
      "Mon 07-12": 38906903,
-     "Sun 06-12": 25777285,
+     "Sun 06-12": 20735689,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
      "Wed 09-12": 9934758,
-     "Sun 13-12": 5749109,
+     "Sun 13-12": 11014810,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26793,
+    "stap_kost": 26069,
     "naam": "hoofd",
     "week_reset": ""
    },
