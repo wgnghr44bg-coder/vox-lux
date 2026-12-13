@@ -91,3 +91,10 @@ Next topics:
   - Use the gelijkwachter after the upload.
   - Use the kijkerstest before the upload.
 - **Monday Studio round:** Ask Studio about History Was Rough as well, and add the advice to STUDIO-ADVIES.md.
+- **No repeated images or props**
+  - Owner, 13 Dec: things must not keep coming back, the way the same phone kept appearing at Doodle.
+  - Keep a list in kanalen/historywasrough/GEBRUIKT.md for every video: backgrounds, props, poses/actions, openings, jokes and endings.
+  - Nothing from the previous 5 videos may come back, unless the story really needs it, such as the same character in a sequel.
+  - Within one video, the same background or action may appear at most twice.
+  - Always make new backgrounds; never reuse backgrounds from earlier videos.
+  - After rendering, the gelijkwachter compares frames and the script with earlier videos. Too similar means change it first.
