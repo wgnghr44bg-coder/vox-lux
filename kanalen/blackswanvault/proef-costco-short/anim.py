@@ -15,7 +15,11 @@ sys.path.insert(0, str(ROOT / "tools"))
 from stokpop.controle import Controle, hand
 import os, functools
 STIJL = os.environ.get("POTLOOD")              # eigenaar 14 dec: potloodfiguren (schets | kleurpotlood | dik); leeg = oude stokpop
-if STIJL:
+G = 1.0                                         # hoofdgrootte t.o.v. de oude stokpop
+if STIJL == "strak":                            # eigenaar 14 dec: voorbeeld met dikke zwarte lijnen en groot wit hoofd
+    from stokpop import strak
+    A.poppetje = strak.poppetje; G = strak.HOOFD
+elif STIJL:
     from stokpop import potlood
     A.poppetje = functools.partial(potlood.poppetje, stijl=STIJL)
 
@@ -24,7 +28,7 @@ T = {int(r.split("\t")[0]): (float(r.split("\t")[1]), float(r.split("\t")[2])) f
 EIND = T[max(T)][1] + 1.5
 BG = {n: Image.open(HIER / "staand" / "afbeeldingen" / f"{n}.png").convert("RGB").resize((W, H), Image.BICUBIC) for n in ("eten", "kantoor", "hal")}
 KLANT = dict(tuniek=(46, 120, 196), riem=None, haar=(92, 60, 36), broek=(60, 66, 84))          # klant: blauw shirt
-BAAS = dict(tuniek=(52, 58, 74), riem=None, haar=(40, 32, 28), broek=(44, 48, 62))             # Costco-baas: donker pak
+BAAS = dict(tuniek=(52, 58, 74), riem=None, haar=(40, 32, 28), broek=(44, 48, 62), das=(200, 40, 50))             # Costco-baas: donker pak
 OPR = dict(tuniek=(120, 124, 132), riem=None, haar=(205, 205, 208), broek=(90, 84, 76))           # oprichter Sinegal: grijs vest
 SW = json.load(open(HIER / "woorden.json", encoding="utf-8")); ZIN = {}
 for w in SW: ZIN.setdefault(w[0], []).append(w)
@@ -64,7 +68,11 @@ GROEN, ROOD, GEEL = (40, 170, 90), (214, 44, 40), (255, 214, 64)
 
 # ---- gezicht, haar en spullen ----
 def gezicht(d, x, y, s, soort, t=0.0, kijk=0):
-    hr = s * 0.16; hy = y - s * 0.848; lw = max(3, int(s * 0.018)); ox = kijk * hr * 0.35
+    hr = s * 0.16 * G; hy = y - s * 0.848; lw = max(3, int(s * 0.018 * (1.5 if G > 1 else 1))); ox = kijk * hr * 0.3
+    if G > 1 and soort in ("blij", "praat", "denk"):     # strakke stijl: altijd dikke wenkbrauwen (blij = zelfverzekerd scheef)
+        for sx in (-1, 1):                               # vriendelijk: binnenkant iets hoger; blij: één wenkbrauw omhoog (sluw)
+            op = hr * (.16 if soort == "blij" and sx == kijk else 0)
+            d.line((x + ox + sx * hr * .5, hy - hr * .3 - op, x + ox + sx * hr * .14, hy - hr * .36 - op), fill=INK, width=lw)
     if soort == "bang":
         for sx in (-1, 1): d.line((x + ox + sx * hr * .55, hy - hr * .18, x + ox + sx * hr * .15, hy - hr * .36), fill=INK, width=lw)
     if soort == "boos":
@@ -88,23 +96,26 @@ def haar(d, x, y, s, kl, kijk=1):
 
 
 def bril(d, x, y, s, kijk=1):
-    hr = s * 0.16; hy = y - s * 0.848; ox = kijk * hr * 0.35; lw = max(2, int(s * .009)); r = hr * .2
-    for sx in (-1, 1): d.ellipse((x + ox + sx * hr * .35 - r, hy - hr * .27 - r, x + ox + sx * hr * .35 + r, hy - hr * .27 + r), outline=INK, width=lw)
-    d.line((x + ox - hr * .15, hy - hr * .27, x + ox + hr * .15, hy - hr * .27), fill=INK, width=lw)
+    hr = s * 0.16 * G; hy = y - s * 0.848; ox = kijk * hr * 0.3; lw = max(2, int(s * .012)); r = hr * .2
+    oy_ = hy - hr * (.27 if G == 1 else .02); sp = .35 if G == 1 else .3; r = hr * (.2 if G == 1 else .17)
+    for sx in (-1, 1): d.ellipse((x + ox + sx * hr * sp - r, oy_ - r, x + ox + sx * hr * sp + r, oy_ + r), outline=INK, width=lw)
+    d.line((x + ox - hr * (sp - .17), oy_, x + ox + hr * (sp - .17), oy_), fill=INK, width=lw)
 
 
 def das(d, x, y, s):
+    if STIJL == "strak": return                        # zit in het figuur zelf
     sch = y - s * 0.68; w = s * .025
     d.polygon([(x - w, sch + s * .01), (x + w, sch + s * .01), (x + w * .7, sch + s * .2), (x, sch + s * .25), (x - w * .7, sch + s * .2)], fill=(200, 40, 50), outline=INK)
 
 
 def vuist(d, hx, hy, s):
+    if G > 1: r = s * .026; d.ellipse((hx - r, hy - r, hx + r, hy + r), fill=INK); return     # strak: zwart handje
     r = s * .022; d.ellipse((hx - r, hy - r, hx + r, hy + r), fill=(250, 248, 242), outline=INK, width=max(2, int(s * .01)))
 
 
 def hotdog(d, cx, cy, s, hoek=0.0):
     """hotdog dwars in de hand (cx,cy = midden)"""
-    L = s * .14; lw = max(2, int(s * .008)); c, si = math.cos(math.radians(hoek)), math.sin(math.radians(hoek))
+    s = s * (1.35 if G > 1 else 1); L = s * .14; lw = max(2, int(s * .008)); c, si = math.cos(math.radians(hoek)), math.sin(math.radians(hoek))
     R = lambda px, py: (cx + px * c - py * si, cy + px * si + py * c)
     def ovaal(w, h, dy, kl):
         pts = [R(math.cos(a / 20 * 2 * math.pi) * w, dy + math.sin(a / 20 * 2 * math.pi) * h) for a in range(20)]
@@ -115,7 +126,7 @@ def hotdog(d, cx, cy, s, hoek=0.0):
 
 
 def beker(d, hx, hy, s):
-    w = s * .045; h = s * .12; lw = max(2, int(s * .008))
+    s = s * (1.3 if G > 1 else 1); w = s * .045; h = s * .12; lw = max(2, int(s * .008))
     d.polygon([(hx - w, hy - h * .55), (hx + w, hy - h * .55), (hx + w * .78, hy + h * .45), (hx - w * .78, hy + h * .45)], fill=(250, 250, 250), outline=INK, width=lw)
     d.rectangle((hx - w * .9, hy - h * .2, hx + w * .9, hy + h * .05), fill=ROOD)
     d.line((hx + w * .2, hy - h * .55, hx + w * .5, hy - h * .95), fill=INK, width=max(3, int(s * .01)))
@@ -123,7 +134,7 @@ def beker(d, hx, hy, s):
 
 def kaart(d, hx, hy, s, glim=0.0):
     """lidmaatschapskaart in de hand (geen echt logo: alleen 'MEMBER')"""
-    w, h = s * .17, s * .105; lw = max(2, int(s * .008))
+    s = s * (1.3 if G > 1 else 1); w, h = s * .17, s * .105; lw = max(2, int(s * .008))
     d.rounded_rectangle((hx - w * .2, hy - h, hx + w * .8, hy + h * .1), radius=int(s * .015), fill=(30, 60, 120), outline=INK, width=lw)
     d.rectangle((hx - w * .2 + lw, hy - h * .78, hx + w * .8 - lw, hy - h * .6), fill=(240, 200, 70))
     d.text((hx + w * .3, hy - h * .32), "MEMBER", font=FB(s * .032), fill=(255, 255, 255), anchor="mm")
