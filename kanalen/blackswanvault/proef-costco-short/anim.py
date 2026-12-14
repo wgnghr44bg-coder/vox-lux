@@ -97,9 +97,10 @@ def haar(d, x, y, s, kl, kijk=1):
 
 def bril(d, x, y, s, kijk=1):
     hr = s * 0.16 * G; hy = y - s * 0.848; ox = kijk * hr * 0.3; lw = max(2, int(s * .012)); r = hr * .2
-    oy_ = hy - hr * (.27 if G == 1 else .02); sp = .35 if G == 1 else .3; r = hr * (.2 if G == 1 else .17)
+    if G == 1: ox = kijk * hr * .35                    # eigenaar 14 dec: ogen zaten onder de glazen
+    oy_ = hy - hr * (.05 if G == 1 else .02); sp = .28 if G == 1 else .3; r = hr * (.2 if G == 1 else .17)
     for sx in (-1, 1): d.ellipse((x + ox + sx * hr * sp - r, oy_ - r, x + ox + sx * hr * sp + r, oy_ + r), outline=INK, width=lw)
-    d.line((x + ox - hr * (sp - .17), oy_, x + ox + hr * (sp - .17), oy_), fill=INK, width=lw)
+    d.line((x + ox - hr * (sp - r / hr), oy_, x + ox + hr * (sp - r / hr), oy_), fill=INK, width=lw)
 
 
 def das(d, x, y, s):
@@ -158,6 +159,27 @@ def tekstvak(img, xy, tekst, font, kl, hoek=0.0, a=1.0, t=0.0, achter=None):
     img.alpha_composite(lay)
 
 
+BORD = [(145, 592), (815, 668), (815, 835), (145, 810)]   # witte vlak van het menubord (wereld), linksboven rechtsom
+
+
+def menubord(img, w2s, z, t, prijs="$1.50"):
+    """eigenaar 14 dec: tekst stond recht en half over de rand; nu gecentreerd en schuin mee met het bord"""
+    W0, H0 = 670, 220
+    flat = Image.new("RGBA", (W0 * 2, H0 * 2), (0, 0, 0, 0)); d = ImageDraw.Draw(flat)
+    d.text((W0, H0 * .44), "HOT DOG + SODA", font=FB(48 * 2), fill=INK, anchor="mm")
+    d.text((W0, H0 * 1.3), prijs, font=FI(104 * 2), fill=ROOD, anchor="mm")
+    q = [w2s(*p) for p in BORD]
+    import numpy as np
+    src = [(0, 0), (W0 * 2, 0), (W0 * 2, H0 * 2), (0, H0 * 2)]
+    M = []; B = []
+    for (X, Y), (u, v) in zip(q, src):
+        M += [[X, Y, 1, 0, 0, 0, -u * X, -u * Y], [0, 0, 0, X, Y, 1, -v * X, -v * Y]]; B += [u, v]
+    co = np.linalg.solve(np.array(M, float), np.array(B, float))
+    lay = flat.transform(img.size, Image.PERSPECTIVE, tuple(co), Image.BICUBIC)
+    img.alpha_composite(lay)
+    C.tekst(ImageDraw.Draw(Image.new("RGBA", img.size)), ((q[0][0] + q[2][0]) / 2, (q[0][1] + q[2][1]) / 2), prijs, FI(60 * z), "mm", t, fill=ROOD)
+
+
 def klant(img, w2s, z, wx, wy, t, scene, soort, armL, armR, kijk=-1, loop=0.0, s0=600):
     C.staat(scene, wx, wy, "klant", t)
     sx, sy = w2s(wx, wy); s = s0 * z; C.figuur(sx, sy, s, "klant", t)
@@ -170,8 +192,7 @@ def klant(img, w2s, z, wx, wy, t, scene, soort, armL, armR, kijk=-1, loop=0.0, s
 def eten1(t):
     img, w2s, z = cam("eten", t, 0, S[1], 1.0, 1.06, 0.55, 0.5)
     # menubord (in de wereld): HOT DOG + SODA $1.50, 'SINCE 1985' zodra het jaartal klinkt
-    bx, by = w2s(478, 650); tekstvak(img, (bx, by), "HOT DOG + SODA", FB(46 * z), INK, t=t)
-    bx, by = w2s(478, 745); tekstvak(img, (bx, by), "$1.50", FI(118 * z), ROOD, t=t)
+    menubord(img, w2s, z, t)
     if t >= woord(1, "1985"): bx, by = w2s(700, 610); tekstvak(img, (bx, by), "SINCE 1985", FB(30 * z), (255, 255, 255), -8, tussen(t, woord(1, "1985"), woord(1, "1985") + .25), t, achter=(40, 40, 46))
     # klant voor de toonbank, hotdog in de rechterhand omhoog, beker in de linker
     armR, armL = (-10, -60), (100, 85)
@@ -271,10 +292,7 @@ def bord(t):
 # ---- scène 5: eten (regel 12-14): hotdog aan een vishaak = het lokaas; klant met kaart ----
 def eten2(t):
     img, w2s, z = cam("eten", t, S[4], EIND, 1.0, 1.06, 0.55, 0.5)
-    bx, by = w2s(478, 745)
-    if t < T[14][0]: tekstvak(img, (bx, by), "$1.50", FI(118 * z), ROOD, t=t)
-    else: tekstvak(img, (bx, by), "$4.00?", FI(118 * z), ROOD, t=t)
-    bx, by = w2s(478, 650); tekstvak(img, (bx, by), "HOT DOG + SODA", FB(46 * z), INK, t=t)
+    menubord(img, w2s, z, t, "$1.50" if t < T[14][0] else "$4.00?")
     # vishaak met hotdog zakt uit het plafond bij 'bait'
     tb = woord(13, "bait") - .6
     if T[12][0] <= t:
