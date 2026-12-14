@@ -157,6 +157,10 @@ Median views of the top 15:
 - **Prompts:** ComfyUI backgrounds may now also contain the scene itself (a sinking ship, an iceberg, a full lifeboat seen from afar). Our stick figures are the main characters in front of them.
 - **Check before upload:** look at a still from every sentence. Can you tell WHAT is happening without sound? If not, add more.
 
+## Long videos: NO subtitles (owner, 14 Dec: "bij de lange video's hoeven net zoals bij de rest van de andere kanalen geen ondertiteling bij")
+- Long videos get no burned-in subtitles and no on-screen title, the same as the other channels. Only the picture (plus map labels where needed).
+- Subtitles stay ONLY for shorts.
+
 ## Shorts: title and subtitles (owner, 13 Dec)
 - **Title:** shown only in the first ~3 seconds (fading out at 2.8-3.3 s), never for the whole video.
 - **Subtitles:** the same as Market Doodle.
