@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 05:03",
+ "bijgewerkt": "2026-12-14 05:33",
  "kanalen": {
   "weken": [
    {
@@ -1595,7 +1595,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Video bouwen",
+    "detail": "Video bouwen · 3%",
     "soort": "nu"
    }
   ],
@@ -1871,7 +1871,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 05:03)"
+   "tekst": "draait nu (2026-12-14 05:33)"
   },
   {
    "naam": "Git",
@@ -1886,7 +1886,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:48: alles klopt"
+   "tekst": "laatste ronde 05:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1903,8 +1903,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 05:03",
-   "volgende": "2026-12-14 05:33"
+   "laatst": "2026-12-14 05:33",
+   "volgende": "2026-12-14 06:03"
   },
   "hype": {
    "aan": true,
@@ -1913,18 +1913,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-14 04:10",
-   "volgende": "2026-12-14 05:10"
+   "laatst": "2026-12-14 05:10",
+   "volgende": "2026-12-14 06:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 04:48",
-   "volgende": "2026-12-14 05:18"
+   "laatst": "2026-12-14 05:18",
+   "volgende": "2026-12-14 05:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-14 03:25",
-   "volgende": "2026-12-14 05:25"
+   "laatst": "2026-12-14 05:25",
+   "volgende": "2026-12-14 07:25"
   }
  },
  "kanaal": {
@@ -2247,17 +2247,17 @@
   "thumb": "thumbs/bethlehem.jpg",
   "stap": 4,
   "stapnaam": "Video bouwen",
-  "voortgang": null,
-  "detail": "bezig",
+  "voortgang": 3,
+  "detail": "beweging",
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beelden en geluid samenvoegen",
+   "beweging en hoofdstuktitels",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": {
-   "klaar": "2026-12-14 10:15",
-   "youtube": "2026-12-14 10:35"
+   "klaar": "2026-12-14 10:22",
+   "youtube": "2026-12-14 10:42"
   }
  },
  "nu_bezig": [
@@ -2270,7 +2270,7 @@
    "stap": 4
   },
   {
-   "naam": "beelden en geluid samenvoegen",
+   "naam": "beweging en hoofdstuktitels",
    "stap": 4
   },
   {
@@ -2279,7 +2279,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
+  "bezig_procent": 26,
   "geheugen_mb": 632,
   "totaal_mb": 8192
  },
@@ -2453,7 +2453,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-14 05:03",
+   "tijd": "2026-12-14 05:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 14 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
@@ -4379,7 +4379,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-14 03:37",
+  "bijgewerkt": "2026-12-14 05:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4542,17 +4542,17 @@
     "bekeken": "2026-12-14"
    }
   ],
-  "model": "gebruikt"
+  "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 05:05",
+  "bijgewerkt": "2026-12-14 05:34",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 107997858,
+    "week": 106572485,
     "per_dag": {
-     "Mon 07-12": 32090100,
+     "Mon 07-12": 30664727,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
