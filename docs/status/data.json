@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 23:33",
+ "bijgewerkt": "2026-12-15 00:03",
  "kanalen": {
   "weken": [
    {
@@ -1810,12 +1810,17 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 23:33)"
+   "tekst": "draait nu (2026-12-15 00:03)"
   },
   {
    "naam": "Git",
    "ok": true,
    "tekst": "alles gepusht"
+  },
+  {
+   "naam": "Video 2026-12-17 (troje)",
+   "ok": false,
+   "tekst": "nog NIET op YouTube (minder dan 2 dagen tot publicatie)"
   },
   {
    "naam": "Stem en muziek (B1 + W3)",
@@ -1825,7 +1830,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:18: alles klopt"
+   "tekst": "laatste ronde 23:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1842,8 +1847,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 23:33",
-   "volgende": "2026-12-15 00:03"
+   "laatst": "2026-12-15 00:03",
+   "volgende": "2026-12-15 00:33"
   },
   "hype": {
    "aan": true,
@@ -1857,8 +1862,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 23:18",
-   "volgende": "2026-12-14 23:48"
+   "laatst": "2026-12-14 23:48",
+   "volgende": "2026-12-15 00:18"
   },
   "titels": {
    "aan": true,
@@ -1872,13 +1877,13 @@
   "views_totaal": 5178,
   "video_aantal": 22,
   "week": {
-   "views": 404,
-   "uren": 55,
+   "views": 304,
+   "uren": 49,
    "abonnees": 1
   },
   "vorige_week": {
-   "views": 477,
-   "uren": 89,
+   "views": 461,
+   "uren": 74,
    "abonnees": 1
   },
   "recent": [
@@ -1974,11 +1979,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-16",
-    "views": 80,
-    "abonnees": 0
-   },
    {
     "dag": "2026-11-17",
     "views": 14,
@@ -2111,14 +2111,14 @@
    }
   ],
   "maand": {
-   "views": 2221,
-   "uren": 423,
+   "views": 2141,
+   "uren": 419,
    "abonnees": 11
   },
   "vorige_maand": {
-   "views": 2532,
-   "uren": 586,
-   "abonnees": 9
+   "views": 2529,
+   "uren": 582,
+   "abonnees": 10
   },
   "jaar": {
    "views": 5778,
@@ -2130,8 +2130,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1293,
-    "uren": 233
+    "views": 1233,
+    "uren": 231
    },
    {
     "id": "7v6ibNyBaRw",
@@ -2155,10 +2155,10 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 14.9,
+   "tempo_uren_per_dag": 14.7,
    "tempo_abonnees_per_dag": 0.39,
-   "datum_uren": "2027-06-28",
-   "datum_abonnees": "2033-09-23"
+   "datum_uren": "2027-07-02",
+   "datum_abonnees": "2033-09-24"
   }
  },
  "kpi": {
@@ -2168,10 +2168,10 @@
    "totaal": 13,
    "procent": 8
   },
-  "fouten": 0,
+  "fouten": 1,
   "zelfcontrole": {
    "goed": 11,
-   "totaal": 11
+   "totaal": 12
   }
  },
  "stappen": [
@@ -2264,12 +2264,6 @@
  "gpu_slot": false,
  "week": [
   {
-   "datum": "2026-12-14",
-   "plek": false,
-   "video": "",
-   "soort": ""
-  },
-  {
    "datum": "2026-12-15",
    "plek": false,
    "video": "",
@@ -2304,6 +2298,12 @@
    "plek": false,
    "video": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
    "soort": "bezig"
+  },
+  {
+   "datum": "2026-12-21",
+   "plek": false,
+   "video": "",
+   "soort": ""
   }
  ],
  "logboek": [
@@ -2392,7 +2392,13 @@
    "klaar": false
   }
  ],
- "fouten": [],
+ "fouten": [
+  {
+   "tijd": "2026-12-15 00:03",
+   "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
+   "fout": true
+  }
+ ],
  "opgelost": [
   {
    "tijd": "2026-12-12 04:13",
@@ -4480,15 +4486,14 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 23:34",
+  "bijgewerkt": "2026-12-15 00:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 10506224,
-    "week": 109500037,
+    "5uur": 10483322,
+    "week": 109533657,
     "per_dag": {
-     "Mon 07-12": 79984,
-     "Mon 14-12": 33512294,
+     "Mon 14-12": 33625899,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
@@ -4498,17 +4503,16 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25573,
+    "stap_kost": 25610,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1569783,
-    "week": 40760800,
+    "5uur": 1505517,
+    "week": 40681012,
     "per_dag": {
-     "Mon 07-12": 198701,
-     "Mon 14-12": 5640992,
+     "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
@@ -4518,7 +4522,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23458,
+    "stap_kost": 23225,
     "naam": "oud",
     "week_reset": ""
    }
