@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 07:33",
+ "bijgewerkt": "2026-12-14 08:03",
  "kanalen": {
   "weken": [
    {
@@ -120,133 +120,163 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-06 12:00",
+  "bijgewerkt": "2026-12-14 08:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": -1.5,
+    "pct": 0.3,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": -2.4,
+    "pct": 1.1,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": -0.8,
+    "pct": -0.3,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": -7.8,
+    "pct": 1.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.3,
+    "pct": -0.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -3.7,
+    "pct": -0.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -2.2,
+    "pct": -1.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": -1.6,
+    "pct": 1.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": -0.3,
+    "pct": 5.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": -3.3,
+    "pct": 0.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": -7.8,
-    "groot": false,
+    "pct": 8.7,
+    "groot": true,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 1.3,
+    "pct": -0.5,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -1.0,
+    "pct": -0.1,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": 0.6,
+    "pct": -0.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": 4.4,
+    "pct": -0.3,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": -1.4,
+    "pct": 1.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.3,
+    "pct": -0.4,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
+    "onderwerp": "Broadcom",
+    "punten": 5,
+    "bronnen": [
+     "koers"
+    ],
+    "wat": [
+     "+8.7% op één dag (geen nieuws erover)"
+    ],
+    "koppen": [],
+    "groot": false
+   },
+   {
+    "onderwerp": "Fed",
+    "punten": 4,
+    "bronnen": [
+     "MarketWatch"
+    ],
+    "wat": [
+     "rente/recessie"
+    ],
+    "koppen": [
+     {
+      "titel": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories"
+     }
+    ],
+    "groot": false
+   },
+   {
     "onderwerp": "Nvidia",
-    "punten": 3,
+    "punten": 2,
     "bronnen": [
      "CNBC"
     ],
     "wat": [
-     "record"
+     "cijfers"
     ],
     "koppen": [
      {
-      "titel": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "titel": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
       "bron": "CNBC",
-      "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
+      "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
      }
     ],
     "groot": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 60
+  "aantal_koppen": 63
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-06 08:10",
@@ -1595,7 +1625,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Video bouwen · 63%",
+    "detail": "Video bouwen · 73%",
     "soort": "nu"
    }
   ],
@@ -1871,7 +1901,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 07:33)"
+   "tekst": "draait nu (2026-12-14 08:03)"
   },
   {
    "naam": "Git",
@@ -1886,7 +1916,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 07:18: alles klopt"
+   "tekst": "laatste ronde 07:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1903,8 +1933,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 07:33",
-   "volgende": "2026-12-14 08:03"
+   "laatst": "2026-12-14 08:03",
+   "volgende": "2026-12-14 08:33"
   },
   "hype": {
    "aan": true,
@@ -1918,8 +1948,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 07:18",
-   "volgende": "2026-12-14 07:48"
+   "laatst": "2026-12-14 07:48",
+   "volgende": "2026-12-14 08:18"
   },
   "titels": {
    "aan": true,
@@ -2247,7 +2277,7 @@
   "thumb": "thumbs/bethlehem.jpg",
   "stap": 4,
   "stapnaam": "Video bouwen",
-  "voortgang": 63,
+  "voortgang": 73,
   "detail": "beweging",
   "taken": [
    "routine zonder Claude",
@@ -2256,8 +2286,8 @@
    "video samenvoegen (ffmpeg)"
   ],
   "eind": {
-   "klaar": "2026-12-14 09:59",
-   "youtube": "2026-12-14 10:19"
+   "klaar": "2026-12-14 10:13",
+   "youtube": "2026-12-14 10:33"
   }
  },
  "nu_bezig": [
@@ -2279,8 +2309,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 26,
-  "geheugen_mb": 654,
+  "bezig_procent": 27,
+  "geheugen_mb": 782,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2453,7 +2483,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-14 07:33",
+   "tijd": "2026-12-14 08:03",
    "tekst": "Zelfcontrole: Schijfruimte C:: 12 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
@@ -4545,45 +4575,45 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 07:34",
+  "bijgewerkt": "2026-12-14 08:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 140505,
-    "week": 106054282,
+    "5uur": 1161418,
+    "week": 106512708,
     "per_dag": {
-     "Mon 07-12": 30006018,
+     "Mon 07-12": 29443531,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
-     "Mon 14-12": 140505,
+     "Mon 14-12": 1161418,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28244,
+    "stap_kost": 28408,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 289071,
-    "week": 51183206,
+    "5uur": 462741,
+    "week": 51278830,
     "per_dag": {
-     "Mon 07-12": 15973027,
+     "Mon 07-12": 15894981,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
      "Tue 08-12": 16448808,
-     "Mon 14-12": 289071,
+     "Mon 14-12": 462741,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 11989,
+    "stap_kost": 13894,
     "naam": "oud",
     "week_reset": ""
    }
