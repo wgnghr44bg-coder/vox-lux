@@ -92,6 +92,30 @@ def rat(d, x, y, r, kijk=1):
     d.line([(x - kijk * r * 1.3, y - r * .2), (x - kijk * r * 2.2, y - r * .7), (x - kijk * r * 2.9, y - r * .3)], fill=INK, width=5, joint="curve")
 
 
+FH = lambda n: ImageFont.truetype("C:/Windows/Fonts/segoeprb.ttf", n)
+
+
+def papier_titel(img, regels, pos, hoek):
+    """HUISSTIJL History Was Rough (14 dec): handgeschreven inkt op een gescheurd stuk perkament, schuin. Anders dan Sleep (wit/geel blok)."""
+    f = FH(96); pad = 34; rr = random.Random(9)
+    br = max(ImageDraw.Draw(img).textlength(t, font=f) for t, _ in regels); w, h = int(br + pad * 2), int(len(regels) * 112 + pad * 2.4)
+    vel = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0)); dv = ImageDraw.Draw(vel)
+    rand = []
+    for k in range(0, w, 18): rand.append((20 + k, 20 + rr.randint(-7, 7)))
+    for k in range(0, h, 18): rand.append((20 + w + rr.randint(-7, 7), 20 + k))
+    for k in range(w, 0, -18): rand.append((20 + k, 20 + h + rr.randint(-7, 7)))
+    for k in range(h, 0, -18): rand.append((20 + rr.randint(-7, 7), 20 + k))
+    sch = Image.new("RGBA", vel.size, (0, 0, 0, 0)); ImageDraw.Draw(sch).polygon([(x + 8, y + 10) for x, y in rand], fill=(0, 0, 0, 120))
+    vel.alpha_composite(sch.filter(ImageFilter.GaussianBlur(8)))
+    dv = ImageDraw.Draw(vel); dv.polygon(rand, fill=(238, 224, 190), outline=INK, width=5)
+    for k in range(40):  # vlekjes
+        x, y, r = rr.randint(30, w), rr.randint(30, h), rr.randint(6, 26); dv.ellipse((x - r, y - r, x + r, y + r), fill=(226, 208, 168))
+    for i, (t, kl) in enumerate(regels): dv.text((20 + pad, 20 + pad * .5 + i * 112), t, font=f, fill=kl)
+    y = 20 + pad * .5 + len(regels) * 112 + 22; dv.line((20 + pad, y, 20 + pad + dv.textlength(regels[-1][0], font=f), y + 6), fill=(178, 28, 30), width=8)
+    vel = vel.rotate(hoek, resample=Image.BICUBIC, expand=True)
+    img.alpha_composite(vel, pos); return img
+
+
 def thumb_lang():
     W, H = 1280, 720
     img = Image.open(HIER / "liggend/afbeeldingen/dorp.png").convert("RGB").resize((W, H)).convert("RGBA")
@@ -105,8 +129,7 @@ def thumb_lang():
     zweet(d, px + hr * 1.15, hy - hr * .2, 22)
     for k in range(7): d.ellipse((px - 75 + k * 24, py - 70 - (k % 3) * 18, px - 61 + k * 24, py - 56 - (k % 3) * 18), fill=(70, 52, 32), outline=INK, width=2)  # modderspatten
     rat(d, 760, 700, 34, 1)
-    tekst_rand(d, (40, 70), "YOU WOULDN'T", FB(92), (255, 255, 255), "la", 10)
-    tekst_rand(d, (40, 180), "LAST 1 DAY", FB(112), (255, 214, 64), "la", 11)
+    img = papier_titel(img, [("You wouldn't", INK), ("last 1 day", (178, 28, 30))], (36, 40), -4)
     img.convert("RGB").save(HIER / "thumb-lang.png")
 
 if __name__ == "__main__":

@@ -253,3 +253,10 @@ Like the big history channels (Kurzgesagt, Kings and Generals):
   4. "Watch next";
   5. "The illustrations are made for this channel.";
   6. 3 hashtags.
+
+## Thumbnail title style: own house style (owner, 14 Dec: "lijkt veel op sleep")
+- NOT the Sleep style (block letters, white plus yellow, thick black outline, top left).
+- History uses `papier_titel()` in nieuw-kanaal/maak.py:
+  - handwritten ink (Segoe Print Bold) on a torn piece of parchment, slightly tilted (-4°);
+  - first line in black ink, punchline in red with a red underline below it.
+- Shorts get NO thumbnail (owner, 14 Dec).
