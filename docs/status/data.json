@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 04:03",
+ "bijgewerkt": "2026-12-14 04:33",
  "kanalen": {
   "weken": [
    {
@@ -1871,7 +1871,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 04:03)"
+   "tekst": "draait nu (2026-12-14 04:33)"
   },
   {
    "naam": "Git",
@@ -1886,7 +1886,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 03:48: alles klopt"
+   "tekst": "laatste ronde 04:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1903,8 +1903,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 04:03",
-   "volgende": "2026-12-14 04:33"
+   "laatst": "2026-12-14 04:33",
+   "volgende": "2026-12-14 05:03"
   },
   "hype": {
    "aan": true,
@@ -1913,13 +1913,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-14 03:10",
-   "volgende": "2026-12-14 04:10"
+   "laatst": "2026-12-14 04:10",
+   "volgende": "2026-12-14 05:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 03:48",
-   "volgende": "2026-12-14 04:18"
+   "laatst": "2026-12-14 04:18",
+   "volgende": "2026-12-14 04:48"
   },
   "titels": {
    "aan": true,
@@ -1930,7 +1930,7 @@
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 28,
-  "views_totaal": 5098,
+  "views_totaal": 5140,
   "video_aantal": 22,
   "week": {
    "views": 373,
@@ -2453,7 +2453,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-14 04:03",
+   "tijd": "2026-12-14 04:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 15 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
@@ -4545,14 +4545,14 @@
   "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 04:05",
+  "bijgewerkt": "2026-12-14 04:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1299976,
-    "week": 111612678,
+    "5uur": 141648,
+    "week": 110842104,
     "per_dag": {
-     "Mon 07-12": 35704920,
+     "Mon 07-12": 34934346,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
@@ -4568,7 +4568,7 @@
    },
    {
     "account": "oud",
-    "5uur": 239951,
+    "5uur": 106112,
     "week": 50972330,
     "per_dag": {
      "Mon 07-12": 16051222,
