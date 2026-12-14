@@ -5,6 +5,18 @@ Wat hieruit volgt staat als vaste regel in `README.md` onder "Studio-regels".
 
 
 ## Niche-scan (automatisch)
+### Scan 2026-12-14 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
+
+| Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
+|---|---|---|---|---|---|
+| short | Elon Musk geld | 24k | 14 | 2 | Elon Musk is telling us what to buy... (813k) |
+| short | Beursnieuws | 44k | 13 | 19 | UKRAINE TẤN CÔNG MOSCOW, CẢNG BIỂN TRỌNG YẾU VÀ 4 SÂN BAY CỦ (154k) |
+| short | Bitcoin | 20k | 1 | 26 | Bitcoin Is Repeating the 2023 Bottom Almost Perfectly (210k) |
+| short | Nvidia | 14k | 1 | 15 | Oversupply “Widens” #pchardware #nvidia #amd (123k) |
+| short | AI-bubbel | 1k | 0 | 6 | China's $480 Billion AI Reality Check #ChinaAI #AIBubble #St (199k) |
+
+**Beste nu:** Elon Musk geld (short), daarna Beursnieuws (short). **Zwakst:** AI-bubbel. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
+
 ### Scan 2026-12-07 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
 
 | Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |

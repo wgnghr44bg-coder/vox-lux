@@ -5,6 +5,19 @@ In Chrome: `https://studio.youtube.com/channel/UCpZH0qpHIzdjZTJLeO47mvA` (28 nov
 
 
 ## Niche-scan (automatisch)
+### Scan 2026-12-14 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
+
+| Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
+|---|---|---|---|---|---|
+| lang | History for sleep | 3k | 7 | 0 | How Medieval People Slept in Freezing Castles (162k) |
+| lang | Kerst-geschiedenis | 1k | 4 | 0 | The Last Train Home on Christmas Eve, 1905 (66k) |
+| lang | Slaapverhalen geschiedenis | 360 | 5 | 0 | disney princess bedtime stories [asmr] (464k) |
+| lang | Boring history | 724 | 1 | 0 | CAUTION: Contains Time Travel at the Speed of One Hour per H (38k) |
+| lang | Oudheid voor het slapen | 297 | 3 | 0 | The Childhood of JESUS That Rome Deleted — Ethiopian Bible's (206k) |
+| lang | Middeleeuwen voor het slapen | 48 | 0 | 0 | Life Inside a Medieval Merchant's House in York, Winter 1421 (5k) |
+
+**Beste nu:** History for sleep (lang), daarna Kerst-geschiedenis (lang). **Zwakst:** Middeleeuwen voor het slapen. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
+
 ### Scan 2026-12-07 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
 
 | Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |

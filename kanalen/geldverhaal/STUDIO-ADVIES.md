@@ -5,6 +5,20 @@
 
 
 ## Niche-scan (automatisch)
+### Scan 2026-12-14 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
+
+| Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
+|---|---|---|---|---|---|
+| short | How does ... work | 149k | 34 | 3 | How You Invented the Mechanical Pencil ✏️ (4158k) |
+| short | Wetenschap kort | 101k | 29 | 3 | Can You Picture the 10th Dimension? AI Explains Higher Dimen (1221k) |
+| short | Why are ... (uitleg) | 19k | 12 | 0 | Why does school feel so much like prison? 🏫 #school #animati (5233k) |
+| short | Vliegtuig-weetjes | 14k | 9 | 1 | রাতে প্লেনের লাইট Blink করে কেন? #shorts (141k) |
+| lang | How it works lang | 7 | 3 | 0 | Salman Khan का Maatrubhumi के पीछे छिपा बिज़नेस सीक्रेट (739k) |
+| short | Alledaagse mysteries | 20 | 0 | 0 | Yoga Inspired by Nature & Everyday Things 🌿 / Interesting Yo (15k) |
+| lang | Uitleg lang | 12 | 0 | 0 | SECRET Omnitrix Modes That Ben 10 Fans NEVER Noticed 😳 / Exp (2k) |
+
+**Beste nu:** How does ... work (short), daarna Wetenschap kort (short). **Zwakst:** Uitleg lang. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
+
 ### Scan 2026-12-07 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
 
 | Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |

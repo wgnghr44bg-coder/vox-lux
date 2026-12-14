@@ -5,6 +5,21 @@ In Chrome: `https://studio.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw?authuser
 
 
 ## Niche-scan (automatisch)
+### Scan 2026-12-14 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
+
+| Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
+|---|---|---|---|---|---|
+| short | What if (animatie) | 161k | 37 | 1 | What If You Built A Horse With A Horn!? 😳🦄 (9832k) |
+| short | What if de wereld | 45k | 17 | 4 | Agar Earth Ko Bilkul Smooth Bana Dein Toh Kya Hoga? 🌍 (4532k) |
+| lang | What if scenario lang | 16k | 12 | 4 | What Happens When 2 Chickens Are Left on an Island for 10 Mi (1252k) |
+| short | What if met geld | 2k | 3 | 1 | What If You Tried to Hide $10 Million? (694k) |
+| short | What if superkracht | 2k | 1 | 2 | In This World, Your Hair Color Decides Your Superpower 🦸‍♂️🥚 (194k) |
+| short | What if game in het echt | 133 | 4 | 0 | Masha & Bear Cartoon Characters in Dulhan Life 😱👰 / All Char (329k) |
+| short | What if dieren | 512 | 0 | 0 | Жануарлар Адамша Сөйлей Бастаса? 😂 (31k) |
+| lang | What if (lang) | 2 | 0 | 0 | Inside Toyota Hybrid Technology / 3D Animation Explained. (893) |
+
+**Beste nu:** What if (animatie) (short), daarna What if de wereld (short). **Zwakst:** What if (lang). Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
+
 ### Scan 2026-12-07 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
 
 | Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |

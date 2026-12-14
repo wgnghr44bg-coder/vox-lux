@@ -5,6 +5,20 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 
 
 ## Niche-scan (automatisch)
+### Scan 2026-12-14 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
+
+| Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
+|---|---|---|---|---|---|
+| short | In this town, everyone | 184k | 28 | 3 | In my town everyone sleeps at 3AM… but I sleep at 9PM! HUS H (6632k) |
+| short | In this town game-hype | 168k | 24 | 8 | GTA 6 vs The Last of Us Part 2 – Sand Physics Comparison 💀 # (11280k) |
+| short | In this town gekke regel | 106k | 12 | 0 | In my town, you only get superpowers after you crack... (3605k) |
+| lang | In this town (lang) | 26k | 24 | 5 | In This Town, EVERYONE Has a RANK / Roblox Animation (908k) |
+| short | In this town ... except me | 29k | 11 | 1 | In this town everyone is a psg fan except me #robloxanimatio (514k) |
+| short | In this town geld | 8k | 3 | 0 | Thị trấn cây tiền (1278k) |
+| lang | Blokverhaal lang | 2k | 3 | 1 | In This Town, EVERYONE Has a RANK / Roblox Animation (908k) |
+
+**Beste nu:** In this town, everyone (short), daarna In this town game-hype (short). **Zwakst:** Blokverhaal lang. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
+
 ### Scan 2026-12-07 (laatste 14 dagen, VS/Engels; hoogste score = meeste kijkers en nieuwkomers maken kans)
 
 | Soort | Niche | Weergaven/dag (mediaan top 30) | Kleine kanalen die winnen | Grote kanalen | Voorbeeld |
