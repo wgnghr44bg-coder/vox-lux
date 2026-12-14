@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 06:03",
+ "bijgewerkt": "2026-12-14 06:33",
  "kanalen": {
   "weken": [
    {
@@ -1595,7 +1595,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Video bouwen · 22%",
+    "detail": "Video bouwen · 36%",
     "soort": "nu"
    }
   ],
@@ -1871,7 +1871,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 06:03)"
+   "tekst": "draait nu (2026-12-14 06:33)"
   },
   {
    "naam": "Git",
@@ -1886,7 +1886,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 05:48: alles klopt"
+   "tekst": "laatste ronde 06:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1903,8 +1903,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 06:03",
-   "volgende": "2026-12-14 06:33"
+   "laatst": "2026-12-14 06:33",
+   "volgende": "2026-12-14 07:03"
   },
   "hype": {
    "aan": true,
@@ -1913,13 +1913,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-14 05:10",
-   "volgende": "2026-12-14 06:10"
+   "laatst": "2026-12-14 06:10",
+   "volgende": "2026-12-14 07:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 05:48",
-   "volgende": "2026-12-14 06:18"
+   "laatst": "2026-12-14 06:18",
+   "volgende": "2026-12-14 06:48"
   },
   "titels": {
    "aan": true,
@@ -2247,7 +2247,7 @@
   "thumb": "thumbs/bethlehem.jpg",
   "stap": 4,
   "stapnaam": "Video bouwen",
-  "voortgang": 22,
+  "voortgang": 36,
   "detail": "beweging",
   "taken": [
    "routine zonder Claude",
@@ -2256,8 +2256,8 @@
    "video samenvoegen (ffmpeg)"
   ],
   "eind": {
-   "klaar": "2026-12-14 09:21",
-   "youtube": "2026-12-14 09:41"
+   "klaar": "2026-12-14 09:42",
+   "youtube": "2026-12-14 10:02"
   }
  },
  "nu_bezig": [
@@ -2280,7 +2280,7 @@
  ],
  "videokaart": {
   "bezig_procent": 26,
-  "geheugen_mb": 632,
+  "geheugen_mb": 641,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2453,7 +2453,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-14 06:03",
+   "tijd": "2026-12-14 06:33",
    "tekst": "Zelfcontrole: Schijfruimte C:: 14 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
@@ -4545,14 +4545,14 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 06:04",
+  "bijgewerkt": "2026-12-14 06:34",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 106464724,
+    "week": 106449939,
     "per_dag": {
-     "Mon 07-12": 30556965,
+     "Mon 07-12": 30542180,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
