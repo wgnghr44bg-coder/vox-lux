@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 01:03",
+ "bijgewerkt": "2026-12-14 01:33",
  "kanalen": {
   "weken": [
    {
@@ -1595,7 +1595,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Beelden maken · 98%",
+    "detail": "Stem (B1)",
     "soort": "nu"
    }
   ],
@@ -1856,7 +1856,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "15 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "24 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1871,7 +1871,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 01:03)"
+   "tekst": "draait nu (2026-12-14 01:33)"
   },
   {
    "naam": "Git",
@@ -1886,7 +1886,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 00:48: alles klopt"
+   "tekst": "laatste ronde 01:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1903,8 +1903,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 01:03",
-   "volgende": "2026-12-14 01:33"
+   "laatst": "2026-12-14 01:33",
+   "volgende": "2026-12-14 02:03"
   },
   "hype": {
    "aan": true,
@@ -1913,18 +1913,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-14 00:10",
-   "volgende": "2026-12-14 01:10"
+   "laatst": "2026-12-14 01:10",
+   "volgende": "2026-12-14 02:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 00:48",
-   "volgende": "2026-12-14 01:18"
+   "laatst": "2026-12-14 01:18",
+   "volgende": "2026-12-14 01:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-13 23:25",
-   "volgende": "2026-12-14 01:25"
+   "laatst": "2026-12-14 01:25",
+   "volgende": "2026-12-14 03:25"
   }
  },
  "kanaal": {
@@ -1958,7 +1958,7 @@
     "duur": "2:00:46",
     "privacy": "public",
     "publiceer": "2026-12-13T20:00:11Z",
-    "views": 0,
+    "views": 1,
     "verwerkt": "processed"
    },
    {
@@ -1967,7 +1967,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 203,
+    "views": 209,
     "verwerkt": "processed"
    },
    {
@@ -2021,7 +2021,7 @@
     "duur": "1:57:36",
     "privacy": "public",
     "publiceer": "2026-11-12T22:23:52Z",
-    "views": 90,
+    "views": 88,
     "verwerkt": "processed"
    },
    {
@@ -2224,7 +2224,7 @@
    "totaal": 12,
    "procent": 8
   },
-  "fouten": 2,
+  "fouten": 1,
   "zelfcontrole": {
    "goed": 10,
    "totaal": 11
@@ -2239,21 +2239,25 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 2,
+ "stap": 3,
  "huidig": {
   "map": "bethlehem",
   "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
   "datum": "2026-12-24",
-  "thumb": "",
-  "stap": 2,
-  "stapnaam": "Beelden maken",
-  "voortgang": 98,
-  "detail": "78 van 80 beelden",
+  "thumb": "thumbs/bethlehem.jpg",
+  "stap": 3,
+  "stapnaam": "Stem (B1)",
+  "voortgang": null,
+  "detail": "bezig",
   "taken": [
    "routine zonder Claude",
-   "beelden maken (ComfyUI)"
+   "stem inspreken (OmniVoice B1)",
+   "stem inspreken (OmniVoice)"
   ],
-  "eind": null
+  "eind": {
+   "klaar": "2026-12-14 14:38",
+   "youtube": "2026-12-14 14:58"
+  }
  },
  "nu_bezig": [
   {
@@ -2261,13 +2265,17 @@
    "stap": 0
   },
   {
-   "naam": "beelden maken (ComfyUI)",
-   "stap": 2
+   "naam": "stem inspreken (OmniVoice B1)",
+   "stap": 3
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 36,
-  "geheugen_mb": 5004,
+  "bezig_procent": 99,
+  "geheugen_mb": 7736,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2354,18 +2362,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-13 00:57",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-13 00:58",
-   "tekst": "bewaker: keten gestart voor troje",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-13 00:58",
    "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
@@ -2436,18 +2432,24 @@
    "tekst": "routine-lokaal: bethlehem: opnieuw maken voor 2026-12-24 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-14 01:08",
+   "tekst": "routine-lokaal: bethlehem: 4 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 019, 078, 079",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-14 01:17",
+   "tekst": "routine-lokaal: bethlehem: thumbnail v3 gemaakt (BETHLEHEM 4 BC)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-13 23:47",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-14 01:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 15 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-14 01:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 24 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -2491,6 +2493,12 @@
   {
    "tijd": "2026-12-13 14:06",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-13 23:47",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -2671,12 +2679,12 @@
    "stappen": [
     true,
     false,
-    false,
+    true,
     false,
     false
    ],
-   "gereed": 20,
-   "thumb": ""
+   "gereed": 40,
+   "thumb": "thumbs/bethlehem.jpg"
   },
   {
    "map": "blackbeard-1718",
@@ -4366,20 +4374,8 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-06 13:31",
+  "bijgewerkt": "2026-12-14 01:25",
   "titels": [
-   {
-    "map": "ijstijd-20000-vc",
-    "datum": "2026-11-28",
-    "titel": "How People Survived the Ice Age | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "op YouTube staat 'A Winter Night in the Ice Age, 20,000 BC | History for Sleep'",
-    "concurrent": [],
-    "bekeken": ""
-   },
    {
     "map": "pearl-harbor-1941",
     "datum": "2026-12-06",
@@ -4413,24 +4409,8 @@
     "voorstel": "",
     "waarom": "",
     "youtube": "",
-    "concurrent": [
-     {
-      "titel": "Weird Things Rich Victorian Women Did Every Day | History for Sleep",
-      "kanaal": "Sleepy Lost World",
-      "per_dag": 3203
-     },
-     {
-      "titel": "The Room Rented for One Year | A Cozy Victorian Sleep Story",
-      "kanaal": "Sleepy Victorian",
-      "per_dag": 1599
-     },
-     {
-      "titel": "The Stranger Who Stayed in a Yorkshire Village | Cozy Victorian Sleep Story",
-      "kanaal": "The Quiet Inn",
-      "per_dag": 1520
-     }
-    ],
-    "bekeken": "2026-12-03"
+    "concurrent": [],
+    "bekeken": ""
    },
    {
     "map": "troje",
@@ -4442,7 +4422,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "kerst-loopgraven-1914",
@@ -4454,7 +4434,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "bethlehem",
@@ -4466,19 +4446,19 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
-    "map": "dansplaag-1518",
+    "map": "gettysburg-1863",
     "datum": "2026-12-27",
-    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
     "fouten": [],
     "let_op": [],
-    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
-    "waarom": "bevat bekende naam, plaats en jaar; belooft inhoud direct",
+    "voorstel": "",
+    "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "boeren-winter-1300",
@@ -4506,7 +4486,7 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "mary-celeste-1872",
@@ -4524,7 +4504,7 @@
       "per_dag": 1180
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "rome-44-vc",
@@ -4542,20 +4522,32 @@
       "per_dag": 1115
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
+   },
+   {
+    "map": "dansplaag-1518",
+    "datum": "2027-01-10",
+    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "fouten": [],
+    "let_op": [],
+    "voorstel": "",
+    "waarom": "",
+    "youtube": "",
+    "concurrent": [],
+    "bekeken": ""
    }
   ],
-  "model": "niet nodig"
+  "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 01:06",
+  "bijgewerkt": "2026-12-14 01:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6567188,
-    "week": 114814661,
+    "5uur": 6456124,
+    "week": 114287412,
     "per_dag": {
-     "Mon 07-12": 38906903,
+     "Mon 07-12": 38379653,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
@@ -4565,7 +4557,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28445,
+    "stap_kost": 28324,
     "naam": "hoofd",
     "week_reset": ""
    },
