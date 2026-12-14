@@ -16,3 +16,4 @@
 
 - 14 dec: Henry VIII-short (Groom of the Stool) online, https://youtu.be/EFawWGq4p_8 — eigenaar akkoord; controles: bouwset 0 fouten, stem GOED, -15.4 LUFS, kanaal-id gecontroleerd, AI-label aan.
 - 14 dec: titel Henry-short naar "Henry VIII's Toilet Man Was Weirdly Powerful... 🚽" (grote kanalen: naam vooraan, kort, 'weird', ...); analyse/rapporten wijzen nu naar het nieuwe kanaal (.yt-historyrough.json).
+- 2026-12-14 13:58 (verbruik-wachter, acc. nieuw): TikTok-naam nog niet gezet: 5 Chrome-vensters verbonden, geen op @glowtunnelasmr (marketdoodle, theoddlittletowns, 3x uitgelogd). Niet opnieuw gemeld.
