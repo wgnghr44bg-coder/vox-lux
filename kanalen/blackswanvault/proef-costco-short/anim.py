@@ -70,7 +70,8 @@ def gezicht(d, x, y, s, soort, t=0.0, kijk=0):
     if soort == "boos":
         for sx in (-1, 1): d.line((x + ox + sx * hr * .55, hy - hr * .38, x + ox + sx * hr * .12, hy - hr * .2), fill=INK, width=lw)
     my = hy + hr * .5
-    if soort == "bang": d.line([(x + ox - hr * .3 + k * hr * .075, my + (lw if k % 2 else -lw)) for k in range(9)], fill=INK, width=max(2, lw - 1))
+    if soort == "bang":                                  # eigenaar 14 dec: geen 'tanden' (zigzag) meer: klein ongerust mondje
+        d.arc((x + ox - hr * .26, my - hr * .02, x + ox + hr * .26, my + hr * .3), 200, 340, fill=INK, width=lw)
     elif soort == "blij": d.arc((x + ox - hr * .32, my - hr * .35, x + ox + hr * .32, my + hr * .12), 20, 160, fill=INK, width=lw)
     elif soort == "boos":
         o = abs(math.sin(t * 16)) * hr * .2 + hr * .08; d.ellipse((x + ox - hr * .22, my - o, x + ox + hr * .22, my + o), fill=INK)   # schreeuwt
