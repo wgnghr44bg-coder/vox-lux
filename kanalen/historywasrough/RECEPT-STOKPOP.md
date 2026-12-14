@@ -14,8 +14,9 @@ This recipe REPLACES the old funny-shorts style. RECEPT.md is now history and no
 ## Rhythm (owner, 13 Dec: "history naar 2x lang")
 - **Long videos: 2 per week, Wednesday 18:00 and Sunday 18:00 NL**, 25-35 min (aim for 30), landscape 1920x1080.
 - **Shorts: 3 per week, Mon, Tue and Fri at 20:00 NL**, vertical 1080x1920, 45-70 s.
-  - Each short is the most exciting moment from the latest long video, ending on a cliffhanger.
-  - The long video is set as its 'Related video', and the description says "Full story: <link>".
+  - **Same era, own topic (owner, 14 Dec):** the shorts of a week share the ERA of that week's long video (Vikings, Middle Ages, Egypt, Rome ... whatever has hype), but each short is its OWN complete story, NOT a clip or continuation of the long video. Example: long = "Why Life in the Middle Ages Was Worse Than You Think"; shorts = a strange medieval job, a medieval law, a famous medieval person.
+  - Each short gets the long video of the same era as its 'Related video' (tools/gerelateerd.py), and the description says "Full video: <link>", so a viewer of the short can go straight to the long video about that period.
+  - Picking the era: the hype measurement decides the era (top-10 median of the last 14 days + HYPE-NU.md); within that era, each short topic is chosen separately for its own hook.
 - **Production:** Mon+Tue for the Wednesday video, Thu+Fri for the Sunday video.
   - Day 1: script, voice, images and music.
   - Day 2: render, checks and upload (private + publishAt), plus the shorts.
