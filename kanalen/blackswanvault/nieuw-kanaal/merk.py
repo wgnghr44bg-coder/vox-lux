@@ -58,6 +58,15 @@ def banner(naam, slogan):
     return img
 
 
+def banner_tekst(naam, slogan):
+    """eigenaar 14 dec: 'banner alleen de tekst met achtergrond'"""
+    img = achtergrond(W, H); titel(img, W / 2, (Y0 + Y1) / 2 - 10, naam, slogan, 1.0); return img
+
+
+if __name__ == "__main__" and "--gekozen" in sys.argv:
+    banner_tekst(*NAMEN[0]).convert("RGB").save(HIER / "banner-gekozen.jpg", quality=92)
+    b = Image.open(HIER / "banner-gekozen.jpg"); b.crop((X0, Y0, X1, Y1)).save(HIER / "banner-gekozen-midden.jpg", quality=90); print("klaar"); raise SystemExit
+
 if __name__ == "__main__":
     lg = logo(); lg.save(HIER / "profiel.png")
     for k, (n, s) in enumerate(NAMEN, 1): banner(n, s).convert("RGB").save(HIER / f"banner-{k}.jpg", quality=92)
