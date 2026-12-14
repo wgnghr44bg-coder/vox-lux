@@ -823,3 +823,9 @@ ValueError: empty separator)
 - 2026-12-13 14:06 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
 - 2026-12-13 23:30 routine-lokaal: kerst-loopgraven-1914: 6 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 009, 019, 024, 042, 044
 - 2026-12-13 23:47 routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
+- 2026-12-13 23:47 bewaker: SEINTJE kerst-loopgraven-1914 (2026-12-20) is vandaag 2x gestopt, morgen opnieuw
+- 2026-12-13 23:47 bewaker: keten gestart voor bethlehem
+- 2026-12-13 23:47 routine-lokaal: bethlehem: opnieuw maken voor 2026-12-24 21:00 (eigen stem, nieuwe toon)
+- 2026-12-14 01:08 routine-lokaal: bethlehem: 4 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 019, 078, 079
+- 2026-12-14 01:17 routine-lokaal: bethlehem: thumbnail v3 gemaakt (BETHLEHEM 4 BC)
+- 2026-12-14 10:59 routine-lokaal: bethlehem: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
