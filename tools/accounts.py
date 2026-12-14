@@ -292,6 +292,32 @@ OVERDRAGEN_WEEK = 97
 
 
 def advies(acc, prio, loopt=False):
+    """Eigenaar 14 dec 2026: "Als de usage niet haalt dan schuiven naar het andere account": zegt dit account NEE door
+    verbruik en zou het andere account (verse stand) JA zeggen, dan exit 4 = OVERDRAGEN in plaats van uitstellen."""
+    code = _advies(acc, prio, loopt)
+    if code != 3 or loopt:
+        return code
+    import contextlib, io
+    b = ander(acc); j = lees_stand().get(b)
+    if j and not vers(j):                       # oude stand: alleen 'vol' als de week toen al vol was en nog niet vernieuwd is
+        reset_voorbij = bool(j.get("reset")) and t(j["reset"]) <= datetime.now(t(j["reset"]).tzinfo)
+        ok = reset_voorbij or j["week"] < OVERDRAGEN_WEEK
+    elif j:
+        with contextlib.redirect_stdout(io.StringIO()):
+            ok = _advies(b, prio) == 0
+    else:
+        ok = True                               # nooit gemeten: het andere account kijkt zelf bij de overname
+    j = j or {"vijfuur": "?", "week": "?", "tijd": "nooit"}
+    if not ok:
+        print(f"(ander account {b} heeft ook geen ruimte: uitstellen)"); return 3
+    st = f"5 uur {j['vijfuur']}%, week {j['week']}%" if vers(j) else f"oude meting {str(j.get('tijd', '?'))[:10]}, week sindsdien vernieuwd of niet vol"
+    print(f"OVERDRAGEN: account {b} heeft wel ruimte ({st}). Niet uitstellen maar "
+          f"`python tools/accounts.py overdragen {acc} <TAAK> \"verbruik {acc} te krap, {b} neemt over: <wat klaar is>\"` en stoppen; "
+          f"de verbruik-wachter van {b} pakt hem binnen een half uur op.")
+    return 4
+
+
+def _advies(acc, prio, loopt=False):
     """Eigenaar 4 dec 2026: "als je helemaal kan uitkomen op 100% en daarna weer verder kan gaan is dat perfect".
     Zegt of een run NU mag starten (exit 0) of moet wachten (exit 3), en of er ruimte is om vooruit te werken.
     prio: 1 lange video, 2 Market Doodle, 3 Odd Little Towns, 4 BlackswanVault, 4 History Was Rough, 5 How Is That Possible?, 6 extra/vooruit."""
