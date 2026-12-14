@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 14:33",
+ "bijgewerkt": "2026-12-14 15:03",
  "kanalen": {
   "weken": [
    {
@@ -1604,7 +1604,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Beelden maken · 99%",
+    "detail": "",
     "soort": "nu"
    }
   ],
@@ -1865,7 +1865,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "222 GB vrij"
+   "tekst": "211 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1880,7 +1880,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 14:33)"
+   "tekst": "draait nu (2026-12-14 15:03)"
   },
   {
    "naam": "Git",
@@ -1895,7 +1895,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 14:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 14:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1912,8 +1912,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 14:33",
-   "volgende": "2026-12-14 15:03"
+   "laatst": "2026-12-14 15:03",
+   "volgende": "2026-12-14 15:33"
   },
   "hype": {
    "aan": true,
@@ -1927,8 +1927,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 14:18",
-   "volgende": "2026-12-14 14:48"
+   "laatst": "2026-12-14 14:48",
+   "volgende": "2026-12-14 15:18"
   },
   "titels": {
    "aan": true,
@@ -2248,30 +2248,23 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 2,
+ "stap": -1,
  "huidig": {
   "map": "bethlehem",
   "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
   "datum": "2026-12-24",
   "thumb": "thumbs/bethlehem.jpg",
-  "stap": 2,
-  "stapnaam": "Beelden maken",
-  "voortgang": 99,
-  "detail": "80 van 80 beelden",
-  "taken": [
-   "beelden maken (ComfyUI)"
-  ],
+  "stap": -1,
+  "stapnaam": "",
+  "voortgang": null,
+  "detail": "",
+  "taken": [],
   "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "beelden maken (ComfyUI)",
-   "stap": 2
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 100,
-  "geheugen_mb": 7107,
+  "bezig_procent": 33,
+  "geheugen_mb": 4454,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2450,8 +2443,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-14 14:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 14:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-14 15:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 14:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4542,15 +4535,15 @@
   "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 14:36",
+  "bijgewerkt": "2026-12-14 15:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 15163273,
-    "week": 117756845,
+    "5uur": 12723303,
+    "week": 116282750,
     "per_dag": {
-     "Mon 07-12": 21751934,
-     "Mon 14-12": 20097153,
+     "Mon 07-12": 19537456,
+     "Mon 14-12": 20837535,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
@@ -4560,27 +4553,27 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27372,
+    "stap_kost": 27175,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1479018,
-    "week": 44501006,
+    "5uur": 1474019,
+    "week": 43840811,
     "per_dag": {
-     "Mon 07-12": 6813493,
+     "Mon 07-12": 6052973,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
      "Tue 08-12": 16448808,
-     "Mon 14-12": 2766405,
+     "Mon 14-12": 2866731,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 21329,
+    "stap_kost": 21565,
     "naam": "oud",
     "week_reset": ""
    }
