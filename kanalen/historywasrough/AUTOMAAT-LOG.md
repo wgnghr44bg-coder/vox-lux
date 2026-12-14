@@ -22,3 +22,4 @@
 - 2026-12-14 (eigenaar ziet het ook): Henry-short EFawWGq4p_8 op nieuw kanaal na ~uren al 120 views + 3 likes; oud kanaal had 0 weergaven in een week. Nieuw kanaal pakt de Shorts-feed wel op.
 - 2026-12-14 15:55 (verbruik-wachter, acc. nieuw): TikTok-naam nog niet gezet: Browser 1 net opnieuw verbonden, maar staat op theoddlittletowns; geen venster op @glowtunnelasmr. Niet opnieuw gemeld.
 - 2026-12-14 17:30 (verbruik-wachter, acc. nieuw): TikTok-naam nog niet gezet: 5 Chrome-vensters verbonden, geen op @glowtunnelasmr (B2 marketdoodle, B3 theoddlittletowns, B1/B4/B5 uitgelogd). Niet opnieuw gemeld.
+- 2026-12-14 19:27 (verbruik-wachter, acc. oud, terminal): niets uitgesteld vandaag, niets open; piekuren dus geen vooruit werken. Geen Chrome op acc. oud: TikTok-naam History Was Rough nog niet gezet (blijft voor acc. nieuw).
