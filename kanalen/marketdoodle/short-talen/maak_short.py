@@ -215,7 +215,7 @@ def bel_tekenen(img, naam, taal, tekst, t0, t):
     x, y, S = GEZ[naam]; p = ps.pop((t - t0) / 0.3)
     f = _TT(FONT_TAAL[taal_], int(44 * p)); d = ImageDraw.Draw(img)
     b = d.multiline_textbbox((0, 0), tekst, font=f, spacing=8, align="center"); w_, h_ = b[2] - b[0] + 50, b[3] - b[1] + 44
-    cx = min(max(x, w_ / 2 + 30), W - w_ / 2 - 30); by = y - 75 * S - 40 - h_       # boven het hoofd
+    cx = min(max(x, w_ / 2 + RAND), W - w_ / 2 - RAND); by = y - 75 * S - 40 - h_       # boven het hoofd
     box = (cx - w_ / 2, by, cx + w_ / 2, by + h_)
     d.polygon([(x - 18, box[3] - 4), (x + 18, box[3] - 4), (x + 4 * (1 if cx < x else -1), box[3] + 34)], fill=(255, 255, 255), outline=INK)
     d.rounded_rectangle(box, 26, fill=(255, 255, 255), outline=INK, width=5)
@@ -327,16 +327,20 @@ def koppen_nu(t):
 
 GROET = [("Ciao!", FB), ("Hola!", FB), ("안녕!", "C:/Windows/Fonts/malgunbd.ttf"), ("Привет!", "C:/Windows/Fonts/arialbd.ttf"), ("こんにちは", "C:/Windows/Fonts/YuGothB.ttc"),
          ("Bonjour!", FB), ("Hallo!", FB), ("Olá!", FB)]
-def groeten(img, cx, cy, t, t0, r0=260, n_=8, sterk=1.0):
-    """'every language': groeten in veel talen cirkelen om iemand heen"""
-    d = ImageDraw.Draw(img); p = 1.0                                      # meteen op hun plek (nooit over het gezicht)
-    for k in range(n_):
-        s_, fp = GROET[k % len(GROET)]; a = t * 0.9 + k * 2 * math.pi / n_
-        x = cx + math.cos(a) * r0 * p; y = cy + math.sin(a) * r0 * 0.75 * p
+RAND = 115                                                              # veilige rand: camera zoomt tot 1.12x en schommelt 24 px
+ROOSTER = [(-230, -185), (0, -185), (230, -185), (-115, -285), (115, -285), (0, -385)]
+def groeten(img, cx, cy, t, t0, r0=260, n_=6, sterk=1.0):
+    """'every language': groeten in veel talen in een wolk BOVEN het hoofd (14 dec: nooit over gezicht, nooit over elkaar, nooit buiten beeld)"""
+    d = ImageDraw.Draw(img); cx = min(max(cx, RAND + 230 + 80), W - RAND - 230 - 80); doos = [9e9, 9e9, -9e9, -9e9]
+    for k in range(min(n_, len(ROOSTER))):
+        s_, fp = GROET[k % len(GROET)]; ox, oy = ROOSTER[k]
+        x = cx + ox + math.sin(t * 1.3 + k) * 8; y = cy + oy + math.sin(t * 2.1 + k * 1.7) * 8
         f = _TT(fp, int(40 * sterk)); b = d.textbbox((0, 0), s_, font=f); w_ = b[2] - b[0] + 30
         d.rounded_rectangle((x - w_ / 2, y - 30, x + w_ / 2, y + 30), 20, fill=(255, 255, 255), outline=INK, width=4)
         d.text((x, y), s_, font=f, fill=INK, anchor="mm")
-    STAAT.add("groeten"); WACHT.plaats("groeten", (cx - r0 - 80, cy - r0 * 0.75 - 30, cx + r0 + 80, cy + r0 * 0.75 + 30), op="beeld")
+        doos = [min(doos[0], x - w_ / 2), min(doos[1], y - 30), max(doos[2], x + w_ / 2), max(doos[3], y + 30)]
+        BELLEN.append(("groet", (x - w_ / 2, y - 30, x + w_ / 2, y + 30)))
+    STAAT.add("groeten"); WACHT.plaats("groeten", tuple(doos), op="beeld")
 
 def hud(img, t):
     d = ImageDraw.Draw(img); p = ps.ease(t / 0.3)
@@ -392,9 +396,9 @@ def frame(t):
     if n == "taxi" and t_b >= T_OM: STAAT.add("driver-om")
     for naam, z0, z1, taal, tekst in BEL:
         if Z[z0][0] - 0.1 <= t_b < (Z[z1 + 1][0] - 0.1 if z1 + 1 < len(Z) else Z[z1][1] + 0.2) and scene(Z[z0][0])["naam"] == n: bel_tekenen(img, naam, taal, tekst, Z[z0][0] - 0.1, t_b)
-    if n == "kapper" and t_b < Zs(I_BARB) and "you" in GEZ: groeten(img, GEZ["you"][0] - 10, GEZ["you"][1] - 30, t_b, 0.0, r0=185, sterk=0.8)
+    if n == "kapper" and t_b < Zs(I_BARB) and "you" in GEZ: groeten(img, GEZ["you"][0], GEZ["you"][1] - 30, t_b, 0.0, sterk=0.8)
     if n == "tuin" and t_b >= T_TALEN and "dad" in GEZ:
-        groeten(img, GEZ["dad"][0], GEZ["dad"][1] - 20, t_b, T_TALEN, r0=230, n_=6, sterk=0.9); STAAT.discard("groeten"); STAAT.add("dad-talen"); WACHT.plaats("dad-talen", (GEZ["dad"][0] - 300, GEZ["dad"][1] - 160, GEZ["dad"][0] + 300, GEZ["dad"][1] + 120), op="beeld")
+        groeten(img, GEZ["dad"][0], GEZ["dad"][1] - 20, t_b, T_TALEN, sterk=0.85); STAAT.discard("groeten"); STAAT.add("dad-talen"); WACHT.plaats("dad-talen", (GEZ["dad"][0] - 300, GEZ["dad"][1] - 160, GEZ["dad"][0] + 300, GEZ["dad"][1] + 120), op="beeld")
     if n == "slot" and t_b >= T_VRAAG - 0.5:
         p_ = ps.ease((t_b - T_VRAAG + 0.5) / 0.4); d = ImageDraw.Draw(img)
         for bx_, by_ in ((290, 760), (790, 760)):
