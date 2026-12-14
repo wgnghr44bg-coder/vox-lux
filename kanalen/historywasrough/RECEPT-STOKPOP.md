@@ -161,6 +161,7 @@ Median views of the top 15:
 ## Long videos: NO subtitles (owner, 14 Dec: "bij de lange video's hoeven net zoals bij de rest van de andere kanalen geen ondertiteling bij")
 - Long videos get no burned-in subtitles and no on-screen title, the same as the other channels. Only the picture (plus map labels where needed).
 - Subtitles stay ONLY for shorts.
+- **No chapter titles on screen** (owner, 14 Dec): no "Chapter 1", "Chapter 2" or chapter-name cards in the picture. Chapters exist ONLY as timestamps in the description. A new chapter is shown with a new scene/background and a music change, not with text.
 
 ## Shorts: title and subtitles (owner, 13 Dec)
 - **Title:** shown only in the first ~3 seconds (fading out at 2.8-3.3 s), never for the whole video.
