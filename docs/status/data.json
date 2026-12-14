@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 03:03",
+ "bijgewerkt": "2026-12-14 03:33",
  "kanalen": {
   "weken": [
    {
@@ -117,7 +117,9 @@
    "BlackswanVault": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za. Lange video 15:00, Short 17:00 NL. Short = EIGEN apart hype-onderwerp (niet geknipt uit de lange video). Alleen echte hype; geen goed onderwerp = dag overslaan.",
    "Market Doodle": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za lange What If-video 17:00 NL. ELKE DAG een Short 19:00 NL met een EIGEN nieuw What If-onderwerp, liefst in de lijn van de lange video (eigenaar 24 nov: 3 lang per week + elke dag Short; rond 22 dec evalueren). Simpele 2D, gezinnetje, Engels."
   },
-  "fouten": []
+  "fouten": [
+   "NOIRTRACES: YouTube niet te lezen (HTTPSConnectionPool(host='oauth2.googleapis.com', port=443):)"
+  ]
  },
  "nieuws": {
   "bijgewerkt": "2026-12-06 12:00",
@@ -1856,7 +1858,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "19 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "17 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1871,7 +1873,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 03:03)"
+   "tekst": "draait nu (2026-12-14 03:33)"
   },
   {
    "naam": "Git",
@@ -1886,7 +1888,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 02:48: alles klopt"
+   "tekst": "laatste ronde 03:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1903,8 +1905,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 03:03",
-   "volgende": "2026-12-14 03:33"
+   "laatst": "2026-12-14 03:33",
+   "volgende": "2026-12-14 04:03"
   },
   "hype": {
    "aan": true,
@@ -1913,18 +1915,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-14 02:10",
-   "volgende": "2026-12-14 03:10"
+   "laatst": "2026-12-14 03:10",
+   "volgende": "2026-12-14 04:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 02:48",
-   "volgende": "2026-12-14 03:18"
+   "laatst": "2026-12-14 03:18",
+   "volgende": "2026-12-14 03:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-14 01:25",
-   "volgende": "2026-12-14 03:25"
+   "laatst": "2026-12-14 03:25",
+   "volgende": "2026-12-14 05:25"
   }
  },
  "kanaal": {
@@ -1958,7 +1960,7 @@
     "duur": "2:00:46",
     "privacy": "public",
     "publiceer": "2026-12-13T20:00:11Z",
-    "views": 1,
+    "views": 0,
     "verwerkt": "processed"
    },
    {
@@ -2280,7 +2282,7 @@
  ],
  "videokaart": {
   "bezig_procent": 26,
-  "geheugen_mb": 631,
+  "geheugen_mb": 633,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2453,8 +2455,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-14 03:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 19 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-14 03:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 17 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -4379,7 +4381,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-14 01:25",
+  "bijgewerkt": "2026-12-14 03:37",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4427,7 +4429,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-14"
    },
    {
     "map": "kerst-loopgraven-1914",
@@ -4439,7 +4441,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-14"
    },
    {
     "map": "bethlehem",
@@ -4451,7 +4453,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-14"
    },
    {
     "map": "gettysburg-1863",
@@ -4491,7 +4493,7 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": ""
+    "bekeken": "2026-12-14"
    },
    {
     "map": "mary-celeste-1872",
@@ -4509,7 +4511,7 @@
       "per_dag": 1180
      }
     ],
-    "bekeken": ""
+    "bekeken": "2026-12-14"
    },
    {
     "map": "rome-44-vc",
@@ -4527,7 +4529,7 @@
       "per_dag": 1115
      }
     ],
-    "bekeken": ""
+    "bekeken": "2026-12-14"
    },
    {
     "map": "dansplaag-1518",
@@ -4535,21 +4537,21 @@
     "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
     "fouten": [],
     "let_op": [],
-    "voorstel": "",
-    "waarom": "",
+    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
+    "waarom": "gebruikt beroemde naam, locatie en jaar; belooft inhoud direct",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-14"
    }
   ],
-  "model": "overgeslagen: kaart bezet"
+  "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 03:04",
+  "bijgewerkt": "2026-12-14 03:39",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3916587,
+    "5uur": 2351201,
     "week": 111612678,
     "per_dag": {
      "Mon 07-12": 35704920,
@@ -4568,7 +4570,7 @@
    },
    {
     "account": "oud",
-    "5uur": 454246,
+    "5uur": 343813,
     "week": 50972330,
     "per_dag": {
      "Mon 07-12": 16051222,
