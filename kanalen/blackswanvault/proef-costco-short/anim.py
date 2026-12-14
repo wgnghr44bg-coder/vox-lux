@@ -13,14 +13,19 @@ sys.path.insert(0, str(ROOT / "geschiedenis" / "proef-volga2"))
 import anim as A
 sys.path.insert(0, str(ROOT / "tools"))
 from stokpop.controle import Controle, hand
+import os, functools
+STIJL = os.environ.get("POTLOOD")              # eigenaar 14 dec: potloodfiguren (schets | kleurpotlood | dik); leeg = oude stokpop
+if STIJL:
+    from stokpop import potlood
+    A.poppetje = functools.partial(potlood.poppetje, stijl=STIJL)
 
 W, H, FPS, INK = 1080, 1920, 30, A.INK
 T = {int(r.split("\t")[0]): (float(r.split("\t")[1]), float(r.split("\t")[2])) for r in (HIER / "voice-times.tsv").read_text(encoding="utf-8").splitlines()[1:] if r.strip()}
 EIND = T[max(T)][1] + 1.5
 BG = {n: Image.open(HIER / "staand" / "afbeeldingen" / f"{n}.png").convert("RGB").resize((W, H), Image.BICUBIC) for n in ("eten", "kantoor", "hal")}
-KLANT = dict(tuniek=(46, 120, 196), riem=None)          # klant: blauw shirt
-BAAS = dict(tuniek=(52, 58, 74), riem=None)             # Costco-baas: donker pak
-OPR = dict(tuniek=(120, 124, 132), riem=None)           # oprichter Sinegal: grijs vest
+KLANT = dict(tuniek=(46, 120, 196), riem=None, haar=(92, 60, 36), broek=(60, 66, 84))          # klant: blauw shirt
+BAAS = dict(tuniek=(52, 58, 74), riem=None, haar=(40, 32, 28), broek=(44, 48, 62))             # Costco-baas: donker pak
+OPR = dict(tuniek=(120, 124, 132), riem=None, haar=(205, 205, 208), broek=(90, 84, 76))           # oprichter Sinegal: grijs vest
 SW = json.load(open(HIER / "woorden.json", encoding="utf-8")); ZIN = {}
 for w in SW: ZIN.setdefault(w[0], []).append(w)
 
@@ -76,6 +81,7 @@ def gezicht(d, x, y, s, soort, t=0.0, kijk=0):
 
 def haar(d, x, y, s, kl, kijk=1):
     """kort haar: kapje bovenop het hoofd, iets naar achteren"""
+    if STIJL: return                                   # potloodfiguren tekenen hun eigen haar
     hr = s * 0.16; hy = y - s * 0.848 + math.sin(0) * 0; lw = max(2, int(s * 0.012)); ox = -kijk * hr * .12
     d.chord((x + ox - hr * 1.02, hy - hr * 1.08, x + ox + hr * 1.02, hy + hr * .35), 185, 355, fill=kl, outline=INK, width=lw)
 
