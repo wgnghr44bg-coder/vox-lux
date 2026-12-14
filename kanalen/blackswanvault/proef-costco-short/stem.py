@@ -12,15 +12,16 @@ from voice.batch_generator import edge_fade, trim
 from voice.voice_config import VoiceConfig
 H = Path(__file__).parent; SR = ov.SR
 inst = b1.standaard()
-cfg = VoiceConfig(voice="zakelijk-23", speed=1.0, seed=23, num_step=inst["model"]["num_step"],
+STEM = sys.argv[sys.argv.index("--stem") + 1] if "--stem" in sys.argv else "eigen-stem-money"   # eigenaar 14 dec: eigen stem
+cfg = VoiceConfig(voice=STEM, speed=1.0, seed=23, num_step=inst["model"]["num_step"],
                   guidance_scale=inst["model"]["guidance_scale"], denoise=inst["model"]["denoise"])
 zinnen = [r.strip() for r in (H / "script.txt").read_text(encoding="utf-8").splitlines() if r.strip()]
 extra = int(sys.argv[sys.argv.index("--seed") + 1]) if "--seed" in sys.argv else 0
 opnieuw = {int(x) for x in sys.argv[sys.argv.index("--opnieuw") + 1].split(",")} if "--opnieuw" in sys.argv else None
-(H / "stem").mkdir(exist_ok=True)
+KL = H / f"stem-{STEM}"; KL.mkdir(exist_ok=True)
 clips = []
 for i, z in enumerate(zinnen, 1):
-    f = H / "stem" / f"{i:02d}.wav"
+    f = KL / f"{i:02d}.wav"
     if f.exists() and not (opnieuw and i in opnieuw):
         clips.append(sf.read(f, dtype="float32")[0]); continue
     for p in range(6):
