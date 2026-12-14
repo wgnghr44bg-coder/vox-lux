@@ -2339,5 +2339,102 @@
    "k": 1.02,
    "_uitleg": "9 dec 2026, Schermtijd-short: maat zo gekozen dat iemand vooraan ~520-560 px is (decors.jpg nagekeken)"
   }
+ },
+ "r-talen-kapper": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1095,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 950,
+   "k": 1.01,
+   "_uitleg": "14 dec 2026, Talen-short: maat zoals de andere shorts (iemand vooraan ~600-650 px), decor nagekeken"
+  }
+ },
+ "r-talen-restaurant": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1350,
+    1920
+   ],
+   "tafel": [
+    270,
+    700,
+    1150,
+    1245
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 950,
+   "k": 1.01,
+   "_uitleg": "14 dec 2026, Talen-short: maat zoals de andere shorts (iemand vooraan ~600-650 px), decor nagekeken"
+  }
+ },
+ "r-talen-park": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1000,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 950,
+   "k": 1.01,
+   "_uitleg": "14 dec 2026, Talen-short: maat zoals de andere shorts (iemand vooraan ~600-650 px), decor nagekeken"
+  }
+ },
+ "r-talen-taxi": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1140,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 950,
+   "k": 1.01,
+   "_uitleg": "14 dec 2026, Talen-short: maat zoals de andere shorts (iemand vooraan ~600-650 px), decor nagekeken"
+  }
+ },
+ "r-talen-tuin": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1400,
+    1920
+   ],
+   "tafel": [
+    70,
+    1000,
+    1320,
+    1400
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 800,
+   "k": 1.02,
+   "_uitleg": "14 dec 2026, Talen-short: maat zoals de andere shorts (iemand vooraan ~600-650 px), decor nagekeken; mensen achter de tafel (onder 1335 weggeknipt)"
+  }
  }
 }
