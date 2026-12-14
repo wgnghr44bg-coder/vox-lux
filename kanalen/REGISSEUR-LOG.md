@@ -145,3 +145,11 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 - **Sleep Archives:** Pearl Harbor 7v6ibNyBaRw vanavond 21:00 en Scott do 10 dec ingepland (API). Planning ongewijzigd.
 - **Ask Studio:** werkt alleen nog in Chrome "Browser 1" voor Market Doodle (authuser 0/2) en How (authuser 1). BlackswanVault, Sleep en Odd Towns geven "Je kunt deze pagina niet bekijken" op elk authuser-nummer; Browser 2-5 zijn niet ingelogd op YouTube. Eigenaar moet die accounts in Browser 1 opnieuw toevoegen.
 - **Controles:** alle uploads van 5-6 dec op het goede kanaal, openbaar op tijd, thumbnail, geen # in titels, korte beschrijving; geen dubbele (zee v1 privé = bewust). Oudere lange video's (Swan 28-30 nov, oude Sleep) hebben nog te lange beschrijvingen: niet aangepast (niet van gisteren/vandaag). AI-label niet leesbaar via de API (bekend).
+
+## 2026-12-14 (ma, account nieuw)
+- **Market Doodle:** short 16:30 "What If You Could Understand Every Language?" (inhaal 11 dec). Ask Studio 14 dec: deze wint van kerst/sneeuw/zwaartekracht; 16:30 houden; shorts < 40 s. Verzamelvideo 12 dec: CTR 1,53%, 16,9% bekeken (zwak; les in STUDIO-ADVIES).
+- **Odd Little Towns:** niets (ma). Di 15 dec 20:00 short; za 19 dec eerste nieuwe lange video.
+- **Sleep Archives:** niets; do 17 Troje. Scott A/B-test nog in te halen.
+- **History Was Rough:** dagplan-regel van de eigenaar (13 dec) blijft: lang Titanic + short Napoleon 20:00.
+- **BlackswanVault:** gepauzeerd.
+- Controles: YouTube Data API gaf 429 (quota op); hype_nu.py ook 429 -> HYPE-NU.md is van 10 dec. Upload-controles en zwakke-video-check niet gedaan; volgende run. Verbruik: nieuw 5 u 5%, week 45%; oud vernieuwd 13 dec 21:00.

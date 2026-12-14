@@ -43,6 +43,7 @@ In Chrome: `https://studio.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw?authuser
 - **Waarom:** Ask Studio 7 dec ("one change"): Shorts = 99,9% van de views en alle +8 abonnees; lange video "Why Paying Everyone the Same Salary Fails" 6 views, CTR 1,83%, terwijl wie klikt 27,9% kijkt. "Why ... Fails" klinkt als een economieles.
 - **Hoe:** de automaat kiest de titel van de zaterdagvideo in de vorm "What If ...?" (<50 tekens) en maakt de thumbnail volgens bovenstaande regel. Shorts blijven zoals ze zijn.
 - **Meten op ma 14 dec:** CTR en views (m7d) van de nieuwe lange video tegen gemiddeld 2,13% CTR / 56 views (4 lange video's nov). Beter = Vaste les.
+  - **Uitslag 14 dec (Ask Studio, na ±2 d):** verzamelvideo kRq_1UpvVco 40 views, 1.307 vertoningen, **CTR 1,53%**, gem. 1:51 = 16,9% van 11:00. Slechter dan nov (2,13%). Les: verzamelvideo trekt niet; titel/thumbnail + eerste 30 s zijn het probleem. Nieuwe lange What If (za 19 dec): één sterke vraag in de titel, één contrast op de thumbnail, sterk begin zonder titelkaart-uitleg.
 - Vorige experiment: geen (eerste week met experimenten).
 
 ## Black Friday-test uitslag (2026-12-07, Ask Studio, 48 u)
