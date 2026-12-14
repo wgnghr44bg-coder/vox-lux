@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 12:03",
+ "bijgewerkt": "2026-12-14 12:33",
  "kanalen": {
   "weken": [
    {
@@ -1677,7 +1677,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 12:03)"
+   "tekst": "draait nu (2026-12-14 12:33)"
   },
   {
    "naam": "Git",
@@ -1691,8 +1691,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": true,
-   "tekst": "laatste ronde 11:48: alles klopt"
+   "ok": false,
+   "tekst": "laatste ronde 12:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1709,8 +1709,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 12:03",
-   "volgende": "2026-12-14 12:33"
+   "laatst": "2026-12-14 12:33",
+   "volgende": "2026-12-14 13:03"
   },
   "hype": {
    "aan": true,
@@ -1719,13 +1719,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-14 11:10",
-   "volgende": "2026-12-14 12:10"
+   "laatst": "2026-12-14 12:10",
+   "volgende": "2026-12-14 13:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 11:48",
-   "volgende": "2026-12-14 12:18"
+   "laatst": "2026-12-14 12:18",
+   "volgende": "2026-12-14 12:48"
   },
   "titels": {
    "aan": true,
@@ -1809,7 +1809,7 @@
     "duur": "2:10:23",
     "privacy": "public",
     "publiceer": "2026-11-17T20:00:19Z",
-    "views": 92,
+    "views": 93,
     "verwerkt": "processed"
    },
    {
@@ -2027,12 +2027,12 @@
   "geplande": 1,
   "runs": {
    "goed": 1,
-   "totaal": 13,
-   "procent": 8
+   "totaal": 14,
+   "procent": 7
   },
-  "fouten": 1,
+  "fouten": 2,
   "zelfcontrole": {
-   "goed": 11,
+   "goed": 10,
    "totaal": 11
   }
  },
@@ -2055,10 +2055,22 @@
   "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [],
+  "taken": [
+   "stem inspreken (OmniVoice)",
+   "video samenvoegen (ffmpeg)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
+  }
+ ],
  "videokaart": {
   "bezig_procent": 25,
   "geheugen_mb": 3034,
@@ -2148,12 +2160,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-13 01:11",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-13 07:21",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
@@ -2230,23 +2236,28 @@
    "tekst": "routine-lokaal: bethlehem: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-14 12:18",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-14 10:59",
-   "tekst": "routine-lokaal: bethlehem: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  }
- ],
- "opgelost": [
-  {
-   "tijd": "2026-12-11 14:48",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
+   "tijd": "2026-12-14 12:18",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
    "klaar": false
   },
+  {
+   "tijd": "2026-12-14 12:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 12:18: 1 ding(en) klopt niet, zie meldingen",
+   "fout": true
+  }
+ ],
+ "opgelost": [
   {
    "tijd": "2026-12-11 15:48",
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijk",
@@ -2286,6 +2297,12 @@
   {
    "tijd": "2026-12-13 23:47",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-14 10:59",
+   "tekst": "routine-lokaal: bethlehem: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -4327,45 +4344,45 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 12:04",
+  "bijgewerkt": "2026-12-14 12:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 13229021,
-    "week": 113142202,
+    "5uur": 14296987,
+    "week": 114094442,
     "per_dag": {
-     "Mon 07-12": 24005423,
+     "Mon 07-12": 23749192,
      "Sun 13-12": 25122700,
+     "Mon 14-12": 14437492,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
-     "Mon 14-12": 13229021,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29120,
+    "stap_kost": 28828,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 2134149,
-    "week": 46061967,
+    "5uur": 1942948,
+    "week": 45472765,
     "per_dag": {
-     "Mon 07-12": 9006711,
+     "Mon 07-12": 8319639,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
      "Tue 08-12": 16448808,
-     "Mon 14-12": 2134149,
+     "Mon 14-12": 2232019,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 19759,
+    "stap_kost": 20047,
     "naam": "oud",
     "week_reset": ""
    }
