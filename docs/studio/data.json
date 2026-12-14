@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14T09:39:56+01:00",
+ "bijgewerkt": "2026-12-14T10:36:40+01:00",
  "kanalen": [
   {
    "id": "doodle",
@@ -32,9 +32,9 @@
     }
    ],
    "volgende": [],
-   "stap": "stem",
-   "tekst": "Stemmen maken",
-   "sinds": "2026-12-14T08:54:31"
+   "stap": "video",
+   "tekst": "Video renderen en controleren",
+   "sinds": "2026-12-14T10:01:02"
   },
   {
    "id": "swan",
@@ -86,7 +86,7 @@
      "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
      "tijd": "2026-12-13T20:00:11Z",
      "id": "jv5G8BiIx4s",
-     "views": 7
+     "views": 9
     },
     {
      "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
@@ -109,7 +109,7 @@
    ],
    "stap": "video",
    "tekst": "Slaapvideo wordt gemaakt",
-   "sinds": "2026-12-14T09:39:56"
+   "sinds": "2026-12-14T10:36:40"
   },
   {
    "id": "towns",
@@ -126,19 +126,19 @@
      "titel": "In this town, your Christmas gift face stays forever",
      "tijd": "2026-12-13T19:00:34Z",
      "id": "9FO78zXFtZk",
-     "views": 1240
+     "views": 1241
     },
     {
      "titel": "In this town, one sneeze locks you inside until spring",
      "tijd": "2026-12-12T19:00:35Z",
      "id": "Fyrsj6TXX6k",
-     "views": 1336
+     "views": 1337
     },
     {
      "titel": "7 Odd Little Towns You Would Never Survive",
      "tijd": "2026-12-12T17:00:16Z",
      "id": "pWT-RoBprYw",
-     "views": 153
+     "views": 157
     }
    ],
    "volgende": [],
@@ -188,18 +188,7 @@
    "kleur": "#c0392b",
    "url": "https://www.youtube.com/channel/UCJEbD33W5d_599WUlYeb00g",
    "maakt": "elke dag 15:00 + za lang",
-   "abonnees": 0,
-   "weergaven": 0,
-   "videos": 1,
-   "laatste": [
-    {
-     "titel": "Napoleon Was Defeated by Rabbits",
-     "tijd": "2026-12-13T22:12:48Z",
-     "id": "duFldNTHSlU",
-     "views": 1
-    }
-   ],
-   "volgende": [],
+   "fout": "cijfers niet gelukt (KeyError)",
    "stap": "wacht",
    "tekst": "Rust. Maakt elke dag 15:00 + za lang",
    "sinds": "2026-12-08T18:46:33"

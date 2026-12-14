@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 09:33",
+ "bijgewerkt": "2026-12-14 10:33",
  "kanalen": {
   "weken": [
    {
@@ -1419,7 +1419,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Video bouwen · 2%",
+    "detail": "Video bouwen · 83%",
     "soort": "nu"
    }
   ],
@@ -1679,8 +1679,8 @@
   },
   {
    "naam": "Schijfruimte C:",
-   "ok": false,
-   "tekst": "4 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "ok": true,
+   "tekst": "221 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1695,7 +1695,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 09:33)"
+   "tekst": "draait nu (2026-12-14 10:33)"
   },
   {
    "naam": "Git",
@@ -1710,7 +1710,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 09:18: alles klopt"
+   "tekst": "laatste ronde 10:23: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1727,8 +1727,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 09:33",
-   "volgende": "2026-12-14 10:03"
+   "laatst": "2026-12-14 10:33",
+   "volgende": "2026-12-14 11:03"
   },
   "hype": {
    "aan": true,
@@ -1737,13 +1737,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-14 09:10",
-   "volgende": "2026-12-14 10:10"
+   "laatst": "2026-12-14 10:10",
+   "volgende": "2026-12-14 11:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 09:18",
-   "volgende": "2026-12-14 09:48"
+   "laatst": "2026-12-14 10:18",
+   "volgende": "2026-12-14 10:48"
   },
   "titels": {
    "aan": true,
@@ -1791,7 +1791,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 227,
+    "views": 226,
     "verwerkt": "processed"
    },
    {
@@ -2048,9 +2048,9 @@
    "totaal": 12,
    "procent": 8
   },
-  "fouten": 1,
+  "fouten": 0,
   "zelfcontrole": {
-   "goed": 10,
+   "goed": 11,
    "totaal": 11
   }
  },
@@ -2071,18 +2071,17 @@
   "thumb": "thumbs/bethlehem.jpg",
   "stap": 4,
   "stapnaam": "Video bouwen",
-  "voortgang": 2,
+  "voortgang": 83,
   "detail": "16mm-look",
   "taken": [
    "routine zonder Claude",
    "video bouwen",
    "16mm-look",
-   "video samenvoegen (ffmpeg)",
-   "stem inspreken (OmniVoice)"
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": {
-   "klaar": "2026-12-14 10:28",
-   "youtube": "2026-12-14 10:48"
+   "klaar": "2026-12-14 10:55",
+   "youtube": "2026-12-14 11:15"
   }
  },
  "nu_bezig": [
@@ -2101,15 +2100,11 @@
   {
    "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
-  },
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 4,
-  "geheugen_mb": 971,
+  "bezig_procent": 25,
+  "geheugen_mb": 3005,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2280,13 +2275,7 @@
    "klaar": false
   }
  ],
- "fouten": [
-  {
-   "tijd": "2026-12-14 09:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 4 GB vrij (te weinig voor een video, ± 30 GB nodig)",
-   "fout": true
-  }
- ],
+ "fouten": [],
  "opgelost": [
   {
    "tijd": "2026-12-11 14:48",
@@ -4374,45 +4363,45 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 09:39",
+  "bijgewerkt": "2026-12-14 10:36",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 5118751,
-    "week": 109406387,
+    "5uur": 10346307,
+    "week": 112696946,
     "per_dag": {
-     "Mon 07-12": 28379877,
+     "Mon 07-12": 26442880,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
-     "Mon 14-12": 5118751,
+     "Mon 14-12": 10346307,
      "Wed 09-12": 9934758,
      "Tue 08-12": 8092504
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28920,
+    "stap_kost": 28748,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1287388,
-    "week": 48914351,
+    "5uur": 1516356,
+    "week": 48047474,
     "per_dag": {
-     "Mon 07-12": 12705855,
+     "Mon 07-12": 11610010,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
      "Tue 08-12": 16448808,
-     "Mon 14-12": 1287388,
+     "Mon 14-12": 1516356,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 18333,
+    "stap_kost": 18948,
     "naam": "oud",
     "week_reset": ""
    }
