@@ -2,6 +2,9 @@
 
 This recipe REPLACES the old funny-shorts style. RECEPT.md is now history and no longer used.
 
+
+**HISTORY-KANAAL VERWIJDERD (eigenaar 14 dec):** het oude YouTube-kanaal History Was Rough (UCJEbD33W5d_599WUlYeb00g, ~/.yt-glowtunnel.json) is weg, omdat het 0 weergaven kreeg. Er komt een nieuw kanaal onder het Market Doodle-account. Tot de eigenaar meldt dat het er is: video's WEL maken en via ntfy laten zien, maar NIETS uploaden. Het oude token en de oude channelId niet meer gebruiken.
+
 ## Channel
 - YouTube **History Was Rough**, channel ID `UCJEbD33W5d_599WUlYeb00g`, token `~/.yt-glowtunnel.json` (with `YT_CLIENT_ID`/`YT_CLIENT_SECRET`).
 - Before anything goes public, check via the API that `snippet.channelId == UCJEbD33W5d_599WUlYeb00g`.
