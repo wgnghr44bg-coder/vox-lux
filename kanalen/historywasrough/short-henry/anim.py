@@ -151,9 +151,12 @@ def rol(d, cx, cy, r):
 
 
 def kaart(d, cx, cy, r):
-    d.rectangle((cx - r, cy - r * .7, cx + r, cy + r * .7), fill=(225, 215, 175), outline=INK, width=4)
-    d.line([(cx - r * .7, cy + r * .3), (cx - r * .2, cy - r * .2), (cx + r * .3, cy + r * .1), (cx + r * .6, cy - r * .35)], fill=(180, 30, 30), width=5)
-    d.line((cx + r * .5, cy - r * .45, cx + r * .7, cy - r * .25), fill=(180, 30, 30), width=5); d.line((cx + r * .7, cy - r * .45, cx + r * .5, cy - r * .25), fill=(180, 30, 30), width=5)
+    d.rectangle((cx - r, cy - r * .7, cx + r, cy + r * .7), fill=(150, 190, 225), outline=INK, width=4)       # zee
+    d.polygon([(cx - r, cy - r * .7), (cx - r * .2, cy - r * .7), (cx - r * .35, cy - r * .2), (cx - r * .15, cy + r * .2), (cx - r * .5, cy + r * .7), (cx - r, cy + r * .7)], fill=(150, 185, 110), outline=INK)  # Engeland
+    d.polygon([(cx + r * .3, cy + r * .1), (cx + r, cy - r * .1), (cx + r, cy + r * .7), (cx + r * .2, cy + r * .7)], fill=(205, 185, 120), outline=INK)  # Frankrijk
+    for k in range(5): d.line((cx - r * .3 + k * r * .12, cy - r * .05 + k * r * .05, cx - r * .25 + k * r * .12, cy - r * .03 + k * r * .05), fill=(180, 30, 30), width=6)
+    d.polygon([(cx + r * .32, cy + r * .2), (cx + r * .2, cy + r * .08), (cx + r * .22, cy + r * .28)], fill=(180, 30, 30))
+    for q in range(3): d.line((cx + r * .45 + q * r * .12, cy + r * .5, cx + r * .45 + q * r * .12, cy + r * .3), fill=INK, width=3); d.polygon([(cx + r * .45 + q * r * .12, cy + r * .3), (cx + r * .55 + q * r * .12, cy + r * .35), (cx + r * .45 + q * r * .12, cy + r * .4)], fill=(180, 30, 30))
 
 
 def munten(d, cx, cy, r):
@@ -219,11 +222,19 @@ def privy(t, deel=1):
             zit("blij"); g_soort, g_arm, items = "bang", ((120, 150), (100, 95)), ["doek"]
             if t >= T[5][0] - 1.4 or t < T[4][0] + 0.2: pass
         elif t < T[7][0]:                        # water, kom, handdoeken komen één voor één in zijn handen
-            zit("blij"); g_soort = "bang"; g_arm = ((120, 160), (115, 165)); items = ["kom"] + (["kan"] if t > T[6][0] + 1.0 else []) + (["doek_arm"] if t > T[6][0] + 2.0 else [])
+            zit("blij"); g_soort = "bang"; g_arm = ((115, 170), (105, 175)); items = ["blad"]
         else:                                    # schoonmaken: kamerscherm schuift ervoor, alleen hoofden zichtbaar
             zit("blij"); g_soort, g_arm, items = "vies", ((120, 150), (100, 95)), []
     elif deel == 3:
-        zit("praat" if (t % 1.6) < 1.1 else "blij", armR=(-10, -40)); g_soort, g_arm, items = "blij", ((100, 95), (60, 80) if t < T[14][0] else (140, 200)), (["buidel"] if t > T[14][0] else [])
+        if t < T[12][0] - 0.1:                   # fluistert alles
+            zit("praat", armR=(-10, -141)); g_soort, g_arm, items = "bang", ((-115, 192), (80, 85)), ["oor"]   # hand achter het oor: hij luistert
+        elif t < T[13][0] - 0.1:                 # geheimen: brief met zegel in zijn hand
+            zit("praat", armR=(10, 0)); g_soort, g_arm, items = "bang", ((150, 175), (80, 85)), ["brief_L"]
+        elif t < T[14][0] - 0.1:                 # plannen: kaart erbij in de andere hand
+            zit("praat", armR=(10, 0)); g_soort, g_arm, items = "bang", ((150, 175), (175, 200)), ["brief_L", "kaart_R"]
+        else:                                    # geld: brief en kaart in de riem, buidel + gouden munt in de handen
+            zit("blij", armR=(10, 0)); g_soort, g_arm, items = "blij", ((150, 175), (175, 200)), ["gordel", "buidel_L", "munt_R"]
+        gx_w = 760
     else:
         zit("blij", armR=(10, -20)); g_soort, g_arm, items = "bang", ((100, 95), (80, 85)), []
     # dag/nacht bij "every time"
@@ -245,8 +256,37 @@ def privy(t, deel=1):
             if it == "doek": handdoek(d, hxL, hyL, gs, math.sin(t * 5)); C.vast("handdoek", (hxL, hyL), (hxL, hyL), t); vuist(d, hxL, hyL, gs)
             if it == "kom": kom(d, hxL, hyL, gs); C.vast("kom", (hxL, hyL), (hxL, hyL), t)
             if it == "kan": kan(d, hxR, hyR, gs); C.vast("kan", (hxR, hyR), (hxR, hyR), t); vuist(d, hxR, hyR, gs)
+            if it == "blad":                      # dienblad op beide handen; kan, kom en handdoeken staan ER OP en verschijnen per woord
+                ax, bx2 = min(hxL, hxR), max(hxL, hxR); my = max(hyL, hyR); top = my - gs * .012
+                d.rounded_rectangle((ax - gs * .06, top, bx2 + gs * .03, my + gs * .018), 6, fill=(150, 105, 60), outline=INK, width=4)
+                vuist(d, hxL, hyL, gs); vuist(d, hxR, hyR, gs); C.vast("dienblad", (ax, my), (ax, max(hyL, hyR) if ax == hxL else hyR), t, 30)
+                tw = {w[1].strip(",.").lower(): w[2] for w in ZIN.get(6, [])}; br = bx2 - ax + gs * .09; l0 = ax - gs * .06
+                if t >= tw.get("water", T[6][0]) - 0.1:        # tinnen kan met water
+                    cx_, w = l0 + br * .18, gs * .07; bot = top
+                    d.polygon([(cx_ - w * .55, bot - w * 2.0), (cx_ + w * .55, bot - w * 2.0), (cx_ + w * .8, bot), (cx_ - w * .8, bot)], fill=(175, 180, 190), outline=INK)
+                    d.polygon([(cx_ - w * .55, bot - w * 2.0), (cx_ - w * 1.0, bot - w * 2.3), (cx_ - w * .45, bot - w * 1.7)], fill=(175, 180, 190), outline=INK)
+                    d.arc((cx_ + w * .45, bot - w * 1.8, cx_ + w * 1.3, bot - w * .5), 270, 90, fill=INK, width=4)
+                if t >= tw.get("bowl", T[6][0] + 1) - 0.1:      # kom met water
+                    cx_, w = l0 + br * .52, gs * .075
+                    d.chord((cx_ - w, top - w * 1.0, cx_ + w, top + w * .2), 0, 180, fill=(200, 200, 205), outline=INK, width=4)
+                    d.ellipse((cx_ - w * .9, top - w * .62, cx_ + w * .9, top - w * .38), fill=(150, 190, 230), outline=INK, width=2)
+                if t >= tw.get("towels", T[6][0] + 2) - 0.1:    # stapel handdoeken
+                    cx_, w = l0 + br * .84, gs * .055
+                    for q in range(3): d.rectangle((cx_ - w, top - (q + 1) * gs * .022, cx_ + w, top - q * gs * .022), fill=(250, 250, 244), outline=INK, width=3)
             if it == "doek_arm":                  # handdoek over de onderarm (hij heeft beide handen vol)
                 ex = (hxR + gx) / 2; ey = (hyR + gy - gs * .62) / 2; d.rectangle((ex - gs * .05, ey - gs * .01, ex + gs * .05, ey + gs * .09), fill=(250, 250, 244), outline=INK, width=3)
+            if it == "oor":                       # komvormige hand tegen het oor
+                r_ = gs * .03; d.chord((hxL - r_, hyL - r_ * 1.4, hxL + r_, hyL + r_ * 1.4), 90, 270, fill=(250, 248, 242), outline=INK, width=4)
+            if it == "brief_L": r_ = gs * .1; rol(d, hxL, hyL - r_ * .55, r_); vuist(d, hxL, hyL, gs); C.vast("brief", (hxL, hyL), (hxL, hyL), t)
+            if it == "kaart_R": r_ = gs * .11; kaart(d, hxR, hyR - r_ * .7, r_); vuist(d, hxR, hyR, gs); C.vast("kaart", (hxR, hyR), (hxR, hyR), t)
+            if it == "buidel_L": buidel(d, hxL, hyL, gs); vuist(d, hxL, hyL, gs); C.vast("geldbuidel", (hxL, hyL), (hxL, hyL), t)
+            if it == "munt_R":
+                r_ = gs * .045; d.ellipse((hxR - r_, hyR - r_ * 2.2, hxR + r_, hyR - r_ * .2), fill=(240, 200, 70), outline=INK, width=3)
+                ster(d, hxR + r_ * 1.2, hyR - r_ * 2.4, 14, math.sin(t * 8) * .5 + .5); vuist(d, hxR, hyR, gs); C.vast("munt", (hxR, hyR), (hxR, hyR), t)
+            if it == "gordel":                    # brief en opgerolde kaart achter de riem
+                by_ = gy - gs * .40
+                d.rectangle((gx - gs * .09, by_ - gs * .07, gx - gs * .02, by_ + gs * .02), fill=(238, 224, 190), outline=INK, width=3)
+                d.rectangle((gx + gs * .01, by_ - gs * .09, gx + gs * .04, by_ + gs * .03), fill=(150, 190, 225), outline=INK, width=3)
             if it == "buidel": buidel(d, hxR, hyR, gs); C.vast("geldbuidel", (hxR, hyR), (hxR, hyR), t); vuist(d, hxR, hyR, gs)
     else:                                         # regel 7: kamerscherm met de koning en groom erachter
         ux = w2s(STOEL_X, 0)[0]
@@ -266,16 +306,10 @@ def privy(t, deel=1):
                 px = x0 + k * 230 * z; d.rectangle((px, top, px + 230 * z, w2s(0, 1690)[1]), fill=(150, 40, 40), outline=INK, width=6)
                 d.rectangle((px + 22 * z, top + 22 * z, px + 208 * z, w2s(0, 1690)[1] - 22 * z), outline=(232, 186, 58), width=4)
             handdoek(d, hxR, hyR, gs, math.sin(t * 9)); vuist(d, hxR, hyR, gs); C.vast("handdoek", (hxR, hyR), (hxR, hyR), t)
-    # deel 3: ballonnen met geheimen / plannen / geld
+    # deel 3: de koning fluistert; per regel één ballon (brief met zegel / kaart met aanvalsplan / kist met goud) bij het oor van de groom
     if deel == 3:
-        kh = w2s(STOEL_X, ZIT_Y)[1] - ks * 0.56
-        for nr, teken in ((12, rol), (13, kaart), (14, munten)):
-            if t >= T[nr][0] - 0.1:
-                k = [12, 13, 14].index(nr); bx = 90 + k * 310; a = tussen(t, T[nr][0] - 0.1, T[nr][0] + 0.25)
-                ballon(img, bx, 360, 270, 210, (kx - 40 + k * 40, kh - 40), lambda dd, bx=bx, teken=teken: teken(dd, bx + 135, 465, 70), a)
-        if T[11][0] - 0.3 <= t < T[12][0] - 0.1:    # hij hoort alles: oor-golven bij de groom
-            for k in range(3):
-                r = 40 + ((t * 120 + k * 45) % 135); d = ImageDraw.Draw(img); d.arc((gx - r, gy - gs * .85 - r, gx + r, gy - gs * .85 + r), 120, 240, fill=(255, 255, 255), width=6)
+        mx = kx + ks * .16 * .35; my_ = w2s(STOEL_X, ZIT_Y)[1] - (ks * 0.848 - ks * 0.29) + ks * .08
+        oor = (gx - gs * .16, gy - gs * .848)
     if deel == 5:                                 # de vorige groom is er niet meer: lege plek + vraagteken boven de nieuwe
         d = ImageDraw.Draw(img); d.text((gx, gy - gs * 1.18), "?", font=A.F(int(110 * z)), fill=(255, 255, 255), anchor="mm", stroke_width=8, stroke_fill=INK)
     return img
@@ -293,35 +327,42 @@ def gang(t, deel=2):
             d = ImageDraw.Draw(img); sx, sy = w2s(x, y); pet(d, sx, sy, 620 * z, (60, 75, 45)); gezicht(d, sx, sy, 620 * z, "vies" if t < T[9][0] - 0.2 else "blij", t)
             hx, hy, _ = hand(sx, sy, 620 * z, t, arm[1], "R"); handdoek(d, hx, hy, 620 * z, math.sin(t * 5))
             return img
-        # regel 9-10: WRONG -> vier edelen duwen en trekken naar de deur, hoeden vliegen
-        for k, kl in enumerate(EDEL):
-            fase = t * 2.6 + k * 1.3; x = 250 + k * 190 + math.sin(fase) * 40; y = 1600 + (k % 2) * 140
-            C.staat("gang", x, y, f"edele {k}", t)
-            arms = ((200 + math.sin(fase) * 40, 230), (-20 + math.cos(fase * 1.3) * 50, -50))
-            sx, sy = w2s(x, y); s = 520 * z
-            A.poppetje(img, sx, sy, s, t, rr, kl, None, None, kijk=1 if k % 2 == 0 else -1, armL=arms[0], armR=arms[1], loop=(fase / 3) % 1)
-            d = ImageDraw.Draw(img); gezicht(d, sx, sy, s, "boos", t, 1 if k % 2 == 0 else -1)
-            if (int(t * 3) + k) % 4: pet(d, sx, sy, s, kl["tuniek"], 1)
-            else:
-                hy = sy - s * 1.15 - abs(math.sin(t * 7 + k)) * 80; d.chord((sx - s * .16, hy - s * .08, sx + s * .16, hy + s * .1), 180, 360, fill=kl["tuniek"], outline=INK, width=4)
-        if t >= T[10][0]:
-            for k in range(5):
-                px, py = 300 + k * 130 + math.sin(t * 9 + k) * 20, 1180 + math.cos(t * 7 + k) * 25
-                d.line((px - 20, py - 20, px + 20, py + 20), fill=INK, width=5); d.line((px - 20, py + 20, px + 20, py - 20), fill=INK, width=5)
+        # regel 9-10: WRONG -> twee edelen trekken aan de handdoek (de baan), twee anderen duwen elkaar richting de deur
+        def draai_p(px, py, cx, cy, gr):
+            a_ = math.radians(-gr); dx, dy = px - cx, py - cy
+            return cx + dx * math.cos(a_) - dy * math.sin(a_), cy + dx * math.sin(a_) + dy * math.cos(a_)
+        s = 500 * z; trek = math.sin(t * 5) * 25                 # touwtrekken heen en weer
+        paar = []
+        for k, (xw, kijk, gr) in enumerate(((250 + trek, 1, 9), (690 + trek, -1, -9))):
+            yw = 1690; C.staat("gang", xw, yw, f"trekker {k}", t); sx, sy = w2s(xw, yw)
+            arm = (-5, 0) if kijk == 1 else (185, 180)
+            lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+            A.poppetje(lay, sx, sy, s, t, rr, EDEL[k], None, None, kijk=kijk, armL=arm, armR=arm, adem=False)
+            dl = ImageDraw.Draw(lay)
+            pet(dl, sx, sy, s, EDEL[k]["tuniek"], kijk)
+            gezicht(dl, sx, sy, s, "boos", t, kijk)
+            img.alpha_composite(lay.rotate(gr, center=(sx, sy), resample=Image.BICUBIC))
+            hx, hy, _ = hand(sx, sy, s, t, arm, "R"); paar.append(draai_p(hx, hy, sx, sy, gr))
+        d = ImageDraw.Draw(img); (x1, y1), (x2, y2) = paar
+        d.polygon([(x1, y1 - 14), (x2, y2 - 14), (x2, y2 + 22), (x1, y1 + 22)], fill=(250, 250, 244), outline=INK)
+        d.line((x1, y1 - 2, x2, y2 - 2), fill=(150, 170, 210), width=5)
+        for hx, hy in paar: vuist(d, hx, hy, s); C.vast("handdoek (touwtrekken)", (hx, hy), (hx, hy), t)
         return img
     # deel 4: regel 15 deur bewaken, regel 16 Norris machtig, regel 17 koning boos
-    gx, gy = 540, 1430
+    gx, gy = 540, 1215
     if t < T[16][0]:                                    # regel 15: groom voor de deur, arm uit; edelen worden weggestuurd
         C.staat("gang", gx, gy, "groom bij deur", t)
-        sx, sy = w2s(gx, gy); s = 520 * z; arm = ((200, 180), (-20, 0))
+        sx, sy = w2s(gx, gy); s = 430 * z; arm = ((200, 180), (-20, 0))
         A.poppetje(img, sx, sy, s, t, rr, GROOM, None, None, kijk=0, armL=arm[0], armR=arm[1]); d = ImageDraw.Draw(img)
         pet(d, sx, sy, s, (60, 75, 45)); gezicht(d, sx, sy, s, "boos", t)
         for k, kl in enumerate(EDEL[:3]):
-            weg = tussen(t, T[15][0] + 0.4 + k * 0.5, T[15][0] + 1.2 + k * 0.5)
-            x = 330 + k * 210 + (k - 1) * 260 * weg; y = 1760; C.staat("gang", x, y, f"edele {k}", t)
+            vt = (0.0, 0.8, 0.2)[k]; weg = tussen(t, T[15][0] + 0.4 + vt, T[15][0] + 1.2 + vt)
+            x = 250 + k * 290 + (-300, 240, 330)[k] * weg; y = 1880
+            if 60 < x < 1020: C.staat("gang", x, y, f"edele {k}", t)      # loopt het beeld uit
             ex, ey = w2s(x, y); es = 560 * z
-            A.poppetje(img, ex, ey, es, t, rr, kl, None, None, kijk=0 if weg < .1 else (1 if k else -1), armL=(100, 95), armR=(80, 85), loop=((t * 2) % 1 if 0 < weg < 1 else 0))
-            d = ImageDraw.Draw(img); pet(d, ex, ey, es, kl["tuniek"]); gezicht(d, ex, ey, es, "bang" if weg > 0 else "blij", t)
+            kk = 0 if weg < .1 else (1 if k else -1)          # ogen en wenkbrauwen kijken dezelfde kant op
+            A.poppetje(img, ex, ey, es, t, rr, kl, None, None, kijk=kk, armL=(100, 95), armR=(80, 85), loop=((t * 2) % 1 if 0 < weg < 1 else 0))
+            d = ImageDraw.Draw(img); pet(d, ex, ey, es, kl["tuniek"]); gezicht(d, ex, ey, es, "bang" if weg > 0 else "blij", t, kk)
         return img
     if t < T[17][0]:                                    # regel 16: Norris met gouden keten, edelen buigen
         C.staat("gang", gx, 1500, "Norris", t)
@@ -424,7 +465,9 @@ SC = [lambda t: privy(t, 1), lambda t: gang(t, 2), lambda t: privy(t, 3), lambda
 def frame(t):
     i = max(j for j, a in enumerate(S) if a <= t)
     img = SC[i](t)
-    if i and S[i] <= t < S[i] + 0.35 and i != 5: img = Image.blend(SC[i - 1](S[i] - 0.01), img, (t - S[i]) / 0.35)
+    if i and S[i] <= t < S[i] + 0.3 and i != 5:          # schuif-overgang: nieuwe scène duwt de oude weg (geen doorschijnende mengbeelden)
+        u = (t - S[i]) / 0.3; u = 1 - (1 - u) ** 3; dx = int(img.width * (1 - u))
+        oud = SC[i - 1](S[i] - 0.01); doek = Image.new("RGBA", img.size); doek.paste(oud, (dx - img.width, 0)); doek.paste(img, (dx, 0)); img = doek
     titel(img, t); ondertitel(img, t)
     if t > EIND - 0.8: img = Image.blend(img, Image.new("RGBA", img.size, (14, 12, 12, 255)), (t - EIND + 0.8) / 0.8)
     return img.convert("RGB")

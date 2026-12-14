@@ -13,3 +13,5 @@
 - 2026-12-14 07:58 (verbruik-wachter, acc. nieuw): TikTok-naam NIET gezet: geen van de 4 verbonden Chrome-vensters is ingelogd op @glowtunnelasmr (2x marketdoodle/theoddlittletowns, 2x uitgelogd). 1 ntfy gestuurd; niet opnieuw melden, wel elke run opnieuw proberen zodra een venster op glowtunnelasmr staat.
 - 2026-12-14 (eigenaar): YouTube-kanaal History Was Rough VERWIJDERD (0 weergaven sinds 7 dec). Napoleon duFldNTHSlU is daarmee ook weg. Er komt een nieuw kanaal onder het Market Doodle-account; tot dan niets uploaden.
 - 2026-12-14 10:00 (eigenaar): NIEUW kanaal History Was Rough UC2UF5t6W2MPR9aRyDWvTIOA (onder Market Doodle-account), gekoppeld met --schrijf, token ~/.yt-historyrough.json. 0 video's.
+
+- 14 dec: Henry VIII-short (Groom of the Stool) online, https://youtu.be/EFawWGq4p_8 — eigenaar akkoord; controles: bouwset 0 fouten, stem GOED, -15.4 LUFS, kanaal-id gecontroleerd, AI-label aan.
