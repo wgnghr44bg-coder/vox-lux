@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 20:33",
+ "bijgewerkt": "2026-12-14 21:03",
  "kanalen": {
   "weken": [
    {
@@ -1802,7 +1802,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 20:33)"
+   "tekst": "draait nu (2026-12-14 21:03)"
   },
   {
    "naam": "Git",
@@ -1817,7 +1817,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1834,8 +1834,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 20:33",
-   "volgende": "2026-12-14 21:03"
+   "laatst": "2026-12-14 21:03",
+   "volgende": "2026-12-14 21:33"
   },
   "hype": {
    "aan": true,
@@ -1849,8 +1849,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 20:18",
-   "volgende": "2026-12-14 20:48"
+   "laatst": "2026-12-14 20:48",
+   "volgende": "2026-12-14 21:18"
   },
   "titels": {
    "aan": true,
@@ -1864,8 +1864,8 @@
   "views_totaal": 5178,
   "video_aantal": 22,
   "week": {
-   "views": 373,
-   "uren": 49,
+   "views": 404,
+   "uren": 55,
    "abonnees": 1
   },
   "vorige_week": {
@@ -2095,11 +2095,16 @@
     "dag": "2026-12-11",
     "views": 135,
     "abonnees": 0
+   },
+   {
+    "dag": "2026-12-12",
+    "views": 31,
+    "abonnees": 0
    }
   ],
   "maand": {
-   "views": 2190,
-   "uren": 417,
+   "views": 2221,
+   "uren": 423,
    "abonnees": 11
   },
   "vorige_maand": {
@@ -2108,8 +2113,8 @@
    "abonnees": 9
   },
   "jaar": {
-   "views": 5747,
-   "uren": 1077,
+   "views": 5778,
+   "uren": 1083,
    "abonnees": 28
   },
   "top": [
@@ -2117,34 +2122,34 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1292,
+    "views": 1293,
     "uren": 233
    },
    {
     "id": "7v6ibNyBaRw",
     "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
     "duur": "2:07:05",
-    "views": 183,
+    "views": 185,
     "uren": 14
    },
    {
     "id": "9MScU0VBy30",
     "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
     "duur": "2:02:43",
-    "views": 154,
-    "uren": 30
+    "views": 174,
+    "uren": 36
    }
   ],
   "partner": {
-   "uren": 1076,
+   "uren": 1082,
    "uren_doel": 4000,
    "abonnees": 28,
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 14.7,
+   "tempo_uren_per_dag": 14.9,
    "tempo_abonnees_per_dag": 0.39,
-   "datum_uren": "2027-07-01",
+   "datum_uren": "2027-06-28",
    "datum_abonnees": "2033-09-23"
   }
  },
@@ -2365,8 +2370,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-14 20:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-14 21:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4451,15 +4456,15 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 20:34",
+  "bijgewerkt": "2026-12-14 21:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1900003,
-    "week": 106399837,
+    "5uur": 1421459,
+    "week": 105963242,
     "per_dag": {
-     "Mon 07-12": 7015927,
-     "Mon 14-12": 23476151,
+     "Mon 07-12": 6465436,
+     "Mon 14-12": 23590047,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
@@ -4469,17 +4474,17 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25561,
+    "stap_kost": 25565,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1734312,
-    "week": 40540141,
+    "5uur": 1781434,
+    "week": 40699365,
     "per_dag": {
-     "Mon 07-12": 837304,
-     "Mon 14-12": 4781729,
+     "Mon 07-12": 776309,
+     "Mon 14-12": 5001948,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
@@ -4489,7 +4494,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24241,
+    "stap_kost": 24036,
     "naam": "oud",
     "week_reset": ""
    }
