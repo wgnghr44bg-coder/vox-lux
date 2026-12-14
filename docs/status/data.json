@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 13:03",
+ "bijgewerkt": "2026-12-14 13:33",
  "kanalen": {
   "weken": [
    {
@@ -1865,7 +1865,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "222 GB vrij"
+   "tekst": "212 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1880,7 +1880,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 13:03)"
+   "tekst": "draait nu (2026-12-14 13:33)"
   },
   {
    "naam": "Git",
@@ -1895,7 +1895,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 12:48: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 13:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1912,8 +1912,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 13:03",
-   "volgende": "2026-12-14 13:33"
+   "laatst": "2026-12-14 13:33",
+   "volgende": "2026-12-14 14:03"
   },
   "hype": {
    "aan": true,
@@ -1922,18 +1922,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-14 12:10",
-   "volgende": "2026-12-14 13:10"
+   "laatst": "2026-12-14 13:10",
+   "volgende": "2026-12-14 14:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 12:48",
-   "volgende": "2026-12-14 13:18"
+   "laatst": "2026-12-14 13:18",
+   "volgende": "2026-12-14 13:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-14 11:25",
-   "volgende": "2026-12-14 13:25"
+   "laatst": "2026-12-14 13:25",
+   "volgende": "2026-12-14 15:25"
   }
  },
  "kanaal": {
@@ -2230,8 +2230,8 @@
   "geplande": 1,
   "runs": {
    "goed": 1,
-   "totaal": 13,
-   "procent": 8
+   "totaal": 14,
+   "procent": 7
   },
   "fouten": 2,
   "zelfcontrole": {
@@ -2263,8 +2263,8 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 3118,
+  "bezig_procent": 26,
+  "geheugen_mb": 1524,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2351,12 +2351,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-13 01:11",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-13 07:21",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
@@ -2433,28 +2427,28 @@
    "tekst": "routine-lokaal: bethlehem: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-14 13:18",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives be",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-14 10:59",
-   "tekst": "routine-lokaal: bethlehem: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "tijd": "2026-12-14 13:18",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives be",
    "fout": true,
    "klaar": false
   },
   {
-   "tijd": "2026-12-14 13:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 12:48: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-14 13:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 13:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-11 14:48",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat blackbeard-1718 nu gemaakt wordt, maar er draait geen keten",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-11 15:48",
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijk",
@@ -2494,6 +2488,12 @@
   {
    "tijd": "2026-12-13 23:47",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-14 10:59",
+   "tekst": "routine-lokaal: bethlehem: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -4369,20 +4369,8 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-06 13:31",
+  "bijgewerkt": "2026-12-14 13:35",
   "titels": [
-   {
-    "map": "ijstijd-20000-vc",
-    "datum": "2026-11-28",
-    "titel": "How People Survived the Ice Age | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "op YouTube staat 'A Winter Night in the Ice Age, 20,000 BC | History for Sleep'",
-    "concurrent": [],
-    "bekeken": ""
-   },
    {
     "map": "pearl-harbor-1941",
     "datum": "2026-12-06",
@@ -4416,24 +4404,8 @@
     "voorstel": "",
     "waarom": "",
     "youtube": "",
-    "concurrent": [
-     {
-      "titel": "Weird Things Rich Victorian Women Did Every Day | History for Sleep",
-      "kanaal": "Sleepy Lost World",
-      "per_dag": 3203
-     },
-     {
-      "titel": "The Room Rented for One Year | A Cozy Victorian Sleep Story",
-      "kanaal": "Sleepy Victorian",
-      "per_dag": 1599
-     },
-     {
-      "titel": "The Stranger Who Stayed in a Yorkshire Village | Cozy Victorian Sleep Story",
-      "kanaal": "The Quiet Inn",
-      "per_dag": 1520
-     }
-    ],
-    "bekeken": "2026-12-03"
+    "concurrent": [],
+    "bekeken": ""
    },
    {
     "map": "troje",
@@ -4445,7 +4417,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-14"
    },
    {
     "map": "kerst-loopgraven-1914",
@@ -4457,7 +4429,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-14"
    },
    {
     "map": "bethlehem",
@@ -4469,19 +4441,19 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-14"
    },
    {
-    "map": "dansplaag-1518",
+    "map": "gettysburg-1863",
     "datum": "2026-12-27",
-    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
     "fouten": [],
     "let_op": [],
-    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
-    "waarom": "bevat bekende naam, plaats en jaar; belooft inhoud direct",
+    "voorstel": "",
+    "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "boeren-winter-1300",
@@ -4509,7 +4481,7 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-14"
    },
    {
     "map": "mary-celeste-1872",
@@ -4527,7 +4499,7 @@
       "per_dag": 1180
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-14"
    },
    {
     "map": "rome-44-vc",
@@ -4545,22 +4517,34 @@
       "per_dag": 1115
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-14"
+   },
+   {
+    "map": "dansplaag-1518",
+    "datum": "2027-01-10",
+    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "fouten": [],
+    "let_op": [],
+    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
+    "waarom": "gebruikt bekende naam, locatie en jaar; belooft inhoud direct",
+    "youtube": "",
+    "concurrent": [],
+    "bekeken": "2026-12-14"
    }
   ],
-  "model": "niet nodig"
+  "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 13:04",
+  "bijgewerkt": "2026-12-14 13:36",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 16596456,
-    "week": 116505695,
+    "5uur": 17215862,
+    "week": 116987552,
     "per_dag": {
-     "Mon 07-12": 22840062,
+     "Mon 07-12": 22580427,
      "Sun 13-12": 25122700,
-     "Mon 14-12": 17757874,
+     "Mon 14-12": 18499367,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
@@ -4569,27 +4553,27 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28806,
+    "stap_kost": 28702,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1920761,
-    "week": 44601473,
+    "5uur": 1752416,
+    "week": 44451565,
     "per_dag": {
-     "Mon 07-12": 7296863,
+     "Mon 07-12": 7039197,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
      "Tue 08-12": 16448808,
-     "Mon 14-12": 2383502,
+     "Mon 14-12": 2491261,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 20270,
+    "stap_kost": 20455,
     "naam": "oud",
     "week_reset": ""
    }
