@@ -10,6 +10,8 @@ import json, math, os, re, subprocess, sys, difflib
 from pathlib import Path
 import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageChops, ImageFont
+from functools import lru_cache
+_TT = lru_cache(maxsize=64)(lambda p, m: ImageFont.truetype(p, max(8, int(m))))
 HIER = Path(__file__).parent
 _c = os.getcwd(); os.chdir(HIER.parent / "proef-pop-short"); sys.path.insert(0, os.getcwd()); import pop_short as ps; os.chdir(_c)
 sys.path.insert(0, str(HIER.parents[2] / "tools"))
@@ -163,9 +165,9 @@ def teken(img, figs, t, nu):                                # figs: (naam, x, y,
         kx, ky = hoofd(naam, x, y, s); lijf = (x - 48 * S, y - 197 * S, x + 48 * S, min(y - 92 * S, KNIP.get(naam, 9999)))
         FW.figuur(naam, laag, (kx, ky, 60 * S), lijf, _handen(naam, x, y, s, geb if loop is None else "rennen"), kleur=ps.C[naam]["shirt"], diepte=y)
         if naam == "you":                                                    # shirt binnenstebuiten: wit labeltje steekt uit bij de nek (hele dag)
-            dd = ImageDraw.Draw(img); lx, ly = x + 10 * S, y - 203 * S
-            dd.rectangle((lx, ly, lx + 15 * S, ly + 20 * S), fill=(255, 255, 255), outline=INK, width=max(2, int(3 * S)))
-            STAAT.add("label-shirt"); WACHT.plaats("label-shirt", (lx, ly, lx + 15 * S, ly + 20 * S), op="hand:you", punt=(lx, ly), voor=True)
+            dd = ImageDraw.Draw(img); lx, ly = x + 6 * S, y - 130 * S
+            dd.rectangle((lx, ly, lx + 13 * S, ly + 17 * S), fill=(255, 255, 255), outline=INK, width=max(2, int(3 * S)))
+            STAAT.add("label-shirt"); WACHT.plaats("label-shirt", (lx, ly, lx + 13 * S, ly + 17 * S), op="hand:you", punt=(lx, ly), voor=True)
     return koppen
 from figuurwachter import Figuurwachter
 FW = Figuurwachter()
@@ -211,7 +213,7 @@ def bel_tekenen(img, naam, taal, tekst, t0, t):
     if naam not in GEZ: return
     taal_ = taal; taal = f"{NAAMTEKST[naam]} · {taal}" if naam != "you" else f"YOU · {taal}"
     x, y, S = GEZ[naam]; p = ps.pop((t - t0) / 0.3)
-    f = ImageFont.truetype(FONT_TAAL[taal_], int(44 * p)); d = ImageDraw.Draw(img)
+    f = _TT(FONT_TAAL[taal_], int(44 * p)); d = ImageDraw.Draw(img)
     b = d.multiline_textbbox((0, 0), tekst, font=f, spacing=8, align="center"); w_, h_ = b[2] - b[0] + 50, b[3] - b[1] + 44
     cx = min(max(x, w_ / 2 + 30), W - w_ / 2 - 30); by = y - 75 * S - 40 - h_       # boven het hoofd
     box = (cx - w_ / 2, by, cx + w_ / 2, by + h_)
@@ -330,11 +332,11 @@ def groeten(img, cx, cy, t, t0, r0=260, n_=8, sterk=1.0):
     d = ImageDraw.Draw(img); p = 1.0                                      # meteen op hun plek (nooit over het gezicht)
     for k in range(n_):
         s_, fp = GROET[k % len(GROET)]; a = t * 0.9 + k * 2 * math.pi / n_
-        x = cx + math.cos(a) * r0 * p; y = cy + math.sin(a) * r0 * 0.55 * p
-        f = ImageFont.truetype(fp, int(40 * sterk)); b = d.textbbox((0, 0), s_, font=f); w_ = b[2] - b[0] + 30
+        x = cx + math.cos(a) * r0 * p; y = cy + math.sin(a) * r0 * 0.75 * p
+        f = _TT(fp, int(40 * sterk)); b = d.textbbox((0, 0), s_, font=f); w_ = b[2] - b[0] + 30
         d.rounded_rectangle((x - w_ / 2, y - 30, x + w_ / 2, y + 30), 20, fill=(255, 255, 255), outline=INK, width=4)
         d.text((x, y), s_, font=f, fill=INK, anchor="mm")
-    STAAT.add("groeten"); WACHT.plaats("groeten", (cx - r0 - 80, cy - r0 * 0.55 - 30, cx + r0 + 80, cy + r0 * 0.55 + 30), op="beeld")
+    STAAT.add("groeten"); WACHT.plaats("groeten", (cx - r0 - 80, cy - r0 * 0.75 - 30, cx + r0 + 80, cy + r0 * 0.75 + 30), op="beeld")
 
 def hud(img, t):
     d = ImageDraw.Draw(img); p = ps.ease(t / 0.3)
@@ -390,7 +392,7 @@ def frame(t):
     if n == "taxi" and t_b >= T_OM: STAAT.add("driver-om")
     for naam, z0, z1, taal, tekst in BEL:
         if Z[z0][0] - 0.1 <= t_b < (Z[z1 + 1][0] - 0.1 if z1 + 1 < len(Z) else Z[z1][1] + 0.2) and scene(Z[z0][0])["naam"] == n: bel_tekenen(img, naam, taal, tekst, Z[z0][0] - 0.1, t_b)
-    if n == "kapper" and t_b < Zs(I_BARB) and "you" in GEZ: groeten(img, GEZ["you"][0] - 20, GEZ["you"][1] - 40, t_b, 0.0, r0=215, sterk=0.85)
+    if n == "kapper" and t_b < Zs(I_BARB) and "you" in GEZ: groeten(img, GEZ["you"][0] - 10, GEZ["you"][1] - 30, t_b, 0.0, r0=185, sterk=0.8)
     if n == "tuin" and t_b >= T_TALEN and "dad" in GEZ:
         groeten(img, GEZ["dad"][0], GEZ["dad"][1] - 20, t_b, T_TALEN, r0=230, n_=6, sterk=0.9); STAAT.discard("groeten"); STAAT.add("dad-talen"); WACHT.plaats("dad-talen", (GEZ["dad"][0] - 300, GEZ["dad"][1] - 160, GEZ["dad"][0] + 300, GEZ["dad"][1] + 120), op="beeld")
     if n == "slot" and t_b >= T_VRAAG - 0.5:
