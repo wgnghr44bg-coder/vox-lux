@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 03:33",
+ "bijgewerkt": "2026-12-14 04:03",
  "kanalen": {
   "weken": [
    {
@@ -117,9 +117,7 @@
    "BlackswanVault": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za. Lange video 15:00, Short 17:00 NL. Short = EIGEN apart hype-onderwerp (niet geknipt uit de lange video). Alleen echte hype; geen goed onderwerp = dag overslaan.",
    "Market Doodle": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za lange What If-video 17:00 NL. ELKE DAG een Short 19:00 NL met een EIGEN nieuw What If-onderwerp, liefst in de lijn van de lange video (eigenaar 24 nov: 3 lang per week + elke dag Short; rond 22 dec evalueren). Simpele 2D, gezinnetje, Engels."
   },
-  "fouten": [
-   "NOIRTRACES: YouTube niet te lezen (HTTPSConnectionPool(host='oauth2.googleapis.com', port=443):)"
-  ]
+  "fouten": []
  },
  "nieuws": {
   "bijgewerkt": "2026-12-06 12:00",
@@ -1858,7 +1856,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "17 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "15 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1873,7 +1871,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 03:33)"
+   "tekst": "draait nu (2026-12-14 04:03)"
   },
   {
    "naam": "Git",
@@ -1888,7 +1886,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 03:18: alles klopt"
+   "tekst": "laatste ronde 03:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1905,8 +1903,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 03:33",
-   "volgende": "2026-12-14 04:03"
+   "laatst": "2026-12-14 04:03",
+   "volgende": "2026-12-14 04:33"
   },
   "hype": {
    "aan": true,
@@ -1920,8 +1918,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 03:18",
-   "volgende": "2026-12-14 03:48"
+   "laatst": "2026-12-14 03:48",
+   "volgende": "2026-12-14 04:18"
   },
   "titels": {
    "aan": true,
@@ -1960,7 +1958,7 @@
     "duur": "2:00:46",
     "privacy": "public",
     "publiceer": "2026-12-13T20:00:11Z",
-    "views": 0,
+    "views": 3,
     "verwerkt": "processed"
    },
    {
@@ -2281,8 +2279,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 26,
-  "geheugen_mb": 633,
+  "bezig_procent": 25,
+  "geheugen_mb": 632,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2455,8 +2453,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-14 03:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 17 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-14 04:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 15 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -4547,11 +4545,11 @@
   "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 03:39",
+  "bijgewerkt": "2026-12-14 04:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2351201,
+    "5uur": 1299976,
     "week": 111612678,
     "per_dag": {
      "Mon 07-12": 35704920,
@@ -4570,7 +4568,7 @@
    },
    {
     "account": "oud",
-    "5uur": 343813,
+    "5uur": 239951,
     "week": 50972330,
     "per_dag": {
      "Mon 07-12": 16051222,
