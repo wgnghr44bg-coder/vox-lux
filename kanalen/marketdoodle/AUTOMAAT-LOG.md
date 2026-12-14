@@ -178,3 +178,15 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 - Claim: DOEN (account nieuw, 5 uur 11%, week 24%).
 - Zondag = geen Doodle-short (focusregel 8 dec: alleen ma/wo/vr). Dagplan heeft voor vandaag geen Market Doodle-regel. Verzamelvideo van za 12 dec (kRq_1UpvVco) was al klaar. Niets gemaakt of geüpload.
 - Volgende: ma 14 dec short (o.a. inhaal "Understand Every Language" van 11 dec, zie dagplan).
+
+## 2026-12-14 08:43-13:15 (automaat-2 + verbruik-wachter, account NIEUW) - short "What If You Could Understand Every Language? 🗣️"
+- 08:43-10:08 automaat-2: script, kijkerstest (ronde 2: 8/10, eerste zin ja), decors, stem (Chatterbox lokaal), woordtijden, maak_short.py. Render stopte om 10:08 (lege mp4, geen hartslag meer = vastgelopen).
+- 12:23 verbruik-wachter (5 uur 1%, week 57%, advies START ja) nam de run over: tussenstand gecommit, render 1 (42,0 s, alle wachters 0 fouten).
+- Beeldcontrole ronde 1: 3 fouten (ballon YOU·SPANISH en YOU·RUSSIAN half buiten beeld door camerazoom; groetballonnen over gezicht/over elkaar en 'Bonjour!' afgesneden bij papa). Hersteld: veilige rand 115 px voor ballonnen, groeten in vast rooster boven de hoofden. 'She gasps': op het woord zelf open mond + armen omhoog (los gecontroleerd), geen fout.
+- Render 2: wachters 0, gelijkwachter GOED (0 te gelijk), beeldcontrole 28 beelden 0 fouten, SCRIPTCHECK alle zinnen OK, POORT: OPEN. -14,5 LUFS / piek -1,6 dB.
+- YouTube PuMd9XijcEs privé, publishAt 2026-12-14T15:30Z (16:30 NL), kanaal Market Doodle (API), AI-label via videos.update (containsSyntheticMedia true).
+- Gerelateerde video GEZET: jJacEFpBrXY ("Swapped Lives With Your Dad", papa-wending, beste score) via Browser 1 authuser=2; na herladen gecontroleerd. 'Watch next'-link in de beschrijving.
+- TikTok JA: Browser 3 = @marketdoodle (account-info gecontroleerd; Browser 1 en 5 TikTok uitgelogd), 720p, ingepland 14 dec 16:30 (GMT+1) Amsterdam, AI-label aan, #whatif #funny #languages #animation (7719128282909740310). TikTok-lessen: nog leeg.
+- Lessen toegepast: regel + gevolg in zin 1 (Studio), rustige doorlopende lijn (les 7 dec), ballon met echte taal + taalnaam (kijkerstest). Experiment deze week (game/telefoon) niet: onderwerp lag al vast in het dagplan (inhaal van 11 dec).
+- Nieuwe controle-les: ballonnen/teksten altijd binnen de veilige rand van de camerazoom (RAND in maak_short.py), niet alleen binnen het hele beeld.
+- Register: youtube + tiktok bijgewerkt; gelijkwachter bewaard (short-talen).
