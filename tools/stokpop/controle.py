@@ -64,6 +64,12 @@ class Controle:
         if L < 0 or R > self.W or T_ < 0 or B > self.H:
             self.fout(f"{wie} staat (deels) buiten beeld rond t={t:.1f}s")
 
+    # 5. voorwerp zit VAST in de hand (eigenaar 14 dec: "objecten vast in op of om") en de hand is zichtbaar in beeld
+    def vast(self, wat, obj_xy, hand_xy, t, max_px=6):
+        dx, dy = obj_xy[0] - hand_xy[0], obj_xy[1] - hand_xy[1]
+        if (dx * dx + dy * dy) ** .5 > max_px: self.fout(f"{wat} zit niet in de hand rond t={t:.1f}s (afstand {int((dx*dx+dy*dy)**.5)} px)")
+        if not (0 <= hand_xy[0] <= self.W and 0 <= hand_xy[1] <= self.H): self.fout(f"hand met {wat} valt buiten beeld rond t={t:.1f}s")
+
     # hulp: raster over een achtergrond om grond/deuren/ramen op te meten
     @staticmethod
     def raster(pad_in, pad_uit, box, stap=50):
@@ -110,7 +116,8 @@ NA_TE_LOPEN = """HANDMATIG NALOPEN (op telefoonformaat, ingezoomd) - pas sturen 
 - elk zelfgetekend voorwerp lijkt op wat het moet zijn (kist = houten kist met deksel/spijlen, geen plat blok)
 - achtergrondobjecten blijven heel (geen platte kleurvlakken over koets/huis/schip)
 - wat de stem zegt GEBEURT in beeld (instappen, springen, drinken, de reden)
-- voorwerpen zitten IN de hand (hand()), niemand staat door een voorwerp heen
+- voorwerpen zitten IN de hand (hand() + C.vast + vuistje zichtbaar), hand niet verstopt achter iets (scherm, kap), geen los zwevend voorwerp
+- houding past bij de handeling: iets aangeven = arm naar de ander toe, gezicht naar de ander, zitten = echt op de zitting
 - geen losse/zwevende tekst; titel alleen eerste ~3 s; ondertitels zoals Doodle
 - beeldvullend 1080x1920 (shorts), geen randen/blur-balken
 - eerdere opmerkingen eigenaar: water, zwevende zweep, losse tekst, halve koets, platte kisten, niet instappen, rand, titel te lang, titel te breed"""
