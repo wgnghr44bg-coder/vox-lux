@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 02:03",
+ "bijgewerkt": "2026-12-14 02:33",
  "kanalen": {
   "weken": [
    {
@@ -1595,7 +1595,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Stem (B1)",
+    "detail": "Video bouwen",
     "soort": "nu"
    }
   ],
@@ -1856,7 +1856,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "23 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "20 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1871,7 +1871,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 02:03)"
+   "tekst": "draait nu (2026-12-14 02:33)"
   },
   {
    "naam": "Git",
@@ -1886,7 +1886,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 01:48: alles klopt"
+   "tekst": "laatste ronde 02:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1903,8 +1903,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 02:03",
-   "volgende": "2026-12-14 02:33"
+   "laatst": "2026-12-14 02:33",
+   "volgende": "2026-12-14 03:03"
   },
   "hype": {
    "aan": true,
@@ -1913,13 +1913,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-14 01:10",
-   "volgende": "2026-12-14 02:10"
+   "laatst": "2026-12-14 02:10",
+   "volgende": "2026-12-14 03:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 01:48",
-   "volgende": "2026-12-14 02:18"
+   "laatst": "2026-12-14 02:18",
+   "volgende": "2026-12-14 02:48"
   },
   "titels": {
    "aan": true,
@@ -2021,7 +2021,7 @@
     "duur": "1:57:36",
     "privacy": "public",
     "publiceer": "2026-11-12T22:23:52Z",
-    "views": 88,
+    "views": 90,
     "verwerkt": "processed"
    },
    {
@@ -2239,25 +2239,25 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 3,
+ "stap": 4,
  "huidig": {
   "map": "bethlehem",
   "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
   "datum": "2026-12-24",
   "thumb": "thumbs/bethlehem.jpg",
-  "stap": 3,
-  "stapnaam": "Stem (B1)",
+  "stap": 4,
+  "stapnaam": "Video bouwen",
   "voortgang": null,
   "detail": "bezig",
   "taken": [
    "routine zonder Claude",
-   "tekstcontrole",
-   "tekstcontrole (Whisper)",
-   "stem inspreken (OmniVoice)"
+   "video bouwen",
+   "beelden en geluid samenvoegen",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": {
-   "klaar": "2026-12-14 10:17",
-   "youtube": "2026-12-14 10:37"
+   "klaar": "2026-12-14 10:02",
+   "youtube": "2026-12-14 10:22"
   }
  },
  "nu_bezig": [
@@ -2266,21 +2266,21 @@
    "stap": 0
   },
   {
-   "naam": "tekstcontrole",
-   "stap": 3
+   "naam": "video bouwen",
+   "stap": 4
   },
   {
-   "naam": "tekstcontrole (Whisper)",
-   "stap": 3
+   "naam": "beelden en geluid samenvoegen",
+   "stap": 4
   },
   {
-   "naam": "stem inspreken (OmniVoice)",
+   "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 44,
-  "geheugen_mb": 2544,
+  "bezig_procent": 26,
+  "geheugen_mb": 631,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2453,8 +2453,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-14 02:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 23 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-14 02:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 20 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   }
  ],
@@ -4545,14 +4545,14 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 02:04",
+  "bijgewerkt": "2026-12-14 02:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6347089,
-    "week": 113255908,
+    "5uur": 5082620,
+    "week": 111612678,
     "per_dag": {
-     "Mon 07-12": 37348149,
+     "Mon 07-12": 35704920,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
