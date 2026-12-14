@@ -260,3 +260,11 @@ Like the big history channels (Kurzgesagt, Kings and Generals):
   - handwritten ink (Segoe Print Bold) on a torn piece of parchment, slightly tilted (-4°);
   - first line in black ink, punchline in red with a red underline below it.
 - Shorts get NO thumbnail (owner, 14 Dec).
+- **OWNER'S CHOICE, 14 Dec: title style A + profile picture 3.**
+  - **Title style A** replaces the parchment style:
+    - a slanted RED banner (178,28,30) with a black outline;
+    - WHITE Impact letters with a thin black outline;
+    - below it, the punchline in YELLOW Impact on a slanted BLACK block;
+    - top left, rotated 2°.
+  - **Profile picture 3:** red wax seal with "HWR" in gold handwriting on parchment.
+  - Code: `stijl_a()` and `prof_3()` in nieuw-kanaal/keuze.py.
