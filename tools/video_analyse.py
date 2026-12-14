@@ -23,7 +23,7 @@ API = "https://www.googleapis.com/youtube/v3"
 REPORTS = "https://youtubeanalytics.googleapis.com/v2/reports"
 KANALEN = {"doodle": "YT_REFRESH_TOKEN_ALTERAQON", "swan": "YT_WHATIF_REFRESH_TOKEN", "sleep": "YT_REFRESH_TOKEN",
            "towns": "file:.yt-oddtowns.json", "how": "file:.yt-altena.json",
-           "history": "file:.yt-glowtunnel.json"}
+           "history": "file:.yt-historyrough.json"}
 
 
 def sec(d):

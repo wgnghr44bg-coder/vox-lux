@@ -15,3 +15,4 @@
 - 2026-12-14 10:00 (eigenaar): NIEUW kanaal History Was Rough UC2UF5t6W2MPR9aRyDWvTIOA (onder Market Doodle-account), gekoppeld met --schrijf, token ~/.yt-historyrough.json. 0 video's.
 
 - 14 dec: Henry VIII-short (Groom of the Stool) online, https://youtu.be/EFawWGq4p_8 — eigenaar akkoord; controles: bouwset 0 fouten, stem GOED, -15.4 LUFS, kanaal-id gecontroleerd, AI-label aan.
+- 14 dec: titel Henry-short naar "Henry VIII's Toilet Man Was Weirdly Powerful... 🚽" (grote kanalen: naam vooraan, kort, 'weird', ...); analyse/rapporten wijzen nu naar het nieuwe kanaal (.yt-historyrough.json).

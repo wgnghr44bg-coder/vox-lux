@@ -15,7 +15,7 @@ import online_melder
 KANALEN = [("Market Doodle", "YT_REFRESH_TOKEN_ALTERAQON"), ("BlackswanVault", "YT_WHATIF_REFRESH_TOKEN"),
            ("Sleep Archives", "YT_REFRESH_TOKEN"), ("Odd Little Towns", "file:.yt-oddtowns.json"),
            ("How Is That Possible?", "file:.yt-altena.json"),
-           ("History Was Rough", "file:.yt-glowtunnel.json")]
+           ("History Was Rough", "file:.yt-historyrough.json")]
 STAAT = Path.home() / ".groeibericht.json"
 
 

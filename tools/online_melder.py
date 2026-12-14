@@ -16,7 +16,7 @@ KANALEN = [("Market Doodle", "YT_REFRESH_TOKEN_ALTERAQON"), ("BlackswanVault", "
            ("Sleep Archives", "YT_REFRESH_TOKEN"),
            ("Odd Little Towns", "file:.yt-oddtowns.json"),   # 4e kanaal (eigenaar 29 nov), token staat in een bestand
            ("How Is That Possible?", "file:.yt-altena.json"),   # 5e kanaal (eigenaar 1 dec), was Geldverhaal
-           ("History Was Rough", "file:.yt-glowtunnel.json")]   # 6e kanaal (eigenaar 7 dec), was Glow Tunnel ASMR
+           ("History Was Rough", "file:.yt-historyrough.json")]   # 6e kanaal (eigenaar 7 dec), was Glow Tunnel ASMR
 STAAT = Path.home() / ".online-melder.json"
 API = "https://www.googleapis.com/youtube/v3"
 
