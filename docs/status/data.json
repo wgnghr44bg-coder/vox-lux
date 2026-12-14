@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 21:03",
+ "bijgewerkt": "2026-12-14 21:33",
  "kanalen": {
   "weken": [
    {
@@ -1802,7 +1802,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 21:03)"
+   "tekst": "draait nu (2026-12-14 21:33)"
   },
   {
    "naam": "Git",
@@ -1817,7 +1817,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 21:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1834,8 +1834,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 21:03",
-   "volgende": "2026-12-14 21:33"
+   "laatst": "2026-12-14 21:33",
+   "volgende": "2026-12-14 22:03"
   },
   "hype": {
    "aan": true,
@@ -1844,18 +1844,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-14 20:10",
-   "volgende": "2026-12-14 21:10"
+   "laatst": "2026-12-14 21:10",
+   "volgende": "2026-12-14 22:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 20:48",
-   "volgende": "2026-12-14 21:18"
+   "laatst": "2026-12-14 21:18",
+   "volgende": "2026-12-14 21:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-14 19:25",
-   "volgende": "2026-12-14 21:25"
+   "laatst": "2026-12-14 21:25",
+   "volgende": "2026-12-14 23:25"
   }
  },
  "kanaal": {
@@ -2191,7 +2191,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 675,
+  "geheugen_mb": 1083,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2370,8 +2370,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-14 21:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-14 21:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 21:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4290,7 +4290,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-14 19:25",
+  "bijgewerkt": "2026-12-14 21:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4456,15 +4456,15 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 21:04",
+  "bijgewerkt": "2026-12-14 21:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1421459,
-    "week": 105963242,
+    "5uur": 3602715,
+    "week": 104237680,
     "per_dag": {
-     "Mon 07-12": 6465436,
-     "Mon 14-12": 23590047,
+     "Mon 07-12": 2431618,
+     "Mon 14-12": 25898303,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
@@ -4474,17 +4474,17 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25565,
+    "stap_kost": 25410,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1781434,
-    "week": 40699365,
+    "5uur": 1873601,
+    "week": 40887819,
     "per_dag": {
      "Mon 07-12": 776309,
-     "Mon 14-12": 5001948,
+     "Mon 14-12": 5190403,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
@@ -4494,7 +4494,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24036,
+    "stap_kost": 24020,
     "naam": "oud",
     "week_reset": ""
    }
