@@ -47,10 +47,26 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 
 **Beste nu:** In this town gekke regel (short), daarna In this town game-hype (short). **Zwakst:** Blokverhaal lang. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
-**Plan nu:** IK-verteller is zelf het slachtoffer van de regel (geen "Leo" in de derde persoon), regel + gevolg in de eerste 3 s over iets herkenbaars (game, school, geheim, telefoon), tweede wending rond 0:30-0:35, 50-55 s.
+**Plan nu:** ik-verteller (blijft); de regel komt uit games/popcultuur of alledaagse tech (telefoon, skins, consoles) en is in 2 s in één zin + beeld duidelijk, geen winter/feestdag; 48-55 s; slot = loop of twist.
 (één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
 
-## Experiment deze week (2026-12-07)
+## Experiment deze week (2026-12-14)
+- **Wat:** de 3 Shorts van deze week (di 15, do 17, za 19 dec, 20:00) hebben een regel uit **games/popcultuur of alledaagse tech** (telefoon, skins, consoles, apps), die **binnen 2 s in één zin + beeld** duidelijk is, met een persoonlijk belang voor de ik-verteller. Geen winter-, sneeuw- of feestdagregel.
+- **Waarom:** Ask Studio 14 dec ("one change"): game/popcultuur en tech hielden >80% bekeken (Fortnite skin 83,6%; neighbor steals my battery 73,6% bleef kijken / 81,5%), seizoen/sneeuw bleef achter (sneeze 51,6% bekeken; freezes when it snows 54,9% bleef kijken; beide 59 s en -25 punt in 0-5 s). GTA 6 except for me (80,7% bleef kijken, +19 abo in 13 u) blijft de maatstaf.
+- **Hoe:** de regisseur kiest alleen onderwerpen uit games/popcultuur/tech (zie "Volgende onderwerpen"); de automaat zet de regel + het gevolg in zin 1 én in beeld 1 (getal/rekwisiet groot in beeld), en houdt de short op 48-55 s.
+- **Meten op ma 21 dec:** gem. % bleef kijken (doel > 70%; deze week 61,8%) en abonnees per short (deze week 3,0).
+- **Vorige (7 dec, ik-vorm): werkte.** Alle 5 shorts van de week 1.260-1.385 views in 13 u en 54,9-73,6% bleef kijken, tegen 3 van de 4 derde-persoon-shorts op 1-5 views. -> Vaste les.
+- **Let op lange video:** het kanaal is nog NIET geverifieerd (Studio 14 dec: Aanvullende functies "Geschikt", vereist telefoonnummer). Zonder verificatie kan YouTube geen video's langer dan 15 min aannemen: de zaterdag-'In this town' moet onder 15:00 blijven (14:00-14:50) tot de eigenaar het kanaal verifieert.
+
+## 2026-12-14 (wekelijkse ronde, automatisch via Ask Studio, account nieuw; Browser 5, authuser 4)
+- **7 d (7-13 dec):** 8.065 views (vorige week 14.308 met de GTA-uitschieter), bleef kijken 61,8%, gem. bekeken 68,1%, +15 abo. 95,7% via de Shorts-feed, 3,2% via zoeken.
+- **Ik-vorm vs derde persoon:** geen nieuwe uitschieter, wel elke short > 1.250 views (week ervoor 3 shorts op 1-5).
+- **Regel onduidelijk (verhaalwachter):** everyone lives inside GTA 6 (128 -> 64 in 0-5 s), one sneeze locks you inside (123 -> 97), everyone freezes when it snows (130 -> 104).
+- **Top 5:** 1) regel in één korte zin + beeld in 2 s; 2) games/popcultuur + alledaagse tech, geen winter/feestdag; 3) 48-55 s (59 s houdt minder vast); 4) slot = naadloze loop of twist (daling in de laatste 2-3 s); 5) kleine abonneer-trigger aan het eind ("what rule would you survive?").
+- **Tijd:** 20:00 CET (alle beste shorts) blijft.
+- **Verificatie:** nog niet (telefoonnummer nodig) -> geen eigen thumbnails, geen video's > 15 min, geen 'Gerelateerde video' (links in de beschrijving staan er wel bij alle shorts).
+
+## Experiment vorige week (2026-12-07) – uitslag: werkte (wordt Vaste les)
 - **Wat:** elke short in de **ik-vorm, de verteller is zelf het slachtoffer** van een herkenbare regel (popcultuur of sociale spanning), regel + gevolg in zin 1. Geen derde-persoonsverhaal over "Leo".
 - **Waarom:** Ask Studio 7 dec ("one change"): GTA 6 except for me (ik, 13.016 views, 83% bleef kijken, +20 abo) en crush (ik, 1.253) tegen de weekendshorts over Leo in de derde persoon (zee, "disappear when I stop moving": 2-3 views). Voorbeeld-eerste zin van Studio: "In this town, if your phone battery hits 1%, you turn into whatever's on your screen, and mine is stuck on a horror game with no charger in sight."
 - **Hoe:** de automaat schrijft het script vanaf zin 1 in de ik-vorm (wel dezelfde blokfiguur in beeld), regel + gevolg in de eerste zin (V1), persoonlijke uitleg pas daarna.
@@ -65,6 +81,8 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 - **Tijd:** advies di/do 20:00 staat klaar als volgend experiment (nu één ding tegelijk).
 
 ## Vaste lessen
+- **(Studio 14 dec) Ik-verteller als slachtoffer van de regel = vaste vorm.** Week 7-13 dec: alle 5 ik-shorts 1.260-1.385 views in 13 u (54,9-73,6% bleef kijken); derde-persoon-shorts 1-5 views.
+- **(Studio 14 dec) Geen winter/sneeuw/seizoensregels en niet langer dan 55 s.** Sneeze (59 s) 51,6% bekeken, freezes when it snows (59 s) 54,9% bleef kijken; game/tech-shorts >80% bekeken.
 - **(kijkerstest 9 dec) Een magisch voorwerp in de wending krijgt ZELF één duidelijke regel, en elke tijdsgrens moet een uitgelegd gevolg hebben.** Honger-short mislukte 3x op 7/10: 'waarom werkt de lunchbox ineens voor mij?', 'wat gebeurt er om middernacht?', 'waarom eet ik het niet gewoon op?'. Zeg de werking van het voorwerp in één zin vóór de keuze (bv. 'it steals for whoever holds it'), laat een deadline weg als hij niets toevoegt, en laat de eindkeuze een concreet gevolg per optie hebben. Zeg 'everyone has a ... bar' in zin 1, niet 'my ... bar' (anders lijkt alleen de verteller er een te hebben).
 - **(Ask Studio 9 dec) Het GEVOLG zelf in zin 1, niet pas na 6 s.** Fortnite-short: 83,4% bekeken maar maar 61,4% bleef kijken (GTA 83,2%, batterij 73,4%), omdat pas na 6 s bleek dat ik als banaan vastzat. Opbouw (snelle start, oneerlijke momenten, schurk onthuld, keuze 'free me or trap him') wel houden.
 - **(Ask Studio 8 dec, regisseur) Winnaar-formule = ik-probleem + tegenstander + mysterie.** Batterij-short: 1.266 in 11 u, 73,4% bleef kijken, 81,5% bekeken. Hij opent met een raadsel (waarom is mijn batterij altijd leeg?) en lost het op met een tegenstander (Polly). Zee en stilstaan legden de regel meteen uit, zonder mysterie of menselijk conflict. Elke Short: de verteller heeft een eigen probleem, er is iemand die het erger maakt, en het slot is een gespannen keuze van de verteller.
@@ -108,6 +126,7 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 Let op: er bestaat al een klein kanaal "The Block Towns" ("In This World, EVERYTHING Is SQUISHY", 338k). Blijf herkenbaar met onze eigen verteller Leo, de teller boven de hoofden en de verborgen hint.
 
 ## Volgende onderwerpen (Studio)
+- **Ask Studio 14 dec (game/popcultuur/tech, experiment):** In this town, your phone's screen time is your age → In this town, losing a game deletes one of your real memories → In this town, your console turns off when you lie → In this town, the last app you open at midnight becomes your job (regisseur kiest; ik-verteller, regel + gevolg in zin 1).
 **Regisseur 9 dec (Ask Studio):** 1) ~~In this town, my Minecraft hunger bar is real~~ (dagplan 9 dec 20:00); 2) In this town, my Spotify Wrapped plays out loud wherever I walk (sterke tweede, hype); 3-4) regendruppel-loterij en sneeuwpop zwakker (te 'whimsical', geen game/tech-haak).
 **Regisseur 1 dec (Ask Studio):** 1) ~~crush bij in slaap vallen~~ gepland wo 2 dec; 2) In this town, when it rains, every raindrop is a lottery ticket (goede tweede); 3) In this town, every streetlamp whispers your name after curfew (reserve, 30 nov niet gemaakt); 4) In this town, you can never say "I hate you" (minder: geen directe dreiging in beeld).
 - **EERST (di 1 dec 20:00, keuze eigenaar):** In this town, GTA 6 came out… except for me.

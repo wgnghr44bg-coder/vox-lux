@@ -42,3 +42,22 @@ Taak `youtube-studio-ronde` (maandag 07:00): Ask Studio voor alle drie de kanale
 - TikTok (views 7 d, uit tiktok-cijfers 09:35; volgers niet uitgelezen): @marketdoodle 1.878 (beste: Card APPROVED 978), @blackswanvault 417 (Nvidia -$1T 747 totaal), @theoddlittletowns 626 (crush 254), @howisthatpossible_hq 969 (sneeuw 464).
 - Gerelateerde video: doodle en swan niets open; towns en how hebben nog geen lange video.
 - Niet gedaan deze run (verbruik sparen, weeklimiet 75%): opbouw-vergelijking met screenshots van toppers en de TikTok-Inspiratie-ronde.
+
+## 2026-12-14 (account nieuw; groeicijfers uit groeibericht.py, "views erbij" = sinds 10 dec; Studio-cijfers = 7 d)
+
+| Datum | Kanaal | Abonnees (± nulmeting 29 nov) | Views erbij sinds 10 dec | Video's 7 d | Groei t.o.v. vorige week |
+|---|---|---|---|---|---|
+| 2026-12-14 | Market Doodle | 33 (+17) | +678 | 4 | ja: per Short ±2.440 views (was ±1.270), bleef kijken 64,5% (60,2%), +16 abo |
+| 2026-12-14 | Sleep Archives | 28 (+3) | +293 | 2 | nee: views -25%, kijkuren 65,6 u (-51%), CTR 2,77% (was 2,91%) |
+| 2026-12-14 | Odd Little Towns | 31 (+31) | +4.304 | 6 | nee in views (8.065 vs 14.308 met GTA-uitschieter), wel stabiel: elke short > 1.250, +15 abo |
+| 2026-12-14 | History Was Rough | 0 | +1 | 1 | nieuw kanaal (id UC2UF5t6W2MPR9aRyDWvTIOA), nog geen data |
+
+- 2026-12-14 Market Doodle: gelukt (Browser 5, authuser 2). Vorig experiment (What If-titel lang) werkte niet: zaterdag werd een verzamelvideo, CTR 1,53%. Nieuw experiment: alle shorts = één game/telefoonregel, duidelijk binnen 3 s (Studio: game+telefoon = 86% views, 15/16 abo). 2 Vaste lessen erbij. Tijden blijven.
+- 2026-12-14 Sleep Archives: gelukt (Browser 5, authuser 3). Vorig experiment (korte titel zonder "Life in") werkte niet (Scott 1,47%, Christmas Eve 2,38% CTR). Nieuw: terug naar "Life in [plaats], [jaartal]" + lichtpunt met herkenbaar silhouet, meer contrast (62,8% vertoningen via Voorgesteld, CTR 2,25%). Ritme do + zo 21:00 blijft.
+- 2026-12-14 Odd Little Towns: gelukt (Browser 5, authuser 4). Ik-vorm werkte (alle 5 shorts > 1.250 views) -> Vaste les. Nieuw experiment: regels uit games/popcultuur/tech, duidelijk in 2 s, 48-55 s, geen winter/feestdag. Nog NIET geverifieerd (telefoonnummer nodig): lange zaterdagvideo onder 15 min gezet in de automaat.
+- 2026-12-14 History Was Rough: gelukt (Browser 5, authuser 2, nieuw kanaal-id). Geen data; eerste experiment: titelvorm "... That Sounds Completely Fake" / "The ENTIRE History of X in N Minutes", shorts uit het grappigste moment gekoppeld aan de lange video.
+- BlackswanVault (gepauzeerd) en How (gestopt): overgeslagen.
+- Abonnees per 1.000 views (m7d, register): Sleep 4,8; Doodle ±1,8; Towns ±1,0. Top voor kanaalgroei blijft Sleep (lange slaapvideo's).
+- TikTok (uit tiktok-cijfers 09:35, volgers niet uitgelezen): @marketdoodle geen nieuwe video sinds 2 dec (beste ooit: Card APPROVED 979); @theoddlittletowns 3 video's sinds 7 dec: 238 (Fortnite skin), 82, 59.
+- Gerelateerde video: doodle niets open; towns kan pas na verificatie, maar alle Towns-shorts hebben al een link in de beschrijving.
+- Niet gedaan deze run (verbruik sparen): opbouw-vergelijking met screenshots van toppers, TikTok-Inspiratie-ronde en klikwachter per video.

@@ -44,10 +44,23 @@ In Chrome: `https://studio.youtube.com/channel/UCpZH0qpHIzdjZTJLeO47mvA` (28 nov
 
 **Beste nu:** History for sleep (lang), daarna Slaapverhalen geschiedenis (lang). **Zwakst:** Middeleeuwen voor het slapen. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
-**Plan nu:** thumbnail met één warm lichtpunt (lantaarn, maan, kampvuur) dat op een klein scherm opvalt, titel korter met de sfeer vooraan (geen "Life in"), do + zo 21:00.
+**Plan nu:** terug naar "Life in [plaats], [jaartal]" in de titel; thumbnail met één warm lichtpunt PLUS één herkenbaar silhouet (schip, lantaarnstraat, tent, huis), helderder en meer contrast; eerste 5 min meteen rustige zintuiglijke details; do + zo 21:00.
 (één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
 
-## Experiment deze week (2026-12-07)
+## Experiment deze week (2026-12-14)
+- **Wat:** de volgende 2 slaapvideo's (do 17 + zo 20 dec) krijgen weer de titel **"Life in [plaats], [jaartal] | History for Sleep"** en een thumbnail met **één warm lichtpunt rond één herkenbaar onderwerp/silhouet** (schip, lantaarnstraat, tent, huisje), iets helderder en met meer contrast dan nu, zodat hij naast andere video's (Voorgesteld) opvalt.
+- **Waarom:** Ask Studio 14 dec ("one change"): 62,8% van de vertoningen komt via Voorgesteld met CTR 2,25% (Bladeren 3,70%). Vertoningen zijn gezond (4.734), dus meer klikken is de snelste weg naar kijkuren en abonnees. "Life in"-titels deden het beter: Babylon 2,67%, Hawaii 2,50%; de korte titels van vorige week: Scott 1,47%, Christmas Eve 2,38%.
+- **Hoe:** keten/routine_lokaal maakt titel en thumbnail volgens dit blok (alleen titel/thumbnail; werking ongewijzigd). Begin van de vertelling: meteen rustige zintuiglijke details (geen aanloop).
+- **Meten op ma 21 dec:** CTR van de nieuwe video('s) na 48 u-7 d tegen 2,77% (7 d nu) en 3,75% (4 wk ervoor); doel >= 3,5%.
+- **Vorige (7 dec, kortere titel zonder "Life in" + één lichtpunt): werkte niet.** Kanaal-CTR 2,91% -> 2,77%; Scott 1911 1,47% (wel 39:57 gem. kijkduur), Christmas Eve 1843 2,38%. Geschrapt; het lichtpunt blijft, maar met een herkenbaar silhouet.
+
+## 2026-12-14 (wekelijkse ronde, automatisch via Ask Studio, account nieuw; Browser 5, authuser 3)
+- **7 d (6-12 dec) vs wk-gem. 4 wk:** views 452 vs 603 (-25%); kijkuren 65,6 vs 134,5 (-51%); CTR 2,77% vs 3,75%; gem. kijkduur 21:33 vs 29:01; vertoningen 4.734 (hoog).
+- **Top 5:** 1) CTR bij Voorgesteld omhoog (meer contrast, duidelijk brandpunt); 2) terug naar "Life in..." met plaats + jaartal; 3) eerste 5 min strakker: meteen rustige zintuiglijke details; 4) lichtpunt + herkenbaar silhouet; 5) 2 uur, gelijkmatige vertelling (Scott: bijna 40 min per kijker).
+- **Groeit:** gezellig dagelijks leven in het verleden (Babylon, Hawaii 1941); winter en overleven (Ice Age, Scott).
+- **Tijden:** avond 21:00 CET past (do/za/zo).
+
+## Experiment vorige week (2026-12-07) – uitslag: werkte niet
 - **Wat:** de volgende slaapvideo('s) krijgen een **kortere titel met de sfeer/het moment vooraan zonder "Life in"** (bv. "Before the Morning of Pearl Harbor (1941) | Sleep History", <50 tekens voor de |) en een thumbnail met **één centraal warm lichtpunt** en hoog contrast (geen donkerbruine, volle compositie).
 - **Waarom:** Ask Studio 7 dec ("one change"): kijkduur is uitstekend (gem. 26:03, +40%; kijkuren 81,9 u/week, +54%) maar CTR zakt (3,43% -> 2,91%; Hawaii 2,09%). Een CTR van 3,5-4% is de snelste hefboom voor kijkuren.
 - **Hoe:** `routine_lokaal`/keten maakt titel en thumbnail volgens dit blok (alleen titel/thumbnail, werking ongewijzigd). Ritme blijft do + zo 21:00.
@@ -62,6 +75,7 @@ In Chrome: `https://studio.youtube.com/channel/UCpZH0qpHIzdjZTJLeO47mvA` (28 nov
 - **Hawaii:** titel -> "Before the Morning of Pearl Harbor (1941) | Sleep History"; thumbnail warm schemerlandschap Oahu met havenlichten. (Niet zelf veranderd; na 72 u nog CTR < 2,5%: regisseur past titel aan via de API.)
 
 ## Vaste lessen
+- **(Studio 14 dec) "Life in [plaats], [jaartal]" blijft de titelvorm; korte gebeurtenis-titels zonder "Life in" scoorden lager.** Scott 1911 1,47%, Christmas Eve 1843 2,38% tegen Babylon 2,67%, Hawaii 2,50%. Thumbnail: lichtpunt mag, maar altijd met een herkenbaar silhouet.
 (bijgehouden door de Studio-ronde op maandag; de keten past ze toe bij onderwerp, titel, thumbnail en begin)
 1. **Titel: "Life in/A Year in [plaats], [jaartal] | History for Sleep".** Great Depression 1933 CTR 3,81%, Hindenburg 1937 3,19%; "Quiet WW2 Facts to Fall Asleep To" 0,50% (Studio 30 nov).
 2. **Geen uitleg-titels als "How People Survived ..." of "... Facts".** Ice Age 1,11% CTR (Studio 30 nov).

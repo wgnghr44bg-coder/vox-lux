@@ -50,10 +50,25 @@ In Chrome: `https://studio.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw?authuser
 
 **Beste nu:** What if (animatie) (short), daarna What if de wereld (short). **Zwakst:** What if (lang). Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
-**Plan nu:** What If met een persoonlijk geld- of meter-dilemma, beeld 1 = de verrassing (geen uitleg), 35-42 s, geen historie/beurs; lange video krijgt een What If-titel met één contrast op de thumbnail.
+**Plan nu:** elke Short draait om één game- of telefoonregel die in één zin en in beeld 1 duidelijk is (respawn, save/load, level-up, schermtijd, meldingen), eerste gevolg meteen in beeld, 35-42 s; de zaterdag-What If begint direct in het conflict en heeft één vraag in de titel.
 (één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
 
-## Experiment deze week (2026-12-07)
+## Experiment deze week (2026-12-14)
+- **Wat:** alle Shorts van deze week (ma 14, wo 16, vr 18 dec) gaan over **één game-mechaniek of telefoon/tech-regel in het echte leven** (save/load, inventaris, level-up, respawn, schermtijd, meldingen, autocorrect), en die regel staat in **één korte zin + beeld binnen 3 s**. Geen regel met twee delen of een tweede regel na 5 s.
+- **Waarom:** Ask Studio 14 dec ("one change"): game + telefoon = 86% van de views en 15 van de 16 nieuwe abonnees. Respawned 4.956 views / 70,2% bleef kijken / 99,3% bekeken / +7 abo; $1 Billion in 24h (regel met 3 delen) -29,9 punt in 0-5 s, 55,0% bleef kijken; Battery zakte 0:05-0:08 bij de tweede regel.
+- **Hoe:** de regisseur kiest Doodle-onderwerpen alleen uit game/telefoon (zie "Volgende onderwerpen"); de automaat schrijft zin 1 = regel + eerste gevolg, toont dat gevolg in beeld 1 en voegt geen tweede regel toe. De kijkerstest vraagt: "is de regel na 3 s duidelijk?"
+- **Meten op ma 21 dec:** gem. % bleef kijken van de shorts van deze week (doel > 65%; 4 wk ervoor 60,2%) en abonnees per short (deze week 4,0 per short).
+- **Vorige (7 dec, What If-titel + één contrast op de lange video): werkte niet.** De zaterdagvideo werd een verzamelvideo ("16 What If Scenarios That Would Change Your Life", kRq_1UpvVco): 37-41 views, CTR 1,53% (nov 2,17%), 16,9% bekeken. Dus niet de bedoelde titel; les: verzamel-titel trekt niet. Vanaf za 19 dec een echte What If met één vraag.
+
+## 2026-12-14 (wekelijkse ronde, automatisch via Ask Studio, account nieuw; Browser 5, authuser 2)
+- **7 d (6-12 dec) vs 4 wk:** Shorts 9.775 views uit 4 shorts (4 wk: 21.598 uit 17) = ±2.440 per short (was ±1.270); bleef kijken 64,5% (60,2%); gem. bekeken 83,7% (68,8%); +16 abo (4 wk +33). Lang: 41 views, CTR 1,63% (2,17%), 16,5% bekeken, 0 abo.
+- **Werkte:** Respawned 4.956 / 70,2% / +7; Screen Time 2.116 / 62,0% / +3; Battery 1.372 / 60,6% / +5 (alledaagse telefoon).
+- **Werkte niet:** $1 Billion in 24h (1.309 / 55,0% / +1): regel met 3 delen, -29,9 punt in 0-5 s. Verzamelvideo: CTR 1,53%.
+- **Regel onduidelijk (verhaalwachter):** $1 Billion (meerdelige voorwaarde in zin 1); Battery (tweede regel "using your phone drains you" op 0:05-0:08).
+- **Top 5:** 1) hook 0-3 s = één visuele regel + eerste gevolg; 2) meer game + telefoon/tech; 3) lange video: één vraag + één contrast, geen verzameltitel; 4) lange video: binnen 5 s in het conflict; 5) brug short -> lang (vastgezette reactie, korte verwijzing aan het eind).
+- **Groeit:** game-mechanica in het echt (save/load, inventaris, level-up, respawn); telefoon/tech (schermtijd, batterij, meldingen, autocorrect).
+
+## Experiment vorige week (2026-12-07) – uitslag: werkte niet
 - **Wat:** de lange video van za 12 dec krijgt een persoonlijke **What If-titel** (bv. "What If Everyone Made the Exact Same Salary?") en een thumbnail met **één visueel contrast + max 2 woorden** (bv. chirurg met bezem vs. iemand op de bank, "SAME PAY?!"); nooit dezelfde info 2x op de thumbnail.
 - **Waarom:** Ask Studio 7 dec ("one change"): Shorts = 99,9% van de views en alle +8 abonnees; lange video "Why Paying Everyone the Same Salary Fails" 6 views, CTR 1,83%, terwijl wie klikt 27,9% kijkt. "Why ... Fails" klinkt als een economieles.
 - **Hoe:** de automaat kiest de titel van de zaterdagvideo in de vorm "What If ...?" (<50 tekens) en maakt de thumbnail volgens bovenstaande regel. Shorts blijven zoals ze zijn.
@@ -75,6 +90,8 @@ Rustige shorts met één doorlopende verhaallijn: Card Never Declined 1.632 view
 - **Titels/thumbnails:** lange video persoonlijk ("What If Everyone Made the Exact Same Salary?"); thumbnail "Same Salary" toonde 4x "$5,000" -> één groot contrast.
 
 ## Vaste lessen
+- **(Studio 14 dec) Eén regel, één zin, binnen 3 s; nooit een voorwaarde met meerdere delen of een tweede regel na 5 s.** $1 Billion: -29,9 punt in 0-5 s, 55,0% bleef kijken; Battery: daling 0:05-0:08 bij de tweede regel; Respawned (1 regel): 70,2% bleef kijken, 99,3% bekeken.
+- **(Studio 14 dec) Verzamelvideo's trekken niet: CTR 1,53%, 16,9% bekeken (kRq_1UpvVco).** Lange video = één What If-vraag, geen "16 Scenarios".
 - **(Studio 7 dec) Geen historie/beurs met jaartal in de eerste zin.** "How $1,000 Became $55 Million" (Buffett 1965): -26,5 punt in 0-5 s, 52,7% bleef kijken, 357 views (andere shorts 1.050-1.630). Beeld 1 = de verrassing van het dilemma.
 - **(Studio 7 dec) Rustige, doorlopende verhaallijn houdt beter vast dan 5+ losse plekken.** Gem. 75,9% vs 63,8% bekeken na 48 u (Black Friday-test); beweging in beeld blijft wel nodig.
 (bijgehouden door de Studio-ronde op maandag; de automaat past ze bij ELKE run toe en schrijft in het log welke les hij gebruikte)
@@ -96,6 +113,7 @@ Rustige shorts met één doorlopende verhaallijn: Card Never Declined 1.632 view
 15. **Kijkerstest (7 dec, 6 rondes nodig): zeg concreet WAT je verliest ("the money and everything you bought", niet "lose it all"), laat een wending meteen kunnen (kraslot i.p.v. loterij) en stel de eindvraag over iets NIEUWS, niet over wat de held al heeft.** Billion-short: "Island or football club?" na het kopen van allebei = onduidelijk (7/10) -> "spend the new billion: volcano or submarine?" (8/10).
 
 ## Volgende onderwerpen (Studio)
+- **Ask Studio 14 dec (game/telefoon, experiment):** What If You Could Save and Load Your Life? 🎮 → What If Real Life Had an Inventory Limit? 🎒 → What If You Leveled Up Every Time You Did Chores? → What If Autocorrect Controlled What You Said Out Loud? 📱 → What If Every Notification Gave You an Electric Zap? (regisseur kiest; niet twee keer hetzelfde soort na elkaar).
 - **Ask Studio 8 dec (niet-geld, volgorde):** ~~What If You Respawned Every Time You Died? 🎮~~ (dagplan 8 dec) → ~~~~What If Everyone Could See Your Screen Time Above Your Head?~~ (gemaakt 9 dec 2026, nV7gkvVlwow)~~ (dagplan 9 dec, Ask Studio 9 dec nr. 1; titel 'What If Everyone Saw Your Screen Time? 📱') (Studio nr. 2, 'zichtbaar geheim' zoals Lie Detector 68,9%) → What If Life Had a Yearly Wrapped Recap For Everyone (niche 36x) → What If Your IQ Changed Based on What You Ate (IQ-niveau-shorts 6-91x) → What If One Immortal Predator Chased You Forever (immortal snail 26,5x; publiek zoekt 'shark'). Niet doen: Hear Thoughts (te dicht op Lie Detector), Never Stopped Snowing (zwakst).
 - ~~What If Your Phone Battery Was Your Life?~~ (gemaakt 6 dec 2026, wfX42-2utAM, regisseur-keus)
 - ~~What If You Had to Spend $1 Billion in 24 Hours?~~ (gemaakt 7 dec 2026, 4RqOmDMXfKo, regisseur-keus)
