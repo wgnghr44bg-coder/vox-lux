@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15 00:03",
+ "bijgewerkt": "2026-12-15 00:33",
  "kanalen": {
   "weken": [
    {
@@ -1795,7 +1795,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "221 GB vrij"
+   "tekst": "220 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1810,7 +1810,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-15 00:03)"
+   "tekst": "draait nu (2026-12-15 00:33)"
   },
   {
    "naam": "Git",
@@ -1830,7 +1830,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:48: alles klopt"
+   "tekst": "laatste ronde 00:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1847,8 +1847,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-15 00:03",
-   "volgende": "2026-12-15 00:33"
+   "laatst": "2026-12-15 00:33",
+   "volgende": "2026-12-15 01:03"
   },
   "hype": {
    "aan": true,
@@ -1857,13 +1857,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-14 23:10",
-   "volgende": "2026-12-15 00:10"
+   "laatst": "2026-12-15 00:10",
+   "volgende": "2026-12-15 01:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 23:48",
-   "volgende": "2026-12-15 00:18"
+   "laatst": "2026-12-15 00:18",
+   "volgende": "2026-12-15 00:48"
   },
   "titels": {
    "aan": true,
@@ -2394,7 +2394,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-15 00:03",
+   "tijd": "2026-12-15 00:33",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4486,11 +4486,11 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-15 00:04",
+  "bijgewerkt": "2026-12-15 00:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 10483322,
+    "5uur": 10365521,
     "week": 109533657,
     "per_dag": {
      "Mon 14-12": 33625899,
@@ -4509,7 +4509,7 @@
    },
    {
     "account": "oud",
-    "5uur": 1505517,
+    "5uur": 1320796,
     "week": 40681012,
     "per_dag": {
      "Mon 14-12": 5759904,
