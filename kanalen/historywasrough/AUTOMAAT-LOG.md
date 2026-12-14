@@ -10,3 +10,4 @@
 - 2026-12-13 22:15 (eigenaar): Titanic-short GND_19hN2Lc VERWIJDERD ('geen dubbele video's'). Volgende: nieuw hype-onderwerp, eerst laten zien, pas online na akkoord.
 - 2026-12-13 22:15 (sessie): Napoleon-short (konijnenjacht 1807) gemaakt, staand beeldvullend, veel actie; WACHT OP AKKOORD eigenaar, niet geüpload. Bestand kanalen/historywasrough/short-napoleon/video/napoleon.mp4.
 - 2026-12-13 23:00 (eigenaar 'Ja'): Napoleon-short OPENBAAR 'Napoleon Was Defeated by Rabbits' https://youtu.be/duFldNTHSlU (door tools/stokpop/controle.py, AI-label).
+- 2026-12-14 07:58 (verbruik-wachter, acc. nieuw): TikTok-naam NIET gezet: geen van de 4 verbonden Chrome-vensters is ingelogd op @glowtunnelasmr (2x marketdoodle/theoddlittletowns, 2x uitgelogd). 1 ntfy gestuurd; niet opnieuw melden, wel elke run opnieuw proberen zodra een venster op glowtunnelasmr staat.
