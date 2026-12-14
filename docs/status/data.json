@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14 19:33",
+ "bijgewerkt": "2026-12-14 20:03",
  "kanalen": {
   "weken": [
    {
@@ -129,47 +129,47 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-14 15:45",
+  "bijgewerkt": "2026-12-14 20:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": 0.7,
+    "pct": -0.4,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": 1.2,
+    "pct": -0.2,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": 0.1,
+    "pct": -0.4,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": 1.1,
+    "pct": -1.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": 0.1,
+    "pct": -1.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": 0.6,
+    "pct": -1.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": 2.1,
+    "pct": 0.1,
     "groot": false,
     "grens": 8
    },
@@ -181,60 +181,78 @@
    },
    {
     "naam": "Meta",
-    "pct": 0.2,
+    "pct": -3.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": 5.5,
+    "pct": 4.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 3.7,
+    "pct": 0.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 0.2,
+    "pct": 0.3,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -0.4,
+    "pct": -2.3,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -1.2,
+    "pct": -1.5,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": -1.7,
+    "pct": -1.9,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 1.3,
+    "pct": 1.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": -0.7,
+    "pct": -1.4,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
+   {
+    "onderwerp": "Inflatie",
+    "punten": 4,
+    "bronnen": [
+     "CNBC"
+    ],
+    "wat": [
+     "rente/recessie"
+    ],
+    "koppen": [
+     {
+      "titel": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+     }
+    ],
+    "groot": false
+   },
    {
     "onderwerp": "Anthropic",
     "punten": 3,
@@ -291,7 +309,7 @@
    }
   ],
   "groot": [],
-  "aantal_koppen": 75
+  "aantal_koppen": 82
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-14 15:59",
@@ -1769,7 +1787,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "221 GB vrij"
+   "tekst": "220 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1784,7 +1802,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-14 19:33)"
+   "tekst": "draait nu (2026-12-14 20:03)"
   },
   {
    "naam": "Git",
@@ -1799,7 +1817,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1816,8 +1834,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-14 19:33",
-   "volgende": "2026-12-14 20:03"
+   "laatst": "2026-12-14 20:03",
+   "volgende": "2026-12-14 20:33"
   },
   "hype": {
    "aan": true,
@@ -1831,8 +1849,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-14 19:18",
-   "volgende": "2026-12-14 19:48"
+   "laatst": "2026-12-14 19:48",
+   "volgende": "2026-12-14 20:18"
   },
   "titels": {
    "aan": true,
@@ -1898,7 +1916,7 @@
     "duur": "1:57:49",
     "privacy": "public",
     "publiceer": "2026-11-28T20:00:31Z",
-    "views": 130,
+    "views": 131,
     "verwerkt": "processed"
    },
    {
@@ -2347,8 +2365,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-14 19:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-14 20:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4433,15 +4451,15 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-14 19:34",
+  "bijgewerkt": "2026-12-14 20:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3163224,
-    "week": 109221705,
+    "5uur": 2699707,
+    "week": 107907207,
     "per_dag": {
-     "Mon 07-12": 10053569,
-     "Mon 14-12": 23260377,
+     "Mon 07-12": 8631637,
+     "Mon 14-12": 23367812,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
@@ -4451,17 +4469,17 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25521,
+    "stap_kost": 25564,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1672703,
-    "week": 43239276,
+    "5uur": 1760739,
+    "week": 40528344,
     "per_dag": {
-     "Mon 07-12": 3879061,
-     "Mon 14-12": 4439108,
+     "Mon 07-12": 979767,
+     "Mon 14-12": 4627470,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
@@ -4471,7 +4489,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24225,
+    "stap_kost": 24431,
     "naam": "oud",
     "week_reset": ""
    }
