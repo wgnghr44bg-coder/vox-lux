@@ -3,11 +3,11 @@
 This recipe REPLACES the old funny-shorts style. RECEPT.md is now history and no longer used.
 
 
-**HISTORY-KANAAL VERWIJDERD (eigenaar 14 dec):** het oude YouTube-kanaal History Was Rough (UCJEbD33W5d_599WUlYeb00g, ~/.yt-glowtunnel.json) is weg, omdat het 0 weergaven kreeg. Er komt een nieuw kanaal onder het Market Doodle-account. Tot de eigenaar meldt dat het er is: video's WEL maken en via ntfy laten zien, maar NIETS uploaden. Het oude token en de oude channelId niet meer gebruiken.
+**NIEUW HISTORY-KANAAL (eigenaar 14 dec):** het oude kanaal is verwijderd (0 weergaven). Het nieuwe kanaal History Was Rough staat onder het Market Doodle-account (xrman8787): id UC2UF5t6W2MPR9aRyDWvTIOA, token ~/.yt-historyrough.json (refresh_token + YT_CLIENT_ID/SECRET). Upload via `YT_REFRESH_TOKEN=<token uit dat bestand> python tools/youtube_upload.py ...` en controleer vóór openbaar zetten dat channelId == UC2UF5t6W2MPR9aRyDWvTIOA. Nooit het Market Doodle-token gebruiken. Nog steeds: niets online zonder akkoord van de eigenaar.
 
 ## Channel
-- YouTube **History Was Rough**, channel ID `UCJEbD33W5d_599WUlYeb00g`, token `~/.yt-glowtunnel.json` (with `YT_CLIENT_ID`/`YT_CLIENT_SECRET`).
-- Before anything goes public, check via the API that `snippet.channelId == UCJEbD33W5d_599WUlYeb00g`.
+- YouTube **History Was Rough**, channel ID `UC2UF5t6W2MPR9aRyDWvTIOA`, token `~/.yt-historyrough.json` (with `YT_CLIENT_ID`/`YT_CLIENT_SECRET`).
+- Before anything goes public, check via the API that `snippet.channelId == UC2UF5t6W2MPR9aRyDWvTIOA`.
 - The channel is verified, so long uploads, custom thumbnails and related videos all work.
 - Branding was set on 13 Dec: banner, description and keywords. The profile picture stays as it is (owner's choice). The old knight short was deleted.
 
