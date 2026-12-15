@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15 19:03",
+ "bijgewerkt": "2026-12-15 20:03",
  "kanalen": {
   "weken": [
    {
@@ -137,133 +137,133 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-06 12:00",
+  "bijgewerkt": "2026-12-15 20:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": -1.5,
-    "groot": false,
-    "grens": 2.5
-   },
-   {
-    "naam": "Nasdaq",
-    "pct": -2.4,
-    "groot": false,
-    "grens": 2.5
-   },
-   {
-    "naam": "Dow Jones",
     "pct": -0.8,
     "groot": false,
     "grens": 2.5
    },
    {
+    "naam": "Nasdaq",
+    "pct": -0.4,
+    "groot": false,
+    "grens": 2.5
+   },
+   {
+    "naam": "Dow Jones",
+    "pct": -1.4,
+    "groot": false,
+    "grens": 2.5
+   },
+   {
     "naam": "Nvidia",
-    "pct": -7.8,
+    "pct": -2.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.3,
+    "pct": -1.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -3.7,
-    "groot": false,
-    "grens": 8
-   },
-   {
-    "naam": "Alphabet",
-    "pct": -2.2,
-    "groot": false,
-    "grens": 8
-   },
-   {
-    "naam": "Amazon",
     "pct": -1.6,
     "groot": false,
     "grens": 8
    },
    {
+    "naam": "Alphabet",
+    "pct": -1.1,
+    "groot": false,
+    "grens": 8
+   },
+   {
+    "naam": "Amazon",
+    "pct": 0.0,
+    "groot": false,
+    "grens": 8
+   },
+   {
     "naam": "Meta",
-    "pct": -0.3,
+    "pct": 1.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": -3.3,
+    "pct": 1.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": -7.8,
+    "pct": 1.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 1.3,
+    "pct": -1.5,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -1.0,
+    "pct": -0.8,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": 0.6,
+    "pct": -1.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": 4.4,
+    "pct": -0.9,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": -1.4,
+    "pct": -2.3,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.3,
+    "pct": 1.4,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Nvidia",
-    "punten": 3,
+    "onderwerp": "Inflatie",
+    "punten": 4,
     "bronnen": [
      "CNBC"
     ],
     "wat": [
-     "record"
+     "rente/recessie"
     ],
     "koppen": [
      {
-      "titel": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "titel": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
       "bron": "CNBC",
-      "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
+      "link": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html"
      }
     ],
     "groot": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 60
+  "aantal_koppen": 105
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-06 08:10",
@@ -1867,7 +1867,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "204 GB vrij"
+   "tekst": "207 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1882,7 +1882,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-15 19:03)"
+   "tekst": "draait nu (2026-12-15 20:03)"
   },
   {
    "naam": "Git",
@@ -1902,7 +1902,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 18:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1919,8 +1919,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-15 19:03",
-   "volgende": "2026-12-15 19:33"
+   "laatst": "2026-12-15 20:03",
+   "volgende": "2026-12-15 20:33"
   },
   "hype": {
    "aan": true,
@@ -1929,24 +1929,24 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-15 18:10",
-   "volgende": "2026-12-15 19:10"
+   "laatst": "2026-12-15 19:10",
+   "volgende": "2026-12-15 20:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-15 18:48",
-   "volgende": "2026-12-15 19:18"
+   "laatst": "2026-12-15 19:48",
+   "volgende": "2026-12-15 20:18"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-15 17:25",
-   "volgende": "2026-12-15 19:25"
+   "laatst": "2026-12-15 19:25",
+   "volgende": "2026-12-15 21:25"
   }
  },
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 28,
-  "views_totaal": 5227,
+  "views_totaal": 5255,
   "video_aantal": 22,
   "week": {
    "views": 304,
@@ -2265,13 +2265,20 @@
   "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [],
+  "taken": [
+   "video samenvoegen (ffmpeg)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 4826,
+  "bezig_procent": 24,
+  "geheugen_mb": 580,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2450,13 +2457,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-15 19:03",
+   "tijd": "2026-12-15 20:03",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-15 19:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 18:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-15 20:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4365,20 +4372,8 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-06 13:31",
+  "bijgewerkt": "2026-12-15 19:43",
   "titels": [
-   {
-    "map": "ijstijd-20000-vc",
-    "datum": "2026-11-28",
-    "titel": "How People Survived the Ice Age | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "op YouTube staat 'A Winter Night in the Ice Age, 20,000 BC | History for Sleep'",
-    "concurrent": [],
-    "bekeken": ""
-   },
    {
     "map": "pearl-harbor-1941",
     "datum": "2026-12-06",
@@ -4412,24 +4407,8 @@
     "voorstel": "",
     "waarom": "",
     "youtube": "",
-    "concurrent": [
-     {
-      "titel": "Weird Things Rich Victorian Women Did Every Day | History for Sleep",
-      "kanaal": "Sleepy Lost World",
-      "per_dag": 3203
-     },
-     {
-      "titel": "The Room Rented for One Year | A Cozy Victorian Sleep Story",
-      "kanaal": "Sleepy Victorian",
-      "per_dag": 1599
-     },
-     {
-      "titel": "The Stranger Who Stayed in a Yorkshire Village | Cozy Victorian Sleep Story",
-      "kanaal": "The Quiet Inn",
-      "per_dag": 1520
-     }
-    ],
-    "bekeken": "2026-12-03"
+    "concurrent": [],
+    "bekeken": ""
    },
    {
     "map": "troje",
@@ -4441,7 +4420,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-15"
    },
    {
     "map": "kerst-loopgraven-1914",
@@ -4453,7 +4432,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-15"
    },
    {
     "map": "bethlehem",
@@ -4465,19 +4444,19 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-15"
    },
    {
-    "map": "dansplaag-1518",
+    "map": "gettysburg-1863",
     "datum": "2026-12-27",
-    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
     "fouten": [],
     "let_op": [],
-    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
-    "waarom": "bevat bekende naam, plaats en jaar; belooft inhoud direct",
+    "voorstel": "",
+    "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "boeren-winter-1300",
@@ -4505,7 +4484,7 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-15"
    },
    {
     "map": "mary-celeste-1872",
@@ -4523,7 +4502,7 @@
       "per_dag": 1180
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-15"
    },
    {
     "map": "rome-44-vc",
@@ -4541,51 +4520,63 @@
       "per_dag": 1115
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-15"
+   },
+   {
+    "map": "dansplaag-1518",
+    "datum": "2027-01-10",
+    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "fouten": [],
+    "let_op": [],
+    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
+    "waarom": "bevat beroemde naam, plaats en jaar; belooft inhoud direct en is concreet",
+    "youtube": "",
+    "concurrent": [],
+    "bekeken": "2026-12-15"
    }
   ],
-  "model": "niet nodig"
+  "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-15 19:04",
+  "bijgewerkt": "2026-12-15 20:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 11459615,
-    "week": 121111273,
+    "5uur": 10065853,
+    "week": 121414228,
     "per_dag": {
      "Mon 14-12": 33625899,
-     "Tue 15-12": 16503201,
+     "Tue 15-12": 17071368,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
      "Wed 09-12": 9934758,
-     "Tue 08-12": 3166919
+     "Tue 08-12": 2901707
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24247,
+    "stap_kost": 24314,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 6275850,
-    "week": 34443662,
+    "5uur": 5411588,
+    "week": 35559958,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
-     "Tue 15-12": 8364075,
+     "Tue 15-12": 9734461,
      "Wed 09-12": 6026457,
-     "Tue 08-12": 1847383
+     "Tue 08-12": 1593293
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24551,
+    "stap_kost": 23675,
     "naam": "oud",
     "week_reset": ""
    }
