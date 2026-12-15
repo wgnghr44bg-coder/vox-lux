@@ -89,7 +89,24 @@ def kans(l, k):
     return s
 
 
+def ververs_bij_401():
+    """De API-sleutel verloopt na een uur: bij 401 een nieuwe halen en opnieuw proberen."""
+    oud_g = ns.g
+
+    def g(pad, **q):
+        try:
+            return oud_g(pad, **q)
+        except Exception as e:  # noqa: BLE001
+            if "401" not in str(e):
+                raise
+            ns.T = ns.token()
+            return oud_g(pad, **q)
+    ns.g = g
+    b.ns.g = g
+
+
 def main():
+    ververs_bij_401()
     lijst = list(dict.fromkeys(r.strip() for r in Path(sys.argv[1]).read_text(encoding="utf-8").splitlines() if r.strip()))
     ns.T = ns.token()
     res = json.loads(TUSSEN.read_text(encoding="utf-8")) if TUSSEN.exists() else {}
