@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15 11:03",
+ "bijgewerkt": "2026-12-15 11:33",
  "kanalen": {
   "weken": [
    {
@@ -1313,7 +1313,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-15 11:03)"
+   "tekst": "draait nu (2026-12-15 11:33)"
   },
   {
    "naam": "Git",
@@ -1333,7 +1333,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 10:48: alles klopt"
+   "tekst": "laatste ronde 11:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1350,8 +1350,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-15 11:03",
-   "volgende": "2026-12-15 11:33"
+   "laatst": "2026-12-15 11:33",
+   "volgende": "2026-12-15 12:03"
   },
   "hype": {
    "aan": true,
@@ -1360,18 +1360,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-15 10:10",
-   "volgende": "2026-12-15 11:10"
+   "laatst": "2026-12-15 11:10",
+   "volgende": "2026-12-15 12:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-15 10:48",
-   "volgende": "2026-12-15 11:18"
+   "laatst": "2026-12-15 11:18",
+   "volgende": "2026-12-15 11:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-15 09:25",
-   "volgende": "2026-12-15 11:25"
+   "laatst": "2026-12-15 11:25",
+   "volgende": "2026-12-15 13:25"
   }
  },
  "kanaal": {
@@ -1881,7 +1881,7 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-15 11:03",
+   "tijd": "2026-12-15 11:33",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -3791,7 +3791,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-15 09:25",
+  "bijgewerkt": "2026-12-15 11:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -3957,15 +3957,15 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-15 11:04",
+  "bijgewerkt": "2026-12-15 11:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2012826,
-    "week": 108876819,
+    "5uur": 2125906,
+    "week": 108989898,
     "per_dag": {
      "Mon 14-12": 33625899,
-     "Tue 15-12": 2012826,
+     "Tue 15-12": 2125906,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
@@ -3975,14 +3975,14 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24375,
+    "stap_kost": 24156,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1208641,
-    "week": 36232139,
+    "5uur": 1324240,
+    "week": 36347738,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
@@ -3990,12 +3990,12 @@
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
      "Tue 08-12": 10791294,
-     "Tue 15-12": 1208641,
+     "Tue 15-12": 1324240,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 21174,
+    "stap_kost": 21227,
     "naam": "oud",
     "week_reset": ""
    }
