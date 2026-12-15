@@ -184,7 +184,7 @@ Z(27, spel="vrouw", vw="bundel", emo="blij"); Z(28, spel="jij", hou="schrik", vw
 Z(30, spel="vrouw", vw="bundel", emo="bang"); Z(31, spel="vrouw", vw="bundel", emo="bang"); Z(32, spel="jij", hou="praat", emo="bang")
 Z(33, foc=(805, 600, 1.7), spel="vrouw", hou="schrik", emo="bang"); Z(34, spel="vrouw", vw="bundel", emo="blij"); Z(35, spel="vrouw", vw="bundel", emo="blij"); Z(36, spel="vrouw", vw="bundel")
 Z(37, spel="vrouw", vw="bundel", emo="blij", hou="loop"); Z(38, foc=(960, 420, 1.6)); Z(39, spel="priester", hou="wijs")
-Z(45, foc=(960, 560, 1.25)); Z(46, foc=(250, 500, 1.8)); Z(47, foc=(250, 500, 1.8)); Z(48, foc=(800, 230, 1.7))
+Z(45, foc=(960, 560, 1.25)); Z(46, foc=(250, 500, 1.8), spel="jij", hou="werk", vw=None); Z(47, foc=(250, 500, 1.8), spel="jij", hou="werk", vw=None); Z(48, foc=(800, 230, 1.7))
 Z(49, foc=(805, 600, 1.8)); Z(50, foc=(800, 250, 1.6), x=("rook",)); Z(51, foc=(800, 250, 1.6), x=("rook",)); Z(52, x=("rook",), spel="vrouw", emo="vies")
 Z(53, foc=(700, 900, 1.6)); Z(54, x=("koe",)); Z(55, x=("koe",)); Z(56, x=("koe",), emo="blij"); Z(57, x=("vliegen",), spel="jij", emo="vies", hou="schrik")
 Z(58, x=("slapen",), foc=(1150, 760, 1.2)); Z(59, x=("slapen",), foc=(1150, 760, 1.2)); Z(60, spel="jij", emo="bang", hou="schrik")
@@ -789,7 +789,10 @@ def scene_beeld(si, t):
         bx0, bx1 = min(bx0, ex_ - 120), max(bx1, ex_ + 120); by0, by1 = min(by0, ey_ - 380), max(by1, ey_ + 30)
     if bx1 > bx0:
         mx, my = 40, 30; bw, bh = bx1 - bx0 + 2 * mx, by1 - by0 + 2 * my
-        zoom = max(1.0, min(zoom, W / bw, H / bh)); cw, ch = W / zoom, H / zoom
+        zmax = max(1.0, min(W / bw, H / bh))
+        zoom = max(1.0, min(zoom, zmax)); zoom = max(zoom, min(1.06, zmax))
+        zoom = min(zmax, zoom * (1 + 0.025 * math.sin((t - s0) * 0.33)))   # camera 'ademt' altijd een beetje (geen stilstand)
+        cw, ch = W / zoom, H / zoom; cx += 40 * math.sin((t - s0) * 0.23)
         cx = min(max(cx, bx1 + mx - cw), bx0 - mx); cy = min(max(cy, by1 + my - ch), by0 - my)
         cx = min(max(0, cx), W - cw); cy = min(max(0, cy), H - ch)
     img = bg(decor).crop((int(cx), int(cy), int(cx + cw), int(cy + ch))).resize((W, H), Image.BILINEAR).convert("RGBA")
