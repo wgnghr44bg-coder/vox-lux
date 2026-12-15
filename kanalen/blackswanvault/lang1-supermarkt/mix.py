@@ -42,6 +42,6 @@ muziek = (pad / 3 + pluk) * fade
 (H / "audio").mkdir(exist_ok=True)
 sf.write(H / "audio" / "muziek.wav", (muziek / np.abs(muziek).max() * .5).astype(np.float32), SR)
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(H / "voice.wav"), "-i", str(H / "audio" / "muziek.wav"), "-filter_complex",
-                "[0:a]aresample=44100,loudnorm=I=-14.5:TP=-2[v];[1:a]loudnorm=I=-30.5[m];[v][m]amix=inputs=2:duration=longest:normalize=0[a]",
+                "[0:a]aresample=44100,loudnorm=I=-14.5:TP=-2[v];[1:a]loudnorm=I=-30.5[m];[v][m]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]",
                 "-map", "[a]", str(H / "audio" / "mix.wav")], check=True)
 print("mix klaar", round(dur, 1), "s, hoofdstukken:", list(zip(naam, [round(g) for g in grens])))
