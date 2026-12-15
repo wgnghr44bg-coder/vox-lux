@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15 20:03",
+ "bijgewerkt": "2026-12-15 20:33",
  "kanalen": {
   "weken": [
    {
@@ -1867,7 +1867,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "207 GB vrij"
+   "tekst": "197 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1882,7 +1882,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-15 20:03)"
+   "tekst": "draait nu (2026-12-15 20:33)"
   },
   {
    "naam": "Git",
@@ -1902,7 +1902,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1919,8 +1919,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-15 20:03",
-   "volgende": "2026-12-15 20:33"
+   "laatst": "2026-12-15 20:33",
+   "volgende": "2026-12-15 21:03"
   },
   "hype": {
    "aan": true,
@@ -1929,13 +1929,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-15 19:10",
-   "volgende": "2026-12-15 20:10"
+   "laatst": "2026-12-15 20:10",
+   "volgende": "2026-12-15 21:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-15 19:48",
-   "volgende": "2026-12-15 20:18"
+   "laatst": "2026-12-15 20:18",
+   "volgende": "2026-12-15 20:48"
   },
   "titels": {
    "aan": true,
@@ -1949,7 +1949,7 @@
   "views_totaal": 5255,
   "video_aantal": 22,
   "week": {
-   "views": 304,
+   "views": 301,
    "uren": 49,
    "abonnees": 1
   },
@@ -2173,7 +2173,7 @@
    },
    {
     "dag": "2026-12-11",
-    "views": 135,
+    "views": 132,
     "abonnees": 0
    },
    {
@@ -2183,7 +2183,7 @@
    }
   ],
   "maand": {
-   "views": 2141,
+   "views": 2138,
    "uren": 419,
    "abonnees": 11
   },
@@ -2193,7 +2193,7 @@
    "abonnees": 10
   },
   "jaar": {
-   "views": 5778,
+   "views": 5775,
    "uren": 1083,
    "abonnees": 28
   },
@@ -2277,8 +2277,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 24,
-  "geheugen_mb": 580,
+  "bezig_procent": 26,
+  "geheugen_mb": 582,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2457,13 +2457,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-15 20:03",
+   "tijd": "2026-12-15 20:33",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-15 20:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-15 20:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4538,45 +4538,45 @@
   "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-15 20:05",
+  "bijgewerkt": "2026-12-15 20:36",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 10065853,
-    "week": 121414228,
+    "5uur": 8205403,
+    "week": 120860259,
     "per_dag": {
      "Mon 14-12": 33625899,
-     "Tue 15-12": 17071368,
+     "Tue 15-12": 17282534,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
      "Wed 09-12": 9934758,
-     "Tue 08-12": 2901707
+     "Tue 08-12": 2136572
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24314,
+    "stap_kost": 24363,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 5411588,
-    "week": 35559958,
+    "5uur": 6063672,
+    "week": 37829844,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
-     "Tue 15-12": 9734461,
+     "Tue 15-12": 12158332,
      "Wed 09-12": 6026457,
-     "Tue 08-12": 1593293
+     "Tue 08-12": 1439308
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23675,
+    "stap_kost": 24417,
     "naam": "oud",
     "week_reset": ""
    }
