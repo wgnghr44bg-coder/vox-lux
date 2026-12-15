@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15 07:03",
+ "bijgewerkt": "2026-12-15 07:33",
  "kanalen": {
   "weken": [
    {
@@ -1795,7 +1795,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "220 GB vrij"
+   "tekst": "219 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1810,7 +1810,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-15 07:03)"
+   "tekst": "draait nu (2026-12-15 07:33)"
   },
   {
    "naam": "Git",
@@ -1830,7 +1830,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 06:48: alles klopt"
+   "tekst": "laatste ronde 07:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1847,8 +1847,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-15 07:03",
-   "volgende": "2026-12-15 07:33"
+   "laatst": "2026-12-15 07:33",
+   "volgende": "2026-12-15 08:03"
   },
   "hype": {
    "aan": true,
@@ -1857,18 +1857,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-15 06:10",
-   "volgende": "2026-12-15 07:10"
+   "laatst": "2026-12-15 07:10",
+   "volgende": "2026-12-15 08:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-15 06:48",
-   "volgende": "2026-12-15 07:18"
+   "laatst": "2026-12-15 07:18",
+   "volgende": "2026-12-15 07:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-15 05:25",
-   "volgende": "2026-12-15 07:25"
+   "laatst": "2026-12-15 07:25",
+   "volgende": "2026-12-15 09:25"
   }
  },
  "kanaal": {
@@ -1911,7 +1911,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 231,
+    "views": 230,
     "verwerkt": "processed"
    },
    {
@@ -2394,7 +2394,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-15 07:03",
+   "tijd": "2026-12-15 07:33",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4320,7 +4320,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-15 05:25",
+  "bijgewerkt": "2026-12-15 07:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4486,12 +4486,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-15 07:04",
+  "bijgewerkt": "2026-12-15 07:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 0,
-    "week": 109533657,
+    "5uur": 152194,
+    "week": 109685851,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Sun 13-12": 25122700,
@@ -4499,30 +4499,32 @@
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
      "Wed 09-12": 9934758,
-     "Tue 08-12": 8092504
+     "Tue 08-12": 8092504,
+     "Tue 15-12": 152194
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25610,
+    "stap_kost": 25619,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 0,
-    "week": 40681012,
+    "5uur": 288801,
+    "week": 39835198,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
-     "Tue 08-12": 16448808,
-     "Wed 09-12": 6026457
+     "Tue 08-12": 15314194,
+     "Wed 09-12": 6026457,
+     "Tue 15-12": 288801
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23225,
+    "stap_kost": 23318,
     "naam": "oud",
     "week_reset": ""
    }
