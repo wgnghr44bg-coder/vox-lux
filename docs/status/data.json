@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15 22:03",
+ "bijgewerkt": "2026-12-15 23:03",
  "kanalen": {
   "weken": [
    {
@@ -132,138 +132,139 @@
    "Sleep Archives": "Vaste dagen (eigenaar 30 nov): donderdag en zondag 21:00 NL, 2x per week (kijkuren).",
    "NOIRTRACES": "IS NU GELDVERHAAL (Nederlands, geld/bedrijven/beleggen). Puur op hype via tools/nl_wacht.py, hooguit 1-2 dagen vooruit. Plan: kanalen/blackswan-nl/PLAN.md.",
    "BlackswanVault": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za. Lange video 15:00, Short 17:00 NL. Short = EIGEN apart hype-onderwerp (niet geknipt uit de lange video). Alleen echte hype; geen goed onderwerp = dag overslaan.",
-   "Market Doodle": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za lange What If-video 17:00 NL. ELKE DAG een Short 19:00 NL met een EIGEN nieuw What If-onderwerp, liefst in de lijn van de lange video (eigenaar 24 nov: 3 lang per week + elke dag Short; rond 22 dec evalueren). Simpele 2D, gezinnetje, Engels."
+   "Market Doodle": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za lange What If-video 17:00 NL. ELKE DAG een Short 19:00 NL met een EIGEN nieuw What If-onderwerp, liefst in de lijn van de lange video (eigenaar 24 nov: 3 lang per week + elke dag Short; rond 22 dec evalueren). Simpele 2D, gezinnetje, Engels.",
+   "Old Night Sleep": "Nieuw (eigenaar 15 dec 2026): ma, wo, vr 20:00 NL een slaapgeluid-video van 10 uur (historische plek, eigen gedownloade geluiden, geen stem). Vaste volgorde van 15 onderwerpen (kanalen/slaapgeluid/PLAN.md), de regisseur ruilt om voor hype. Eerste video pas online na OK eigenaar."
   },
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-15 20:00",
+  "bijgewerkt": "2026-12-06 12:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": -0.8,
+    "pct": -1.5,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": -0.4,
+    "pct": -2.4,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": -1.4,
+    "pct": -0.8,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": -2.7,
+    "pct": -7.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -1.3,
+    "pct": -0.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -1.6,
+    "pct": -3.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -1.1,
+    "pct": -2.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": 0.0,
+    "pct": -1.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 1.0,
+    "pct": -0.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": 1.1,
+    "pct": -3.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 1.4,
+    "pct": -7.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": -1.5,
+    "pct": 1.3,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -0.8,
+    "pct": -1.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -1.6,
+    "pct": 0.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": -0.9,
+    "pct": 4.4,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": -2.3,
+    "pct": -1.4,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 1.4,
+    "pct": 0.3,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Inflatie",
-    "punten": 4,
+    "onderwerp": "Nvidia",
+    "punten": 3,
     "bronnen": [
      "CNBC"
     ],
     "wat": [
-     "rente/recessie"
+     "record"
     ],
     "koppen": [
      {
-      "titel": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
+      "titel": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
       "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html"
+      "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
      }
     ],
     "groot": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 105
+  "aantal_koppen": 60
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-06 08:10",
@@ -1610,18 +1611,18 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
-    "map": "bethlehem",
-    "detail": "",
+    "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
+    "map": "kerst-loopgraven-1914",
+    "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Bethlehem",
-    "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
-    "map": "kerst-loopgraven-1914",
-    "detail": "keten maakt de video voor zo 20-12 21:00"
+    "wanneer": "na Kerst",
+    "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
+    "map": "bethlehem",
+    "detail": "keten maakt de video voor do 24-12 21:00"
    }
   ],
   "publicaties": [
@@ -1867,7 +1868,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "185 GB vrij"
+   "tekst": "184 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1882,7 +1883,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-15 22:03)"
+   "tekst": "draait nu (2026-12-15 23:03)"
   },
   {
    "naam": "Git",
@@ -1901,8 +1902,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": false,
-   "tekst": "laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen"
+   "ok": true,
+   "tekst": "laatste ronde 22:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1919,8 +1920,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-15 22:03",
-   "volgende": "2026-12-15 22:33"
+   "laatst": "2026-12-15 23:03",
+   "volgende": "2026-12-15 23:33"
   },
   "hype": {
    "aan": true,
@@ -1929,13 +1930,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-15 21:10",
-   "volgende": "2026-12-15 22:10"
+   "laatst": "2026-12-15 22:10",
+   "volgende": "2026-12-15 23:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-15 21:48",
-   "volgende": "2026-12-15 22:18"
+   "laatst": "2026-12-15 22:48",
+   "volgende": "2026-12-15 23:18"
   },
   "titels": {
    "aan": true,
@@ -2245,9 +2246,9 @@
    "totaal": 14,
    "procent": 7
   },
-  "fouten": 3,
+  "fouten": 2,
   "zelfcontrole": {
-   "goed": 10,
+   "goed": 11,
    "totaal": 12
   }
  },
@@ -2260,23 +2261,40 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": -1,
+ "stap": 2,
  "huidig": {
-  "map": "bethlehem",
-  "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
-  "datum": "2026-12-24",
-  "thumb": "thumbs/bethlehem.jpg",
-  "stap": -1,
-  "stapnaam": "",
-  "voortgang": null,
-  "detail": "",
-  "taken": [],
+  "map": "kerst-loopgraven-1914",
+  "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
+  "datum": "2026-12-20",
+  "thumb": "thumbs/kerst-loopgraven-1914.jpg",
+  "stap": 2,
+  "stapnaam": "Beelden maken",
+  "voortgang": 99,
+  "detail": "89 van 89 beelden",
+  "taken": [
+   "routine zonder Claude",
+   "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stem inspreken (OmniVoice)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "routine zonder Claude",
+   "stap": 0
+  },
+  {
+   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stap": 2
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 26,
-  "geheugen_mb": 4925,
+  "bezig_procent": 95,
+  "geheugen_mb": 7112,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2455,13 +2473,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-15 22:03",
+   "tijd": "2026-12-15 23:03",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
-   "fout": true
-  },
-  {
-   "tijd": "2026-12-15 22:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -3300,7 +3313,7 @@
    "datum": "2026-12-20",
    "reserve": false,
    "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
-   "status": "bezig (2026-12-13, routine-lokaal)",
+   "status": "bezig (2026-12-15, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "oorlog",
@@ -4370,8 +4383,20 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-15 21:25",
+  "bijgewerkt": "2026-12-06 13:31",
   "titels": [
+   {
+    "map": "ijstijd-20000-vc",
+    "datum": "2026-11-28",
+    "titel": "How People Survived the Ice Age | History for Sleep",
+    "fouten": [],
+    "let_op": [],
+    "voorstel": "",
+    "waarom": "",
+    "youtube": "op YouTube staat 'A Winter Night in the Ice Age, 20,000 BC | History for Sleep'",
+    "concurrent": [],
+    "bekeken": ""
+   },
    {
     "map": "pearl-harbor-1941",
     "datum": "2026-12-06",
@@ -4405,8 +4430,24 @@
     "voorstel": "",
     "waarom": "",
     "youtube": "",
-    "concurrent": [],
-    "bekeken": ""
+    "concurrent": [
+     {
+      "titel": "Weird Things Rich Victorian Women Did Every Day | History for Sleep",
+      "kanaal": "Sleepy Lost World",
+      "per_dag": 3203
+     },
+     {
+      "titel": "The Room Rented for One Year | A Cozy Victorian Sleep Story",
+      "kanaal": "Sleepy Victorian",
+      "per_dag": 1599
+     },
+     {
+      "titel": "The Stranger Who Stayed in a Yorkshire Village | Cozy Victorian Sleep Story",
+      "kanaal": "The Quiet Inn",
+      "per_dag": 1520
+     }
+    ],
+    "bekeken": "2026-12-03"
    },
    {
     "map": "troje",
@@ -4418,7 +4459,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-15"
+    "bekeken": "2026-12-03"
    },
    {
     "map": "kerst-loopgraven-1914",
@@ -4430,7 +4471,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-15"
+    "bekeken": "2026-12-03"
    },
    {
     "map": "bethlehem",
@@ -4442,19 +4483,19 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-15"
+    "bekeken": "2026-12-03"
    },
    {
-    "map": "gettysburg-1863",
+    "map": "dansplaag-1518",
     "datum": "2026-12-27",
-    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
+    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
     "fouten": [],
     "let_op": [],
-    "voorstel": "",
-    "waarom": "",
+    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
+    "waarom": "bevat bekende naam, plaats en jaar; belooft inhoud direct",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-03"
    },
    {
     "map": "boeren-winter-1300",
@@ -4482,7 +4523,7 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": "2026-12-15"
+    "bekeken": "2026-12-03"
    },
    {
     "map": "mary-celeste-1872",
@@ -4500,7 +4541,7 @@
       "per_dag": 1180
      }
     ],
-    "bekeken": "2026-12-15"
+    "bekeken": "2026-12-03"
    },
    {
     "map": "rome-44-vc",
@@ -4518,63 +4559,51 @@
       "per_dag": 1115
      }
     ],
-    "bekeken": "2026-12-15"
-   },
-   {
-    "map": "dansplaag-1518",
-    "datum": "2027-01-10",
-    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
-    "waarom": "bevat beroemde naam, plaats en jaar; belooft inhoud direct en is concreet",
-    "youtube": "",
-    "concurrent": [],
-    "bekeken": "2026-12-15"
+    "bekeken": "2026-12-03"
    }
   ],
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-15 22:04",
+  "bijgewerkt": "2026-12-15 23:08",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 7936583,
-    "week": 122993272,
+    "5uur": 8136636,
+    "week": 124025596,
     "per_dag": {
      "Mon 14-12": 33625899,
-     "Tue 15-12": 19689696,
+     "Tue 15-12": 21121324,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
      "Wed 09-12": 9934758,
-     "Tue 08-12": 1862423
+     "Tue 08-12": 1463119
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24052,
+    "stap_kost": 23687,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 9138552,
-    "week": 40711490,
+    "5uur": 11312144,
+    "week": 42574737,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
-     "Tue 15-12": 15805847,
+     "Tue 15-12": 18071271,
      "Wed 09-12": 6026457,
-     "Tue 08-12": 673439
+     "Tue 08-12": 271262
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25822,
+    "stap_kost": 25581,
     "naam": "oud",
     "week_reset": ""
    }
