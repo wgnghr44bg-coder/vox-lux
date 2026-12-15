@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15 04:33",
+ "bijgewerkt": "2026-12-15 05:03",
  "kanalen": {
   "weken": [
    {
@@ -1532,24 +1532,24 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
-    "map": "bethlehem",
-    "detail": "Video bouwen",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
+    "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Bethlehem",
-    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-    "map": "troje",
-    "detail": "keten maakt de video voor do 17-12 21:00"
-   },
-   {
     "wanneer": "na Troje",
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
     "detail": "keten maakt de video voor zo 20-12 21:00"
+   },
+   {
+    "wanneer": "na Kerst",
+    "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
+    "map": "bethlehem",
+    "detail": "keten maakt de video voor do 24-12 21:00"
    }
   ],
   "publicaties": [
@@ -1795,7 +1795,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "221 GB vrij"
+   "tekst": "219 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1810,7 +1810,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-15 04:33)"
+   "tekst": "draait nu (2026-12-15 05:03)"
   },
   {
    "naam": "Git",
@@ -1830,7 +1830,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:18: alles klopt"
+   "tekst": "laatste ronde 04:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1847,8 +1847,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-15 04:33",
-   "volgende": "2026-12-15 05:03"
+   "laatst": "2026-12-15 05:03",
+   "volgende": "2026-12-15 05:33"
   },
   "hype": {
    "aan": true,
@@ -1862,8 +1862,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-15 04:18",
-   "volgende": "2026-12-15 04:48"
+   "laatst": "2026-12-15 04:48",
+   "volgende": "2026-12-15 05:18"
   },
   "titels": {
    "aan": true,
@@ -1902,7 +1902,7 @@
     "duur": "2:00:46",
     "privacy": "public",
     "publiceer": "2026-12-13T20:00:11Z",
-    "views": 62,
+    "views": 70,
     "verwerkt": "processed"
    },
    {
@@ -2165,8 +2165,8 @@
   "geplande": 1,
   "runs": {
    "goed": 1,
-   "totaal": 13,
-   "procent": 8
+   "totaal": 14,
+   "procent": 7
   },
   "fouten": 1,
   "zelfcontrole": {
@@ -2183,21 +2183,20 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": 2,
  "huidig": {
-  "map": "bethlehem",
-  "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
-  "datum": "2026-12-24",
-  "thumb": "thumbs/bethlehem.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
-  "voortgang": null,
-  "detail": "bezig",
+  "map": "troje",
+  "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+  "datum": "2026-12-17",
+  "thumb": "thumbs/troje.jpg",
+  "stap": 2,
+  "stapnaam": "Beelden maken",
+  "voortgang": 99,
+  "detail": "83 van 83 beelden",
   "taken": [
    "routine zonder Claude",
-   "video bouwen",
-   "16mm-look",
-   "video samenvoegen (ffmpeg)"
+   "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2207,21 +2206,17 @@
    "stap": 0
   },
   {
-   "naam": "video bouwen",
-   "stap": 4
+   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stap": 2
   },
   {
-   "naam": "16mm-look",
-   "stap": 4
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
+   "naam": "stem inspreken (OmniVoice)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 625,
+  "bezig_procent": 60,
+  "geheugen_mb": 7170,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2308,24 +2303,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-13 23:30",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: 6 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 009, 019, 024, 042, 044",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-13 23:47",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-13 23:47",
-   "tekst": "bewaker: SEINTJE kerst-loopgraven-1914 (2026-12-20) is vandaag 2x gestopt, morgen opnieuw",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-13 23:47",
    "tekst": "bewaker: keten gestart voor bethlehem",
    "fout": false,
@@ -2390,11 +2367,29 @@
    "tekst": "sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bew",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-15 05:01",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-15 05:02",
+   "tekst": "bewaker: keten gestart voor troje",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-15 05:02",
+   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-15 04:33",
+   "tijd": "2026-12-15 05:03",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -2439,6 +2434,12 @@
   {
    "tijd": "2026-12-14 13:18",
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives be",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-15 05:01",
+   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -3943,7 +3944,7 @@
    "datum": "2026-12-17",
    "reserve": false,
    "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-   "status": "bezig (2026-12-14, routine-lokaal)",
+   "status": "bezig (2026-12-15, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "oudheid",
@@ -4480,11 +4481,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-15 04:36",
+  "bijgewerkt": "2026-12-15 05:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 113604,
+    "5uur": 0,
     "week": 109533657,
     "per_dag": {
      "Mon 14-12": 33625899,
@@ -4503,7 +4504,7 @@
    },
    {
     "account": "oud",
-    "5uur": 118912,
+    "5uur": 0,
     "week": 40681012,
     "per_dag": {
      "Mon 14-12": 5759904,
