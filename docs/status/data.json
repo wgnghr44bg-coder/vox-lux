@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15 06:33",
+ "bijgewerkt": "2026-12-15 07:03",
  "kanalen": {
   "weken": [
    {
@@ -1795,7 +1795,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "219 GB vrij"
+   "tekst": "220 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1810,7 +1810,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-15 06:33)"
+   "tekst": "draait nu (2026-12-15 07:03)"
   },
   {
    "naam": "Git",
@@ -1830,7 +1830,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 06:18: alles klopt"
+   "tekst": "laatste ronde 06:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1847,8 +1847,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-15 06:33",
-   "volgende": "2026-12-15 07:03"
+   "laatst": "2026-12-15 07:03",
+   "volgende": "2026-12-15 07:33"
   },
   "hype": {
    "aan": true,
@@ -1862,8 +1862,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-15 06:18",
-   "volgende": "2026-12-15 06:48"
+   "laatst": "2026-12-15 06:48",
+   "volgende": "2026-12-15 07:18"
   },
   "titels": {
    "aan": true,
@@ -1911,7 +1911,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 230,
+    "views": 231,
     "verwerkt": "processed"
    },
    {
@@ -2196,7 +2196,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beelden en geluid samenvoegen",
+   "beweging en hoofdstuktitels",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2211,7 +2211,7 @@
    "stap": 4
   },
   {
-   "naam": "beelden en geluid samenvoegen",
+   "naam": "beweging en hoofdstuktitels",
    "stap": 4
   },
   {
@@ -2394,7 +2394,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-15 06:33",
+   "tijd": "2026-12-15 07:03",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4486,7 +4486,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-15 06:34",
+  "bijgewerkt": "2026-12-15 07:04",
   "accounts": [
    {
     "account": "hoofd",
