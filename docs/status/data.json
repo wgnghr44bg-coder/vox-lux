@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15 10:03",
+ "bijgewerkt": "2026-12-15 10:33",
  "kanalen": {
   "weken": [
    {
@@ -1304,7 +1304,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "217 GB vrij"
+   "tekst": "218 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1319,7 +1319,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-15 10:03)"
+   "tekst": "draait nu (2026-12-15 10:33)"
   },
   {
    "naam": "Git",
@@ -1339,7 +1339,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 09:48: alles klopt"
+   "tekst": "laatste ronde 10:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1356,8 +1356,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-15 10:03",
-   "volgende": "2026-12-15 10:33"
+   "laatst": "2026-12-15 10:33",
+   "volgende": "2026-12-15 11:03"
   },
   "hype": {
    "aan": true,
@@ -1366,13 +1366,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-15 09:10",
-   "volgende": "2026-12-15 10:10"
+   "laatst": "2026-12-15 10:10",
+   "volgende": "2026-12-15 11:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-15 09:48",
-   "volgende": "2026-12-15 10:18"
+   "laatst": "2026-12-15 10:18",
+   "volgende": "2026-12-15 10:48"
   },
   "titels": {
    "aan": true,
@@ -1705,7 +1705,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "eindvolume -14 LUFS",
+   "16mm-look",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -1720,7 +1720,7 @@
    "stap": 4
   },
   {
-   "naam": "eindvolume -14 LUFS",
+   "naam": "16mm-look",
    "stap": 4
   },
   {
@@ -1903,18 +1903,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-15 10:03",
+   "tijd": "2026-12-15 10:33",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-12 10:25",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-13 00:57",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
@@ -3467,10 +3461,10 @@
     true,
     true,
     true,
-    false,
+    true,
     false
    ],
-   "gereed": 60,
+   "gereed": 80,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -3985,15 +3979,15 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-15 10:06",
+  "bijgewerkt": "2026-12-15 10:36",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1750582,
-    "week": 108614575,
+    "5uur": 1874840,
+    "week": 108738833,
     "per_dag": {
      "Mon 14-12": 33625899,
-     "Tue 15-12": 1750582,
+     "Tue 15-12": 1874840,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
@@ -4003,14 +3997,14 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25360,
+    "stap_kost": 24775,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 962121,
-    "week": 35985619,
+    "5uur": 1087341,
+    "week": 36110839,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
@@ -4018,12 +4012,12 @@
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
      "Tue 08-12": 10791294,
-     "Tue 15-12": 962121,
+     "Tue 15-12": 1087341,
      "Wed 09-12": 6026457
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 21576,
+    "stap_kost": 21409,
     "naam": "oud",
     "week_reset": ""
    }
