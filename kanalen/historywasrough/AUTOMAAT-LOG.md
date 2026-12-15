@@ -61,3 +61,4 @@
 - 2026-12-15 19:45 (verbruik-wachter, acc. oud, terminal): niets uitgesteld vandaag, niets open; history-was-rough-automaat loopt nog (acc. oud, actief sinds 18:56). Geen nieuwe run gestart (één tegelijk, piekuren tot 20:30).
 - 2026-12-15 19:35 (automaat, acc. oud): render 1 gaf alleen 'stilstand >6s rond 194 s' (zin 46, camera-fit zette beeld vast). Camera ademt nu zacht binnen de fit + 'jij' werkt aan de muur; render 2 loopt.
 - 2026-12-15 19:57 (verbruik-wachter, acc. oud, terminal): niets uitgesteld vandaag, niets open; history-was-rough-automaat loopt nog (acc. oud, proces sinds 18:56, render 2). Geen nieuwe run gestart (een tegelijk, piekuren tot 20:30).
+- 2026-12-15 20:40 (automaat, acc. oud): render 2 Controle exit 0, -14,7 LUFS / piek -1,0 dB. Alle 15 bladen nagelopen; laatste kleine fouten hersteld (zieke onder kind 147-148, zieke op water 262, fakkel 251, heer met schoffel 304/313); delen 2,4,5 worden opnieuw gerenderd.

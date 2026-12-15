@@ -220,13 +220,13 @@ Z(221, spel="priester", vw="rol"); Z(225, spel="rechter", emo="bang"); Z(226, sp
 Z(232, spel="jij", vw="rol", emo="blij"); Z(233, spel="jij", vw="rol"); Z(234, spel="jij", hou="wijs"); Z(235, spel="rechter", emo="vies")
 Z(236, spel="jij", emo="blij"); Z(238, spel="vrouw", emo="blij"); Z(239, spel="jij", vw="schoffel"); Z(241, foc=(955, 600, 1.4)); Z(242, spel="heer", vw="munt", emo="blij"); Z(243, spel="vrouw", vw="bundel", emo="blij")
 Z(245, spel="oud", hou="wijs"); Z(246, spel="oud", vw="rol"); Z(247, spel="jij", vw="kom"); Z(248, spel="jij", vw="rol"); Z(249, spel="jij", vw="zak")
-Z(250, foc=(445, 712, 1.5)); Z(251, foc=(1590, 755, 1.5)); Z(252, spel="oud", emo="bang", hou="schrik")
-Z(255, foc=(1000, 780, 1.3)); Z(256, foc=(1520, 800, 1.6)); Z(257, x=("schepen_ratten",), foc=(800, 860, 1.3)); Z(262, x=("zieken",))
+Z(250, foc=(445, 712, 1.5)); Z(251, foc=(1590, 755, 1.5), vw=None); Z(252, spel="oud", emo="bang", hou="schrik")
+Z(255, foc=(1000, 780, 1.3)); Z(256, foc=(1520, 800, 1.6)); Z(257, x=("schepen_ratten",), foc=(800, 860, 1.3)); Z(262, emo="bang")
 Z(279, foc=(190, 716, 1.6), x=("kruisdeur",)); Z(280, foc=(1696, 674, 1.6)); Z(281, spel="priester", hou="loop", emo="bang"); Z(282, x=("zieken",), spel="jij", hou="schrik")
 Z(283, x=("lege_akker",)); Z(285, spel="jij", hou="loop", emo="bang"); Z(286, spel="vrouw", hou="schrik", emo="bang"); Z(287, spel="priester", hou="wijs", emo="bang")
 Z(288, x=("geesels",)); Z(289, x=("geesels",))
 Z(293, foc=(394, 900, 1.5)); Z(295, foc=(800, 880, 1.25)); Z(296, foc=(1327, 602, 1.6)); Z(297, foc=(900, 950, 1.4))
-Z(302, spel="heer", emo="bang"); Z(303, foc=(960, 700, 1.4)); Z(304, spel="heer", hou="schrik", emo="bang"); Z(306, spel="jij", emo="blij", hou="dans")
+Z(302, spel="heer", emo="bang"); Z(313, vw=None); Z(303, foc=(960, 700, 1.4)); Z(304, spel="heer", hou="schrik", emo="bang", vw=None); Z(306, spel="jij", emo="blij", hou="dans")
 Z(307, spel="jij", vw="munt", emo="blij"); Z(308, spel="jij", hou="loop", emo="blij")
 Z(310, spel="koning", vw="rol"); Z(311, spel="koning", vw="rol", emo="boos"); Z(313, spel="heer", hou="schrik", emo="bang")
 Z(315, spel="jij", vw="munt", emo="boos"); Z(316, spel="boer2", vw="munt", emo="boos"); Z(317, x=("rebellen",)); Z(318, x=("rebellen",)); Z(319, spel="tyler", vw="vork", emo="boos")
@@ -608,7 +608,7 @@ def extra_achter(img, decor, X, t, z0, w2s, zoom, gy):
             for k in range(2):   # zzz
                 zx, zy = lx + S * .3 + k * 26, ly - S * .35 - ((t * 30 + k * 20) % 60); d.text((zx, zy), "z", font=F(int(30 * zoom)), fill=(60, 60, 80, 200))
     if "zieken" in X:
-        for q, x in enumerate((420, 1500)):
+        for q, x in enumerate((330, 1680) if decor == "regen" else (420, 1500)):
             lx, ly = w2s(x, gy - 55); liggend(img, lx, ly, S, t, A.boil(t), "ziek", "bang", deken=(110, 110, 120)); d = ImageDraw.Draw(img, "RGBA")
     if "kruisdeur" in X:
         x, y = w2s(190, 716); r = 40 * zoom * (1 + .15 * math.sin(t * 5)); d.ellipse((x - r, y - r, x + r, y + r), outline=(178, 28, 30), width=5)
@@ -764,6 +764,8 @@ def scene_beeld(si, t):
         u = tussen((t - z0) / 1.0); pos[spel] = vorig + (nu - vorig) * u; loopt = 0 < (t - z0) < 1.0 and abs(nu - vorig) > 5
     else: loopt = False
     nr = ZIN[zi][0]; SPEC, LIG, XBOX = speciaal(nr, t - z0, t, pos)
+    if "zieken" in pl.get("x", ()):   # liggende zieken ook heel in beeld
+        for x_ in ((330, 1680) if decor == "regen" else (420, 1500)): XBOX += [(x_ - 110, gy), (x_ + 110, gy)]
     # camera: per zin een andere langzame beweging, richting de speler
     fx = 0.5
     if spel in pos: fx = min(0.85, max(0.15, pos[spel] / W))
@@ -819,7 +821,7 @@ def scene_beeld(si, t):
         for q in range(3): rx, ry = w2s(200 + ((t - z0) * 140 + q * 160) % 900, gy + 30); rat(d, rx, ry, SCHAAL * zoom, 1)
     # zieken liggen op de grond in de pest-scènes
     if decor in ("haven", "pestdorp") and re.search(r"sick|fever|swelling|patches|died|plague|first one|house next|bury|priest is", ZIN[zi][4].lower()):
-        lx, ly = w2s(250 if decor == "haven" else 1580, gy + 20); liggend(img, lx, ly, SCHAAL * zoom, t, A.boil(t), "ziek", "bang"); d = ImageDraw.Draw(img)
+        lx, ly = w2s(880 if decor == "haven" else 1580, gy - 25 if decor == "haven" else gy + 20); liggend(img, lx, ly, SCHAAL * zoom, t, A.boil(t), "ziek", "bang"); d = ImageDraw.Draw(img)
     # figuren
     for rol, wx_, emo_ in LIG:
         lx, ly = w2s(wx_, gy - 55); liggend(img, lx, ly, SCHAAL * zoom, t, A.boil(t), rol, emo_, deken=(120, 80, 50)); d = ImageDraw.Draw(img)
