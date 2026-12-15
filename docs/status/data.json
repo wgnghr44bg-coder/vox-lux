@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15 05:03",
+ "bijgewerkt": "2026-12-15 05:33",
  "kanalen": {
   "weken": [
    {
@@ -1532,24 +1532,24 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-    "map": "troje",
-    "detail": "Beelden maken · 99%",
+    "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
+    "map": "bethlehem",
+    "detail": "Video bouwen",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
+    "wanneer": "na Bethlehem",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
+    "detail": "keten maakt de video voor do 17-12 21:00"
+   },
+   {
     "wanneer": "na Troje",
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
     "detail": "keten maakt de video voor zo 20-12 21:00"
-   },
-   {
-    "wanneer": "na Kerst",
-    "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
-    "map": "bethlehem",
-    "detail": "keten maakt de video voor do 24-12 21:00"
    }
   ],
   "publicaties": [
@@ -1795,7 +1795,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "219 GB vrij"
+   "tekst": "220 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1810,7 +1810,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-15 05:03)"
+   "tekst": "draait nu (2026-12-15 05:33)"
   },
   {
    "naam": "Git",
@@ -1830,7 +1830,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:48: alles klopt"
+   "tekst": "laatste ronde 05:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1847,8 +1847,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-15 05:03",
-   "volgende": "2026-12-15 05:33"
+   "laatst": "2026-12-15 05:33",
+   "volgende": "2026-12-15 06:03"
   },
   "hype": {
    "aan": true,
@@ -1857,18 +1857,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-15 04:10",
-   "volgende": "2026-12-15 05:10"
+   "laatst": "2026-12-15 05:10",
+   "volgende": "2026-12-15 06:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-15 04:48",
-   "volgende": "2026-12-15 05:18"
+   "laatst": "2026-12-15 05:18",
+   "volgende": "2026-12-15 05:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-15 03:25",
-   "volgende": "2026-12-15 05:25"
+   "laatst": "2026-12-15 05:25",
+   "volgende": "2026-12-15 07:25"
   }
  },
  "kanaal": {
@@ -2165,8 +2165,8 @@
   "geplande": 1,
   "runs": {
    "goed": 1,
-   "totaal": 14,
-   "procent": 7
+   "totaal": 13,
+   "procent": 8
   },
   "fouten": 1,
   "zelfcontrole": {
@@ -2183,20 +2183,21 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 2,
+ "stap": 4,
  "huidig": {
-  "map": "troje",
-  "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-  "datum": "2026-12-17",
-  "thumb": "thumbs/troje.jpg",
-  "stap": 2,
-  "stapnaam": "Beelden maken",
-  "voortgang": 99,
-  "detail": "83 van 83 beelden",
+  "map": "bethlehem",
+  "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
+  "datum": "2026-12-24",
+  "thumb": "thumbs/bethlehem.jpg",
+  "stap": 4,
+  "stapnaam": "Video bouwen",
+  "voortgang": null,
+  "detail": "bezig",
   "taken": [
    "routine zonder Claude",
-   "beeldcontrole (Qwen2.5-VL + CLIP)",
-   "stem inspreken (OmniVoice)"
+   "video bouwen",
+   "beelden en geluid samenvoegen",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2206,17 +2207,21 @@
    "stap": 0
   },
   {
-   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
-   "stap": 2
+   "naam": "video bouwen",
+   "stap": 4
   },
   {
-   "naam": "stem inspreken (OmniVoice)",
+   "naam": "beelden en geluid samenvoegen",
+   "stap": 4
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 60,
-  "geheugen_mb": 7170,
+  "bezig_procent": 25,
+  "geheugen_mb": 622,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2304,12 +2309,6 @@
  "logboek": [
   {
    "tijd": "2026-12-13 23:47",
-   "tekst": "bewaker: keten gestart voor bethlehem",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-13 23:47",
    "tekst": "routine-lokaal: bethlehem: opnieuw maken voor 2026-12-24 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
@@ -2385,11 +2384,17 @@
    "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-15 05:07",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-15 05:03",
+   "tijd": "2026-12-15 05:33",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -3953,10 +3958,10 @@
     true,
     true,
     true,
-    true,
+    false,
     false
    ],
-   "gereed": 80,
+   "gereed": 60,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -4315,7 +4320,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-15 03:25",
+  "bijgewerkt": "2026-12-15 05:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4481,7 +4486,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-15 05:05",
+  "bijgewerkt": "2026-12-15 05:34",
   "accounts": [
    {
     "account": "hoofd",
