@@ -24,6 +24,8 @@ STOP = {"of", "the", "and", "for", "in", "to", "a", "that", "vs", "explained", "
 PAST = [
     (r"movie|film|anime|superhero|tv series|cinema|hollywood|sci fi explained|fictional", 0.2, "beelden van films/series nodig (auteursrecht)"),
     (r"walking tour|virtual travel|street food|hotel", 0.2, "echte camerabeelden nodig"),
+    (r"study with me|exam prep", 0.3, "echte camera/persoon in beeld verwacht"),
+    (r"coding|computer science|mathematics|chemistry", 0.5, "schermbeelden/formules nodig, lastig met stills"),
     (r"factor|manufactur|industrial|mining|shipbuilding|aircraft|automotive|power plant|how things are made|heavy industry|mega machines|candy|chocolate", 0.3, "echte fabrieksbeelden verwacht"),
     (r"true crime|cold case|unsolved crimes|famous criminals|missing people|criminal", 0.4, "echte mensen/foto's verwacht"),
     (r"noise|rain sounds|ocean sounds|fireplace|nature sounds|sleep music|ambient", 0.9, "alleen geluid + rustig beeld, maar laag geld per view"),
@@ -39,6 +41,8 @@ PAST = [
     (r"animal|shark|snake|insect|predator|wildlife|creature|dinosaur|prehistoric|extinct|deep sea|ocean", 0.6, "kijkers verwachten bewegende dieren"),
     (r"survival|survive|bushcraft|off grid|expedition|wilderness|preparedness|remote living|shelter", 0.6, "veel echte buitenbeelden; verhalen met stills kan"),
     (r"ai |ai$|^ai|artificial|robot|technolog|invention|machine|engineering|cyber|internet|dark web|viral", 0.6, "stills + stem kan"),
+    (r"learn|study|education|educational|explainer|knowledge|facts|did you know|skills|thinking|literacy|"
+     r"problem solving|memory|brain training|explained|language", 0.7, "uitleg met stills/stokpoppen + stem kan"),
     (r"food|cooking|bread|foods", 0.4, "echte kookbeelden verwacht"),
     (r"philosoph|stoic|wisdom|life", 0.8, "stills + stem, veel AI-kanalen"),
     (r"nature|weather|disaster", 0.6, "concurrenten gebruiken echt beeld"),
