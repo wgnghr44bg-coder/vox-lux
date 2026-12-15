@@ -64,9 +64,24 @@ def download_stuk(link: str, van: float, tot: float, doel: Path) -> Path:
               "format": "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]/b",
               "merge_output_format": "mp4", "force_keyframes_at_cuts": True,
               "download_ranges": yt_dlp.utils.download_range_func(None, [(van, tot)])}
-    with yt_dlp.YoutubeDL(opties) as ydl:
-        ydl.download([link])
-    return next(p for p in doel.parent.glob(doel.stem + ".*") if p.suffix in (".mp4", ".mkv", ".webm"))
+    try:
+        with yt_dlp.YoutubeDL(opties) as ydl:
+            ydl.download([link])
+        return next(p for p in doel.parent.glob(doel.stem + ".*") if p.suffix in (".mp4", ".mkv", ".webm"))
+    except Exception as e:  # noqa: BLE001  stukje lukt niet: hele video 1x ophalen en zelf knippen
+        print(f"   stukje downloaden lukte niet ({str(e)[:80]}); hele video ophalen en zelf knippen")
+        for p in doel.parent.glob(doel.stem + ".*"):
+            p.unlink()
+        heel = doel.parent / "heel.mp4"
+        if not heel.exists():
+            with yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True, "outtmpl": str(heel),
+                                   "format": opties["format"], "merge_output_format": "mp4"}) as ydl:
+                ydl.download([link])
+        uit = doel.with_suffix(".mp4")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(van), "-to", str(tot), "-i", str(heel),
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-c:a", "aac", "-b:a", "192k",
+                        str(uit)], check=True)
+        return uit
 
 
 def transcribeer(audio: Path, uit: Path) -> dict:
@@ -235,7 +250,7 @@ def maak_staand(bron: Path, ass: Path, doel: Path) -> None:
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
          "-r", f"{fps}", "-i", "-", "-i", str(bron), "-map", "0:v", "-map", "1:a?",
-         "-vf", f"ass='{ass_f}'", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
+         "-vf", f"ass='{ass_f}'", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M", "-pix_fmt", "yuv420p",
          "-r", str(FPS), "-c:a", "aac", "-b:a", "160k", "-af", "loudnorm=I=-14:TP=-1.5", "-shortest",
          "-movflags", "+faststart", str(doel)], stdin=subprocess.PIPE)
     cap = cv2.VideoCapture(str(bron))
@@ -294,6 +309,7 @@ def main() -> None:
         wj = map_ / "woorden.json"
         tekst = transcribeer(wj if wj.exists() else download_audio(o.link, map_), wj)
         woorden, zinnen = tekst["woorden"], tekst["zinnen"]
+        (map_ / "audio.wav").unlink(missing_ok=True)  # groot; woorden.json is genoeg
 
         print("3/5 Beste stukken kiezen…")
         if o.van and o.tot:
@@ -325,6 +341,8 @@ def main() -> None:
         maak_staand(bron, ass, doel)
         klaar.append(doel)
 
+    for p in list(map_.glob("bron*")) + [map_ / "heel.mp4"]:
+        p.unlink(missing_ok=True)
     print("5/5 Beschrijving met credits…")
     (map_ / "beschrijving.txt").write_text(
         "<korte zin over de clip>\n\n" + t["credits"] + "\n\n#shorts\n", encoding="utf-8")
