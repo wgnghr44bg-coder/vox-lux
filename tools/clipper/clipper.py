@@ -104,6 +104,22 @@ def kies_ollama(zinnen: list[dict], aantal: int, min_s: int, max_s: int) -> list
     return keuzes
 
 
+def piekzinnen(heatmap: list[dict], zinnen: list[dict], aantal: int) -> list[dict]:
+    """YouTube 'Meest herbekeken': alleen de zinnen rond de pieken. Dat zijn de stukken die kijkers
+    zelf terugspoelen = de virale momenten."""
+    if not heatmap:
+        return []
+    pieken = sorted(heatmap, key=lambda h: -h["value"])
+    gekozen: list[tuple[float, float]] = []
+    for h in pieken:
+        if h["value"] < 0.35 or len(gekozen) >= max(4, aantal * 2):
+            break
+        m = (h["start_time"] + h["end_time"]) / 2
+        if all(abs(m - (a + b) / 2) > 60 for a, b in gekozen):
+            gekozen.append((m - 45, m + 45))
+    return [z for z in zinnen if any(a <= z["van"] <= b for a, b in gekozen)]
+
+
 def kies_simpel(woorden: list[dict], aantal: int, lengte: int) -> list[dict]:
     """Reserve zonder Ollama: stukken met veel spraak en ?/! scoren hoog."""
     eind = woorden[-1]["tot"] if woorden else 0
@@ -265,7 +281,8 @@ def main() -> None:
     if t["uitslag"] == "ORANJE" and not o.toestemming:
         sys.exit('STOP (ORANJE): eerst zelf nalezen. Mag het toch? Draai opnieuw met --toestemming "<reden>".')
 
-    vid = re.sub(r"[^\w-]", "_", yt_dlp.YoutubeDL({"quiet": True}).extract_info(o.link, download=False)["id"])
+    vinfo = yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True}).extract_info(o.link, download=False)
+    vid = re.sub(r"[^\w-]", "_", vinfo["id"])
     map_ = UIT / vid
     map_.mkdir(parents=True, exist_ok=True)
     t["eigen_reden"] = o.toestemming
@@ -284,7 +301,10 @@ def main() -> None:
                        "waarom": "zelf gekozen"}]
         else:
             try:
-                ruw = kies_ollama(zinnen, o.aantal, o.min, o.max)
+                piek = piekzinnen(vinfo.get("heatmap") or [], zinnen, o.aantal)
+                if piek:
+                    print(f"   YouTube 'meest herbekeken' gevonden: kiest uit de {len(piek)} zinnen rond de pieken")
+                ruw = kies_ollama(piek or zinnen, o.aantal, o.min, o.max)
             except Exception as e:  # noqa: BLE001
                 print(f"   Ollama lukte niet ({e}); simpele keuze.")
                 ruw = kies_simpel(woorden, o.aantal, (o.min + o.max) // 2)

@@ -56,7 +56,7 @@ NEE = [
 ]
 # Wie "fair use" roept, is meestal zelf een herupload: dat geeft GEEN toestemming.
 HERUPLOAD = [r"fair use", r"i do not own", r"no copyright infringement intended", r"credit(s)? (goes|go) to"]
-CREDIT = re.compile(r"[^.\n]*\b(credit|tag|link (back|to)|mention|naamsvermelding)\b[^.\n]*", re.I)
+CREDIT = re.compile(r"[^.\n]*\b(credits?|attribution|naamsvermelding|tag (us|me))\b[^.\n]*", re.I)
 
 
 def zoek(patronen: list[str], tekst: str) -> list[str]:
@@ -141,7 +141,7 @@ def controleer(link: str) -> dict:
     if uitslag == "GROEN" and eisen:
         redenen.append("Maker vraagt iets over credits: " + " | ".join(eisen))
 
-    return {"uitslag": uitslag, "titel": titel, "kanaal": kanaal, "kanaal_id": kanaal_id, "url": url,
+    return {"id": v.get("id", ""), "uitslag": uitslag, "titel": titel, "kanaal": kanaal, "kanaal_id": kanaal_id, "url": url,
             "licentie": licentie or "standaard", "duur": v.get("duration"), "redenen": redenen,
             "credits": credits if uitslag != "ROOD" else "", "credit_eisen": eisen}
 

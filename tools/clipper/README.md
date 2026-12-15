@@ -2,6 +2,24 @@
 
 Link plakken → checkt of clippen mag → zoekt de beste stukken → maakt staande shorts (1080x1920) met ondertiteling → schrijft de credits voor de beschrijving.
 
+## 0. Webpagina (telefoon)
+
+- **Telefoon** (Tailscale aan): http://100.107.159.114:8765
+- **Pc:** http://localhost:8765
+
+Werkwijze:
+1. Plak een link: je ziet GROEN, ORANJE of ROOD, met de credits.
+2. Kies het aantal clips en tik "Maak clips". Dat duurt 5 tot 10 minuten; de pagina ververst vanzelf.
+3. Bekijk en download de clips, en kopieer de beschrijving met de credits.
+
+De webpagina start mee met "Alles starten" (`~/Opstarten/alles-starten.ps1`, stap 5). Er draait maar één klus tegelijk.
+
+De pagina luistert alleen op localhost en het Tailscale-adres, niet op het thuisnetwerk.
+
+## Virale stukken
+
+Veel YouTube-video's hebben de grafiek **"Meest herbekeken"**. De machine haalt die op en kiest alleen uit de zinnen rond de pieken: dat zijn de stukken die kijkers zelf terugspoelen. Heeft een video die grafiek niet, dan kiest Ollama uit de hele tekst.
+
 ## 1. Alleen checken of het mag
 
 ```
