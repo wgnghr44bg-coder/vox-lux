@@ -153,3 +153,9 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 - **History Was Rough:** dagplan-regel van de eigenaar (13 dec) blijft: lang Titanic + short Napoleon 20:00.
 - **BlackswanVault:** gepauzeerd.
 - Controles: YouTube Data API gaf 429 (quota op); hype_nu.py ook 429 -> HYPE-NU.md is van 10 dec. Upload-controles en zwakke-video-check niet gedaan; volgende run. Verbruik: nieuw 5 u 5%, week 45%; oud vernieuwd 13 dec 21:00.
+
+## 2026-12-15 (di, account nieuw)
+- **Odd Little Towns:** short 20:00 "In this town, your console turns off when you lie" (Studio-lijst 14 dec, experiment game/tech; laatste game-short 8 dec). Geen nieuwe Ask Studio-vraag (ronde 14 dec is van gisteren; weekbudget nieuw 74%).
+- **History Was Rough:** short 20:00 Middeleeuwen (automaat kiest) + render lange video wo 16 dec.
+- **Market Doodle / Sleep / Money Is Sneaky:** niets vandaag (ritme). Sleep do 17 Troje.
+- **Controles:** YouTube Data API weer 429 (quota), hype_nu.py ook 429 -> HYPE-NU.md nog van 10 dec. Upload-controles en zwakke-video-check opnieuw niet gedaan; volgende run (quota vernieuwt rond 09:00 NL). Verbruik: nieuw 5 u 3%, week 74% (reset za 19 dec 11:00); oud niet gemeten sinds 11 dec (vernieuwd 13 dec).
