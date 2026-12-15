@@ -1,0 +1,47 @@
+{
+ "nr": 15,
+ "titel": "Christmas Eve in a Snowy 1800s Cabin | Crackling Fireplace & Soft Winter Wind for Sleeping | 10 Hours",
+ "beschrijving": "A quiet log cabin on Christmas Eve, long ago. Snow falls outside while the fire crackles and a soft wind moves past the window.\n\n#fireplacesounds #christmasambience #sleepsounds #winterambience #10hours",
+ "tags": "fireplace sounds,crackling fire,christmas ambience,winter cabin,snow ambience,soft wind,sleep sounds,10 hours,cozy ambience,deep sleep",
+ "beeld_prompt": "Cinematic digital painting, cozy 1800s log cabin interior at night on Christmas Eve, stone fireplace with a warm crackling fire on the left, a small simple pine tree with a few candles and dried orange slices, wooden table with one lit candle, frosted window on the right showing falling snow and dark snowy pine forest under blue moonlight, warm orange firelight and cool blue window light, calm and quiet, no people, no text, no electric lights",
+ "regen_op_raam": false,
+ "uren": 10,
+ "blok_min": 10,
+ "bliksem_per_blok": 0,
+ "geluid": {
+  "doel_lufs": -28,
+  "profiel": "../../referentie/profiel.json",
+  "profiel_bron": "ref-T9ZhIoVL5eY",
+  "gelijkmatig": true,
+  "lagen": [
+   {
+    "bestand": "~/vox-lux-geluiden/sonniss-extra/Sonniss.com - GDC 2020 - Game Audio Bundle Part3of14/Coll Anderson - Gentle Wind/EFX SD Fire in Metal Stove 03.wav",
+    "loop": true,
+    "kruis": 8,
+    "db": -2
+   },
+   {
+    "bestand": "~/vox-lux-geluiden/open-haard.mp3",
+    "loop": true,
+    "kruis": 8,
+    "db": -8
+   },
+   {
+    "bestand": [
+     "~/vox-lux-geluiden/sonniss-extra/Sonniss.com - GDC 2020 - Game Audio Bundle Part3of14/Coll Anderson - Gentle Wind/EFX SD Sheltered from the Wind 02.wav",
+     "~/vox-lux-geluiden/sonniss-extra/Sonniss.com - GDC 2020 - Game Audio Bundle Part3of14/Coll Anderson - Gentle Wind/EFX SD Wind Soft Whistling Gusts 04.wav"
+    ],
+    "korrels": true,
+    "korrel_s": [
+     8,
+     16
+    ],
+    "dichtheid": 2,
+    "seed": 15,
+    "hoog_weg": 2500,
+    "laag_weg": 40,
+    "db": -14
+   }
+  ]
+ }
+}

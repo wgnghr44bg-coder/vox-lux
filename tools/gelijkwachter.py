@@ -25,7 +25,7 @@ import numpy as np
 
 HIER = Path(__file__).resolve().parent
 BANK = HIER.parent / "kanalen" / "beeldbank"
-KANALEN = ("doodle", "blackswan", "how", "oddtowns", "sleep", "history")
+KANALEN = ("doodle", "blackswan", "how", "oddtowns", "sleep", "history", "nightsleep")  # nightsleep = Old Night Sleep (15 dec)
 # per kanaal: (scène telt als 'te gelijk' vanaf deze CLIP-gelijkenis, max. aandeel te gelijke scènes, 'kopie'-grens)
 DREMPELS = json.loads((BANK / "drempels.json").read_text(encoding="utf-8")) if (BANK / "drempels.json").exists() else {}
 STANDAARD = {"scene": 0.93, "max_aandeel": 0.20, "kopie": 0.975}
