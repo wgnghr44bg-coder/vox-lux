@@ -836,3 +836,7 @@ ValueError: empty separator)
 - 2026-12-14 23:18 sitecontrole: opgelost: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten
 - 2026-12-14 23:18 sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bewaker' kijken)
 - 2026-12-15 05:01 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
+- 2026-12-15 05:02 bewaker: keten gestart voor troje
+- 2026-12-15 05:02 routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)
+- 2026-12-15 05:07 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
+- 2026-12-15 11:02 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
