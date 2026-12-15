@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15 14:03",
+ "bijgewerkt": "2026-12-15 17:03",
  "kanalen": {
   "weken": [
    {
@@ -137,133 +137,151 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-15 12:00",
+  "bijgewerkt": "2026-12-15 15:52",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": -1.2,
+    "pct": 0.3,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": -1.2,
+    "pct": 0.7,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": -1.0,
+    "pct": -0.1,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": -3.1,
+    "pct": -0.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -1.8,
+    "pct": -0.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -2.7,
+    "pct": 1.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -0.8,
+    "pct": 0.5,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": 0.4,
+    "pct": 1.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": -4.1,
+    "pct": 1.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": 3.8,
+    "pct": 4.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": -0.8,
+    "pct": 1.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 0.1,
+    "pct": -0.6,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -2.9,
+    "pct": -0.3,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -1.3,
+    "pct": -0.1,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": -0.9,
+    "pct": -1.1,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": -1.2,
+    "pct": -1.3,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 1.0,
+    "pct": 0.3,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Nvidia",
-    "punten": 2,
+    "onderwerp": "Inflatie",
+    "punten": 4,
     "bronnen": [
      "CNBC"
     ],
     "wat": [
-     "cijfers"
+     "rente/recessie"
     ],
     "koppen": [
      {
-      "titel": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+      "titel": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
       "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
+      "link": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Recessie",
+    "punten": 4,
+    "bronnen": [
+     "MarketWatch"
+    ],
+    "wat": [
+     "rente/recessie"
+    ],
+    "koppen": [
+     {
+      "titel": "Stocks are in correction. A recession signal is close.",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories"
      }
     ],
     "groot": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 93
+  "aantal_koppen": 101
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-15 08:14",
@@ -616,179 +634,179 @@
   ]
  },
  "nl_hype": {
-  "bijgewerkt": "2026-12-15 08:20",
+  "bijgewerkt": "2026-12-15 16:05",
   "markt": [
    {
     "naam": "AEX",
-    "pct": 0.1,
+    "pct": -1.1,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "ASML",
-    "pct": 2.5,
+    "pct": -1.1,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Shell",
-    "pct": -5.0,
+    "pct": -1.3,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "ING",
-    "pct": -2.9,
+    "pct": -1.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Adyen",
-    "pct": -1.0,
+    "pct": -0.7,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Prosus",
-    "pct": 2.5,
+    "pct": -0.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Unilever",
-    "pct": 0.8,
+    "pct": -0.9,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "Ahold Delhaize",
-    "pct": 1.9,
+    "pct": -0.4,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "Heineken",
-    "pct": 0.4,
+    "pct": -0.3,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Philips",
-    "pct": 0.8,
+    "pct": -0.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "ABN AMRO",
-    "pct": -3.1,
+    "pct": -2.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "BESI",
-    "pct": 1.1,
+    "pct": -2.3,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Bitcoin",
-    "pct": -3.2,
+    "pct": -1.8,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "S&P 500",
-    "pct": -1.2,
+    "pct": -0.0,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": -1.2,
+    "pct": 0.4,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": -1.0,
+    "pct": -0.5,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": -3.1,
+    "pct": -0.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -1.8,
+    "pct": -0.5,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": -2.7,
+    "pct": 0.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": -0.8,
-    "groot": false,
-    "grens": 8
-   },
-   {
-    "naam": "Amazon",
     "pct": 0.4,
     "groot": false,
     "grens": 8
    },
    {
+    "naam": "Amazon",
+    "pct": 0.9,
+    "groot": false,
+    "grens": 8
+   },
+   {
     "naam": "Meta",
-    "pct": -4.1,
+    "pct": 1.4,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": 3.8,
+    "pct": 3.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": -0.8,
+    "pct": 1.5,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 0.1,
+    "pct": -0.5,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": -2.9,
+    "pct": -0.7,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -1.3,
+    "pct": -0.1,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Olie",
-    "pct": 0.2,
+    "pct": -0.9,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 0.9,
+    "pct": 0.7,
     "groot": false,
     "grens": 4
    }
@@ -833,71 +851,81 @@
   ],
   "kanalen_zoals_wij": [
    {
+    "id": "JYq41q1omAE",
+    "titel": "Het derde deel van operatie Whale",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 17704,
+    "uren_oud": 6,
+    "per_uur": 3110,
+    "keer_gewoon": 22.7,
+    "uitschieter": true
+   },
+   {
     "id": "v39TRhCDrcU",
     "titel": "PORTFOLIO UPDATE - MIJN PORTFOLIO IS FLINK GEDAALD!",
     "kanaal": "Geld op Geld",
-    "views": 3483,
-    "uren_oud": 11,
-    "per_uur": 304,
-    "keer_gewoon": 19.0,
+    "views": 5068,
+    "uren_oud": 19,
+    "per_uur": 264,
+    "keer_gewoon": 16.5,
     "uitschieter": true
    },
    {
     "id": "h5jCqNElvNQ",
     "titel": "AANDELEN DALEN HARD... 7 KOOPKANSEN!",
     "kanaal": "Geld op Geld",
-    "views": 9930,
-    "uren_oud": 45,
-    "per_uur": 219,
-    "keer_gewoon": 13.7,
+    "views": 10123,
+    "uren_oud": 53,
+    "per_uur": 191,
+    "keer_gewoon": 11.9,
     "uitschieter": true
    },
    {
     "id": "D2wy8gWLn4c",
     "titel": "IK GA ÉÉN VAN MIJN AANDELEN VERKOPEN... (EN 1 KOPEN!)",
     "kanaal": "Investeren doe je zo",
-    "views": 2174,
-    "uren_oud": 46,
-    "per_uur": 47,
-    "keer_gewoon": 11.8,
+    "views": 2232,
+    "uren_oud": 54,
+    "per_uur": 42,
+    "keer_gewoon": 10.5,
+    "uitschieter": true
+   },
+   {
+    "id": "RVH-rtuma4g",
+    "titel": "De spoorbrug bij Krasnojarsk is een sleutelpunt",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 1060,
+    "uren_oud": 1,
+    "per_uur": 1060,
+    "keer_gewoon": 7.7,
     "uitschieter": true
    },
    {
     "id": "VG78rLifXUM",
     "titel": "Oekraïne heeft rusland figuurlijk bij de strot",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 94134,
-    "uren_oud": 93,
-    "per_uur": 1009,
-    "keer_gewoon": 6.1,
+    "views": 94738,
+    "uren_oud": 101,
+    "per_uur": 937,
+    "keer_gewoon": 6.8,
     "uitschieter": true
    },
    {
     "id": "7HkpUD9DORw",
     "titel": "Hoe zit het met de oostwaartse NAVO uitbreiding",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 36908,
-    "uren_oud": 48,
-    "per_uur": 774,
-    "keer_gewoon": 4.7,
+    "views": 37278,
+    "uren_oud": 55,
+    "per_uur": 672,
+    "keer_gewoon": 4.9,
     "uitschieter": true
    },
    {
     "id": "BXeyZ445oj4",
     "titel": "DE BESTE BEURSDAGEN VAN HET JAAR MOETEN NOG KOMEN? (EINDEJAARSRALLY)",
     "kanaal": "Focuss Op Financiën",
-    "views": 2275,
-    "uren_oud": 19,
-    "per_uur": 118,
-    "keer_gewoon": 4.2,
-    "uitschieter": true
-   },
-   {
-    "id": "_r5OitbueuA",
-    "titel": "WAT JIJ GELUK NOEMT IS 20 JAAR DISCIPLINE",
-    "kanaal": "Focuss Op Financiën",
-    "views": 6509,
-    "uren_oud": 67,
+    "views": 2617,
+    "uren_oud": 27,
     "per_uur": 97,
     "keer_gewoon": 3.5,
     "uitschieter": true
@@ -906,69 +934,69 @@
     "id": "ggfL7xbTpnI",
     "titel": "De FED grijpt opnieuw in: wat betekent dit voor jouw aandelen? | De Beurstafel #54",
     "kanaal": "DoopieCash",
-    "views": 7099,
-    "uren_oud": 13,
-    "per_uur": 532,
-    "keer_gewoon": 3.4,
+    "views": 9862,
+    "uren_oud": 21,
+    "per_uur": 468,
+    "keer_gewoon": 3.3,
     "uitschieter": true
    },
    {
     "id": "x7M2_-AhUHA",
     "titel": "BOX 3 en CRYPTO: Wat Staat Ons ALLEMAAL te Wachten?",
     "kanaal": "DoopieCash",
-    "views": 22753,
-    "uren_oud": 45,
-    "per_uur": 502,
-    "keer_gewoon": 3.2,
+    "views": 23630,
+    "uren_oud": 53,
+    "per_uur": 445,
+    "keer_gewoon": 3.1,
     "uitschieter": true
    },
    {
     "id": "STEg4V8xR9E",
     "titel": "12 uur Live! Kerst Special DoopieCash X Spieren Voor Spieren.",
     "kanaal": "DoopieCash",
-    "views": 30193,
-    "uren_oud": 61,
-    "per_uur": 499,
-    "keer_gewoon": 3.2,
+    "views": 30314,
+    "uren_oud": 68,
+    "per_uur": 444,
+    "keer_gewoon": 3.1,
+    "uitschieter": true
+   },
+   {
+    "id": "_r5OitbueuA",
+    "titel": "WAT JIJ GELUK NOEMT IS 20 JAAR DISCIPLINE",
+    "kanaal": "Focuss Op Financiën",
+    "views": 6557,
+    "uren_oud": 75,
+    "per_uur": 87,
+    "keer_gewoon": 3.1,
     "uitschieter": true
    },
    {
     "id": "CZQwHETKYL8",
     "titel": "MEER BITCOIN GEKOCHT + RENTE NOG VERDER OMHOOG...",
     "kanaal": "Focuss Op Financiën",
-    "views": 9791,
-    "uren_oud": 115,
-    "per_uur": 85,
-    "keer_gewoon": 3.0,
-    "uitschieter": true
-   },
-   {
-    "id": "jDQjLtbt0eA",
-    "titel": "BELEGGERS HOUDEN HUN ADEM IN...",
-    "kanaal": "Focuss Op Financiën",
-    "views": 10807,
-    "uren_oud": 163,
-    "per_uur": 66,
-    "keer_gewoon": 2.4,
+    "views": 9830,
+    "uren_oud": 123,
+    "per_uur": 80,
+    "keer_gewoon": 2.9,
     "uitschieter": true
    },
    {
     "id": "tsw1R6Q0xpg",
     "titel": "Putin wordt keer op keer voorgelogen",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 51053,
-    "uren_oud": 133,
-    "per_uur": 383,
-    "keer_gewoon": 2.3,
+    "views": 51123,
+    "uren_oud": 141,
+    "per_uur": 363,
+    "keer_gewoon": 2.6,
     "uitschieter": true
    },
    {
     "id": "Bz62x3_k4Mc",
     "titel": "12 uur Live! Kerst Special DoopieCash X Spieren Voor Spieren. #2",
     "kanaal": "DoopieCash",
-    "views": 17083,
-    "uren_oud": 57,
-    "per_uur": 300,
+    "views": 17193,
+    "uren_oud": 65,
+    "per_uur": 266,
     "keer_gewoon": 1.9,
     "uitschieter": false
    },
@@ -976,9 +1004,9 @@
     "id": "Cp6j-IrjhAk",
     "titel": "6 aandelentips voor 2027 van Nico Inberg en Albert Jellema",
     "kanaal": "DeAandeelHouder TV",
-    "views": 5186,
-    "uren_oud": 12,
-    "per_uur": 420,
+    "views": 7532,
+    "uren_oud": 20,
+    "per_uur": 375,
     "keer_gewoon": 1.7,
     "uitschieter": false
    },
@@ -986,9 +1014,9 @@
     "id": "99GZYjD3ww4",
     "titel": "Ai Voorspelt Bitcoin Prijs 2027! | Kerst Special DoopieCash X Spieren Voor Spieren.",
     "kanaal": "DoopieCash",
-    "views": 17737,
-    "uren_oud": 106,
-    "per_uur": 167,
+    "views": 17755,
+    "uren_oud": 114,
+    "per_uur": 156,
     "keer_gewoon": 1.1,
     "uitschieter": false
    },
@@ -996,9 +1024,9 @@
     "id": "CjNE0KlnvbI",
     "titel": "Is Dit De Bodem Voor Aandelen? | Kerst Special DoopieCash X Spieren Voor Spieren.",
     "kanaal": "DoopieCash",
-    "views": 12938,
-    "uren_oud": 83,
-    "per_uur": 156,
+    "views": 12978,
+    "uren_oud": 91,
+    "per_uur": 143,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -1006,9 +1034,9 @@
     "id": "8jOA2Llwn0o",
     "titel": "3 beleggingstips voor 2027 | Week van de Tips: Nico Inberg",
     "kanaal": "DeAandeelHouder TV",
-    "views": 9873,
-    "uren_oud": 39,
-    "per_uur": 251,
+    "views": 10236,
+    "uren_oud": 47,
+    "per_uur": 217,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -1016,27 +1044,228 @@
     "id": "L-QKzW5gQmw",
     "titel": "Vier prachtige energieaandelen tips voor 2027",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 3612,
-    "uren_oud": 22,
-    "per_uur": 166,
+    "views": 4037,
+    "uren_oud": 30,
+    "per_uur": 137,
     "keer_gewoon": 1.0,
-    "uitschieter": false
-   },
-   {
-    "id": "eoH8sehGaOw",
-    "titel": "Kerst Special: DoopieCash Platinum! DoopieCash X Spieren Voor Spieren!",
-    "kanaal": "DoopieCash",
-    "views": 17691,
-    "uren_oud": 131,
-    "per_uur": 135,
-    "keer_gewoon": 0.9,
     "uitschieter": false
    }
   ],
   "groot": [],
-  "aantal_koppen": 48,
-  "youtube": [],
-  "top_videos": []
+  "aantal_koppen": 55,
+  "youtube": [
+   {
+    "onderwerp": "zelfs",
+    "views_per_uur": 2005,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Let op: Er gebeurt iets op de Huizenmarkt wat we zelfs in 2008 niet zagen... (Madelon Vos, 102,689 views)",
+     "Taserbedrijf Axon versloeg zelfs Nvidia (DeAandeelHouder TV, 1,015 views)"
+    ]
+   },
+   {
+    "onderwerp": "china",
+    "views_per_uur": 1195,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "'Willen vijanden afschrikken' - China toont zijn krijgsmacht op militaire beurs (Het Nieuws Dossier, 35,947 views)",
+     "ASML en China: Amerika wil de stekker eruit — €9 miljard op het spel (EuroStrategy Lab, 11 views)"
+    ]
+   },
+   {
+    "onderwerp": "tips",
+    "views_per_uur": 354,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "3 beleggingstips voor 2027 | Week van de Tips: Nico Inberg (DeAandeelHouder TV, 10,236 views)",
+     "Vier prachtige energieaandelen tips voor 2027 (Tom Lassing - Beursbox, 4,037 views)"
+    ]
+   },
+   {
+    "onderwerp": "risico",
+    "views_per_uur": 246,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "'Oracle vormt grootste risico binnen AI-gekte' | Beurs in Zicht (BNR Beurs, 12,790 views)",
+     "Rendement vs. Risico (Thomas Guenter, 203 views)"
+    ]
+   },
+   {
+    "onderwerp": "goud",
+    "views_per_uur": 145,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Is Goud Nog Steeds een Goede Belegging? Bart Brands over Fysiek Goud, Goud-ETF's & Inflatie (Thomas Guenter, 563 views)",
+     "Analyse goud royalty aandeel voor Freestoxx (Tom Lassing - Beursbox, 2,478 views)",
+     "Goud wordt dé belegging van 2027 (DeAandeelHouder TV, 730 views)"
+    ]
+   },
+   {
+    "onderwerp": "belegging",
+    "views_per_uur": 96,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Is Goud Nog Steeds een Goede Belegging? Bart Brands over Fysiek Goud, Goud-ETF's & Inflatie (Thomas Guenter, 563 views)",
+     "Goud wordt dé belegging van 2027 (DeAandeelHouder TV, 730 views)"
+    ]
+   },
+   {
+    "onderwerp": "asml",
+    "views_per_uur": 73,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "de ASML valstrik is gaande (Benjamin | Crypto Universiteit, 1,978 views)",
+     "ASML en China: Amerika wil de stekker eruit — €9 miljard op het spel (EuroStrategy Lab, 11 views)"
+    ]
+   },
+   {
+    "onderwerp": "kost",
+    "views_per_uur": 31,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Oud bericht kost Nvidia even 225 miljard (DeAandeelHouder TV, 1,569 views)",
+     "Belgische Rente Boven 4 PROCENT: Wat Kost Dat JOU? | #Belgie #Rente #Nieuws (WatRaaktOns, 53 views)"
+    ]
+   }
+  ],
+  "top_videos": [
+   {
+    "id": "6hpsLjRoPPk",
+    "titel": "Let op: Er gebeurt iets op de Huizenmarkt wat we zelfs in 2008 niet zagen...",
+    "kanaal": "Madelon Vos",
+    "views": 102689,
+    "per_uur": 1971,
+    "uren_oud": 52
+   },
+   {
+    "id": "AKpHRt5JFy8",
+    "titel": "'Willen vijanden afschrikken' - China toont zijn krijgsmacht op militaire beurs",
+    "kanaal": "Het Nieuws Dossier",
+    "views": 35947,
+    "per_uur": 1195,
+    "uren_oud": 30
+   },
+   {
+    "id": "ggfL7xbTpnI",
+    "titel": "De FED grijpt opnieuw in: wat betekent dit voor jouw aandelen? | De Beurstafel #54",
+    "kanaal": "DoopieCash - Traden & Investeren",
+    "views": 9862,
+    "per_uur": 468,
+    "uren_oud": 21
+   },
+   {
+    "id": "Cp6j-IrjhAk",
+    "titel": "6 aandelentips voor 2027 van Nico Inberg en Albert Jellema",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 7537,
+    "per_uur": 375,
+    "uren_oud": 20
+   },
+   {
+    "id": "v39TRhCDrcU",
+    "titel": "PORTFOLIO UPDATE - MIJN PORTFOLIO IS FLINK GEDAALD!",
+    "kanaal": "Geld op Geld",
+    "views": 5056,
+    "per_uur": 263,
+    "uren_oud": 19
+   },
+   {
+    "id": "3jyl7W3NVnA",
+    "titel": "'Oracle vormt grootste risico binnen AI-gekte' | Beurs in Zicht",
+    "kanaal": "BNR Beurs",
+    "views": 12790,
+    "per_uur": 242,
+    "uren_oud": 53
+   },
+   {
+    "id": "6MAX1hF2U_k",
+    "titel": "Onrust op de beurs: deze aandelen houden wij in de gaten!",
+    "kanaal": "StockWatch",
+    "views": 6427,
+    "per_uur": 238,
+    "uren_oud": 27
+   },
+   {
+    "id": "8jOA2Llwn0o",
+    "titel": "3 beleggingstips voor 2027 | Week van de Tips: Nico Inberg",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 10236,
+    "per_uur": 217,
+    "uren_oud": 47
+   },
+   {
+    "id": "h5jCqNElvNQ",
+    "titel": "AANDELEN DALEN HARD... 7 KOOPKANSEN!",
+    "kanaal": "Geld op Geld",
+    "views": 10123,
+    "per_uur": 191,
+    "uren_oud": 53
+   },
+   {
+    "id": "FgaghiZHOCw",
+    "titel": "Constance Scholten: Hoe beleggen de ALLERRIJKSTEN hun vermogen?",
+    "kanaal": "GoldRepublic",
+    "views": 7365,
+    "per_uur": 159,
+    "uren_oud": 46
+   },
+   {
+    "id": "f2CvT4i1cOc",
+    "titel": "BP gaat van het gas af: offshore-activiteiten verkocht | BNR Beurs",
+    "kanaal": "BNR Beurs",
+    "views": 1329,
+    "per_uur": 148,
+    "uren_oud": 9
+   },
+   {
+    "id": "L-QKzW5gQmw",
+    "titel": "Vier prachtige energieaandelen tips voor 2027",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 4037,
+    "per_uur": 137,
+    "uren_oud": 29
+   },
+   {
+    "id": "_2YcSqmYsR4",
+    "titel": "Vermogens Expert Legt Uit: De Slimste Manier Om In 2027 Te Beginnen Met Beleggen",
+    "kanaal": "Tjerk Moraal CFP®",
+    "views": 2528,
+    "per_uur": 105,
+    "uren_oud": 24
+   },
+   {
+    "id": "-R35Z66mg-g",
+    "titel": "de ASML valstrik is gaande",
+    "kanaal": "Benjamin | Crypto Universiteit",
+    "views": 1978,
+    "per_uur": 73,
+    "uren_oud": 27
+   },
+   {
+    "id": "pdGy4bKBBoE",
+    "titel": "De Markt: economische actualiteit van 7 tot 11 december",
+    "kanaal": "VRT NWS",
+    "views": 4662,
+    "per_uur": 71,
+    "uren_oud": 65
+   }
+  ]
  },
  "werkplanning": {
   "nu": [
@@ -1298,22 +1527,22 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "216 GB vrij"
+   "tekst": "194 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
-   "ok": true,
-   "tekst": "laatste keer goed (2026-11-10 09:00)"
+   "ok": false,
+   "tekst": "niet gevonden"
   },
   {
    "naam": "Taak 'scriptgenerator'",
-   "ok": true,
-   "tekst": "laatste keer goed (2026-11-09 06:00)"
+   "ok": false,
+   "tekst": "niet gevonden"
   },
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-15 14:03)"
+   "tekst": "draait nu (2026-12-15 17:03)"
   },
   {
    "naam": "Git",
@@ -1333,7 +1562,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 13:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "draait niet meer (laatste ronde 2026-12-15 15:18)"
   }
  ],
  "automatisering": false,
@@ -1350,8 +1579,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-15 14:03",
-   "volgende": "2026-12-15 14:33"
+   "laatst": "2026-12-15 17:03",
+   "volgende": "2026-12-15 17:33"
   },
   "hype": {
    "aan": true,
@@ -1360,18 +1589,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-15 13:10",
-   "volgende": "2026-12-15 14:10"
+   "laatst": "2026-12-15 16:10",
+   "volgende": "2026-12-15 17:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-15 13:48",
-   "volgende": "2026-12-15 14:18"
+   "laatst": "2026-12-15 16:48",
+   "volgende": "2026-12-15 17:18"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-15 13:25",
-   "volgende": "2026-12-15 15:25"
+   "laatst": "2026-12-15 15:25",
+   "volgende": "2026-12-15 17:25"
   }
  },
  "kanaal": {
@@ -1405,7 +1634,7 @@
     "duur": "2:00:46",
     "privacy": "public",
     "publiceer": "2026-12-13T20:00:11Z",
-    "views": 75,
+    "views": 76,
     "verwerkt": "processed"
    },
    {
@@ -1414,7 +1643,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 232,
+    "views": 233,
     "verwerkt": "processed"
    },
    {
@@ -1671,9 +1900,9 @@
    "totaal": 15,
    "procent": 7
   },
-  "fouten": 3,
+  "fouten": 5,
   "zelfcontrole": {
-   "goed": 10,
+   "goed": 8,
    "totaal": 12
   }
  },
@@ -1701,8 +1930,8 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 834,
+  "bezig_procent": 10,
+  "geheugen_mb": 871,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -1742,7 +1971,7 @@
    "ok": true
   }
  ],
- "gpu_slot": false,
+ "gpu_slot": true,
  "week": [
   {
    "datum": "2026-12-15",
@@ -1881,13 +2110,23 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-15 14:03",
+   "tijd": "2026-12-15 17:03",
+   "tekst": "Zelfcontrole: Taak 'routine': niet gevonden",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-15 17:03",
+   "tekst": "Zelfcontrole: Taak 'scriptgenerator': niet gevonden",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-15 17:03",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-15 14:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 13:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-15 17:03",
+   "tekst": "Zelfcontrole: Sitecontrole: draait niet meer (laatste ronde 2026-12-15 15:18)",
    "fout": true
   }
  ],
@@ -3802,7 +4041,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-15 13:25",
+  "bijgewerkt": "2026-12-15 15:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -3968,15 +4207,15 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-15 14:04",
+  "bijgewerkt": "2026-12-15 17:09",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3926128,
-    "week": 110309647,
+    "5uur": 9666650,
+    "week": 117173538,
     "per_dag": {
      "Mon 14-12": 33625899,
-     "Tue 15-12": 5043586,
+     "Tue 15-12": 11907477,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
@@ -3986,27 +4225,27 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23544,
+    "stap_kost": 24114,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1442711,
-    "week": 31878013,
+    "5uur": 5233804,
+    "week": 35532723,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
-     "Tue 15-12": 2088225,
+     "Tue 15-12": 6667295,
      "Wed 09-12": 6026457,
-     "Tue 08-12": 5557584
+     "Tue 08-12": 4633224
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 20843,
+    "stap_kost": 24339,
     "naam": "oud",
     "week_reset": ""
    }
