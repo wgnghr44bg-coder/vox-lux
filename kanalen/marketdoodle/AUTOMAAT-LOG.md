@@ -190,3 +190,9 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 - Lessen toegepast: regel + gevolg in zin 1 (Studio), rustige doorlopende lijn (les 7 dec), ballon met echte taal + taalnaam (kijkerstest). Experiment deze week (game/telefoon) niet: onderwerp lag al vast in het dagplan (inhaal van 11 dec).
 - Nieuwe controle-les: ballonnen/teksten altijd binnen de veilige rand van de camerazoom (RAND in maak_short.py), niet alleen binnen het hele beeld.
 - Register: youtube + tiktok bijgewerkt; gelijkwachter bewaard (short-talen).
+
+## 2026-12-15 (automaat-2, account NIEUW)
+- Claim: DOEN (account nieuw, 5 uur 7%, week 75%).
+- Dinsdag = geen Doodle-short (focusregel 8 dec: alleen ma/wo/vr; dagplan: "niets"). Niets gemaakt of geüpload.
+- Controle achteraf: PuMd9XijcEs openbaar op Market Doodle, 1.115 weergaven. API gaf containsSyntheticMedia niet terug; opnieuw gezet via videos.update (200, alle statusvelden mee), maar het veld komt nog steeds niet terug in de API. Studio-ronde: AI-label in Studio nakijken.
+- Volgende: wo 16 dec 16:30 short.
