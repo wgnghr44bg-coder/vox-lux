@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15 01:03",
+ "bijgewerkt": "2026-12-15 01:33",
  "kanalen": {
   "weken": [
    {
@@ -1795,7 +1795,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "220 GB vrij"
+   "tekst": "221 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1810,7 +1810,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-15 01:03)"
+   "tekst": "draait nu (2026-12-15 01:33)"
   },
   {
    "naam": "Git",
@@ -1830,7 +1830,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 00:48: alles klopt"
+   "tekst": "laatste ronde 01:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1847,8 +1847,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-15 01:03",
-   "volgende": "2026-12-15 01:33"
+   "laatst": "2026-12-15 01:33",
+   "volgende": "2026-12-15 02:03"
   },
   "hype": {
    "aan": true,
@@ -1857,18 +1857,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-15 00:10",
-   "volgende": "2026-12-15 01:10"
+   "laatst": "2026-12-15 01:10",
+   "volgende": "2026-12-15 02:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-15 00:48",
-   "volgende": "2026-12-15 01:18"
+   "laatst": "2026-12-15 01:18",
+   "volgende": "2026-12-15 01:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-14 23:25",
-   "volgende": "2026-12-15 01:25"
+   "laatst": "2026-12-15 01:25",
+   "volgende": "2026-12-15 03:25"
   }
  },
  "kanaal": {
@@ -2196,7 +2196,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beelden en geluid samenvoegen",
+   "beweging en hoofdstuktitels",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2211,7 +2211,7 @@
    "stap": 4
   },
   {
-   "naam": "beelden en geluid samenvoegen",
+   "naam": "beweging en hoofdstuktitels",
    "stap": 4
   },
   {
@@ -2394,7 +2394,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-15 01:03",
+   "tijd": "2026-12-15 01:33",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4320,7 +4320,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-14 23:25",
+  "bijgewerkt": "2026-12-15 01:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4483,14 +4483,14 @@
     "bekeken": "2026-12-14"
    }
   ],
-  "model": "overgeslagen: kaart bezet"
+  "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-15 01:04",
+  "bijgewerkt": "2026-12-15 01:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 10258087,
+    "5uur": 10149747,
     "week": 109533657,
     "per_dag": {
      "Mon 14-12": 33625899,
@@ -4509,7 +4509,7 @@
    },
    {
     "account": "oud",
-    "5uur": 1132435,
+    "5uur": 978175,
     "week": 40681012,
     "per_dag": {
      "Mon 14-12": 5759904,
