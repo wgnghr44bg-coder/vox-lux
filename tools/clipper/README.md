@@ -4,7 +4,7 @@ Link plakken → checkt of clippen mag → zoekt de beste stukken → maakt staa
 
 ## 0. Webpagina (telefoon)
 
-- **Telefoon** (Tailscale aan): http://100.107.159.114:8765
+- **Telefoon** (Tailscale aan): http://<tailscale-ip>:8765 (het adres: `tailscale ip -4` op de pc)
 - **Pc:** http://localhost:8765
 
 Werkwijze:
