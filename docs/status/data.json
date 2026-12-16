@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 05:03",
+ "bijgewerkt": "2026-12-16 05:33",
  "kanalen": {
   "weken": [
    {
@@ -1889,7 +1889,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 05:03)"
+   "tekst": "draait nu (2026-12-16 05:33)"
   },
   {
    "naam": "Git",
@@ -1909,7 +1909,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 04:48: alles klopt"
+   "tekst": "laatste ronde 05:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1926,8 +1926,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 05:03",
-   "volgende": "2026-12-16 05:33"
+   "laatst": "2026-12-16 05:33",
+   "volgende": "2026-12-16 06:03"
   },
   "hype": {
    "aan": true,
@@ -1936,18 +1936,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-16 04:10",
-   "volgende": "2026-12-16 05:10"
+   "laatst": "2026-12-16 05:10",
+   "volgende": "2026-12-16 06:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 04:48",
-   "volgende": "2026-12-16 05:18"
+   "laatst": "2026-12-16 05:18",
+   "volgende": "2026-12-16 05:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-16 03:25",
-   "volgende": "2026-12-16 05:25"
+   "laatst": "2026-12-16 05:25",
+   "volgende": "2026-12-16 07:25"
   }
  },
  "kanaal": {
@@ -1981,7 +1981,7 @@
     "duur": "2:00:46",
     "privacy": "public",
     "publiceer": "2026-12-13T20:00:11Z",
-    "views": 83,
+    "views": 87,
     "verwerkt": "processed"
    },
    {
@@ -2473,7 +2473,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-16 05:03",
+   "tijd": "2026-12-16 05:33",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4389,7 +4389,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-16 03:35",
+  "bijgewerkt": "2026-12-16 05:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4552,10 +4552,10 @@
     "bekeken": "2026-12-16"
    }
   ],
-  "model": "gebruikt"
+  "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 05:04",
+  "bijgewerkt": "2026-12-16 05:34",
   "accounts": [
    {
     "account": "hoofd",
@@ -4578,7 +4578,7 @@
    },
    {
     "account": "oud",
-    "5uur": 1349222,
+    "5uur": 1277442,
     "week": 44303591,
     "per_dag": {
      "Mon 14-12": 5759904,
