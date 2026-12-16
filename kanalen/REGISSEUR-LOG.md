@@ -159,3 +159,13 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 - **History Was Rough:** short 20:00 Middeleeuwen (automaat kiest) + render lange video wo 16 dec.
 - **Market Doodle / Sleep / Money Is Sneaky:** niets vandaag (ritme). Sleep do 17 Troje.
 - **Controles:** YouTube Data API weer 429 (quota), hype_nu.py ook 429 -> HYPE-NU.md nog van 10 dec. Upload-controles en zwakke-video-check opnieuw niet gedaan; volgende run (quota vernieuwt rond 09:00 NL). Verbruik: nieuw 5 u 3%, week 74% (reset za 19 dec 11:00); oud niet gemeten sinds 11 dec (vernieuwd 13 dec).
+
+## 2026-12-16 (wo, account oud, terminal)
+- **Market Doodle:** short 16:30 "What If You Could Save and Load Your Life?" (Studio-lijst 14 dec + game-What Ifs in HYPE-NU A). Every Language PuMd9XijcEs 1.296 in 39 u.
+- **Money Is Sneaky:** short 19:00 melk achterin de winkel + render/upload lange supermarktvideo voor do 17:00. Costco-short 200 in 33 u.
+- **History Was Rough:** lang 18:00 Middeleeuwen ibDAIngMBrM ingepland (API goed). Lionheart-short 2 views in 12 u (kanaal 2 dagen oud).
+- **Old Night Sleep:** eerste video 54EK3mYC4kc 20:00 ingepland (kanaal-id goed).
+- **Odd Little Towns:** niets; console-short 15 dec mislukt -> do 17 dec inhaal "nobody ever feels pain, except me".
+- **Sleep Archives:** niets; Troje (do) en kerst-loopgraven (zo) staan nog NIET op YouTube. Hersteld: qc_video gaf valse tekst-overlap (Troje 3x afgekeurd), kerst-loopgraven 89 beelden vs 88 cues (oud beeld 005 eruit, hernummerd).
+- **Ask Studio:** geen Chrome hier -> overgedragen aan account nieuw (ask-studio). Ook Scott A/B-test daar.
+- **Controles (API, 6 kanalen):** alle uploads van 13-16 dec op het goede kanaal, titels zonder #, beschrijving met hashtags, geen dubbele. AI-label niet leesbaar (bekend). Zee v1 privé = bewust.
