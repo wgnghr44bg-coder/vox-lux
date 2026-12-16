@@ -852,3 +852,7 @@ ValueError: empty separator)
 - 2026-12-16 01:02 routine-lokaal: kerst-loopgraven-1914: 3 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 009, 024, 044
 - 2026-12-16 01:18 sitecontrole: opgelost: de keten maakt nog troje, maar dat staat niet bij 'daarna' op de site
 - 2026-12-16 01:19 routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
+- 2026-12-16 01:20 bewaker: keten gestart voor troje
+- 2026-12-16 01:20 routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)
+- 2026-12-16 01:26 routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)
+- 2026-12-16 07:22 routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
