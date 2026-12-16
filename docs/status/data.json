@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 09:33",
+ "bijgewerkt": "2026-12-16 10:03",
  "kanalen": {
   "weken": [
    {
@@ -1972,7 +1972,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "170 GB vrij"
+   "tekst": "171 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1987,7 +1987,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 09:33)"
+   "tekst": "draait nu (2026-12-16 10:03)"
   },
   {
    "naam": "Git",
@@ -2006,8 +2006,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": true,
-   "tekst": "laatste ronde 09:18: alles klopt"
+   "ok": false,
+   "tekst": "laatste ronde 09:48: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2024,8 +2024,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 09:33",
-   "volgende": "2026-12-16 10:03"
+   "laatst": "2026-12-16 10:03",
+   "volgende": "2026-12-16 10:33"
   },
   "hype": {
    "aan": true,
@@ -2039,8 +2039,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 09:18",
-   "volgende": "2026-12-16 09:48"
+   "laatst": "2026-12-16 09:48",
+   "volgende": "2026-12-16 10:18"
   },
   "titels": {
    "aan": true,
@@ -2088,7 +2088,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 235,
+    "views": 234,
     "verwerkt": "processed"
    },
    {
@@ -2342,12 +2342,12 @@
   "geplande": 1,
   "runs": {
    "goed": 0,
-   "totaal": 14,
+   "totaal": 15,
    "procent": 0
   },
-  "fouten": 1,
+  "fouten": 3,
   "zelfcontrole": {
-   "goed": 11,
+   "goed": 10,
    "totaal": 12
   }
  },
@@ -2373,7 +2373,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beelden en geluid samenvoegen",
+   "beweging en hoofdstuktitels",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2388,7 +2388,7 @@
    "stap": 4
   },
   {
-   "naam": "beelden en geluid samenvoegen",
+   "naam": "beweging en hoofdstuktitels",
    "stap": 4
   },
   {
@@ -2485,12 +2485,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-16 00:52",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: 7 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 012, 019, 042, 044, 055, 062, 070",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-16 00:53",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 3 beelden lijken op een ander beeld (009, 024, 044), nieuwe maken",
    "fout": false,
@@ -2567,12 +2561,29 @@
    "tekst": "regisseur (acc. oud): **kerst-loopgraven-1914** stopte door \"88 cues maar 89 beelden\": beeld 005 (last-candles) hoorde bij een oudere scriptversie. 005 naar afgekeurd/, 006-089 hernummerd naar 005-088",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 09:48",
+   "tekst": "sitecontrole: NIET GOED: troje moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-16, routine-lokaal))",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-16 09:33",
+   "tijd": "2026-12-16 09:48",
+   "tekst": "sitecontrole: NIET GOED: troje moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-16, routine-lokaal))",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 10:03",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-16 10:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 09:48: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4653,12 +4664,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 09:35",
+  "bijgewerkt": "2026-12-16 10:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2383174,
-    "week": 125178551,
+    "5uur": 2504715,
+    "week": 121757370,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
@@ -4666,19 +4677,19 @@
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
-     "Wed 16-12": 2383174,
-     "Wed 09-12": 9934758
+     "Wed 16-12": 2504715,
+     "Wed 09-12": 6392036
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23267,
+    "stap_kost": 23346,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 3837442,
-    "week": 48117947,
+    "5uur": 4076350,
+    "week": 48261543,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
@@ -4686,12 +4697,12 @@
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Wed 09-12": 6026457,
-     "Wed 16-12": 5163578
+     "Wed 09-12": 5908059,
+     "Wed 16-12": 5425572
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25413,
+    "stap_kost": 25479,
     "naam": "oud",
     "week_reset": ""
    }
