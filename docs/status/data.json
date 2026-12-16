@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 13:03",
+ "bijgewerkt": "2026-12-16 13:33",
  "kanalen": {
   "weken": [
    {
@@ -35,11 +35,28 @@
      },
      {
       "datum": "2026-12-16",
-      "items": []
+      "items": [
+       {
+        "kanaal": "BlackswanVault",
+        "datum": "2026-12-16",
+        "tijd": "19:00",
+        "titel": "Why Is Milk Always at the Back of the Store?",
+        "stand": "gepland",
+        "youtube": "LlMQP5Jf7pc"
+       }
+      ]
      },
      {
       "datum": "2026-12-17",
       "items": [
+       {
+        "kanaal": "BlackswanVault",
+        "datum": "2026-12-17",
+        "tijd": "17:00",
+        "titel": "The Sneaky Ways Supermarkets Take Your Money",
+        "stand": "gepland",
+        "youtube": "E9iuNNukXUg"
+       },
        {
         "kanaal": "Sleep Archives",
         "datum": "2026-12-17",
@@ -1972,7 +1989,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "172 GB vrij"
+   "tekst": "169 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1987,7 +2004,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 13:03)"
+   "tekst": "draait nu (2026-12-16 13:33)"
   },
   {
    "naam": "Git",
@@ -2007,7 +2024,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 12:48: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 13:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2024,8 +2041,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 13:03",
-   "volgende": "2026-12-16 13:33"
+   "laatst": "2026-12-16 13:33",
+   "volgende": "2026-12-16 14:03"
   },
   "hype": {
    "aan": true,
@@ -2034,18 +2051,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-16 12:10",
-   "volgende": "2026-12-16 13:10"
+   "laatst": "2026-12-16 13:10",
+   "volgende": "2026-12-16 14:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 12:48",
-   "volgende": "2026-12-16 13:18"
+   "laatst": "2026-12-16 13:18",
+   "volgende": "2026-12-16 13:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-16 11:25",
-   "volgende": "2026-12-16 13:25"
+   "laatst": "2026-12-16 13:25",
+   "volgende": "2026-12-16 15:25"
   }
  },
  "kanaal": {
@@ -2398,7 +2415,7 @@
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 566,
+  "geheugen_mb": 562,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2577,13 +2594,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-16 13:03",
+   "tijd": "2026-12-16 13:33",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-16 13:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 12:48: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-16 13:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 13:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4498,7 +4515,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-16 11:25",
+  "bijgewerkt": "2026-12-16 13:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4664,17 +4681,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 13:07",
+  "bijgewerkt": "2026-12-16 13:36",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2179234,
-    "week": 118579697,
+    "5uur": 1740162,
+    "week": 118683438,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
-     "Wed 16-12": 3355294,
+     "Wed 16-12": 3459035,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
@@ -4682,14 +4699,14 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23414,
+    "stap_kost": 23172,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 7087734,
-    "week": 51808689,
+    "5uur": 6511402,
+    "week": 52525280,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
@@ -4698,11 +4715,11 @@
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
      "Wed 09-12": 4201744,
-     "Wed 16-12": 10679032
+     "Wed 16-12": 11395623
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26272,
+    "stap_kost": 26394,
     "naam": "oud",
     "week_reset": ""
    }
