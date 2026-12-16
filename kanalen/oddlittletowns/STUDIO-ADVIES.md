@@ -156,3 +156,8 @@ Let op: er bestaat al een klein kanaal "The Block Towns" ("In This World, EVERYT
 
 ## TikTok-lessen
 (nog leeg: de maandag-Studio-ronde vult dit uit de TikTok Studio-cijfers)
+
+## Ask Studio 16 dec 2026 (verbruik-wachter acc. nieuw, overgenomen van oud)
+- Short do 17 dec 20:00 (pijn): regel is duidelijk, maar het GEVOLG mist ("this morning that person is me" = alleen opzet). Betere eerste zin: "In this town, nobody feels pain because it all transfers to one person, and the second I woke up, I felt a thousand injuries hit me at once." Titels: "In this town, nobody feels pain… except me" (1 'except me' deze week, mag) / "I have to feel an entire town's pain today" / "Why nobody in this town ever feels pain".
+- Lange za 19 dec 18:00: regel **"In this town, every lie erases you from someone's memory"** (elke leugen = geheugengat, alibi of verraad; verteller moet uitzoeken wie liegt voordat niemand hem nog kent = vanzelf elke 30-60 s een wending). Titels: "In this town, every lie erases your name" / "Don't Lie in This Town, or You'll Vanish" / "One Lie Here, and Nobody Remembers Your Name".
+- Niche: geen 2x-uitschieters in 48 u; afgelopen 7 dagen 25 uitschieters, vooral high-concept "What If"-verhalen.
