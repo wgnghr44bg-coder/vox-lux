@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 08:33",
+ "bijgewerkt": "2026-12-16 09:03",
  "kanalen": {
   "weken": [
    {
@@ -1987,7 +1987,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 08:33)"
+   "tekst": "draait nu (2026-12-16 09:03)"
   },
   {
    "naam": "Git",
@@ -2007,7 +2007,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 08:18: alles klopt"
+   "tekst": "laatste ronde 08:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2024,8 +2024,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 08:33",
-   "volgende": "2026-12-16 09:03"
+   "laatst": "2026-12-16 09:03",
+   "volgende": "2026-12-16 09:33"
   },
   "hype": {
    "aan": true,
@@ -2039,8 +2039,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 08:18",
-   "volgende": "2026-12-16 08:48"
+   "laatst": "2026-12-16 08:48",
+   "volgende": "2026-12-16 09:18"
   },
   "titels": {
    "aan": true,
@@ -2398,7 +2398,7 @@
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 859,
+  "geheugen_mb": 843,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2571,7 +2571,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-16 08:33",
+   "tijd": "2026-12-16 09:03",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4653,12 +4653,12 @@
   "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 08:36",
+  "bijgewerkt": "2026-12-16 09:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1718873,
-    "week": 124514250,
+    "5uur": 1999652,
+    "week": 124795029,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
@@ -4666,19 +4666,19 @@
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
-     "Wed 09-12": 9934758,
-     "Wed 16-12": 1718873
+     "Wed 16-12": 1999652,
+     "Wed 09-12": 9934758
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23119,
+    "stap_kost": 23163,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 4150780,
-    "week": 47783935,
+    "5uur": 4375843,
+    "week": 48008998,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
@@ -4687,11 +4687,11 @@
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
      "Wed 09-12": 6026457,
-     "Wed 16-12": 4829566
+     "Wed 16-12": 5054629
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25255,
+    "stap_kost": 25363,
     "naam": "oud",
     "week_reset": ""
    }
