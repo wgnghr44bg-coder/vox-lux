@@ -844,3 +844,11 @@ ValueError: empty separator)
 - 2026-12-15 23:18 routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 5 beelden lijken op een ander beeld (009, 024, 042, 044, 050), nieuwe maken
 - 2026-12-15 23:30 routine-lokaal: kerst-loopgraven-1914: 5 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 009, 024, 042, 044
 - 2026-12-15 23:52 routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
+- 2026-12-15 23:52 bewaker: keten gestart voor kerst-loopgraven-1914
+- 2026-12-15 23:52 routine-lokaal: kerst-loopgraven-1914: opnieuw maken voor 2026-12-20 21:00 (eigen stem, nieuwe toon)
+- 2026-12-16 00:48 sitecontrole: NIET GOED: de keten maakt nog troje, maar dat staat niet bij 'daarna' op de site
+- 2026-12-16 00:52 routine-lokaal: kerst-loopgraven-1914: 7 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 012, 019, 042, 044, 055, 062, 070
+- 2026-12-16 00:53 routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 3 beelden lijken op een ander beeld (009, 024, 044), nieuwe maken
+- 2026-12-16 01:02 routine-lokaal: kerst-loopgraven-1914: 3 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 009, 024, 044
+- 2026-12-16 01:18 sitecontrole: opgelost: de keten maakt nog troje, maar dat staat niet bij 'daarna' op de site
+- 2026-12-16 01:19 routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
