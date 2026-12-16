@@ -1,0 +1,3 @@
+# Bronnen short melk achterin (wo 16 dec 2026)
+- 92% van de Amerikaanse huishoudens koopt melk; trips met melk gemiddeld $88,79 vs $46,23 zonder: Circana Panel, Total US All Outlets, L52 WE 17 mei 2026, geciteerd in Grocery Dive (14 sep 2026) en Retail Dive (21 sep 2026), MilkPEP-sponsored. https://www.grocerydive.com/spons/dairy-milk-from-back-of-store-to-growth-driver/829465/ https://www.retaildive.com/spons/dairy-milks-demand-remains-strong-across-retail/829470/
+- Praktische reden (vrachtwagens lossen achter, grote koelcel achter) + verkoopreden ('building a basket', retail-consultants): NPR Planet Money 2014 (https://www.npr.org/transcripts/337034378), Mashed, Tasting Table, FEE. Correlatie eerlijk benoemd in het script (deels gewoon de grote weekboodschap).
