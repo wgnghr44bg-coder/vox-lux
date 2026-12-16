@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 10:33",
+ "bijgewerkt": "2026-12-16 11:03",
  "kanalen": {
   "weken": [
    {
@@ -1972,7 +1972,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "171 GB vrij"
+   "tekst": "170 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1987,12 +1987,12 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 10:33)"
+   "tekst": "draait nu (2026-12-16 11:03)"
   },
   {
    "naam": "Git",
-   "ok": false,
-   "tekst": "1 commit(s) nog niet gepusht"
+   "ok": true,
+   "tekst": "alles gepusht"
   },
   {
    "naam": "Video 2026-12-17 (troje)",
@@ -2007,7 +2007,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 10:18: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 10:48: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2024,8 +2024,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 10:33",
-   "volgende": "2026-12-16 11:03"
+   "laatst": "2026-12-16 11:03",
+   "volgende": "2026-12-16 11:33"
   },
   "hype": {
    "aan": true,
@@ -2039,8 +2039,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 10:18",
-   "volgende": "2026-12-16 10:48"
+   "laatst": "2026-12-16 10:48",
+   "volgende": "2026-12-16 11:18"
   },
   "titels": {
    "aan": true,
@@ -2079,7 +2079,7 @@
     "duur": "2:00:46",
     "privacy": "public",
     "publiceer": "2026-12-13T20:00:11Z",
-    "views": 91,
+    "views": 93,
     "verwerkt": "processed"
    },
    {
@@ -2088,7 +2088,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 234,
+    "views": 235,
     "verwerkt": "processed"
    },
    {
@@ -2345,9 +2345,9 @@
    "totaal": 15,
    "procent": 0
   },
-  "fouten": 4,
+  "fouten": 3,
   "zelfcontrole": {
-   "goed": 9,
+   "goed": 10,
    "totaal": 12
   }
  },
@@ -2577,18 +2577,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-16 10:33",
-   "tekst": "Zelfcontrole: Git: 1 commit(s) nog niet gepusht",
-   "fout": true
-  },
-  {
-   "tijd": "2026-12-16 10:33",
+   "tijd": "2026-12-16 11:03",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-16 10:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 10:18: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-16 11:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 10:48: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4669,12 +4664,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 10:34",
+  "bijgewerkt": "2026-12-16 11:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2631125,
-    "week": 121060466,
+    "5uur": 2753687,
+    "week": 120175343,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
@@ -4682,19 +4677,19 @@
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
-     "Wed 16-12": 2631125,
-     "Wed 09-12": 5568723
+     "Wed 16-12": 2753687,
+     "Wed 09-12": 4561037
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23348,
+    "stap_kost": 23381,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 4367648,
-    "week": 48446373,
+    "5uur": 4585422,
+    "week": 48480261,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
@@ -4702,12 +4697,12 @@
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Wed 09-12": 5801591,
-     "Wed 16-12": 5716870
+     "Wed 09-12": 5617705,
+     "Wed 16-12": 5934644
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25245,
+    "stap_kost": 25186,
     "naam": "oud",
     "week_reset": ""
    }
