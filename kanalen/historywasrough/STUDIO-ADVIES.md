@@ -16,3 +16,10 @@
 
 ## TikTok-lessen
 (nog geen)
+
+## Ask Studio 16 dec 2026 (verbruik-wachter acc. nieuw, overgenomen van oud)
+- Lionheart hBiWnM8MGWU: 2 views/12 u vs Henry VIII-toilet 284 views + 43,3% bleef kijken in dezelfde 12 u. Nieuw kanaal = elke short moet zelf winnen.
+- Verschil (winnaar-formule): Henry opende met verrassend contrast ("The most wanted job at Henry VIII's court was in his toilet"); Lionheart met trage schoolboek-opzet ("England's most famous king...") en de haak pas na ~7 s. **Les: scherpste, persoonlijke inzet in de eerste 2 s** (bv. "You had to pay a quarter of everything you owned for a king who hated England.").
+- Lengte: Lionheart 75 s, Henry 66 s -> **35-50 s**, alleen de sterkste stappen.
+- Onderwerpen: beroemde vorst + raar alledaags detail; bizar-maar-waar dagelijks leven, gruwelijke mechaniek, "hoeveel pijn deed dit gewone mensen" > politiek/kruistocht-tijdlijn.
+- Niche groeit (65+ uitschieters, 30 dagen): middeleeuws/alledaags overleven (Londen-Rome 1250 186K 22x; piraten koude nachten 212K 12x) = past bij lange video van vandaag; gruwelijke mechaniek (guillotine 306K 37x; kanon-executie 511K); Tudor/koningshof (hairdresser-koning 181K 15x; Henry VIII's vrouwen 105K 11x); Tempeliers/middeleeuwse oorlog (214K 49x).
