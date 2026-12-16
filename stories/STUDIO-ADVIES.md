@@ -141,3 +141,10 @@ Oudere lijst (ronde 28 nov nacht):
   - "A Quiet Winter in Plymouth, 1621 | History for Sleep"
   - "Life in the Ice Age, 20,000 BC | History for Sleep"
   - "The Frozen Night: How Ancient Humans Survived the Ice Age"
+
+## Ask Studio 16 dec 2026 (verbruik-wachter acc. nieuw, overgenomen van oud)
+- Londen 1843 (jv5G8BiIx4s): 92 views (boven normaal 40-90), 838 vertoningen (normaal), **CTR 1,55% (onder normaal 2,11-3,11%)**, gem. kijkduur 15:47 (13%, onder normaal). Grootste daling in de eerste minuut (40% bij 1:12); verder dalingen 33:49-36:14 en 49:31-50:43.
+- Les titels: "A Quiet.../A Winter Night..."-titels halen op dit kanaal lagere CTR dan "Life in..."/"Life Aboard...". Oudheid/v.Chr. lager dan 17e-20e eeuw: noem dan de bekende gebeurtenis bij naam (Trojan War). Londen: titel naar "Life in Victorian London on Christmas Eve, 1843 | History for Sleep" (regisseur/klikwachter beslist).
+- Thumbnail Londen: warmer, meer contrast, één gloeiend punt (gaslamp-straat, winkelraam), weinig tekst.
+- Eerste minuut: niet 3x "In December 1843" in de eerste 40 s; meteen de zintuiglijke wandeling in.
+- Titels aangepast in planning.txt: Troje do 17 -> "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep"; kerst zo 20 -> "Life in the Trenches During the 1914 Christmas Truce | History for Sleep".
