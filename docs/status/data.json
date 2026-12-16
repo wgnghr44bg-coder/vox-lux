@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 21:03",
+ "bijgewerkt": "2026-12-16 21:33",
  "kanalen": {
   "weken": [
    {
@@ -18,14 +18,6 @@
         "titel": "What If You Could Understand Every Language? 🗣️",
         "stand": "online",
         "youtube": "PuMd9XijcEs"
-       },
-       {
-        "kanaal": "BlackswanVault",
-        "datum": "2026-12-14",
-        "tijd": "22:52",
-        "titel": "Why Costco's Hot Dog Is Still $1.50",
-        "stand": "online",
-        "youtube": "uBeDPvMtvwk"
        }
       ]
      },
@@ -1658,16 +1650,46 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "",
+    "detail": "Beelden maken · 99%",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Bethlehem",
-    "wat": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
-    "map": "kerst-loopgraven-1914",
-    "detail": "keten maakt de video voor zo 20-12 21:00"
+    "wanneer": "do 17-12 09:00 (routine staat UIT)",
+    "wat": "Vrije plek: de routine kiest een populair onderwerp",
+    "map": "",
+    "detail": "routine maakt de video voor za 19-12 21:00"
+   },
+   {
+    "wanneer": "zo 20-12 09:00 (routine staat UIT)",
+    "wat": "Vrije plek: de routine kiest een populair onderwerp",
+    "map": "",
+    "detail": "routine maakt de video voor za 26-12 21:00"
+   },
+   {
+    "wanneer": "di 22-12 09:00 (routine staat UIT)",
+    "wat": "Vrije plek: de routine kiest een populair onderwerp",
+    "map": "",
+    "detail": "routine maakt de video voor za 2-1 21:00"
+   },
+   {
+    "wanneer": "do 24-12 09:00 (routine staat UIT)",
+    "wat": "Life Aboard the Mary Celeste, November 1872 | History for Sleep",
+    "map": "mary-celeste-1872",
+    "detail": "routine maakt de video voor zo 3-1 21:00"
+   },
+   {
+    "wanneer": "zo 27-12 09:00 (routine staat UIT)",
+    "wat": "Life in Rome When Caesar Ruled, 44 BC | History for Sleep",
+    "map": "rome-44-vc",
+    "detail": "routine maakt de video voor do 7-1 21:00"
+   },
+   {
+    "wanneer": "di 29-12 09:00 (routine staat UIT)",
+    "wat": "Vrije plek: de routine kiest een populair onderwerp",
+    "map": "",
+    "detail": "routine maakt de video voor za 9-1 21:00"
    }
   ],
   "publicaties": [
@@ -1913,7 +1935,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "190 GB vrij"
+   "tekst": "188 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1928,7 +1950,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 21:03)"
+   "tekst": "draait nu (2026-12-16 21:33)"
   },
   {
    "naam": "Git",
@@ -1948,7 +1970,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 21:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1965,28 +1987,28 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 21:03",
-   "volgende": "2026-12-16 21:33"
+   "laatst": "2026-12-16 21:33",
+   "volgende": "2026-12-16 22:03"
   },
   "hype": {
-   "aan": true,
+   "aan": false,
    "laatst": "2026-12-16 08:30",
    "volgende": "2026-12-17 08:30"
   },
   "bewaker": {
-   "aan": true,
-   "laatst": "2026-12-16 20:10",
-   "volgende": "2026-12-16 21:10"
+   "aan": false,
+   "laatst": "2026-12-16 21:10",
+   "volgende": "2026-12-16 22:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 20:48",
-   "volgende": "2026-12-16 21:18"
+   "laatst": "2026-12-16 21:18",
+   "volgende": "2026-12-16 21:48"
   },
   "titels": {
-   "aan": true,
+   "aan": false,
    "laatst": "2026-12-16 19:25",
-   "volgende": "2026-12-16 21:25"
+   "volgende": "2026-12-16 23:25"
   }
  },
  "kanaal": {
@@ -2029,7 +2051,7 @@
     "duur": "2:00:46",
     "privacy": "public",
     "publiceer": "2026-12-13T20:00:11Z",
-    "views": 98,
+    "views": 100,
     "verwerkt": "processed"
    },
    {
@@ -2306,23 +2328,30 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": -1,
+ "stap": 2,
  "huidig": {
   "map": "bethlehem",
   "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
   "datum": "2026-12-24",
   "thumb": "thumbs/bethlehem.jpg",
-  "stap": -1,
-  "stapnaam": "",
-  "voortgang": null,
-  "detail": "",
-  "taken": [],
+  "stap": 2,
+  "stapnaam": "Beelden maken",
+  "voortgang": 99,
+  "detail": "80 van 80 beelden",
+  "taken": [
+   "beelden maken (ComfyUI)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "beelden maken (ComfyUI)",
+   "stap": 2
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 499,
+  "bezig_procent": 100,
+  "geheugen_mb": 6495,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2501,13 +2530,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-16 21:03",
+   "tijd": "2026-12-16 21:33",
    "tekst": "Zelfcontrole: Git: 1 commit(s) nog niet gepusht",
    "fout": true
   },
   {
-   "tijd": "2026-12-16 21:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-16 21:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 21:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4588,45 +4617,45 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 21:05",
+  "bijgewerkt": "2026-12-16 21:35",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1443064,
-    "week": 119584137,
+    "5uur": 1541655,
+    "week": 119104434,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
-     "Wed 16-12": 5754165,
+     "Wed 16-12": 5956826,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
-     "Wed 09-12": 969353
+     "Wed 09-12": 286990
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 22692,
+    "stap_kost": 22772,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 4171798,
-    "week": 54776626,
+    "5uur": 5211957,
+    "week": 55429864,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
-     "Wed 16-12": 16614284,
+     "Wed 16-12": 17760795,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Wed 09-12": 1234429
+     "Wed 09-12": 741157
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25557,
+    "stap_kost": 25185,
     "naam": "oud",
     "week_reset": ""
    }
