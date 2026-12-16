@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 23:33",
+ "bijgewerkt": "2026-12-17 00:03",
  "kanalen": {
   "weken": [
    {
@@ -37,7 +37,7 @@
         "datum": "2026-12-17",
         "tijd": "21:00",
         "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC",
-        "stand": "gepland",
+        "stand": "online",
         "youtube": "2CxxvKuoVEc"
        }
       ]
@@ -1698,7 +1698,7 @@
     "dag": "do",
     "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
     "map": "troje",
-    "stand": "staat klaar op YouTube",
+    "stand": "online",
     "kleur": "goed"
    },
    {
@@ -1762,6 +1762,14 @@
     "dag": "zo",
     "titel": "Life Aboard the Mary Celeste, November 1872 | History for Sleep",
     "map": "mary-celeste-1872",
+    "stand": "script klaar, video volgt",
+    "kleur": "zacht"
+   },
+   {
+    "datum": "2027-01-07",
+    "dag": "do",
+    "titel": "Life in Rome When Caesar Ruled, 44 BC | History for Sleep",
+    "map": "rome-44-vc",
     "stand": "script klaar, video volgt",
     "kleur": "zacht"
    }
@@ -1950,7 +1958,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 23:33)"
+   "tekst": "draait nu (2026-12-17 00:03)"
   },
   {
    "naam": "Git",
@@ -1970,7 +1978,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 23:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 23:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1987,8 +1995,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 23:33",
-   "volgende": "2026-12-17 00:03"
+   "laatst": "2026-12-17 00:03",
+   "volgende": "2026-12-17 00:33"
   },
   "hype": {
    "aan": false,
@@ -2002,8 +2010,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 23:18",
-   "volgende": "2026-12-16 23:48"
+   "laatst": "2026-12-16 23:48",
+   "volgende": "2026-12-17 00:18"
   },
   "titels": {
    "aan": false,
@@ -2017,13 +2025,13 @@
   "views_totaal": 5280,
   "video_aantal": 22,
   "week": {
-   "views": 393,
-   "uren": 70,
+   "views": 367,
+   "uren": 64,
    "abonnees": 1
   },
   "vorige_week": {
-   "views": 396,
-   "uren": 61,
+   "views": 389,
+   "uren": 74,
    "abonnees": 1
   },
   "recent": [
@@ -2119,11 +2127,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-18",
-    "views": 82,
-    "abonnees": 0
-   },
    {
     "dag": "2026-11-19",
     "views": 87,
@@ -2256,14 +2259,14 @@
    }
   ],
   "maand": {
-   "views": 2283,
-   "uren": 432,
+   "views": 2201,
+   "uren": 412,
    "abonnees": 10
   },
   "vorige_maand": {
-   "views": 2568,
-   "uren": 584,
-   "abonnees": 10
+   "views": 2615,
+   "uren": 585,
+   "abonnees": 12
   },
   "jaar": {
    "views": 5934,
@@ -2275,8 +2278,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1235,
-    "uren": 232
+    "views": 1213,
+    "uren": 224
    },
    {
     "id": "9MScU0VBy30",
@@ -2300,10 +2303,10 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 14.7,
+   "tempo_uren_per_dag": 14.2,
    "tempo_abonnees_per_dag": 0.36,
-   "datum_uren": "2027-07-02",
-   "datum_abonnees": "2034-05-30"
+   "datum_uren": "2027-07-09",
+   "datum_abonnees": "2034-05-31"
   }
  },
  "kpi": {
@@ -2387,16 +2390,10 @@
  "gpu_slot": false,
  "week": [
   {
-   "datum": "2026-12-16",
-   "plek": false,
-   "video": "",
-   "soort": ""
-  },
-  {
    "datum": "2026-12-17",
    "plek": false,
    "video": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
-   "soort": "gepland"
+   "soort": "online"
   },
   {
    "datum": "2026-12-18",
@@ -2424,6 +2421,12 @@
   },
   {
    "datum": "2026-12-22",
+   "plek": false,
+   "video": "",
+   "soort": ""
+  },
+  {
+   "datum": "2026-12-23",
    "plek": false,
    "video": "",
    "soort": ""
@@ -2523,8 +2526,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-16 23:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 23:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-17 00:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 23:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4079,7 +4082,7 @@
    "reserve": false,
    "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
    "status": "klaar",
-   "soort": "gepland",
+   "soort": "online",
    "id": "2CxxvKuoVEc",
    "afspeellijst": "oudheid",
    "opening": "mythe",
@@ -4605,31 +4608,31 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 23:34",
+  "bijgewerkt": "2026-12-17 00:03",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 996008,
-    "week": 119010327,
+    "5uur": 923577,
+    "week": 118864848,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
-     "Wed 16-12": 6149708,
+     "Wed 16-12": 6197929,
      "Fri 11-12": 152752,
-     "Thu 10-12": 9818694,
+     "Thu 10-12": 9624994,
      "Sat 12-12": 22786351
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 20287,
+    "stap_kost": 20388,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 7445506,
-    "week": 58034470,
+    "5uur": 7271523,
+    "week": 57840153,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
@@ -4637,12 +4640,11 @@
      "Thu 10-12": 10720957,
      "Wed 16-12": 20912240,
      "Sun 13-12": 454246,
-     "Tue 15-12": 18722165,
-     "Wed 09-12": 194317
+     "Tue 15-12": 18722165
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26714,
+    "stap_kost": 26914,
     "naam": "oud",
     "week_reset": ""
    }
