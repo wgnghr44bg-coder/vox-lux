@@ -90,6 +90,7 @@ Rustige shorts met één doorlopende verhaallijn: Card Never Declined 1.632 view
 - **Titels/thumbnails:** lange video persoonlijk ("What If Everyone Made the Exact Same Salary?"); thumbnail "Same Salary" toonde 4x "$5,000" -> één groot contrast.
 
 ## Vaste lessen
+- **(Kijkerstest 16 dec) Bij een wending die op een regel steunt (autosave, één save-slot, enz.): noem die regel al in zin 1 en laat hem vóór de wending één keer zien.** Save/Load-short haalde 4x geen 8 (7/7/6/7): de kijker vond 'autosave'/'only one save' aan het eind een nieuwe regel; 'stuck forever' moet logisch volgen of weg.
 - **(Studio 14 dec) Eén regel, één zin, binnen 3 s; nooit een voorwaarde met meerdere delen of een tweede regel na 5 s.** $1 Billion: -29,9 punt in 0-5 s, 55,0% bleef kijken; Battery: daling 0:05-0:08 bij de tweede regel; Respawned (1 regel): 70,2% bleef kijken, 99,3% bekeken.
 - **(Studio 14 dec) Verzamelvideo's trekken niet: CTR 1,53%, 16,9% bekeken (kRq_1UpvVco).** Lange video = één What If-vraag, geen "16 Scenarios".
 - **(Studio 7 dec) Geen historie/beurs met jaartal in de eerste zin.** "How $1,000 Became $55 Million" (Buffett 1965): -26,5 punt in 0-5 s, 52,7% bleef kijken, 357 views (andere shorts 1.050-1.630). Beeld 1 = de verrassing van het dilemma.

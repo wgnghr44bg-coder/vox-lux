@@ -196,3 +196,11 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 - Dinsdag = geen Doodle-short (focusregel 8 dec: alleen ma/wo/vr; dagplan: "niets"). Niets gemaakt of geüpload.
 - Controle achteraf: PuMd9XijcEs openbaar op Market Doodle, 1.115 weergaven. API gaf containsSyntheticMedia niet terug; opnieuw gezet via videos.update (200, alle statusvelden mee), maar het veld komt nog steeds niet terug in de API. Studio-ronde: AI-label in Studio nakijken.
 - Volgende: wo 16 dec 16:30 short.
+
+## 2026-12-16 (automaat, account OUD, terminal)
+- Claim: DOEN (account oud; stand niet leesbaar in de terminal, advies START ja).
+- YouTube (API): niets ingepland voor vandaag; Save/Load nog niet gebruikt.
+- Vooraf: vergelijk_niche "what if save load life" -> top 1 12,7k views / 46 s (LOOP-teller), top 3 slot = keuzevraag. Chrome niet verbonden: geen transcripts. Overgenomen: regel+gevolg meteen, ladder, keuzevraag als slot (VOORAF.md).
+- Script (13 zinnen, 5 plekken, 4 sprekers, hook = actie). Kijkerstest 4 rondes: 7, 7, 6, 7 (grens 8) -> volgens de regel NIET gemaakt: **mislukt: verhaal onduidelijk**. Geen stem, geen render, geen upload, geen TikTok (TikTok staat sowieso op pauze).
+- Les in Vaste lessen gezet (wending-regel al in zin 1). Advies volgende poging staat in short-saveload/kijkerstest.txt.
+- Controle achteraf: di 15 dec geen upload; PuMd9XijcEs (ma) openbaar op Market Doodle (1.295 views).
