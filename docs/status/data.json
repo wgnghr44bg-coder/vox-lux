@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 03:03",
+ "bijgewerkt": "2026-12-16 03:33",
  "kanalen": {
   "weken": [
    {
@@ -1874,7 +1874,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "173 GB vrij"
+   "tekst": "174 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1889,7 +1889,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 03:03)"
+   "tekst": "draait nu (2026-12-16 03:33)"
   },
   {
    "naam": "Git",
@@ -1909,7 +1909,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 02:48: alles klopt"
+   "tekst": "laatste ronde 03:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1926,8 +1926,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 03:03",
-   "volgende": "2026-12-16 03:33"
+   "laatst": "2026-12-16 03:33",
+   "volgende": "2026-12-16 04:03"
   },
   "hype": {
    "aan": true,
@@ -1936,18 +1936,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-16 02:10",
-   "volgende": "2026-12-16 03:10"
+   "laatst": "2026-12-16 03:10",
+   "volgende": "2026-12-16 04:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 02:48",
-   "volgende": "2026-12-16 03:18"
+   "laatst": "2026-12-16 03:18",
+   "volgende": "2026-12-16 03:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-16 01:25",
-   "volgende": "2026-12-16 03:25"
+   "laatst": "2026-12-16 03:25",
+   "volgende": "2026-12-16 05:25"
   }
  },
  "kanaal": {
@@ -2275,7 +2275,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beelden en geluid samenvoegen",
+   "beweging en hoofdstuktitels",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2290,7 +2290,7 @@
    "stap": 4
   },
   {
-   "naam": "beelden en geluid samenvoegen",
+   "naam": "beweging en hoofdstuktitels",
    "stap": 4
   },
   {
@@ -2299,7 +2299,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 24,
+  "bezig_procent": 25,
   "geheugen_mb": 551,
   "totaal_mb": 8192
  },
@@ -2473,7 +2473,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-16 03:03",
+   "tijd": "2026-12-16 03:33",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4389,7 +4389,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-16 01:25",
+  "bijgewerkt": "2026-12-16 03:35",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4437,7 +4437,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-16"
    },
    {
     "map": "kerst-loopgraven-1914",
@@ -4449,7 +4449,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-16"
    },
    {
     "map": "bethlehem",
@@ -4461,7 +4461,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-16"
    },
    {
     "map": "gettysburg-1863",
@@ -4501,7 +4501,7 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": ""
+    "bekeken": "2026-12-16"
    },
    {
     "map": "mary-celeste-1872",
@@ -4519,7 +4519,7 @@
       "per_dag": 1180
      }
     ],
-    "bekeken": ""
+    "bekeken": "2026-12-16"
    },
    {
     "map": "rome-44-vc",
@@ -4537,7 +4537,7 @@
       "per_dag": 1115
      }
     ],
-    "bekeken": ""
+    "bekeken": "2026-12-16"
    },
    {
     "map": "dansplaag-1518",
@@ -4545,21 +4545,21 @@
     "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
     "fouten": [],
     "let_op": [],
-    "voorstel": "",
-    "waarom": "",
+    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
+    "waarom": "bevat beroemde naam, locatie en jaar, belooft inhoud direct",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-16"
    }
   ],
-  "model": "overgeslagen: kaart bezet"
+  "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 03:04",
+  "bijgewerkt": "2026-12-16 03:36",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1664528,
+    "5uur": 376265,
     "week": 122795376,
     "per_dag": {
      "Mon 14-12": 33625899,
@@ -4578,7 +4578,7 @@
    },
    {
     "account": "oud",
-    "5uur": 3595104,
+    "5uur": 2400179,
     "week": 43633155,
     "per_dag": {
      "Mon 14-12": 5759904,
