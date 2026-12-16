@@ -257,6 +257,13 @@ def main():
             sheet.paste(t, (384 * (j % 5), 216 * (j // 5)))
         sheet.save(out_dir / f"afbeeldingen-{k // 20 + 1}.jpg", quality=85)
     plan = json.loads((st / "motion.json").read_text())
+    # 16 dec 2026 (Troje 3x ten onrechte afgekeurd): motion.py schuift overlappende kaartjes bij het renderen zelf op
+    # (build(): elk onderdeel pas na het vorige + 1 s). Gebruik hier dezelfde tijden als in de video.
+    _eind = plan.get("intro_duur", 9.0) + 2 if plan.get("intro") else 0.0
+    for _it in sorted(plan.get("items", []), key=lambda i: i["tijd"]):
+        if _it["tijd"] < _eind:
+            _it["tijd"] = _eind
+        _eind = _it["tijd"] + _it.get("duur", DUUR.get(_it["soort"], 12.0)) + 1.0
     momenten = [5] + [it["tijd"] + 2 for it in plan["items"]] + [dur - 8]
     for j, t in enumerate(momenten):
         subprocess.run([FF, "-v", "error", "-y", "-ss", f"{t:.1f}", "-i", str(f), "-frames:v", "1", "-vf", "scale=640:360",
