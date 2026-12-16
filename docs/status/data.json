@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15 23:33",
+ "bijgewerkt": "2026-12-16 01:03",
  "kanalen": {
   "weken": [
    {
@@ -11,14 +11,6 @@
      {
       "datum": "2026-12-14",
       "items": [
-       {
-        "kanaal": "Market Doodle",
-        "datum": "2026-12-14",
-        "tijd": "16:30",
-        "titel": "What If You Could Understand Every Language? 🗣️",
-        "stand": "online",
-        "youtube": "PuMd9XijcEs"
-       },
        {
         "kanaal": "BlackswanVault",
         "datum": "2026-12-14",
@@ -135,7 +127,9 @@
    "Market Doodle": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za lange What If-video 17:00 NL. ELKE DAG een Short 19:00 NL met een EIGEN nieuw What If-onderwerp, liefst in de lijn van de lange video (eigenaar 24 nov: 3 lang per week + elke dag Short; rond 22 dec evalueren). Simpele 2D, gezinnetje, Engels.",
    "Old Night Sleep": "Nieuw (eigenaar 15 dec 2026): ma, wo, vr 20:00 NL een slaapgeluid-video van 10 uur (historische plek, eigen gedownloade geluiden, geen stem). Vaste volgorde van 15 onderwerpen (kanalen/slaapgeluid/PLAN.md), de regisseur ruilt om voor hype. Eerste video pas online na OK eigenaar."
   },
-  "fouten": []
+  "fouten": [
+   "Market Doodle: YouTube niet te lezen (HTTPSConnectionPool(host='www.googleapis.com', port=443): Ma)"
+  ]
  },
  "nieuws": {
   "bijgewerkt": "2026-12-06 12:00",
@@ -1620,6 +1614,12 @@
   "daarna": [
    {
     "wanneer": "na Bethlehem",
+    "wat": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "map": "troje",
+    "detail": "keten maakt de video voor do 17-12 21:00"
+   },
+   {
+    "wanneer": "na Troje",
     "wat": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
     "map": "kerst-loopgraven-1914",
     "detail": "keten maakt de video voor zo 20-12 21:00"
@@ -1868,7 +1868,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "183 GB vrij"
+   "tekst": "178 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1883,7 +1883,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-15 23:33)"
+   "tekst": "draait nu (2026-12-16 01:03)"
   },
   {
    "naam": "Git",
@@ -1902,8 +1902,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": true,
-   "tekst": "laatste ronde 23:18: alles klopt"
+   "ok": false,
+   "tekst": "laatste ronde 00:48: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1920,8 +1920,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-15 23:33",
-   "volgende": "2026-12-16 00:03"
+   "laatst": "2026-12-16 01:03",
+   "volgende": "2026-12-16 01:33"
   },
   "hype": {
    "aan": true,
@@ -1930,13 +1930,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-15 23:10",
-   "volgende": "2026-12-16 00:10"
+   "laatst": "2026-12-16 00:10",
+   "volgende": "2026-12-16 01:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-15 23:18",
-   "volgende": "2026-12-15 23:48"
+   "laatst": "2026-12-16 00:48",
+   "volgende": "2026-12-16 01:18"
   },
   "titels": {
    "aan": true,
@@ -1950,13 +1950,13 @@
   "views_totaal": 5255,
   "video_aantal": 22,
   "week": {
-   "views": 384,
+   "views": 317,
    "uren": 64,
    "abonnees": 1
   },
   "vorige_week": {
-   "views": 461,
-   "uren": 74,
+   "views": 396,
+   "uren": 61,
    "abonnees": 1
   },
   "recent": [
@@ -2052,11 +2052,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-17",
-    "views": 14,
-    "abonnees": 1
-   },
    {
     "dag": "2026-11-18",
     "views": 82,
@@ -2189,13 +2184,13 @@
    }
   ],
   "maand": {
-   "views": 2221,
-   "uren": 434,
-   "abonnees": 11
+   "views": 2207,
+   "uren": 427,
+   "abonnees": 10
   },
   "vorige_maand": {
-   "views": 2529,
-   "uren": 582,
+   "views": 2568,
+   "uren": 584,
    "abonnees": 10
   },
   "jaar": {
@@ -2208,14 +2203,14 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1236,
+    "views": 1234,
     "uren": 232
    },
    {
     "id": "9MScU0VBy30",
     "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
     "duur": "2:02:43",
-    "views": 232,
+    "views": 229,
     "uren": 44
    },
    {
@@ -2233,22 +2228,22 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 15.2,
-   "tempo_abonnees_per_dag": 0.39,
-   "datum_uren": "2027-06-24",
-   "datum_abonnees": "2033-09-24"
+   "tempo_uren_per_dag": 14.5,
+   "tempo_abonnees_per_dag": 0.36,
+   "datum_uren": "2027-07-05",
+   "datum_abonnees": "2034-05-30"
   }
  },
  "kpi": {
   "geplande": 1,
   "runs": {
    "goed": 1,
-   "totaal": 13,
-   "procent": 8
+   "totaal": 15,
+   "procent": 7
   },
-  "fouten": 1,
+  "fouten": 2,
   "zelfcontrole": {
-   "goed": 11,
+   "goed": 10,
    "totaal": 12
   }
  },
@@ -2273,7 +2268,8 @@
   "detail": "",
   "taken": [
    "routine zonder Claude",
-   "video samenvoegen (ffmpeg)"
+   "video samenvoegen (ffmpeg)",
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2285,11 +2281,15 @@
   {
    "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 566,
+  "bezig_procent": 13,
+  "geheugen_mb": 6649,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2332,12 +2332,6 @@
  "gpu_slot": false,
  "week": [
   {
-   "datum": "2026-12-15",
-   "plek": false,
-   "video": "",
-   "soort": ""
-  },
-  {
    "datum": "2026-12-16",
    "plek": false,
    "video": "",
@@ -2372,51 +2366,15 @@
    "plek": false,
    "video": "",
    "soort": ""
+  },
+  {
+   "datum": "2026-12-22",
+   "plek": false,
+   "video": "",
+   "soort": ""
   }
  ],
  "logboek": [
-  {
-   "tijd": "2026-12-14 13:18",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives be",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-14 23:10",
-   "tekst": "bewaker: keten gestart voor troje",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-14 23:10",
-   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-14 23:16",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-14 23:18",
-   "tekst": "sitecontrole: opgelost: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-14 23:18",
-   "tekst": "sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives bew",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-15 05:01",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-15 05:02",
    "tekst": "bewaker: keten gestart voor troje",
@@ -2458,28 +2416,63 @@
    "tekst": "routine-lokaal: kerst-loopgraven-1914: 5 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 009, 024, 042, 044",
    "fout": false,
    "klaar": false
-  }
- ],
- "fouten": [
+  },
   {
-   "tijd": "2026-12-15 23:33",
-   "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
-   "fout": true
-  }
- ],
- "opgelost": [
-  {
-   "tijd": "2026-12-13 00:57",
+   "tijd": "2026-12-15 23:52",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   },
   {
-   "tijd": "2026-12-13 07:21",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "tijd": "2026-12-15 23:52",
+   "tekst": "bewaker: keten gestart voor kerst-loopgraven-1914",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-15 23:52",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken voor 2026-12-20 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 00:48",
+   "tekst": "sitecontrole: NIET GOED: de keten maakt nog troje, maar dat staat niet bij 'daarna' op de site",
    "fout": true,
    "klaar": false
   },
+  {
+   "tijd": "2026-12-16 00:52",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: 7 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 012, 019, 042, 044, 055, 062, 070",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 00:53",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 3 beelden lijken op een ander beeld (009, 024, 044), nieuwe maken",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 01:02",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: 3 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 009, 024, 044",
+   "fout": false,
+   "klaar": false
+  }
+ ],
+ "fouten": [
+  {
+   "tijd": "2026-12-16 01:03",
+   "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
+   "fout": true
+  },
+  {
+   "tijd": "2026-12-16 01:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 00:48: 1 ding(en) klopt niet, zie meldingen",
+   "fout": true
+  }
+ ],
+ "opgelost": [
   {
    "tijd": "2026-12-13 14:06",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
@@ -2513,6 +2506,18 @@
   {
    "tijd": "2026-12-15 11:02",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-15 23:52",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 00:48",
+   "tekst": "sitecontrole: NIET GOED: de keten maakt nog troje, maar dat staat niet bij 'daarna' op de site",
    "fout": true,
    "klaar": false
   }
@@ -4544,15 +4549,15 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-15 23:34",
+  "bijgewerkt": "2026-12-16 01:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6078216,
-    "week": 122676343,
+    "5uur": 4282856,
+    "week": 122795376,
     "per_dag": {
      "Mon 14-12": 33625899,
-     "Tue 15-12": 21235190,
+     "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
@@ -4561,27 +4566,27 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23512,
+    "stap_kost": 23518,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 11245175,
-    "week": 42662282,
+    "5uur": 9164535,
+    "week": 43172056,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
-     "Tue 15-12": 18343587,
+     "Tue 15-12": 18722165,
      "Wed 09-12": 6026457,
-     "Tue 08-12": 86491
+     "Wed 16-12": 217687
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25361,
+    "stap_kost": 24987,
     "naam": "oud",
     "week_reset": ""
    }
