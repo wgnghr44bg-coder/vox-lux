@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 14:03",
+ "bijgewerkt": "2026-12-16 14:33",
  "kanalen": {
   "weken": [
    {
@@ -62,8 +62,8 @@
         "datum": "2026-12-17",
         "tijd": "21:00",
         "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC",
-        "stand": "wordt gemaakt",
-        "youtube": ""
+        "stand": "gepland",
+        "youtube": "2CxxvKuoVEc"
        }
       ]
      },
@@ -1726,24 +1726,18 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
-    "map": "troje",
-    "detail": "YouTube upload",
+    "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
+    "map": "bethlehem",
+    "detail": "",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Troje",
+    "wanneer": "na Bethlehem",
     "wat": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
     "map": "kerst-loopgraven-1914",
     "detail": "keten maakt de video voor zo 20-12 21:00"
-   },
-   {
-    "wanneer": "na Kerst",
-    "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
-    "map": "bethlehem",
-    "detail": "keten maakt de video voor do 24-12 21:00"
    }
   ],
   "publicaties": [
@@ -1752,8 +1746,8 @@
     "dag": "do",
     "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
     "map": "troje",
-    "stand": "wordt nu gemaakt",
-    "kleur": "nu"
+    "stand": "staat klaar op YouTube",
+    "kleur": "goed"
    },
    {
     "datum": "2026-12-19",
@@ -1830,13 +1824,13 @@
     "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
     "map": "troje",
     "klaar": true,
-    "stand": "video wordt gemaakt",
+    "stand": "video staat klaar",
     "controle": "GOED",
     "flesch": 82,
     "niveau": 4.4,
     "leesbaar": "MAKKELIJK",
     "toon": "TOON GOED",
-    "afspraken": []
+    "afspraken": null
    },
    {
     "datum": "2026-12-20",
@@ -1989,7 +1983,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "167 GB vrij"
+   "tekst": "190 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2004,7 +1998,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 14:03)"
+   "tekst": "draait nu (2026-12-16 14:33)"
   },
   {
    "naam": "Git",
@@ -2013,8 +2007,8 @@
   },
   {
    "naam": "Video 2026-12-17 (troje)",
-   "ok": false,
-   "tekst": "nog NIET op YouTube (minder dan 2 dagen tot publicatie)"
+   "ok": true,
+   "tekst": "staat op YouTube ingepland"
   },
   {
    "naam": "Stem en muziek (B1 + W3)",
@@ -2023,8 +2017,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": false,
-   "tekst": "laatste ronde 13:48: 1 ding(en) klopt niet, zie meldingen"
+   "ok": true,
+   "tekst": "laatste ronde 14:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2041,8 +2035,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 14:03",
-   "volgende": "2026-12-16 14:33"
+   "laatst": "2026-12-16 14:33",
+   "volgende": "2026-12-16 15:03"
   },
   "hype": {
    "aan": true,
@@ -2051,13 +2045,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-16 13:10",
-   "volgende": "2026-12-16 14:10"
+   "laatst": "2026-12-16 14:10",
+   "volgende": "2026-12-16 15:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 13:48",
-   "volgende": "2026-12-16 14:18"
+   "laatst": "2026-12-16 14:18",
+   "volgende": "2026-12-16 14:48"
   },
   "titels": {
    "aan": true,
@@ -2066,18 +2060,305 @@
   }
  },
  "kanaal": {
-  "fout": "'NoneType' object has no attribute 'groups'"
+  "naam": "Sleep Archives",
+  "abonnees": 28,
+  "views_totaal": 5263,
+  "video_aantal": 22,
+  "week": {
+   "views": 317,
+   "uren": 64,
+   "abonnees": 1
+  },
+  "vorige_week": {
+   "views": 396,
+   "uren": 61,
+   "abonnees": 1
+  },
+  "recent": [
+   {
+    "id": "4i-gOILazVQ",
+    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
+    "duur": "2:17:38",
+    "privacy": "private",
+    "publiceer": "2026-12-27T20:00:00Z",
+    "views": 0,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "2CxxvKuoVEc",
+    "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
+    "duur": "1:53:06",
+    "privacy": "private",
+    "publiceer": "2026-12-17T20:00:00Z",
+    "views": 0,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "jv5G8BiIx4s",
+    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
+    "duur": "2:00:46",
+    "privacy": "public",
+    "publiceer": "2026-12-13T20:00:11Z",
+    "views": 96,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "9MScU0VBy30",
+    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "duur": "2:02:43",
+    "privacy": "public",
+    "publiceer": "2026-12-10T20:00:20Z",
+    "views": 237,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "7v6ibNyBaRw",
+    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
+    "duur": "2:07:05",
+    "privacy": "public",
+    "publiceer": "2026-12-06T20:00:16Z",
+    "views": 186,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "z1E4tQDqMG0",
+    "titel": "A Winter Night in the Ice Age, 20,000 BC | History for Sleep",
+    "duur": "1:57:49",
+    "privacy": "public",
+    "publiceer": "2026-11-28T20:00:31Z",
+    "views": 132,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "KU6eoe5vy-U",
+    "titel": "The First Thanksgiving, Plymouth 1621 | History for Sleep",
+    "duur": "2:06:10",
+    "privacy": "public",
+    "publiceer": "2026-11-21T20:00:12Z",
+    "views": 135,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "YZ4sZ_EivLc",
+    "titel": "A Year in the Great Depression, 1933 | History for Sleep",
+    "duur": "2:10:23",
+    "privacy": "public",
+    "publiceer": "2026-11-17T20:00:19Z",
+    "views": 95,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "Y46Rpy4703k",
+    "titel": "Life in Egypt When Tutankhamun Was King, 1330 BC | History for Sleep",
+    "duur": "2:04:50",
+    "privacy": "public",
+    "publiceer": "2026-11-14T20:00:16Z",
+    "views": 23,
+    "verwerkt": "processed"
+   },
+   {
+    "id": "KwUvlP42M34",
+    "titel": "Life in Ancient Babylon, 600 BC | History for Sleep",
+    "duur": "1:57:36",
+    "privacy": "public",
+    "publiceer": "2026-11-12T22:23:52Z",
+    "views": 91,
+    "verwerkt": "processed"
+   }
+  ],
+  "dagen": [
+   {
+    "dag": "2026-11-18",
+    "views": 82,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-19",
+    "views": 87,
+    "abonnees": 2
+   },
+   {
+    "dag": "2026-11-20",
+    "views": 66,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-21",
+    "views": 81,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-22",
+    "views": 106,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-11-23",
+    "views": 101,
+    "abonnees": 2
+   },
+   {
+    "dag": "2026-11-24",
+    "views": 147,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-25",
+    "views": 125,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-26",
+    "views": 147,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-27",
+    "views": 114,
+    "abonnees": 2
+   },
+   {
+    "dag": "2026-11-28",
+    "views": 128,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-11-29",
+    "views": 162,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-11-30",
+    "views": 83,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-01",
+    "views": 91,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-02",
+    "views": 52,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-12-03",
+    "views": 31,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-04",
+    "views": 55,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-05",
+    "views": 17,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-06",
+    "views": 48,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-07",
+    "views": 100,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-08",
+    "views": 67,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-09",
+    "views": 26,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-10",
+    "views": 45,
+    "abonnees": 1
+   },
+   {
+    "dag": "2026-12-11",
+    "views": 132,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-12",
+    "views": 31,
+    "abonnees": 0
+   },
+   {
+    "dag": "2026-12-13",
+    "views": 83,
+    "abonnees": 0
+   }
+  ],
+  "maand": {
+   "views": 2207,
+   "uren": 427,
+   "abonnees": 10
+  },
+  "vorige_maand": {
+   "views": 2568,
+   "uren": 584,
+   "abonnees": 10
+  },
+  "jaar": {
+   "views": 5858,
+   "uren": 1099,
+   "abonnees": 28
+  },
+  "top": [
+   {
+    "id": "_duWLxwIEss",
+    "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
+    "duur": "2:03:36",
+    "views": 1234,
+    "uren": 232
+   },
+   {
+    "id": "9MScU0VBy30",
+    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
+    "duur": "2:02:43",
+    "views": 229,
+    "uren": 44
+   },
+   {
+    "id": "7v6ibNyBaRw",
+    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
+    "duur": "2:07:05",
+    "views": 186,
+    "uren": 14
+   }
+  ],
+  "partner": {
+   "uren": 1098,
+   "uren_doel": 4000,
+   "abonnees": 28,
+   "abonnees_doel": 1000,
+   "eerste_uren": "2026-09-18",
+   "valt_eruit_vanaf": "2027-09-18",
+   "tempo_uren_per_dag": 14.5,
+   "tempo_abonnees_per_dag": 0.36,
+   "datum_uren": "2027-07-05",
+   "datum_abonnees": "2034-05-30"
+  }
  },
  "kpi": {
-  "geplande": 0,
+  "geplande": 2,
   "runs": {
-   "goed": 0,
+   "goed": 1,
    "totaal": 15,
-   "procent": 0
+   "procent": 7
   },
-  "fouten": 3,
+  "fouten": 0,
   "zelfcontrole": {
-   "goed": 10,
+   "goed": 12,
    "totaal": 12
   }
  },
@@ -2090,43 +2371,23 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 6,
+ "stap": -1,
  "huidig": {
-  "map": "troje",
-  "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
-  "datum": "2026-12-17",
-  "thumb": "thumbs/troje.jpg",
-  "stap": 6,
-  "stapnaam": "YouTube upload",
+  "map": "bethlehem",
+  "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
+  "datum": "2026-12-24",
+  "thumb": "thumbs/bethlehem.jpg",
+  "stap": -1,
+  "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [
-   "routine zonder Claude",
-   "uploaden en controleren",
-   "uploaden"
-  ],
-  "eind": {
-   "klaar": "2026-12-16 13:54",
-   "youtube": "2026-12-16 14:14"
-  }
+  "taken": [],
+  "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "routine zonder Claude",
-   "stap": 0
-  },
-  {
-   "naam": "uploaden en controleren",
-   "stap": 6
-  },
-  {
-   "naam": "uploaden",
-   "stap": 6
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 562,
+  "geheugen_mb": 546,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2163,7 +2424,7 @@
   {
    "naam": "YouTube",
    "wat": "API",
-   "ok": false
+   "ok": true
   }
  ],
  "gpu_slot": false,
@@ -2178,7 +2439,7 @@
    "datum": "2026-12-17",
    "plek": false,
    "video": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
-   "soort": "bezig"
+   "soort": "gepland"
   },
   {
    "datum": "2026-12-18",
@@ -2212,30 +2473,6 @@
   }
  ],
  "logboek": [
-  {
-   "tijd": "2026-12-16 00:53",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 3 beelden lijken op een ander beeld (009, 024, 044), nieuwe maken",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-16 01:02",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: 3 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 009, 024, 044",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-16 01:18",
-   "tekst": "sitecontrole: opgelost: de keten maakt nog troje, maar dat staat niet bij 'daarna' op de site",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-16 01:19",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-16 01:20",
    "tekst": "bewaker: keten gestart voor troje",
@@ -2295,33 +2532,34 @@
    "tekst": "sitecontrole: NIET GOED: troje moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-16, routine-lokaal))",
    "fout": true,
    "klaar": false
-  }
- ],
- "fouten": [
+  },
   {
-   "tijd": "2026-12-16 09:48",
-   "tekst": "sitecontrole: NIET GOED: troje moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-16, routine-lokaal))",
-   "fout": true,
+   "tijd": "2026-12-16 14:04",
+   "tekst": "troje: geüpload https://youtu.be/2CxxvKuoVEc (privé, publiek 2026-12-17T20:00:00Z), kanaal Sleep Archives gecontroleerd",
+   "fout": false,
+   "klaar": true
+  },
+  {
+   "tijd": "2026-12-16 14:09",
+   "tekst": "troje: KLAAR",
+   "fout": false,
+   "klaar": true
+  },
+  {
+   "tijd": "2026-12-16 14:09",
+   "tekst": "routine-lokaal: troje: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-17 21:00",
+   "fout": false,
    "klaar": false
   },
   {
-   "tijd": "2026-12-16 14:03",
-   "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
-   "fout": true
-  },
-  {
-   "tijd": "2026-12-16 14:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 13:48: 1 ding(en) klopt niet, zie meldingen",
-   "fout": true
+   "tijd": "2026-12-16 14:18",
+   "tekst": "sitecontrole: opgelost: troje moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-16, routine-lokaal))",
+   "fout": false,
+   "klaar": true
   }
  ],
+ "fouten": [],
  "opgelost": [
-  {
-   "tijd": "2026-12-14 10:59",
-   "tekst": "routine-lokaal: bethlehem: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-14 13:18",
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914, troje op bezig staat (taak 'Sleep Archives be",
@@ -2361,6 +2599,12 @@
   {
    "tijd": "2026-12-16 07:22",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 09:48",
+   "tekst": "sitecontrole: NIET GOED: troje moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-16, routine-lokaal))",
    "fout": true,
    "klaar": false
   }
@@ -3865,9 +4109,9 @@
    "datum": "2026-12-17",
    "reserve": false,
    "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
-   "status": "bezig (2026-12-16, routine-lokaal)",
-   "soort": "bezig",
-   "id": "",
+   "status": "klaar",
+   "soort": "gepland",
+   "id": "2CxxvKuoVEc",
    "afspeellijst": "oudheid",
    "opening": "mythe",
    "stappen": [
@@ -3875,9 +4119,9 @@
     true,
     true,
     true,
-    false
+    true
    ],
-   "gereed": 80,
+   "gereed": 100,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -4392,17 +4636,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 14:04",
+  "bijgewerkt": "2026-12-16 14:33",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1572500,
-    "week": 118796555,
+    "5uur": 1316079,
+    "week": 118923656,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
-     "Wed 16-12": 3572152,
+     "Wed 16-12": 3699253,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
@@ -4410,14 +4654,14 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23586,
+    "stap_kost": 23688,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 6450172,
-    "week": 52634458,
+    "5uur": 6437637,
+    "week": 51952684,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
@@ -4425,12 +4669,12 @@
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Wed 09-12": 4201744,
-     "Wed 16-12": 11504801
+     "Wed 09-12": 3423557,
+     "Wed 16-12": 11601215
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26397,
+    "stap_kost": 26306,
     "naam": "oud",
     "week_reset": ""
    }
