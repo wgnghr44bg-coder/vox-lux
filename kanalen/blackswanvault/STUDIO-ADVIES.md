@@ -195,3 +195,8 @@ De automaat kiest hier bovenaan als er geen groter nieuws is. Altijd eerst de fe
 
 ## TikTok-lessen
 (nog leeg: de maandag-Studio-ronde vult dit uit de TikTok Studio-cijfers)
+
+## Ask Studio 16 dec 2026 (verbruik-wachter acc. nieuw, overgenomen van oud)
+- Lange do 17 dec 17:00: "Your Supermarket Is Built to Make You Overspend" (48 tekens) is goed maar wat lang in het midden. Studio-alternatieven: "Supermarket Tricks That Drain Your Wallet", "The Supermarket Traps Costing You Hundreds", "Why Supermarkets Make You Spend More", "The Sneaky Ways Supermarkets Take Your Money". Keuze: **The Sneaky Ways Supermarkets Take Your Money** (past bij kanaalnaam) of "Supermarket Tricks That Drain Your Wallet".
+- Melk-short wo 19:00: eerste zin is duidelijk. Punchier voor de eerste 2 s: "You only came for milk, so why is it in the far back corner? So you'll walk past everything else first."
+- Costco uBeDPvMtvwk: 203 views/33 u, 53,22% bleef kijken, gem. 39 s (76,88%) = boven kanaalnormaal; kijkers bleven ~78% van 0:15 tot eind. Tijd/aanpak houden.
