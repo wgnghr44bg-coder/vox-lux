@@ -172,9 +172,15 @@ def stap_controle(m, r):
     # stilte/klik op de naden tussen geluidsblokken (elke blok_min)
     B = r.get("blok_min", 10) * 60; x, _ = sf.read(str(m / "geluid.flac"), frames=SR * (3 * B + 30), always_2d=True)
     for naad in [n for n in (B, 2 * B) if (n + 5) * SR <= len(x)]:
-        stuk = x[(naad - 5) * SR:(naad + 5) * SR].mean(1); e = np.sqrt(np.convolve(stuk ** 2, np.ones(480) / 480, "same"))
+        stuk = x[(naad - 5) * SR:(naad + 8) * SR].mean(1); e = np.sqrt(np.convolve(stuk ** 2, np.ones(480) / 480, "same"))
         if e.min() < e.mean() * 0.2: fout.append(f"gat in het geluid rond {naad} s")
-        if np.abs(np.diff(stuk)).max() > 0.3: fout.append(f"klik rond {naad} s")
+        # klik = sprong precies op een overgang (naad of einde van de 6 s overvloeiing, ±50 ms) die groter is dan
+        # wat het geluid eromheen al doet; knappend haardvuur heeft overal zulke sprongen (16 dec 2026)
+        dd = np.abs(np.diff(stuk)); rond = np.percentile(dd, 99.99)
+        for p in (5 * SR, 11 * SR):
+            if p + 2400 > len(dd): continue
+            w = dd[p - 2400:p + 2400].max()
+            if w > 0.3 and w > rond * 1.5: fout.append(f"klik rond {naad + (p - 5 * SR) // SR} s")
     for t in np.linspace(30, sec - 60, 6):
         p = str(m / f"_f.jpg"); subprocess.run([FF, "-v", "error", "-y", "-ss", str(int(t)), "-i", str(v), "-frames:v", "1", "-vf", "scale=640:-1", p], check=True)
         ims.append(cv2.imread(p))
