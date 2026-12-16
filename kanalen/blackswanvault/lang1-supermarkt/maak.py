@@ -529,7 +529,7 @@ def inhoud(cu, d, bw, bh, t, nr):
         basis = bh * .82; regel(d, bw, bh * .1, "PROFIT FROM EVERY $1", 38 * m)
         if t >= T_(15, "Microsoft") - .2: staaf(d, bw * .3, basis, bw * .2, bh * .42 * tussen((t - T_(15, "Microsoft")) / .6), BLAUW, "MICROSOFT", "30¢+", 40 * m, 30 * m)
         if t >= T_(16) - .1: staaf(d, bw * .7, basis, bw * .2, bh * .04, ROOD, "SUPERMARKET", "2¢", 40 * m, 30 * m)
-        if nr >= 19: regel(d, bw, bh * .32, "→ MORE ITEMS", 44 * m, GROEN)
+        if nr >= 19: d.text((bw * .7, bh * .42), "→ MORE ITEMS", font=FB(44 * m), fill=GROEN, anchor="mm")
     elif cu == "h1-kar":
         if nr >= 22 and t >= T_(22, "Multiply") - .2:
             regel(d, bw, bh * .35, "2¢ × MILLIONS", 64 * m, INK)
@@ -582,8 +582,8 @@ def inhoud(cu, d, bw, bh, t, nr):
         else:
             regel(d, bw, bh * .12, "STORE SALES", 40 * m)
             u = tussen((t - T_(67, "sold")) / .8)
-            staaf(d, bw * .3, basis, bw * .2, bh * .3, (160, 160, 170), "fast music", "", 30 * m, 28 * m)
-            staaf(d, bw * .7, basis, bw * .2, bh * (.3 + .25 * u), GROEN, "slow music", "MORE" if u > .5 else "", 34 * m, 28 * m)
+            staaf(d, bw * .3, basis, bw * .2, bh * .16, (160, 160, 170), "fast music", "", 30 * m, 28 * m)
+            staaf(d, bw * .7, basis, bw * .2, bh * (.16 + .14 * u), GROEN, "slow music", "MORE" if u > .5 else "", 34 * m, 28 * m)
     elif cu == "h4-gruen":
         regel(d, bw, bh * .3, "VICTOR GRUEN", 56 * m); regel(d, bw, bh * .55, "architect", 36 * m, (90, 90, 100))
         if nr >= 81: regel(d, bw, bh * .75, "Vienna → America", 40 * m, BLAUW)
