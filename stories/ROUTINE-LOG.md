@@ -863,3 +863,5 @@ ValueError: empty separator)
 - 2026-12-16 08:30 regisseur (acc. oud): **kerst-loopgraven-1914** stopte door "88 cues maar 89 beelden": beeld 005 (last-candles) hoorde bij een oudere scriptversie. 005 naar afgekeurd/, 006-089 hernummerd naar 005-088 (+ afbeeldingen-onderwerpen.tsv, prompts.txt, beeldcheck.json); maak_tijden.py geeft nu 88 beelden. Volgende keten-run kan monteren.
 - 2026-12-16 09:48 sitecontrole: NIET GOED: troje moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-16, routine-lokaal))
 - 2026-12-16 14:04 troje: geüpload https://youtu.be/2CxxvKuoVEc (privé, publiek 2026-12-17T20:00:00Z), kanaal Sleep Archives gecontroleerd
+- 2026-12-16 14:09 troje: KLAAR
+- 2026-12-16 14:09 routine-lokaal: troje: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-17 21:00
