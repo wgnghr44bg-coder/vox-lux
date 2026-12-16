@@ -269,3 +269,9 @@ Eerste 4 uur per short:
 
 ## TikTok-lessen
 (nog leeg: de maandag-Studio-ronde vult dit uit de TikTok Studio-cijfers)
+
+## Ask Studio 16 dec 2026 (verbruik-wachter acc. nieuw, overgenomen van oud)
+- Short vandaag 16:30: **What If You Could Save and Load Your Life? 💾** wint (game-mechanica = sterkste: Respawn 4.951 views / 70,25% bleef kijken; GTA 6 1.958 / 66,95%).
+- Eerste zin Studio: "Every time you save a moment in your life, you can reload back to it whenever things go wrong—until you accidentally overwrite your only good timeline." (dagplan-zin met de trap mag ook; regel + gevolg staan in beide).
+- Every Language (PuMd9XijcEs): 1.307 views (normaal), 56,08% bleef kijken (ONDER normaal 59-61%), gem. kijkduur 32 s = 75,94% (BOVEN normaal). Les: verlies zit in seconde 1-2 -> regel + gevolg direct in zin 1 en beeld 1. Tijd 16:30 houden (piek 16-18 u).
+- Lange What If za 19 dec: **What If You Respawned Every Time You Died? (It Gets Dark Fast)** – bewezen short-onderwerp uitbreiden, zoals $1M-lang (196 views, beste lange).
