@@ -288,7 +288,7 @@ def open_taken():
 WEEK = timedelta(days=7)
 RUN_KOST = 30          # één video-run kost ±25-30% van het 5-uurslimiet
 OVERDRAGEN_5U = 92     # vanaf hier: netjes stoppen en overdragen (de rest maakt een ander account of dit account na de reset af)
-OVERDRAGEN_WEEK = 97
+OVERDRAGEN_WEEK = 99  # eigenaar 16 dec: mag tot 100% opmaken; 99 zodat het nog kan overdragen
 
 
 def advies(acc, prio, loopt=False):
