@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 22:03",
+ "bijgewerkt": "2026-12-16 22:33",
  "kanalen": {
   "weken": [
    {
@@ -1650,7 +1650,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Beelden maken · 99%",
+    "detail": "",
     "soort": "nu"
    }
   ],
@@ -1935,7 +1935,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "190 GB vrij"
+   "tekst": "189 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1950,7 +1950,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 22:03)"
+   "tekst": "draait nu (2026-12-16 22:33)"
   },
   {
    "naam": "Git",
@@ -1970,7 +1970,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 22:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1987,8 +1987,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 22:03",
-   "volgende": "2026-12-16 22:33"
+   "laatst": "2026-12-16 22:33",
+   "volgende": "2026-12-16 23:03"
   },
   "hype": {
    "aan": false,
@@ -1998,12 +1998,12 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-16 21:10",
-   "volgende": "2026-12-16 22:10"
+   "volgende": "2026-12-16 23:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 21:48",
-   "volgende": "2026-12-16 22:18"
+   "laatst": "2026-12-16 22:18",
+   "volgende": "2026-12-16 22:48"
   },
   "titels": {
    "aan": false,
@@ -2051,7 +2051,7 @@
     "duur": "2:00:46",
     "privacy": "public",
     "publiceer": "2026-12-13T20:00:11Z",
-    "views": 99,
+    "views": 100,
     "verwerkt": "processed"
    },
    {
@@ -2060,7 +2060,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 237,
+    "views": 238,
     "verwerkt": "processed"
    },
    {
@@ -2310,7 +2310,7 @@
   "geplande": 2,
   "runs": {
    "goed": 1,
-   "totaal": 17,
+   "totaal": 18,
    "procent": 6
   },
   "fouten": 2,
@@ -2328,30 +2328,23 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 2,
+ "stap": -1,
  "huidig": {
   "map": "bethlehem",
   "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
   "datum": "2026-12-24",
   "thumb": "thumbs/bethlehem.jpg",
-  "stap": 2,
-  "stapnaam": "Beelden maken",
-  "voortgang": 99,
-  "detail": "80 van 80 beelden",
-  "taken": [
-   "beelden maken (ComfyUI)"
-  ],
+  "stap": -1,
+  "stapnaam": "",
+  "voortgang": null,
+  "detail": "",
+  "taken": [],
   "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "beelden maken (ComfyUI)",
-   "stap": 2
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 96,
-  "geheugen_mb": 6927,
+  "bezig_procent": 15,
+  "geheugen_mb": 2726,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2438,12 +2431,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-16 01:26",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-16 07:22",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
@@ -2520,28 +2507,28 @@
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914 op bezig staat (taak 'Sleep Archives bewaker' ",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 22:18",
+   "tekst": "sitecontrole: NIET GOED: de keten maakt nog kerst-loopgraven-1914, maar dat staat niet bij 'daarna' op de site",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-16 16:18",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914 op bezig staat (taak 'Sleep Archives bewaker' ",
+   "tijd": "2026-12-16 22:18",
+   "tekst": "sitecontrole: NIET GOED: de keten maakt nog kerst-loopgraven-1914, maar dat staat niet bij 'daarna' op de site",
    "fout": true,
    "klaar": false
   },
   {
-   "tijd": "2026-12-16 22:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-16 22:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 22:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-15 05:01",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-15 11:02",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
@@ -2581,6 +2568,12 @@
   {
    "tijd": "2026-12-16 15:18",
    "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 16:18",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914 op bezig staat (taak 'Sleep Archives bewaker' ",
    "fout": true,
    "klaar": false
   }
@@ -4612,17 +4605,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 22:05",
+  "bijgewerkt": "2026-12-16 22:35",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1304949,
-    "week": 119152655,
+    "5uur": 1248991,
+    "week": 119200875,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
-     "Wed 16-12": 6005046,
+     "Wed 16-12": 6053267,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
@@ -4630,27 +4623,27 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 21304,
+    "stap_kost": 20155,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 4832667,
-    "week": 55495136,
+    "5uur": 6319023,
+    "week": 56981603,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
-     "Wed 16-12": 18007812,
+     "Wed 16-12": 19591414,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Wed 09-12": 559412
+     "Wed 09-12": 462276
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25332,
+    "stap_kost": 25907,
     "naam": "oud",
     "week_reset": ""
    }
