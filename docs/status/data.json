@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 12:03",
+ "bijgewerkt": "2026-12-16 12:33",
  "kanalen": {
   "weken": [
    {
@@ -1709,24 +1709,24 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
-    "map": "bethlehem",
-    "detail": "Video bouwen",
+    "wat": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
+    "map": "troje",
+    "detail": "Controles",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Bethlehem",
-    "wat": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
-    "map": "troje",
-    "detail": "keten maakt de video voor do 17-12 21:00"
-   },
-   {
     "wanneer": "na Troje",
     "wat": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
     "map": "kerst-loopgraven-1914",
     "detail": "keten maakt de video voor zo 20-12 21:00"
+   },
+   {
+    "wanneer": "na Kerst",
+    "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
+    "map": "bethlehem",
+    "detail": "keten maakt de video voor do 24-12 21:00"
    }
   ],
   "publicaties": [
@@ -1972,7 +1972,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "170 GB vrij"
+   "tekst": "162 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1987,7 +1987,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 12:03)"
+   "tekst": "draait nu (2026-12-16 12:33)"
   },
   {
    "naam": "Git",
@@ -2007,7 +2007,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 11:48: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 12:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2024,8 +2024,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 12:03",
-   "volgende": "2026-12-16 12:33"
+   "laatst": "2026-12-16 12:33",
+   "volgende": "2026-12-16 13:03"
   },
   "hype": {
    "aan": true,
@@ -2034,13 +2034,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-16 11:10",
-   "volgende": "2026-12-16 12:10"
+   "laatst": "2026-12-16 12:10",
+   "volgende": "2026-12-16 13:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 11:48",
-   "volgende": "2026-12-16 12:18"
+   "laatst": "2026-12-16 12:18",
+   "volgende": "2026-12-16 12:48"
   },
   "titels": {
    "aan": true,
@@ -2360,23 +2360,27 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": 5,
  "huidig": {
-  "map": "bethlehem",
-  "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
-  "datum": "2026-12-24",
-  "thumb": "thumbs/bethlehem.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
+  "map": "troje",
+  "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
+  "datum": "2026-12-17",
+  "thumb": "thumbs/troje.jpg",
+  "stap": 5,
+  "stapnaam": "Controles",
   "voortgang": null,
-  "detail": "bezig",
+  "detail": "",
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beweging en hoofdstuktitels",
+   "stem inspreken (OmniVoice)",
+   "videocontrole",
    "video samenvoegen (ffmpeg)"
   ],
-  "eind": null
+  "eind": {
+   "klaar": "2026-12-16 13:49",
+   "youtube": "2026-12-16 14:09"
+  }
  },
  "nu_bezig": [
   {
@@ -2388,8 +2392,12 @@
    "stap": 4
   },
   {
-   "naam": "beweging en hoofdstuktitels",
-   "stap": 4
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  },
+  {
+   "naam": "videocontrole",
+   "stap": 5
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
@@ -2397,8 +2405,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 850,
+  "bezig_procent": 10,
+  "geheugen_mb": 1846,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2438,7 +2446,7 @@
    "ok": true
   }
  ],
- "gpu_slot": false,
+ "gpu_slot": true,
  "week": [
   {
    "datum": "2026-12-16",
@@ -2577,13 +2585,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-16 12:03",
+   "tijd": "2026-12-16 12:33",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-16 12:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 11:48: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-16 12:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 12:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4664,32 +4672,32 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 12:04",
+  "bijgewerkt": "2026-12-16 12:38",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3018726,
-    "week": 118352791,
+    "5uur": 3071623,
+    "week": 118456001,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
-     "Wed 16-12": 3018725,
+     "Wed 16-12": 3231598,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
-     "Wed 09-12": 2473447
+     "Wed 09-12": 2363784
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23346,
+    "stap_kost": 23403,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 5407610,
-    "week": 48903506,
+    "5uur": 6050600,
+    "week": 50907943,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
@@ -4697,12 +4705,12 @@
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Wed 09-12": 5218762,
-     "Wed 16-12": 6756832
+     "Wed 09-12": 5028943,
+     "Wed 16-12": 8951088
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25231,
+    "stap_kost": 26232,
     "naam": "oud",
     "week_reset": ""
    }
