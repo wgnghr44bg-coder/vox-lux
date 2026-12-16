@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 04:03",
+ "bijgewerkt": "2026-12-16 04:33",
  "kanalen": {
   "weken": [
    {
@@ -1889,7 +1889,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 04:03)"
+   "tekst": "draait nu (2026-12-16 04:33)"
   },
   {
    "naam": "Git",
@@ -1909,7 +1909,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 03:48: alles klopt"
+   "tekst": "laatste ronde 04:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1926,8 +1926,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 04:03",
-   "volgende": "2026-12-16 04:33"
+   "laatst": "2026-12-16 04:33",
+   "volgende": "2026-12-16 05:03"
   },
   "hype": {
    "aan": true,
@@ -1936,13 +1936,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-16 03:10",
-   "volgende": "2026-12-16 04:10"
+   "laatst": "2026-12-16 04:10",
+   "volgende": "2026-12-16 05:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 03:48",
-   "volgende": "2026-12-16 04:18"
+   "laatst": "2026-12-16 04:18",
+   "volgende": "2026-12-16 04:48"
   },
   "titels": {
    "aan": true,
@@ -2300,7 +2300,7 @@
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 551,
+  "geheugen_mb": 559,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2473,7 +2473,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-16 04:03",
+   "tijd": "2026-12-16 04:33",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4555,11 +4555,11 @@
   "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 04:04",
+  "bijgewerkt": "2026-12-16 04:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 232900,
+    "5uur": 119033,
     "week": 122795376,
     "per_dag": {
      "Mon 14-12": 33625899,
@@ -4578,8 +4578,8 @@
    },
    {
     "account": "oud",
-    "5uur": 1329680,
-    "week": 43633155,
+    "5uur": 1649023,
+    "week": 44224814,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
@@ -4588,11 +4588,11 @@
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
      "Wed 09-12": 6026457,
-     "Wed 16-12": 678786
+     "Wed 16-12": 1270444
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24715,
+    "stap_kost": 25053,
     "naam": "oud",
     "week_reset": ""
    }
