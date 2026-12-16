@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 16:33",
+ "bijgewerkt": "2026-12-16 17:03",
  "kanalen": {
   "weken": [
    {
@@ -1945,7 +1945,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 16:33)"
+   "tekst": "draait nu (2026-12-16 17:03)"
   },
   {
    "naam": "Git",
@@ -1965,7 +1965,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 16:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 16:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1982,8 +1982,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 16:33",
-   "volgende": "2026-12-16 17:03"
+   "laatst": "2026-12-16 17:03",
+   "volgende": "2026-12-16 17:33"
   },
   "hype": {
    "aan": true,
@@ -1997,8 +1997,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 16:18",
-   "volgende": "2026-12-16 16:48"
+   "laatst": "2026-12-16 16:48",
+   "volgende": "2026-12-16 17:18"
   },
   "titels": {
    "aan": true,
@@ -2009,7 +2009,7 @@
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 28,
-  "views_totaal": 5263,
+  "views_totaal": 5280,
   "video_aantal": 22,
   "week": {
    "views": 317,
@@ -2334,7 +2334,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 554,
+  "geheugen_mb": 4833,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2513,8 +2513,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-16 16:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-16 17:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4595,17 +4595,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 16:33",
+  "bijgewerkt": "2026-12-16 17:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1546507,
-    "week": 119104193,
+    "5uur": 1681372,
+    "week": 119389120,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
-     "Wed 16-12": 4415170,
+     "Wed 16-12": 4700097,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
@@ -4613,14 +4613,14 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23946,
+    "stap_kost": 23445,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 6500084,
-    "week": 51867947,
+    "5uur": 6154365,
+    "week": 52399906,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
@@ -4628,12 +4628,12 @@
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Wed 09-12": 2391197,
-     "Wed 16-12": 12548837
+     "Wed 09-12": 2296848,
+     "Wed 16-12": 13175145
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26036,
+    "stap_kost": 25459,
     "naam": "oud",
     "week_reset": ""
    }
