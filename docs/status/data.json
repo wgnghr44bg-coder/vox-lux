@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 20:03",
+ "bijgewerkt": "2026-12-16 21:03",
  "kanalen": {
   "weken": [
    {
@@ -1658,7 +1658,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Beelden maken · 99%",
+    "detail": "",
     "soort": "nu"
    }
   ],
@@ -1928,7 +1928,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 20:03)"
+   "tekst": "draait nu (2026-12-16 21:03)"
   },
   {
    "naam": "Git",
@@ -1948,7 +1948,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1965,8 +1965,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 20:03",
-   "volgende": "2026-12-16 20:33"
+   "laatst": "2026-12-16 21:03",
+   "volgende": "2026-12-16 21:33"
   },
   "hype": {
    "aan": true,
@@ -1975,13 +1975,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-16 19:10",
-   "volgende": "2026-12-16 20:10"
+   "laatst": "2026-12-16 20:10",
+   "volgende": "2026-12-16 21:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 19:48",
-   "volgende": "2026-12-16 20:18"
+   "laatst": "2026-12-16 20:48",
+   "volgende": "2026-12-16 21:18"
   },
   "titels": {
    "aan": true,
@@ -1995,8 +1995,8 @@
   "views_totaal": 5280,
   "video_aantal": 22,
   "week": {
-   "views": 317,
-   "uren": 64,
+   "views": 393,
+   "uren": 70,
    "abonnees": 1
   },
   "vorige_week": {
@@ -2038,7 +2038,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 237,
+    "views": 238,
     "verwerkt": "processed"
    },
    {
@@ -2226,11 +2226,16 @@
     "dag": "2026-12-13",
     "views": 83,
     "abonnees": 0
+   },
+   {
+    "dag": "2026-12-14",
+    "views": 76,
+    "abonnees": 0
    }
   ],
   "maand": {
-   "views": 2207,
-   "uren": 427,
+   "views": 2283,
+   "uren": 432,
    "abonnees": 10
   },
   "vorige_maand": {
@@ -2239,8 +2244,8 @@
    "abonnees": 10
   },
   "jaar": {
-   "views": 5858,
-   "uren": 1099,
+   "views": 5934,
+   "uren": 1104,
    "abonnees": 28
   },
   "top": [
@@ -2248,14 +2253,14 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1234,
+    "views": 1235,
     "uren": 232
    },
    {
     "id": "9MScU0VBy30",
     "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
     "duur": "2:02:43",
-    "views": 229,
+    "views": 233,
     "uren": 44
    },
    {
@@ -2267,15 +2272,15 @@
    }
   ],
   "partner": {
-   "uren": 1098,
+   "uren": 1104,
    "uren_doel": 4000,
    "abonnees": 28,
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 14.5,
+   "tempo_uren_per_dag": 14.7,
    "tempo_abonnees_per_dag": 0.36,
-   "datum_uren": "2027-07-05",
+   "datum_uren": "2027-07-02",
    "datum_abonnees": "2034-05-30"
   }
  },
@@ -2301,30 +2306,23 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 2,
+ "stap": -1,
  "huidig": {
   "map": "bethlehem",
   "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
   "datum": "2026-12-24",
   "thumb": "thumbs/bethlehem.jpg",
-  "stap": 2,
-  "stapnaam": "Beelden maken",
-  "voortgang": 99,
-  "detail": "80 van 80 beelden",
-  "taken": [
-   "beelden maken (ComfyUI)"
-  ],
+  "stap": -1,
+  "stapnaam": "",
+  "voortgang": null,
+  "detail": "",
+  "taken": [],
   "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "beelden maken (ComfyUI)",
-   "stap": 2
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 9,
-  "geheugen_mb": 1380,
+  "bezig_procent": 25,
+  "geheugen_mb": 499,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2503,13 +2501,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-16 20:03",
+   "tijd": "2026-12-16 21:03",
    "tekst": "Zelfcontrole: Git: 1 commit(s) nog niet gepusht",
    "fout": true
   },
   {
-   "tijd": "2026-12-16 20:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-16 21:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4590,17 +4588,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 20:05",
+  "bijgewerkt": "2026-12-16 21:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1705893,
-    "week": 119338592,
+    "5uur": 1443064,
+    "week": 119584137,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
-     "Wed 16-12": 5508621,
+     "Wed 16-12": 5754165,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
@@ -4608,27 +4606,27 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 22931,
+    "stap_kost": 22692,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 2861898,
-    "week": 53460131,
+    "5uur": 4171798,
+    "week": 54776626,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Thu 10-12": 10720957,
-     "Wed 16-12": 15017141,
+     "Wed 16-12": 16614284,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Wed 09-12": 1515078
+     "Wed 09-12": 1234429
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25951,
+    "stap_kost": 25557,
     "naam": "oud",
     "week_reset": ""
    }
