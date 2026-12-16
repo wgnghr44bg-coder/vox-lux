@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 06:03",
+ "bijgewerkt": "2026-12-16 06:33",
  "kanalen": {
   "weken": [
    {
@@ -1874,7 +1874,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "172 GB vrij"
+   "tekst": "176 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1889,7 +1889,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 06:03)"
+   "tekst": "draait nu (2026-12-16 06:33)"
   },
   {
    "naam": "Git",
@@ -1909,7 +1909,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 05:48: alles klopt"
+   "tekst": "laatste ronde 06:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1926,8 +1926,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 06:03",
-   "volgende": "2026-12-16 06:33"
+   "laatst": "2026-12-16 06:33",
+   "volgende": "2026-12-16 07:03"
   },
   "hype": {
    "aan": true,
@@ -1936,13 +1936,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-16 05:10",
-   "volgende": "2026-12-16 06:10"
+   "laatst": "2026-12-16 06:10",
+   "volgende": "2026-12-16 07:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 05:48",
-   "volgende": "2026-12-16 06:18"
+   "laatst": "2026-12-16 06:18",
+   "volgende": "2026-12-16 06:48"
   },
   "titels": {
    "aan": true,
@@ -2275,7 +2275,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beweging en hoofdstuktitels",
+   "16mm-look",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2290,7 +2290,7 @@
    "stap": 4
   },
   {
-   "naam": "beweging en hoofdstuktitels",
+   "naam": "16mm-look",
    "stap": 4
   },
   {
@@ -2300,7 +2300,7 @@
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 559,
+  "geheugen_mb": 567,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2473,7 +2473,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-16 06:03",
+   "tijd": "2026-12-16 06:33",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4037,10 +4037,10 @@
     true,
     true,
     true,
-    false,
+    true,
     false
    ],
-   "gereed": 60,
+   "gereed": 80,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -4555,7 +4555,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 06:05",
+  "bijgewerkt": "2026-12-16 06:38",
   "accounts": [
    {
     "account": "hoofd",
@@ -4578,7 +4578,7 @@
    },
    {
     "account": "oud",
-    "5uur": 1131535,
+    "5uur": 1093528,
     "week": 44303591,
     "per_dag": {
      "Mon 14-12": 5759904,
