@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 01:03",
+ "bijgewerkt": "2026-12-16 01:33",
  "kanalen": {
   "weken": [
    {
@@ -11,6 +11,14 @@
      {
       "datum": "2026-12-14",
       "items": [
+       {
+        "kanaal": "Market Doodle",
+        "datum": "2026-12-14",
+        "tijd": "16:30",
+        "titel": "What If You Could Understand Every Language? 🗣️",
+        "stand": "online",
+        "youtube": "PuMd9XijcEs"
+       },
        {
         "kanaal": "BlackswanVault",
         "datum": "2026-12-14",
@@ -127,9 +135,7 @@
    "Market Doodle": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za lange What If-video 17:00 NL. ELKE DAG een Short 19:00 NL met een EIGEN nieuw What If-onderwerp, liefst in de lijn van de lange video (eigenaar 24 nov: 3 lang per week + elke dag Short; rond 22 dec evalueren). Simpele 2D, gezinnetje, Engels.",
    "Old Night Sleep": "Nieuw (eigenaar 15 dec 2026): ma, wo, vr 20:00 NL een slaapgeluid-video van 10 uur (historische plek, eigen gedownloade geluiden, geen stem). Vaste volgorde van 15 onderwerpen (kanalen/slaapgeluid/PLAN.md), de regisseur ruilt om voor hype. Eerste video pas online na OK eigenaar."
   },
-  "fouten": [
-   "Market Doodle: YouTube niet te lezen (HTTPSConnectionPool(host='www.googleapis.com', port=443): Ma)"
-  ]
+  "fouten": []
  },
  "nieuws": {
   "bijgewerkt": "2026-12-06 12:00",
@@ -1607,7 +1613,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Onderwerp & planning",
+    "detail": "",
     "soort": "nu"
    }
   ],
@@ -1868,7 +1874,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "178 GB vrij"
+   "tekst": "170 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1883,7 +1889,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 01:03)"
+   "tekst": "draait nu (2026-12-16 01:33)"
   },
   {
    "naam": "Git",
@@ -1902,8 +1908,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": false,
-   "tekst": "laatste ronde 00:48: 1 ding(en) klopt niet, zie meldingen"
+   "ok": true,
+   "tekst": "laatste ronde 01:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1920,8 +1926,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 01:03",
-   "volgende": "2026-12-16 01:33"
+   "laatst": "2026-12-16 01:33",
+   "volgende": "2026-12-16 02:03"
   },
   "hype": {
    "aan": true,
@@ -1930,320 +1936,33 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-16 00:10",
-   "volgende": "2026-12-16 01:10"
+   "laatst": "2026-12-16 01:10",
+   "volgende": "2026-12-16 02:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 00:48",
-   "volgende": "2026-12-16 01:18"
+   "laatst": "2026-12-16 01:18",
+   "volgende": "2026-12-16 01:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-15 23:25",
-   "volgende": "2026-12-16 01:25"
+   "laatst": "2026-12-16 01:25",
+   "volgende": "2026-12-16 03:25"
   }
  },
  "kanaal": {
-  "naam": "Sleep Archives",
-  "abonnees": 28,
-  "views_totaal": 5255,
-  "video_aantal": 22,
-  "week": {
-   "views": 317,
-   "uren": 64,
-   "abonnees": 1
-  },
-  "vorige_week": {
-   "views": 396,
-   "uren": 61,
-   "abonnees": 1
-  },
-  "recent": [
-   {
-    "id": "4i-gOILazVQ",
-    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
-    "duur": "2:17:38",
-    "privacy": "private",
-    "publiceer": "2026-12-27T20:00:00Z",
-    "views": 0,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "jv5G8BiIx4s",
-    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-    "duur": "2:00:46",
-    "privacy": "public",
-    "publiceer": "2026-12-13T20:00:11Z",
-    "views": 79,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "9MScU0VBy30",
-    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "duur": "2:02:43",
-    "privacy": "public",
-    "publiceer": "2026-12-10T20:00:20Z",
-    "views": 233,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "7v6ibNyBaRw",
-    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
-    "duur": "2:07:05",
-    "privacy": "public",
-    "publiceer": "2026-12-06T20:00:16Z",
-    "views": 186,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "z1E4tQDqMG0",
-    "titel": "A Winter Night in the Ice Age, 20,000 BC | History for Sleep",
-    "duur": "1:57:49",
-    "privacy": "public",
-    "publiceer": "2026-11-28T20:00:31Z",
-    "views": 131,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "KU6eoe5vy-U",
-    "titel": "The First Thanksgiving, Plymouth 1621 | History for Sleep",
-    "duur": "2:06:10",
-    "privacy": "public",
-    "publiceer": "2026-11-21T20:00:12Z",
-    "views": 135,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "YZ4sZ_EivLc",
-    "titel": "A Year in the Great Depression, 1933 | History for Sleep",
-    "duur": "2:10:23",
-    "privacy": "public",
-    "publiceer": "2026-11-17T20:00:19Z",
-    "views": 95,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "Y46Rpy4703k",
-    "titel": "Life in Egypt When Tutankhamun Was King, 1330 BC | History for Sleep",
-    "duur": "2:04:50",
-    "privacy": "public",
-    "publiceer": "2026-11-14T20:00:16Z",
-    "views": 23,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "KwUvlP42M34",
-    "titel": "Life in Ancient Babylon, 600 BC | History for Sleep",
-    "duur": "1:57:36",
-    "privacy": "public",
-    "publiceer": "2026-11-12T22:23:52Z",
-    "views": 91,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "ZZ5JMtF9kuI",
-    "titel": "Quiet WW2 Facts to Fall Asleep To | History for Sleep",
-    "duur": "2:42:38",
-    "privacy": "public",
-    "publiceer": "2026-11-08T10:53:11Z",
-    "views": 21,
-    "verwerkt": "processed"
-   }
-  ],
-  "dagen": [
-   {
-    "dag": "2026-11-18",
-    "views": 82,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-19",
-    "views": 87,
-    "abonnees": 2
-   },
-   {
-    "dag": "2026-11-20",
-    "views": 66,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-21",
-    "views": 81,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-22",
-    "views": 106,
-    "abonnees": 1
-   },
-   {
-    "dag": "2026-11-23",
-    "views": 101,
-    "abonnees": 2
-   },
-   {
-    "dag": "2026-11-24",
-    "views": 147,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-25",
-    "views": 125,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-26",
-    "views": 147,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-27",
-    "views": 114,
-    "abonnees": 2
-   },
-   {
-    "dag": "2026-11-28",
-    "views": 128,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-29",
-    "views": 162,
-    "abonnees": 1
-   },
-   {
-    "dag": "2026-11-30",
-    "views": 83,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-01",
-    "views": 91,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-02",
-    "views": 52,
-    "abonnees": 1
-   },
-   {
-    "dag": "2026-12-03",
-    "views": 31,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-04",
-    "views": 55,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-05",
-    "views": 17,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-06",
-    "views": 48,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-07",
-    "views": 100,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-08",
-    "views": 67,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-09",
-    "views": 26,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-10",
-    "views": 45,
-    "abonnees": 1
-   },
-   {
-    "dag": "2026-12-11",
-    "views": 132,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-12",
-    "views": 31,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-13",
-    "views": 83,
-    "abonnees": 0
-   }
-  ],
-  "maand": {
-   "views": 2207,
-   "uren": 427,
-   "abonnees": 10
-  },
-  "vorige_maand": {
-   "views": 2568,
-   "uren": 584,
-   "abonnees": 10
-  },
-  "jaar": {
-   "views": 5858,
-   "uren": 1099,
-   "abonnees": 28
-  },
-  "top": [
-   {
-    "id": "_duWLxwIEss",
-    "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
-    "duur": "2:03:36",
-    "views": 1234,
-    "uren": 232
-   },
-   {
-    "id": "9MScU0VBy30",
-    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "duur": "2:02:43",
-    "views": 229,
-    "uren": 44
-   },
-   {
-    "id": "7v6ibNyBaRw",
-    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
-    "duur": "2:07:05",
-    "views": 186,
-    "uren": 14
-   }
-  ],
-  "partner": {
-   "uren": 1098,
-   "uren_doel": 4000,
-   "abonnees": 28,
-   "abonnees_doel": 1000,
-   "eerste_uren": "2026-09-18",
-   "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 14.5,
-   "tempo_abonnees_per_dag": 0.36,
-   "datum_uren": "2027-07-05",
-   "datum_abonnees": "2034-05-30"
-  }
+  "fout": "HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by SSLError(S"
  },
  "kpi": {
-  "geplande": 1,
+  "geplande": 0,
   "runs": {
-   "goed": 1,
+   "goed": 0,
    "totaal": 15,
-   "procent": 7
+   "procent": 0
   },
-  "fouten": 2,
+  "fouten": 1,
   "zelfcontrole": {
-   "goed": 10,
+   "goed": 11,
    "totaal": 12
   }
  },
@@ -2256,40 +1975,23 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 0,
+ "stap": -1,
  "huidig": {
   "map": "bethlehem",
   "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
   "datum": "2026-12-24",
   "thumb": "thumbs/bethlehem.jpg",
-  "stap": 0,
-  "stapnaam": "Onderwerp & planning",
+  "stap": -1,
+  "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [
-   "routine zonder Claude",
-   "video samenvoegen (ffmpeg)",
-   "stem inspreken (OmniVoice)"
-  ],
+  "taken": [],
   "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "routine zonder Claude",
-   "stap": 0
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
-   "stap": -1
-  },
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 13,
-  "geheugen_mb": 6649,
+  "bezig_procent": 50,
+  "geheugen_mb": 2466,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2326,7 +2028,7 @@
   {
    "naam": "YouTube",
    "wat": "API",
-   "ok": true
+   "ok": false
   }
  ],
  "gpu_slot": false,
@@ -2375,36 +2077,6 @@
   }
  ],
  "logboek": [
-  {
-   "tijd": "2026-12-15 05:02",
-   "tekst": "bewaker: keten gestart voor troje",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-15 05:02",
-   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-15 05:07",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-15 11:02",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-15 23:17",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: 11 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 012, 019, 024, 027, 042, 044, 049, 055, 062, 070",
-   "fout": false,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-15 23:18",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 5 beelden lijken op een ander beeld (009, 024, 042, 044, 050), nieuwe maken",
@@ -2458,27 +2130,46 @@
    "tekst": "routine-lokaal: kerst-loopgraven-1914: 3 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 009, 024, 044",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 01:18",
+   "tekst": "sitecontrole: opgelost: de keten maakt nog troje, maar dat staat niet bij 'daarna' op de site",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 01:19",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 01:20",
+   "tekst": "bewaker: keten gestart voor troje",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 01:20",
+   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 01:26",
+   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-16 01:03",
+   "tijd": "2026-12-16 01:33",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
-   "fout": true
-  },
-  {
-   "tijd": "2026-12-16 01:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 00:48: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-13 14:06",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-13 23:47",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
@@ -2518,6 +2209,12 @@
   {
    "tijd": "2026-12-16 00:48",
    "tekst": "sitecontrole: NIET GOED: de keten maakt nog troje, maar dat staat niet bij 'daarna' op de site",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 01:19",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -4022,7 +3719,7 @@
    "datum": "2026-12-17",
    "reserve": false,
    "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
-   "status": "bezig (2026-12-15, routine-lokaal)",
+   "status": "bezig (2026-12-16, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "oudheid",
@@ -4031,10 +3728,10 @@
     true,
     true,
     true,
-    true,
+    false,
     false
    ],
-   "gereed": 80,
+   "gereed": 60,
    "thumb": "thumbs/troje.jpg"
   },
   {
@@ -4383,7 +4080,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-15 23:25",
+  "bijgewerkt": "2026-12-16 01:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4549,11 +4246,11 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 01:06",
+  "bijgewerkt": "2026-12-16 01:36",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 4282856,
+    "5uur": 4071689,
     "week": 122795376,
     "per_dag": {
      "Mon 14-12": 33625899,
@@ -4572,8 +4269,8 @@
    },
    {
     "account": "oud",
-    "5uur": 9164535,
-    "week": 43172056,
+    "5uur": 6819528,
+    "week": 43210064,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
@@ -4582,11 +4279,11 @@
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
      "Wed 09-12": 6026457,
-     "Wed 16-12": 217687
+     "Wed 16-12": 255694
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24987,
+    "stap_kost": 24938,
     "naam": "oud",
     "week_reset": ""
    }
