@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 15:03",
+ "bijgewerkt": "2026-12-16 15:33",
  "kanalen": {
   "weken": [
    {
@@ -1983,7 +1983,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "190 GB vrij"
+   "tekst": "189 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1998,7 +1998,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 15:03)"
+   "tekst": "draait nu (2026-12-16 15:33)"
   },
   {
    "naam": "Git",
@@ -2017,8 +2017,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": true,
-   "tekst": "laatste ronde 14:48: alles klopt"
+   "ok": false,
+   "tekst": "laatste ronde 15:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2035,8 +2035,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 15:03",
-   "volgende": "2026-12-16 15:33"
+   "laatst": "2026-12-16 15:33",
+   "volgende": "2026-12-16 16:03"
   },
   "hype": {
    "aan": true,
@@ -2045,18 +2045,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-16 14:10",
-   "volgende": "2026-12-16 15:10"
+   "laatst": "2026-12-16 15:10",
+   "volgende": "2026-12-16 16:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 14:48",
-   "volgende": "2026-12-16 15:18"
+   "laatst": "2026-12-16 15:18",
+   "volgende": "2026-12-16 15:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-16 13:25",
-   "volgende": "2026-12-16 15:25"
+   "laatst": "2026-12-16 15:25",
+   "volgende": "2026-12-16 17:25"
   }
  },
  "kanaal": {
@@ -2353,12 +2353,12 @@
   "geplande": 2,
   "runs": {
    "goed": 1,
-   "totaal": 15,
-   "procent": 7
+   "totaal": 16,
+   "procent": 6
   },
-  "fouten": 0,
+  "fouten": 2,
   "zelfcontrole": {
-   "goed": 12,
+   "goed": 11,
    "totaal": 12
   }
  },
@@ -2475,12 +2475,6 @@
  "logboek": [
   {
    "tijd": "2026-12-16 01:20",
-   "tekst": "bewaker: keten gestart voor troje",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-16 01:20",
    "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
@@ -2556,9 +2550,27 @@
    "tekst": "sitecontrole: opgelost: troje moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-16, routine-lokaal))",
    "fout": false,
    "klaar": true
+  },
+  {
+   "tijd": "2026-12-16 15:18",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
   }
  ],
- "fouten": [],
+ "fouten": [
+  {
+   "tijd": "2026-12-16 15:18",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 15:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:18: 1 ding(en) klopt niet, zie meldingen",
+   "fout": true
+  }
+ ],
  "opgelost": [
   {
    "tijd": "2026-12-14 13:18",
@@ -4470,7 +4482,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-16 13:25",
+  "bijgewerkt": "2026-12-16 15:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4518,7 +4530,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-16"
+    "bekeken": ""
    },
    {
     "map": "kerst-loopgraven-1914",
@@ -4636,32 +4648,32 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 15:03",
+  "bijgewerkt": "2026-12-16 15:33",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1298012,
-    "week": 119027131,
+    "5uur": 1566623,
+    "week": 118886769,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
-     "Wed 16-12": 3802727,
+     "Wed 16-12": 4197747,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
-     "Wed 09-12": 2363784
+     "Wed 09-12": 1828403
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23696,
+    "stap_kost": 23402,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 6729671,
-    "week": 51928638,
+    "5uur": 6536477,
+    "week": 51845393,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
@@ -4669,12 +4681,12 @@
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Wed 09-12": 2845483,
-     "Wed 16-12": 12155243
+     "Wed 09-12": 2664135,
+     "Wed 16-12": 12253346
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26318,
+    "stap_kost": 26026,
     "naam": "oud",
     "week_reset": ""
    }
