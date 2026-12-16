@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16 11:33",
+ "bijgewerkt": "2026-12-16 12:03",
  "kanalen": {
   "weken": [
    {
@@ -138,7 +138,7 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-16 08:03",
+  "bijgewerkt": "2026-12-16 12:00",
   "markt": [
    {
     "naam": "S&P 500",
@@ -226,26 +226,26 @@
    },
    {
     "naam": "Bitcoin",
-    "pct": -0.2,
+    "pct": -1.3,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 0.4,
+    "pct": 0.9,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": -1.0,
+    "pct": -1.7,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [],
   "groot": [],
-  "aantal_koppen": 98
+  "aantal_koppen": 97
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-16 08:11",
@@ -1987,7 +1987,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-16 11:33)"
+   "tekst": "draait nu (2026-12-16 12:03)"
   },
   {
    "naam": "Git",
@@ -2007,7 +2007,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 11:18: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 11:48: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2024,8 +2024,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-16 11:33",
-   "volgende": "2026-12-16 12:03"
+   "laatst": "2026-12-16 12:03",
+   "volgende": "2026-12-16 12:33"
   },
   "hype": {
    "aan": true,
@@ -2039,8 +2039,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-16 11:18",
-   "volgende": "2026-12-16 11:48"
+   "laatst": "2026-12-16 11:48",
+   "volgende": "2026-12-16 12:18"
   },
   "titels": {
    "aan": true,
@@ -2079,7 +2079,7 @@
     "duur": "2:00:46",
     "privacy": "public",
     "publiceer": "2026-12-13T20:00:11Z",
-    "views": 91,
+    "views": 94,
     "verwerkt": "processed"
    },
    {
@@ -2398,7 +2398,7 @@
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 846,
+  "geheugen_mb": 850,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2577,13 +2577,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-16 11:33",
+   "tijd": "2026-12-16 12:03",
    "tekst": "Zelfcontrole: Video 2026-12-17 (troje): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-16 11:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 11:18: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-16 12:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 11:48: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4664,32 +4664,32 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-16 11:34",
+  "bijgewerkt": "2026-12-16 12:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2868664,
-    "week": 118202729,
+    "5uur": 3018726,
+    "week": 118352791,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
+     "Wed 16-12": 3018725,
      "Fri 11-12": 152752,
      "Thu 10-12": 9818694,
      "Sat 12-12": 22786351,
-     "Wed 16-12": 2868664,
      "Wed 09-12": 2473447
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23383,
+    "stap_kost": 23346,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 4699531,
-    "week": 48368010,
+    "5uur": 5407610,
+    "week": 48903506,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
@@ -4697,12 +4697,12 @@
      "Thu 10-12": 10720957,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Wed 09-12": 5391344,
-     "Wed 16-12": 6048753
+     "Wed 09-12": 5218762,
+     "Wed 16-12": 6756832
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25239,
+    "stap_kost": 25231,
     "naam": "oud",
     "week_reset": ""
    }
