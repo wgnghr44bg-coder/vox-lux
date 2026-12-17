@@ -35,3 +35,19 @@ Nieuwe aanpak: stilstaande beelden met effecten (zoom/schuif, pop-ups), per zin/
 ## 7. Output
 - Per scène een los beeld dat zelfstandig een duidelijk deel van het verhaal vertelt.
 - Eindresultaat: een professioneel geïllustreerde historische cartoonserie voor YouTube.
+- Referentiebeeld: `kanalen/historywasrough/referentie-stijl.png` (Romeinse soldaten voor het Colosseum).
+
+## Gekozen personage (eigenaar 17 dec 2026: "Nummer 7 wil ik")
+Zwart poppetje met rond zwart hoofd en grote witte ogen, comic-stijl, verzadigde kleuren, gedetailleerde achtergrond: `kanalen/historywasrough/personage-7.png`. Gemaakt met FLUX.2 Klein (`tools/comfy/klein.py`, gratis op de pc); vast personage via `tools/comfy/klein_batch.py --figuur`.
+Extra figuren als de video ze nodig heeft (eigenaar 17 dec): `kanalen/historywasrough/personages-inspiratie.jpg` (zelfde zwarte poppetje met witte ogen in verschillende kleding: Romein, ridder, koning, viking, samurai, Napoleon, cowboy, monnik, gevangene, pestdokter, soldaat, astronaut, zakenman, maffiabaas, bouwvakker, hacker, enz.). Geldt ook voor Money Is Sneaky.
+Genummerd blad met 100 figuren (eigenaar 17 dec): `kanalen/historywasrough/personages-100.jpg`; de eigenaar kan een nummer noemen.
+
+## VASTE STIJL BEIDE KANALEN (eigenaar 17 dec 2026: "Kun je deze style aanhouden voor beide kanalen")
+Geldt voor History Was Rough EN Money Is Sneaky en gaat voor alles hierboven.
+- Gedetailleerde stokpoppetjes: perfect rond wit hoofd ZONDER haar/neus/huidskleur, duidelijk cartoongezicht (ogen, wenkbrauwen, mond met emotie), kleding met plooien/knopen/schaduw, dunne zwarte stokarmen en -benen, witte handjes. Volle geschilderde achtergrond met diepte en warm licht.
+- Voorbeeld/referentie: `kanalen/historywasrough/stijl-gedetailleerd.png` (Henry VIII), 10 goedgekeurde voorbeelden: `stijl-gedetailleerd-voorbeelden.jpg`.
+- **NOOIT een echt mensengezicht** (eigenaar: "zie een ander gezicht dat wil ik niet"): elk hoofd rond en wit met cartoongezicht, ook figuren op de achtergrond; geen hoofden zonder gezicht. Elk beeld zelf nakijken; fout = opnieuw maken.
+- Maken: `tools/comfy/klein.py --ref kanalen/historywasrough/stijl-gedetailleerd.png`, prompt begint met "Use exactly the drawing style of the reference image (not its scene) ... EVERY person has a perfectly round plain white ball head ... NO hair, NO nose, NO human face ... two black eyes, eyebrows and a mouth", en "ONE ... He is the only person in the image" als er maar één figuur hoort.
+
+## NIEUWSTE KEUZE (17 dec 2026, later): simpele cartoonstijl zoals de man in het blauw, 1 persoon per beeld
+Gaat voor alles hierboven. Zie `kanalen/cartoon/STIJL.md` en `tools/comfy/cartoon.py`.
