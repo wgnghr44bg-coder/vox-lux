@@ -20,6 +20,7 @@ POSES = {   # (bovenarm, onderarm) per arm in graden (0 = recht omlaag, + = naar
     "rennen": (((-60, 10), (70, 120)), ((-40, 10), (35, -40))),
     "knielen": (((-35, -5), (40, 70)), ((-80, 0), (30, 80))),
     "duwen": (((60, 100), (75, 100)), ((-25, -5), (15, -5))),
+    "staf": (((-25, -10), (90, 60)), ((-12, -4), (12, 4))),
     "zwaard_omhoog": (((-30, -15), (95, 120)), ((-14, -4), (14, 4))),
     "handen_zij": (((-40, 40), (40, -40)), ((-14, -4), (14, 4))),
 }
@@ -325,7 +326,7 @@ def _haar(d, cx, cy, R, soort, kleur, r):
         d.ellipse([cx - R * .86, cy - R * .8, cx + R * .86, cy + R * .95], fill=WIT)
 
 
-def teken(emotie="bang", haar=None, haarkleur=(205, 120, 50), pose="staan", seed=1, zweet=None, extra=(), voorwerp=None):
+def teken(emotie="bang", haar=None, haarkleur=(205, 120, 50), pose="staan", seed=1, zweet=None, extra=(), voorwerp=None, knipper=False):
     r = random.Random(seed); im = Image.new("RGBA", (500 * S, 900 * S)); d = ImageDraw.Draw(im)
     cx, cy, R = 250 * S, 300 * S, 165 * S
     armen, benen = POSES.get(pose, POSES["staan"])
@@ -362,11 +363,23 @@ def teken(emotie="bang", haar=None, haarkleur=(205, 120, 50), pose="staan", seed
     if haar and haar not in ("farao", "lang"): _haar(d, cx, cy, R, haar, haarkleur, r)
     if haar == "lang": _haar(d, cx, cy, R, "lang_voor", haarkleur, r)
     _gezicht(im, d, cx, cy + R * .1, R, emotie, r)
+    if knipper:                                                          # ogen dicht (voor knipperen in bewegende video's)
+        oy, ox, g = cy + R * .02, R * .36, R * .2
+        for sx in (-1, 1):
+            ex = cx + sx * ox
+            d.ellipse([ex - g * 1.25, oy - g * 1.05, ex + g * 1.25, oy + g * 1.1], fill=WIT)
+            d.arc([ex - g * .9, oy - g * .5, ex + g * .9, oy + g * .5], 20, 160, fill=Z, width=int(5 * S))
     if voorwerp == "zwaard" and not wang:
         hx, hy = handen[1]
         p = [(hx - 9 * S, hy - 25 * S), (hx + 9 * S, hy - 25 * S), (hx + 9 * S, hy - 230 * S), (hx, hy - 255 * S), (hx - 9 * S, hy - 230 * S)]
         d.polygon(p, fill=(215, 220, 230)); d.line(p + [p[0]], fill=Z, width=int(4 * S))
         d.rounded_rectangle([hx - 38 * S, hy - 32 * S, hx + 38 * S, hy - 20 * S], 4 * S, fill=(235, 190, 50), outline=Z, width=int(3 * S))
+    if voorwerp == "staf" and not wang:                                  # bisschopsstaf met krul, vóór het hoofd
+        hx, hy = handen[1]; GD = (215, 170, 50)
+        for kl, bw in ((Z, 22), (GD, 14)):
+            d.line([(hx, hy + 150 * S), (hx, hy - 330 * S)], fill=kl, width=int(bw * S))
+            d.arc([hx - 12 * S, hy - 450 * S, hx + 110 * S, hy - 320 * S], 150, 450, fill=kl, width=int(bw * S))
+        d.ellipse([hx - 16 * S, hy - 16 * S, hx + 16 * S, hy + 16 * S], fill=WIT, outline=Z, width=int(4 * S))
     fy0 = cy + R * .1; oy, ox, g = fy0 - R * .08, R * .36, R * .2
     if "bril" in extra:
         for s_ in (-1, 1): d.ellipse([cx + s_ * ox - g * 1.5, oy - g * 1.4, cx + s_ * ox + g * 1.5, oy + g * 1.4], outline=Z, width=int(5 * S))

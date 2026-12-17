@@ -59,6 +59,9 @@ BEELD_LAAD = functools.lru_cache(maxsize=4)(laad)   # lazy: lange video's (500+ 
 class _Beeld(dict):
     def __getitem__(self, n): return BEELD_LAAD(n)
 BEELD = _Beeld()
+ANIM = None
+if CF.get("anim"):                                                   # alles met code getekend en bewegend (tools/inkanim.py + <map>/anim.py)
+    sys.path.insert(0, str(M)); import anim as ANIM
 LEV = None
 if CF.get("levend"):
     sys.path.insert(0, str(Path(__file__).resolve().parent)); from levend import Levend; LEV = Levend(M, CF, W, HH)
@@ -67,11 +70,14 @@ if CF.get("levend"):
 def frame(t):
     i = max(j for j, s in enumerate(STARTS) if s <= t); naam = SC[i][1]
     t0, t1 = STARTS[i], (STARTS[i + 1] if i + 1 < len(STARTS) else EIND); u = (t - t0) / max(.1, t1 - t0)
-    im = BEELD[naam]
+    if ANIM: img = ANIM.beeld(i, naam, t, t0, t1).convert("RGBA")
+    else: img = None
+    im = None if ANIM else BEELD[naam]
     z = (1.0 + ZOOM * u) if i % 2 == 0 else (1.0 + ZOOM - ZOOM * u)          # rustig in- of uitzoomen
     cw, ch = W * 1.0 / z, HH * 1.0 / z
-    dx = (im.width - cw) * (.5 + (0 if ZOOM == 0 else .25 if i % 3 == 0 else -.25 if i % 3 == 1 else 0) * (u - .5)); dy = (im.height - ch) * .5   # zoom 0 = stil beeld, harde wissel (Ink-tempo)
-    img = im.crop((int(dx), int(dy), int(dx + cw), int(dy + ch))).resize((W, HH), Image.BILINEAR).convert("RGBA")
+    if im is not None:
+      dx = (im.width - cw) * (.5 + (0 if ZOOM == 0 else .25 if i % 3 == 0 else -.25 if i % 3 == 1 else 0) * (u - .5)); dy = (im.height - ch) * .5   # zoom 0 = stil beeld, harde wissel (Ink-tempo)
+      img = im.crop((int(dx), int(dy), int(dx + cw), int(dy + ch))).resize((W, HH), Image.BILINEAR).convert("RGBA")
     if LEV:                                                           # "levend": bewegende camera, losse poppetjes, overvloeier
         img = LEV.beeld(i, naam, t, t0, t1)
         if i > 0 and t - t0 < .2:
