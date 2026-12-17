@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17 10:33",
+ "bijgewerkt": "2026-12-17 11:03",
  "kanalen": {
   "weken": [
    {
@@ -1942,7 +1942,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-17 10:33)"
+   "tekst": "draait nu (2026-12-17 11:03)"
   },
   {
    "naam": "Git",
@@ -1962,7 +1962,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 10:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 10:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1979,8 +1979,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-17 10:33",
-   "volgende": "2026-12-17 11:03"
+   "laatst": "2026-12-17 11:03",
+   "volgende": "2026-12-17 11:33"
   },
   "hype": {
    "aan": true,
@@ -1994,8 +1994,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-17 10:18",
-   "volgende": "2026-12-17 10:48"
+   "laatst": "2026-12-17 10:48",
+   "volgende": "2026-12-17 11:18"
   },
   "titels": {
    "aan": true,
@@ -2504,8 +2504,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-17 10:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 10:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-17 11:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 10:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4586,45 +4586,45 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-17 10:35",
+  "bijgewerkt": "2026-12-17 11:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 872160,
-    "week": 118554233,
+    "5uur": 993969,
+    "week": 116908602,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
      "Wed 16-12": 6197929,
      "Fri 11-12": 152752,
-     "Thu 10-12": 8442220,
-     "Thu 17-12": 872160,
+     "Thu 10-12": 6674780,
+     "Thu 17-12": 993969,
      "Sat 12-12": 22786351
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23000,
+    "stap_kost": 22996,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 8273810,
-    "week": 65906922,
+    "5uur": 8551071,
+    "week": 66361075,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
-     "Thu 10-12": 8482109,
+     "Thu 10-12": 8287643,
      "Wed 16-12": 20912240,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Thu 17-12": 10305618
+     "Thu 17-12": 10954237
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29311,
+    "stap_kost": 29502,
     "naam": "oud",
     "week_reset": ""
    }
