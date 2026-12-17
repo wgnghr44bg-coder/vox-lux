@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17 05:03",
+ "bijgewerkt": "2026-12-17 05:33",
  "kanalen": {
   "weken": [
    {
@@ -1958,7 +1958,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-17 05:03)"
+   "tekst": "draait nu (2026-12-17 05:33)"
   },
   {
    "naam": "Git",
@@ -1978,7 +1978,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 04:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 05:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1995,8 +1995,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-17 05:03",
-   "volgende": "2026-12-17 05:33"
+   "laatst": "2026-12-17 05:33",
+   "volgende": "2026-12-17 06:03"
   },
   "hype": {
    "aan": false,
@@ -2006,17 +2006,17 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-16 21:10",
-   "volgende": "2026-12-17 05:10"
+   "volgende": "2026-12-17 06:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-17 04:48",
-   "volgende": "2026-12-17 05:18"
+   "laatst": "2026-12-17 05:18",
+   "volgende": "2026-12-17 05:48"
   },
   "titels": {
    "aan": false,
    "laatst": "2026-12-16 19:25",
-   "volgende": "2026-12-17 05:25"
+   "volgende": "2026-12-17 07:25"
   }
  },
  "kanaal": {
@@ -2341,13 +2341,20 @@
   "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [],
+  "taken": [
+   "video samenvoegen (ffmpeg)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 830,
+  "bezig_procent": 28,
+  "geheugen_mb": 961,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2526,8 +2533,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-17 05:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 04:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-17 05:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 05:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4608,7 +4615,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-17 05:04",
+  "bijgewerkt": "2026-12-17 05:35",
   "accounts": [
    {
     "account": "hoofd",
@@ -4631,8 +4638,8 @@
    },
    {
     "account": "oud",
-    "5uur": 1296515,
-    "week": 59136667,
+    "5uur": 2086055,
+    "week": 59926208,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
@@ -4641,11 +4648,11 @@
      "Wed 16-12": 20912240,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Thu 17-12": 1296515
+     "Thu 17-12": 2086055
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27161,
+    "stap_kost": 27232,
     "naam": "oud",
     "week_reset": ""
    }
