@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17 03:03",
+ "bijgewerkt": "2026-12-17 03:33",
  "kanalen": {
   "weken": [
    {
@@ -1958,7 +1958,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-17 03:03)"
+   "tekst": "draait nu (2026-12-17 03:33)"
   },
   {
    "naam": "Git",
@@ -1978,7 +1978,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 02:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 03:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1995,8 +1995,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-17 03:03",
-   "volgende": "2026-12-17 03:33"
+   "laatst": "2026-12-17 03:33",
+   "volgende": "2026-12-17 04:03"
   },
   "hype": {
    "aan": false,
@@ -2006,17 +2006,17 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-16 21:10",
-   "volgende": "2026-12-17 03:10"
+   "volgende": "2026-12-17 04:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-17 02:48",
-   "volgende": "2026-12-17 03:18"
+   "laatst": "2026-12-17 03:18",
+   "volgende": "2026-12-17 03:48"
   },
   "titels": {
    "aan": false,
    "laatst": "2026-12-16 19:25",
-   "volgende": "2026-12-17 03:25"
+   "volgende": "2026-12-17 05:25"
   }
  },
  "kanaal": {
@@ -2526,8 +2526,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-17 03:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 02:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-17 03:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 03:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4608,11 +4608,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-17 03:03",
+  "bijgewerkt": "2026-12-17 03:33",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 192882,
+    "5uur": 144662,
     "week": 118864848,
     "per_dag": {
      "Mon 14-12": 33625899,
@@ -4631,7 +4631,7 @@
    },
    {
     "account": "oud",
-    "5uur": 2904429,
+    "5uur": 1482631,
     "week": 57840153,
     "per_dag": {
      "Mon 14-12": 5759904,
