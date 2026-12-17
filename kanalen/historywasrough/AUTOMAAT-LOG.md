@@ -74,3 +74,4 @@
 - 2026-12-16 21:20 (acc. oud, eigenaar: 'kanaal leegmaken'): ALLE video's verwijderd: ibDAIngMBrM, hBiWnM8MGWU, EFawWGq4p_8. Kanaal leeg; nieuwe stijl BEELDSTIJL.md.
 - 2026-12-17 09:30 (eigenaar akkoord: 'mag je 2 shorts ... online zetten'): NIEUWE STIJL (kanalen/cartoon/STIJL.md, simpele cartoon, 1 persoon, snelle diashow ± 2,6 s/beeld). Short **Php8gQQsTF0** 'England Banned Christmas for 13 Years' privé -> do 17 dec 20:00 NL (19:00Z); kanaal-id gecontroleerd, AI-label aan, -14,4 LUFS. Map kanalen/historywasrough/proef-kerst3.
 - 2026-12-17 (eigenaar: 'je mag ze beide online zetten'): Php8gQQsTF0 meteen OPENBAAR gezet (publishAt vervallen).
+- 2026-12-17 14:58 (verbruik-wachter, acc. oud, terminal): niets uitgesteld vandaag. OPEN history-was-rough-automaat (run 14:00 stopte op 5-uurslimiet, reset 14:20) opnieuw gestart via oud_account.ps1 (pid 16032); die run claimt zelf. ask-studio blijft voor acc. nieuw (Chrome). TikTok op pauze.
