@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17 09:33",
+ "bijgewerkt": "2026-12-17 10:03",
  "kanalen": {
   "weken": [
    {
@@ -35,9 +35,9 @@
        {
         "kanaal": "BlackswanVault",
         "datum": "2026-12-17",
-        "tijd": "19:00",
+        "tijd": "09:40",
         "titel": "Why Stores Love Your Gift Cards",
-        "stand": "gepland",
+        "stand": "online",
         "youtube": "wg78D4hgbrs"
        },
        {
@@ -1942,7 +1942,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-17 09:33)"
+   "tekst": "draait nu (2026-12-17 10:03)"
   },
   {
    "naam": "Git",
@@ -1962,7 +1962,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 09:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 09:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1979,8 +1979,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-17 09:33",
-   "volgende": "2026-12-17 10:03"
+   "laatst": "2026-12-17 10:03",
+   "volgende": "2026-12-17 10:33"
   },
   "hype": {
    "aan": true,
@@ -1994,8 +1994,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-17 09:18",
-   "volgende": "2026-12-17 09:48"
+   "laatst": "2026-12-17 09:48",
+   "volgende": "2026-12-17 10:18"
   },
   "titels": {
    "aan": true,
@@ -2300,7 +2300,7 @@
    "totaal": 18,
    "procent": 6
   },
-  "fouten": 2,
+  "fouten": 1,
   "zelfcontrole": {
    "goed": 11,
    "totaal": 12
@@ -2419,12 +2419,6 @@
  "logboek": [
   {
    "tijd": "2026-12-16 07:22",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-16 07:22",
    "tekst": "bewaker: keten gestart voor troje",
    "fout": false,
    "klaar": false
@@ -2500,28 +2494,22 @@
    "tekst": "sitecontrole: NIET GOED: de keten maakt nog kerst-loopgraven-1914, maar dat staat niet bij 'daarna' op de site",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-17 09:48",
+   "tekst": "sitecontrole: opgelost: de keten maakt nog kerst-loopgraven-1914, maar dat staat niet bij 'daarna' op de site",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-16 22:18",
-   "tekst": "sitecontrole: NIET GOED: de keten maakt nog kerst-loopgraven-1914, maar dat staat niet bij 'daarna' op de site",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-17 09:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 09:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-17 10:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 09:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-15 11:02",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-15 23:52",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
@@ -2561,6 +2549,12 @@
   {
    "tijd": "2026-12-16 16:18",
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914 op bezig staat (taak 'Sleep Archives bewaker' ",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-16 22:18",
+   "tekst": "sitecontrole: NIET GOED: de keten maakt nog kerst-loopgraven-1914, maar dat staat niet bij 'daarna' op de site",
    "fout": true,
    "klaar": false
   }
@@ -4592,12 +4586,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-17 09:35",
+  "bijgewerkt": "2026-12-17 10:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 613396,
-    "week": 118703923,
+    "5uur": 754046,
+    "week": 118844574,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
@@ -4605,32 +4599,32 @@
      "Wed 16-12": 6197929,
      "Fri 11-12": 152752,
      "Thu 10-12": 8850673,
-     "Thu 17-12": 613396,
+     "Thu 17-12": 754046,
      "Sat 12-12": 22786351
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 22826,
+    "stap_kost": 22924,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 8232811,
-    "week": 64521922,
+    "5uur": 8824880,
+    "week": 65843075,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
-     "Thu 10-12": 8749898,
+     "Thu 10-12": 8576347,
      "Wed 16-12": 20912240,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Thu 17-12": 8652829
+     "Thu 17-12": 10147533
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29119,
+    "stap_kost": 28933,
     "naam": "oud",
     "week_reset": ""
    }
