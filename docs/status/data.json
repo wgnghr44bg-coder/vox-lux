@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17 22:03",
+ "bijgewerkt": "2026-12-17 22:33",
  "kanalen": {
   "weken": [
    {
@@ -1868,21 +1868,21 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
-    "map": "bethlehem",
-    "detail": "",
+    "wat": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
+    "map": "kerst-loopgraven-1914",
+    "detail": "Beelden maken · 94%",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Bethlehem",
-    "wat": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
-    "map": "kerst-loopgraven-1914",
-    "detail": "keten maakt de video voor zo 20-12 21:00"
+    "wanneer": "na Kerst",
+    "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
+    "map": "bethlehem",
+    "detail": "keten maakt de video voor do 24-12 21:00"
    },
    {
-    "wanneer": "na Kerst",
+    "wanneer": "na Bethlehem",
     "wat": "A Winter in a Medieval Village, 1300 | History for Sleep",
     "map": "boeren-winter-1300",
     "detail": "keten maakt de video voor do 31-12 21:00"
@@ -2123,8 +2123,8 @@
   },
   {
    "naam": "ComfyUI (beelden)",
-   "ok": true,
-   "tekst": "draait"
+   "ok": false,
+   "tekst": "staat uit (de routine start hem zelf)"
   },
   {
    "naam": "ffmpeg",
@@ -2139,7 +2139,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "168 GB vrij"
+   "tekst": "158 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2154,7 +2154,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-17 22:03)"
+   "tekst": "draait nu (2026-12-17 22:33)"
   },
   {
    "naam": "Git",
@@ -2173,8 +2173,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": false,
-   "tekst": "laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen"
+   "ok": true,
+   "tekst": "laatste ronde 22:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2191,8 +2191,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-17 22:03",
-   "volgende": "2026-12-17 22:33"
+   "laatst": "2026-12-17 22:33",
+   "volgende": "2026-12-17 23:03"
   },
   "hype": {
    "aan": true,
@@ -2201,13 +2201,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-17 21:10",
-   "volgende": "2026-12-17 22:10"
+   "laatst": "2026-12-17 22:10",
+   "volgende": "2026-12-17 23:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-17 21:48",
-   "volgende": "2026-12-17 22:18"
+   "laatst": "2026-12-17 22:18",
+   "volgende": "2026-12-17 22:48"
   },
   "titels": {
    "aan": true,
@@ -2514,7 +2514,7 @@
   "geplande": 1,
   "runs": {
    "goed": 1,
-   "totaal": 17,
+   "totaal": 16,
    "procent": 6
   },
   "fouten": 1,
@@ -2532,23 +2532,45 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": -1,
+ "stap": 2,
  "huidig": {
-  "map": "bethlehem",
-  "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
-  "datum": "2026-12-24",
-  "thumb": "thumbs/bethlehem.jpg",
-  "stap": -1,
-  "stapnaam": "",
-  "voortgang": null,
-  "detail": "",
-  "taken": [],
+  "map": "kerst-loopgraven-1914",
+  "titel": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
+  "datum": "2026-12-20",
+  "thumb": "thumbs/kerst-loopgraven-1914.jpg",
+  "stap": 2,
+  "stapnaam": "Beelden maken",
+  "voortgang": 94,
+  "detail": "83 van 88 beelden",
+  "taken": [
+   "routine zonder Claude",
+   "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stem inspreken (OmniVoice)",
+   "beelden maken (ComfyUI)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "routine zonder Claude",
+   "stap": 0
+  },
+  {
+   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
+   "stap": 2
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  },
+  {
+   "naam": "beelden maken (ComfyUI)",
+   "stap": 2
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 865,
+  "bezig_procent": 100,
+  "geheugen_mb": 7849,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2560,7 +2582,7 @@
   {
    "naam": "Beelden",
    "wat": "ComfyUI Z-Image",
-   "ok": true
+   "ok": false
   },
   {
    "naam": "Beeldcontrole",
@@ -2635,30 +2657,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-16 07:29",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-16 08:30",
-   "tekst": "regisseur (acc. oud): **troje** werd 3x afgekeurd op \"Text overlap\" (qc_video), maar motion.py schuift overlappende kaartjes bij het renderen zelf op; qc_video gebruikt nu dezelfde verschoven tijden (",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-16 08:30",
-   "tekst": "regisseur (acc. oud): **kerst-loopgraven-1914** stopte door \"88 cues maar 89 beelden\": beeld 005 (last-candles) hoorde bij een oudere scriptversie. 005 naar afgekeurd/, 006-089 hernummerd naar 005-088",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-16 09:48",
-   "tekst": "sitecontrole: NIET GOED: troje moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-16, routine-lokaal))",
-   "fout": true,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-16 14:04",
    "tekst": "troje: geüpload https://youtu.be/2CxxvKuoVEc (privé, publiek 2026-12-17T20:00:00Z), kanaal Sleep Archives gecontroleerd",
    "fout": false,
@@ -2717,12 +2715,36 @@
    "tekst": "nieuwswacht: GROOT S&P 500 (2026-12-17) LANG: Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t -> BlackswanVault: Short + lange video? (eigenaar beslist)",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-17 22:10",
+   "tekst": "bewaker: keten gestart voor kerst-loopgraven-1914",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-17 22:10",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken voor 2026-12-20 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-17 22:18",
+   "tekst": "sitecontrole: opgelost: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-17 22:18",
+   "tekst": "sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914 op bezig staat (taak 'Sleep Archives bewaker' k",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-17 22:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-17 22:33",
+   "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   }
  ],
@@ -3567,7 +3589,7 @@
    "datum": "2026-12-20",
    "reserve": false,
    "titel": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
-   "status": "bezig (2026-12-15, routine-lokaal)",
+   "status": "bezig (2026-12-17, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "oorlog",
@@ -3575,11 +3597,11 @@
    "stappen": [
     true,
     true,
-    true,
+    false,
     false,
     false
    ],
-   "gereed": 60,
+   "gereed": 40,
    "thumb": "thumbs/kerst-loopgraven-1914.jpg"
   },
   {
@@ -4803,45 +4825,45 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-17 22:04",
+  "bijgewerkt": "2026-12-17 22:37",
   "accounts": [
    {
     "account": "hoofd",
     "5uur": 0,
-    "week": 110589825,
+    "week": 110571263,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
      "Wed 16-12": 6197929,
      "Fri 11-12": 152752,
-     "Thu 10-12": 144203,
+     "Thu 10-12": 125641,
      "Thu 17-12": 1205768,
      "Sat 12-12": 22786351
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 19160,
+    "stap_kost": 18499,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 10182474,
-    "week": 77465719,
+    "5uur": 10255932,
+    "week": 78039117,
     "per_dag": {
-     "Thu 17-12": 29624920,
+     "Thu 17-12": 30369580,
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Wed 16-12": 20912240,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Thu 10-12": 721604
+     "Thu 10-12": 550342
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29044,
+    "stap_kost": 28618,
     "naam": "oud",
     "week_reset": ""
    }
