@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17 13:03",
+ "bijgewerkt": "2026-12-17 13:33",
  "kanalen": {
   "weken": [
    {
@@ -2024,7 +2024,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "176 GB vrij"
+   "tekst": "174 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2039,7 +2039,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-17 13:03)"
+   "tekst": "draait nu (2026-12-17 13:33)"
   },
   {
    "naam": "Git",
@@ -2059,7 +2059,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 12:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 13:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2076,8 +2076,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-17 13:03",
-   "volgende": "2026-12-17 13:33"
+   "laatst": "2026-12-17 13:33",
+   "volgende": "2026-12-17 14:03"
   },
   "hype": {
    "aan": true,
@@ -2086,18 +2086,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-17 12:10",
-   "volgende": "2026-12-17 13:10"
+   "laatst": "2026-12-17 13:10",
+   "volgende": "2026-12-17 14:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-17 12:48",
-   "volgende": "2026-12-17 13:18"
+   "laatst": "2026-12-17 13:18",
+   "volgende": "2026-12-17 13:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-17 11:25",
-   "volgende": "2026-12-17 13:25"
+   "laatst": "2026-12-17 13:25",
+   "volgende": "2026-12-17 15:25"
   }
  },
  "kanaal": {
@@ -2428,7 +2428,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 859,
+  "geheugen_mb": 856,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2468,7 +2468,7 @@
    "ok": true
   }
  ],
- "gpu_slot": true,
+ "gpu_slot": false,
  "week": [
   {
    "datum": "2026-12-17",
@@ -2601,8 +2601,8 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-17 13:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 12:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-17 13:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 13:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4517,7 +4517,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-17 11:25",
+  "bijgewerkt": "2026-12-17 13:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4683,45 +4683,45 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-17 13:05",
+  "bijgewerkt": "2026-12-17 13:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1009721,
-    "week": 112763918,
+    "5uur": 961500,
+    "week": 112507977,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
      "Wed 16-12": 6197929,
      "Fri 11-12": 152752,
-     "Thu 10-12": 2318296,
+     "Thu 10-12": 2062356,
      "Thu 17-12": 1205768,
      "Sat 12-12": 22786351
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23002,
+    "stap_kost": 22802,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 6044338,
-    "week": 66738370,
+    "5uur": 6940324,
+    "week": 66356799,
     "per_dag": {
-     "Thu 17-12": 12449546,
+     "Thu 17-12": 14093166,
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
-     "Thu 10-12": 7169629,
+     "Thu 10-12": 5144438,
      "Wed 16-12": 20912240,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28676,
+    "stap_kost": 28828,
     "naam": "oud",
     "week_reset": ""
    }
