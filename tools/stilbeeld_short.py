@@ -59,6 +59,9 @@ BEELD_LAAD = functools.lru_cache(maxsize=4)(laad)   # lazy: lange video's (500+ 
 class _Beeld(dict):
     def __getitem__(self, n): return BEELD_LAAD(n)
 BEELD = _Beeld()
+LEV = None
+if CF.get("levend"):
+    sys.path.insert(0, str(Path(__file__).resolve().parent)); from levend import Levend; LEV = Levend(M, CF, W, HH)
 
 
 def frame(t):
@@ -69,6 +72,11 @@ def frame(t):
     cw, ch = W * 1.0 / z, HH * 1.0 / z
     dx = (im.width - cw) * (.5 + (0 if ZOOM == 0 else .25 if i % 3 == 0 else -.25 if i % 3 == 1 else 0) * (u - .5)); dy = (im.height - ch) * .5   # zoom 0 = stil beeld, harde wissel (Ink-tempo)
     img = im.crop((int(dx), int(dy), int(dx + cw), int(dy + ch))).resize((W, HH), Image.BILINEAR).convert("RGBA")
+    if LEV:                                                           # "levend": bewegende camera, losse poppetjes, overvloeier
+        img = LEV.beeld(i, naam, t, t0, t1)
+        if i > 0 and t - t0 < .2:
+            vorig = LEV.beeld(i - 1, SC[i - 1][1], t, STARTS[i - 1], t0)
+            img = Image.blend(vorig, img, (t - t0) / .2)
     if t < 2.8 and CF.get("titel"):                                   # titel alleen de eerste seconden
         a = 1 if t < 2.3 else 1 - (t - 2.3) / .5
         lay = Image.new("RGBA", img.size); d = ImageDraw.Draw(lay)
@@ -94,7 +102,7 @@ def geluid():
     v, vsr = sf.read(M / "voice.wav", dtype="float32"); v = v.mean(1) if v.ndim > 1 else v
     v = np.interp(np.arange(int(len(v) * sr / vsr)) / sr, np.arange(len(v)) / vsr, v).astype(np.float32)
     stem = np.zeros(n, np.float32); stem[:min(n, len(v))] = v[:n]
-    m, msr = sf.read(CF["muziek"], dtype="float32", frames=-1 if EIND > 85 else int(90 * 48000))   # lang: hele stuk, niet 90 s herhalen; m = m.mean(1) if m.ndim > 1 else m
+    m, msr = sf.read(CF["muziek"], dtype="float32", frames=-1 if EIND > 85 else int(90 * 48000)); m = m.mean(1) if m.ndim > 1 else m   # lang: hele stuk, niet 90 s herhalen
     if len(m) / msr < EIND: m = np.tile(m, int(EIND * msr / len(m)) + 1)
     m = np.interp(np.arange(n) / sr, np.arange(len(m)) / msr, m).astype(np.float32)
     tt = np.arange(n) / sr; m *= np.minimum(1, np.minimum(tt / .5, (EIND - tt) / 1.0))
@@ -112,7 +120,7 @@ if "--stills" in sys.argv:
     for j, im in enumerate(ims): o.paste(im, ((j % k) * 270, (j // k) * 480))
     o.save(M / "video/stills.jpg", quality=88); raise SystemExit
 geluid()
-SNEL = CF.get("breed") and not CF.get("ondertitels", True) and ZOOM == 0 and not CF.get("titel")
+SNEL = not LEV and CF.get("breed") and not CF.get("ondertitels", True) and ZOOM == 0 and not CF.get("titel")
 if SNEL:   # lange video: stilstaande beelden + harde wissels -> ffmpeg concat (snel, geen haperingen)
     tmp = M / "video/_kaders"; tmp.mkdir(exist_ok=True); regels = []
     for i, (s0, naam) in enumerate(SC):
