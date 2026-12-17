@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17 19:33",
+ "bijgewerkt": "2026-12-17 20:03",
  "kanalen": {
   "weken": [
    {
@@ -138,95 +138,95 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-17 15:45",
+  "bijgewerkt": "2026-12-17 20:00",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": 1.7,
-    "groot": false,
+    "pct": 2.9,
+    "groot": true,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": 2.4,
-    "groot": false,
+    "pct": 3.9,
+    "groot": true,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": 0.8,
+    "pct": 2.0,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": 8.7,
+    "pct": 11.5,
     "groot": true,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": 0.0,
+    "pct": 0.7,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Microsoft",
-    "pct": 3.1,
+    "pct": 4.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": 2.8,
+    "pct": 5.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": 2.2,
-    "groot": false,
-    "grens": 8
-   },
-   {
-    "naam": "Meta",
-    "pct": 3.5,
-    "groot": false,
-    "grens": 8
-   },
-   {
-    "naam": "Tesla",
-    "pct": 3.2,
-    "groot": false,
-    "grens": 8
-   },
-   {
-    "naam": "Broadcom",
     "pct": 3.6,
     "groot": false,
     "grens": 8
    },
    {
+    "naam": "Meta",
+    "pct": 4.4,
+    "groot": false,
+    "grens": 8
+   },
+   {
+    "naam": "Tesla",
+    "pct": 3.6,
+    "groot": false,
+    "grens": 8
+   },
+   {
+    "naam": "Broadcom",
+    "pct": 6.6,
+    "groot": false,
+    "grens": 8
+   },
+   {
     "naam": "Berkshire",
-    "pct": -0.0,
+    "pct": 0.9,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": 0.8,
+    "pct": 2.9,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -0.6,
+    "pct": -0.0,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": 2.9,
+    "pct": 4.9,
     "groot": false,
     "grens": 10
    },
@@ -238,7 +238,7 @@
    },
    {
     "naam": "Goud",
-    "pct": 1.3,
+    "pct": 2.4,
     "groot": false,
     "grens": 4
    }
@@ -254,16 +254,11 @@
      "koers"
     ],
     "wat": [
-     "+8.7% op één dag"
+     "+11.5% op één dag"
     ],
     "koppen": [
      {
-      "titel": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories"
-     },
-     {
-      "titel": "Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules",
+      "titel": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
       "bron": "MarketWatch",
       "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories"
      },
@@ -276,39 +271,124 @@
       "titel": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "bron": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "titel": "Senators Ask Nvidia’s Board and Others to Testify",
+      "bron": "NYT",
+      "link": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html"
+     }
+    ],
+    "groot": true
+   },
+   {
+    "onderwerp": "Nasdaq",
+    "punten": 5,
+    "bronnen": [
+     "koers"
+    ],
+    "wat": [
+     "+3.9% op één dag (geen nieuws erover)"
+    ],
+    "koppen": [],
+    "groot": false
+   },
+   {
+    "onderwerp": "S&P 500",
+    "punten": 10,
+    "bronnen": [
+     "MarketWatch",
+     "koers"
+    ],
+    "wat": [
+     "+2.9% op één dag"
+    ],
+    "koppen": [
+     {
+      "titel": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories"
      }
     ],
     "groot": true
    },
    {
     "onderwerp": "Fed",
-    "punten": 4,
+    "punten": 3,
     "bronnen": [
      "CNBC"
     ],
     "wat": [
-     "record",
-     "rente/recessie"
+     "record"
     ],
     "koppen": [
      {
       "titel": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
       "bron": "CNBC",
       "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
-     },
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "OpenAI",
+    "punten": 3,
+    "bronnen": [
+     "CNBC"
+    ],
+    "wat": [
+     "beursgang"
+    ],
+    "koppen": [
      {
-      "titel": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "titel": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
       "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+      "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Olie",
+    "punten": 3,
+    "bronnen": [
+     "CNBC"
+    ],
+    "wat": [
+     "record"
+    ],
+    "koppen": [
+     {
+      "titel": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+     }
+    ],
+    "groot": false
+   },
+   {
+    "onderwerp": "Nike",
+    "punten": 2,
+    "bronnen": [
+     "CNBC"
+    ],
+    "wat": [
+     "cijfers"
+    ],
+    "koppen": [
+     {
+      "titel": "Nike is set to report earnings after the bell. Here's what to expect",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
      }
     ],
     "groot": false
    }
   ],
   "groot": [
-   "Nvidia"
+   "Nvidia",
+   "S&P 500"
   ],
-  "aantal_koppen": 115
+  "aantal_koppen": 122
  },
  "yt_swan": {
   "bijgewerkt": "2026-12-17 15:55",
@@ -2074,7 +2154,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-17 19:33)"
+   "tekst": "draait nu (2026-12-17 20:03)"
   },
   {
    "naam": "Git",
@@ -2094,7 +2174,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2111,8 +2191,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-17 19:33",
-   "volgende": "2026-12-17 20:03"
+   "laatst": "2026-12-17 20:03",
+   "volgende": "2026-12-17 20:33"
   },
   "hype": {
    "aan": true,
@@ -2126,8 +2206,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-17 19:18",
-   "volgende": "2026-12-17 19:48"
+   "laatst": "2026-12-17 19:48",
+   "volgende": "2026-12-17 20:18"
   },
   "titels": {
    "aan": true,
@@ -2426,7 +2506,7 @@
   }
  },
  "kpi": {
-  "geplande": 2,
+  "geplande": 1,
   "runs": {
    "goed": 1,
    "totaal": 17,
@@ -2462,8 +2542,8 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 100,
-  "geheugen_mb": 4808,
+  "bezig_procent": 32,
+  "geheugen_mb": 2804,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2550,12 +2630,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-16 07:22",
-   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-16 07:29",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
    "fout": false,
@@ -2632,12 +2706,18 @@
    "tekst": "nieuwswacht: GROOT Nvidia (2026-12-17) LANG: The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters. -> BlackswanVault: Short + lange video? (eigenaar ",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-17 20:00",
+   "tekst": "nieuwswacht: GROOT S&P 500 (2026-12-17) LANG: Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t -> BlackswanVault: Short + lange video? (eigenaar beslist)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-17 19:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-17 20:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4718,7 +4798,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-17 19:35",
+  "bijgewerkt": "2026-12-17 20:06",
   "accounts": [
    {
     "account": "hoofd",
@@ -4736,27 +4816,27 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 22152,
+    "stap_kost": 22036,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 6069699,
-    "week": 70466162,
+    "5uur": 6306892,
+    "week": 72043496,
     "per_dag": {
-     "Thu 17-12": 21518482,
+     "Thu 17-12": 23267779,
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
      "Wed 16-12": 20912240,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Thu 10-12": 1828485
+     "Thu 10-12": 1656522
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28348,
+    "stap_kost": 28704,
     "naam": "oud",
     "week_reset": ""
    }
