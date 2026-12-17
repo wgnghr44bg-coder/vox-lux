@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17 23:04",
+ "bijgewerkt": "2026-12-17 23:33",
  "kanalen": {
   "weken": [
    {
@@ -1613,7 +1613,7 @@
    {
     "wat": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
     "map": "kerst-loopgraven-1914",
-    "detail": "Beelden maken · 92%",
+    "detail": "Beelden maken · 98%",
     "soort": "nu"
    }
   ],
@@ -1882,7 +1882,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "158 GB vrij"
+   "tekst": "168 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1897,12 +1897,12 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-17 23:03)"
+   "tekst": "draait nu (2026-12-17 23:33)"
   },
   {
    "naam": "Git",
-   "ok": true,
-   "tekst": "vastgelopen rebase gevonden en veilig opgelost (wijzigingen bewaard als stash)"
+   "ok": false,
+   "tekst": "1 commit(s) nog niet gepusht"
   },
   {
    "naam": "Video 2026-12-17 (troje)",
@@ -1917,7 +1917,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 22:48: alles klopt"
+   "tekst": "laatste ronde 23:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1934,8 +1934,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-17 23:03",
-   "volgende": "2026-12-17 23:33"
+   "laatst": "2026-12-17 23:33",
+   "volgende": "2026-12-18 00:03"
   },
   "hype": {
    "aan": true,
@@ -1944,18 +1944,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-17 22:10",
-   "volgende": "2026-12-17 23:10"
+   "laatst": "2026-12-17 23:10",
+   "volgende": "2026-12-18 00:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-17 22:48",
-   "volgende": "2026-12-17 23:18"
+   "laatst": "2026-12-17 23:18",
+   "volgende": "2026-12-17 23:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-17 21:25",
-   "volgende": "2026-12-17 23:25"
+   "laatst": "2026-12-17 23:25",
+   "volgende": "2026-12-18 01:25"
   }
  },
  "kanaal": {
@@ -2262,7 +2262,7 @@
   },
   "fouten": 1,
   "zelfcontrole": {
-   "goed": 12,
+   "goed": 11,
    "totaal": 12
   }
  },
@@ -2283,12 +2283,10 @@
   "thumb": "thumbs/kerst-loopgraven-1914.jpg",
   "stap": 2,
   "stapnaam": "Beelden maken",
-  "voortgang": 92,
-  "detail": "81 van 88 beelden",
+  "voortgang": 98,
+  "detail": "86 van 88 beelden",
   "taken": [
    "routine zonder Claude",
-   "beeldcontrole (Qwen2.5-VL + CLIP)",
-   "stem inspreken (OmniVoice)",
    "beelden maken (ComfyUI)"
   ],
   "eind": null
@@ -2299,21 +2297,13 @@
    "stap": 0
   },
   {
-   "naam": "beeldcontrole (Qwen2.5-VL + CLIP)",
-   "stap": 2
-  },
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
-  },
-  {
    "naam": "beelden maken (ComfyUI)",
    "stap": 2
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 562,
+  "bezig_procent": 3,
+  "geheugen_mb": 563,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2400,18 +2390,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-16 01:20",
-   "tekst": "bewaker: keten gestart voor troje",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-16 01:20",
-   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-16 01:26",
    "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
    "fout": false,
@@ -2482,14 +2460,25 @@
    "tekst": "routine-lokaal: kerst-loopgraven-1914: beeldcontrole brak af zonder uitslag, opnieuw (tFoundError: [Errno 2] No such file or directory: '…')",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-17 23:32",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: 6 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 008, 018, 043, 061",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-17 23:32",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 1 beelden lijken op een ander beeld (023), nieuwe maken",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-17 22:46",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: beeldcontrole brak af zonder uitslag, opnieuw (tFoundError: [Errno 2] No such file or directory: '…')",
-   "fout": true,
-   "klaar": false
+   "tijd": "2026-12-17 23:33",
+   "tekst": "Zelfcontrole: Git: 1 commit(s) nog niet gepusht",
+   "fout": true
   }
  ],
  "opgelost": [
@@ -2532,6 +2521,12 @@
   {
    "tijd": "2026-12-16 09:48",
    "tekst": "sitecontrole: NIET GOED: troje moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-16, routine-lokaal))",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-17 22:46",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: beeldcontrole brak af zonder uitslag, opnieuw (tFoundError: [Errno 2] No such file or directory: '…')",
    "fout": true,
    "klaar": false
   }
@@ -4397,20 +4392,8 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-06 13:31",
+  "bijgewerkt": "2026-12-17 23:25",
   "titels": [
-   {
-    "map": "ijstijd-20000-vc",
-    "datum": "2026-11-28",
-    "titel": "How People Survived the Ice Age | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "op YouTube staat 'A Winter Night in the Ice Age, 20,000 BC | History for Sleep'",
-    "concurrent": [],
-    "bekeken": ""
-   },
    {
     "map": "pearl-harbor-1941",
     "datum": "2026-12-06",
@@ -4444,48 +4427,32 @@
     "voorstel": "",
     "waarom": "",
     "youtube": "",
-    "concurrent": [
-     {
-      "titel": "Weird Things Rich Victorian Women Did Every Day | History for Sleep",
-      "kanaal": "Sleepy Lost World",
-      "per_dag": 3203
-     },
-     {
-      "titel": "The Room Rented for One Year | A Cozy Victorian Sleep Story",
-      "kanaal": "Sleepy Victorian",
-      "per_dag": 1599
-     },
-     {
-      "titel": "The Stranger Who Stayed in a Yorkshire Village | Cozy Victorian Sleep Story",
-      "kanaal": "The Quiet Inn",
-      "per_dag": 1520
-     }
-    ],
-    "bekeken": "2026-12-03"
+    "concurrent": [],
+    "bekeken": ""
    },
    {
     "map": "troje",
     "datum": "2026-12-17",
-    "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
     "fouten": [],
     "let_op": [],
     "voorstel": "",
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "kerst-loopgraven-1914",
     "datum": "2026-12-20",
-    "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
+    "titel": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
     "fouten": [],
     "let_op": [],
     "voorstel": "",
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "bethlehem",
@@ -4497,19 +4464,19 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
-    "map": "dansplaag-1518",
+    "map": "gettysburg-1863",
     "datum": "2026-12-27",
-    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
     "fouten": [],
     "let_op": [],
-    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
-    "waarom": "bevat bekende naam, plaats en jaar; belooft inhoud direct",
+    "voorstel": "",
+    "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "boeren-winter-1300",
@@ -4537,7 +4504,7 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "mary-celeste-1872",
@@ -4555,7 +4522,7 @@
       "per_dag": 1180
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "rome-44-vc",
@@ -4573,13 +4540,25 @@
       "per_dag": 1115
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
+   },
+   {
+    "map": "dansplaag-1518",
+    "datum": "2027-01-10",
+    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "fouten": [],
+    "let_op": [],
+    "voorstel": "",
+    "waarom": "",
+    "youtube": "",
+    "concurrent": [],
+    "bekeken": ""
    }
   ],
-  "model": "niet nodig"
+  "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-17 23:11",
+  "bijgewerkt": "2026-12-17 23:38",
   "accounts": [
    {
     "account": "hoofd",
@@ -4596,14 +4575,14 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 17838,
+    "stap_kost": 17178,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 10227812,
-    "week": 78261701,
+    "5uur": 10139695,
+    "week": 78072813,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Mon 14-12": 5759904,
@@ -4612,11 +4591,11 @@
      "Wed 16-12": 20912240,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Thu 10-12": 369818
+     "Thu 10-12": 180931
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28528,
+    "stap_kost": 28573,
     "naam": "oud",
     "week_reset": ""
    }
