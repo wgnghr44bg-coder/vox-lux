@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17 15:33",
+ "bijgewerkt": "2026-12-17 16:03",
  "kanalen": {
   "weken": [
    {
@@ -138,129 +138,147 @@
   "fouten": []
  },
  "nieuws": {
-  "bijgewerkt": "2026-12-17 12:00",
+  "bijgewerkt": "2026-12-17 15:45",
   "markt": [
    {
     "naam": "S&P 500",
-    "pct": 1.2,
+    "pct": 1.7,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nasdaq",
-    "pct": 1.5,
+    "pct": 2.4,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Dow Jones",
-    "pct": 0.4,
+    "pct": 0.8,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "Nvidia",
-    "pct": 3.4,
-    "groot": false,
+    "pct": 8.7,
+    "groot": true,
     "grens": 8
    },
    {
     "naam": "Apple",
-    "pct": -0.3,
-    "groot": false,
-    "grens": 8
-   },
-   {
-    "naam": "Microsoft",
     "pct": 0.0,
     "groot": false,
     "grens": 8
    },
    {
+    "naam": "Microsoft",
+    "pct": 3.1,
+    "groot": false,
+    "grens": 8
+   },
+   {
     "naam": "Alphabet",
-    "pct": 1.3,
+    "pct": 2.8,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": -0.2,
+    "pct": 2.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 3.1,
+    "pct": 3.5,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": -0.7,
+    "pct": 3.2,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 3.1,
+    "pct": 3.6,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 0.7,
+    "pct": -0.0,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": 0.6,
+    "pct": 0.8,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Walmart",
-    "pct": -0.8,
+    "pct": -0.6,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Bitcoin",
-    "pct": 3.4,
+    "pct": 2.9,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Olie",
-    "pct": 1.3,
+    "pct": 2.8,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": 1.6,
+    "pct": 1.3,
     "groot": false,
     "grens": 4
    }
   ],
   "onderwerpen": [
    {
-    "onderwerp": "Olie",
-    "punten": 5,
+    "onderwerp": "Nvidia",
+    "punten": 10,
     "bronnen": [
-     "CNBC"
+     "BBC",
+     "MarketWatch",
+     "NYT",
+     "koers"
     ],
     "wat": [
-     "crash"
+     "+8.7% op één dag"
     ],
     "koppen": [
      {
-      "titel": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-      "bron": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+      "titel": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories"
+     },
+     {
+      "titel": "Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules",
+      "bron": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories"
+     },
+     {
+      "titel": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "bron": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "titel": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "bron": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "groot": false
+    "groot": true
    },
    {
     "onderwerp": "Fed",
@@ -269,9 +287,15 @@
      "CNBC"
     ],
     "wat": [
+     "record",
      "rente/recessie"
     ],
     "koppen": [
+     {
+      "titel": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+      "bron": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+     },
      {
       "titel": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
       "bron": "CNBC",
@@ -279,612 +303,551 @@
      }
     ],
     "groot": false
-   },
-   {
-    "onderwerp": "Beurs",
-    "punten": 4,
-    "bronnen": [
-     "MarketWatch"
-    ],
-    "wat": [
-     "rente/recessie"
-    ],
-    "koppen": [
-     {
-      "titel": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Recessie",
-    "punten": 4,
-    "bronnen": [
-     "MarketWatch"
-    ],
-    "wat": [
-     "rente/recessie"
-    ],
-    "koppen": [
-     {
-      "titel": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories"
-     }
-    ],
-    "groot": false
-   },
-   {
-    "onderwerp": "Wall Street",
-    "punten": 4,
-    "bronnen": [
-     "MarketWatch"
-    ],
-    "wat": [
-     "cijfers",
-     "rente/recessie"
-    ],
-    "koppen": [
-     {
-      "titel": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories"
-     },
-     {
-      "titel": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-      "bron": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories"
-     }
-    ],
-    "groot": false
    }
   ],
-  "groot": [],
-  "aantal_koppen": 105
+  "groot": [
+   "Nvidia"
+  ],
+  "aantal_koppen": 115
  },
  "yt_swan": {
-  "bijgewerkt": "2026-12-16 15:55",
+  "bijgewerkt": "2026-12-17 15:55",
   "uren": 48,
-  "aantal_videos": 281,
+  "aantal_videos": 283,
   "onderwerpen": [
    {
-    "onderwerp": "trade",
-    "views_per_uur": 296024,
-    "kanalen": 11,
+    "onderwerp": "billionaire",
+    "views_per_uur": 463955,
+    "kanalen": 19,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "First Trade 16th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 580,253 views in 4 u)",
-     "Who is really behind the massive EU-India trade deal? | DW News (DW News, 229,247 views in 9 u)",
-     "First Trade 15th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 670,349 views in 28 u)"
+     "Acted Like a Billionaire… Until the Real Owner Pulled Up! 😂🚗 #nostalgic #comedy #shorts (Crazy Narrator , 651,327 views in 3 u)",
+     "“Where Did You Get That Bracelet?” A Billionaire Asked a Poor Boy—His Answer Shocked Her (Recap Hub, 1,434,364 views in 22 u)",
+     "Her Dad Is A Secret Billionaire #love #drama (Pulse Untamed, 1,674,967 views in 34 u)"
     ]
    },
    {
     "onderwerp": "december",
-    "views_per_uur": 229855,
-    "kanalen": 2,
+    "views_per_uur": 319523,
+    "kanalen": 5,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [
      "2026-12-07: SpaceX Stock Just Fell Below Its IPO Price. December 8 Could Make It Worse"
     ],
     "voorbeelden": [
-     "First Trade 16th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 580,253 views in 4 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Anuj Singhal | Crude Oil | 16th December 2026 (CNBC Awaaz., 563,812 views in 14 u)",
-     "First Trade 15th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 670,349 views in 28 u)"
+     "First Trade 17th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 547,955 views in 4 u)",
+     "🔴SARA DUTERTE IMPEACHMENT TRIAL LIVE: Final Arguments Today | Verdict & Senate Voting December 17 (moneycontrol, 1,768,227 views in 18 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Anuj Singhal | India-EU FTA | 17th December 2026 (CNBC Awaaz., 562,290 views in 14 u)"
     ]
    },
    {
-    "onderwerp": "updates",
-    "views_per_uur": 223556,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 16th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 580,253 views in 4 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Anuj Singhal | Crude Oil | 16th December 2026 (CNBC Awaaz., 563,812 views in 14 u)",
-     "First Trade 15th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 670,349 views in 28 u)"
-    ]
-   },
-   {
-    "onderwerp": "16th",
-    "views_per_uur": 220653,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 16th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 580,253 views in 4 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Anuj Singhal | Crude Oil | 16th December 2026 (CNBC Awaaz., 563,812 views in 14 u)",
-     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | India-EU Trade Deal | 16th December 2026 (CNBC Awaaz., 53,043 views in 2 u)"
-    ]
-   },
-   {
-    "onderwerp": "billionaire",
-    "views_per_uur": 211851,
-    "kanalen": 18,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Her Dad Is A Secret Billionaire #love #drama (Pulse Untamed, 578,257 views in 10 u)",
-     "LITTLE SHERU–MY DAD IS A BILLIONAIRE! PART-02 #sheru #littlesheru #sheruthekingofrayal (SMILEY TOON VIBES , 964,550 views in 25 u)",
-     "Richest Country in the World 🌍 #rich #money #facts #shorts #billionaire (IamSandeep Patel, 637,363 views in 35 u)"
-    ]
-   },
-   {
-    "onderwerp": "16th december",
-    "views_per_uur": 202537,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 16th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 580,253 views in 4 u)",
-     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Anuj Singhal | Crude Oil | 16th December 2026 (CNBC Awaaz., 563,812 views in 14 u)",
-     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | India-EU Trade Deal | 16th December 2026 (CNBC Awaaz., 53,043 views in 2 u)"
-    ]
-   },
-   {
-    "onderwerp": "share",
-    "views_per_uur": 169873,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "First Trade 16th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 580,253 views in 4 u)",
-     "First Trade 15th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 670,349 views in 28 u)",
-     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 83,519 views in 14 u)"
-    ]
-   },
-   {
-    "onderwerp": "deal",
-    "views_per_uur": 105394,
-    "kanalen": 12,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Who is really behind the massive EU-India trade deal? | DW News (DW News, 229,247 views in 9 u)",
-     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | India-EU Trade Deal | 16th December 2026 (CNBC Awaaz., 53,043 views in 2 u)",
-     "India-US Trade Deal: 17% Tariff & $500 Billion Target! What's in It for India? Ankit Avasthi Sir। (Ankit Avasthi Insights, 351,857 views in 24 u)"
-    ]
-   },
-   {
-    "onderwerp": "dad",
-    "views_per_uur": 103932,
+    "onderwerp": "until",
+    "views_per_uur": 245684,
     "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Her Dad Is A Secret Billionaire #love #drama (Pulse Untamed, 578,257 views in 10 u)",
-     "LITTLE SHERU–MY DAD IS A BILLIONAIRE! PART-02 #sheru #littlesheru #sheruthekingofrayal (SMILEY TOON VIBES , 964,550 views in 25 u)",
-     "No One Could Handle the Billionaire's Daughter - Until a Single Dad Waiter Did the Impossible... (zeafrancisco, 276,376 views in 42 u)"
+     "Acted Like a Billionaire… Until the Real Owner Pulled Up! 😂🚗 #nostalgic #comedy #shorts (Crazy Narrator , 651,327 views in 3 u)",
+     "She Saw Everyone Ignore the Billionaire’s Deaf Daughter, Until She Spoke to Her in Sign Language (Millionaire Romance Tales, 514,716 views in 44 u)",
+     "The Billionaire’s Son Refused Every Bride… Until a Village Girl Challenged Him | Romance Movie (Alayotech, 74,616 views in 22 u)"
     ]
    },
    {
-    "onderwerp": "india",
-    "views_per_uur": 101830,
-    "kanalen": 10,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Who is really behind the massive EU-India trade deal? | DW News (DW News, 229,247 views in 9 u)",
-     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | India-EU Trade Deal | 16th December 2026 (CNBC Awaaz., 53,043 views in 2 u)",
-     "India-US Trade Deal: 17% Tariff & $500 Billion Target! What's in It for India? Ankit Avasthi Sir। (Ankit Avasthi Insights, 351,857 views in 24 u)"
-    ]
-   },
-   {
-    "onderwerp": "trade deal",
-    "views_per_uur": 99054,
-    "kanalen": 10,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Who is really behind the massive EU-India trade deal? | DW News (DW News, 229,247 views in 9 u)",
-     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | India-EU Trade Deal | 16th December 2026 (CNBC Awaaz., 53,043 views in 2 u)",
-     "India-US Trade Deal: 17% Tariff & $500 Billion Target! What's in It for India? Ankit Avasthi Sir। (Ankit Avasthi Insights, 351,857 views in 24 u)"
-    ]
-   },
-   {
-    "onderwerp": "india trade",
-    "views_per_uur": 91624,
-    "kanalen": 8,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Who is really behind the massive EU-India trade deal? | DW News (DW News, 229,247 views in 9 u)",
-     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | India-EU Trade Deal | 16th December 2026 (CNBC Awaaz., 53,043 views in 2 u)",
-     "India-US Trade Deal: 17% Tariff & $500 Billion Target! What's in It for India? Ankit Avasthi Sir। (Ankit Avasthi Insights, 351,857 views in 24 u)"
-    ]
-   },
-   {
-    "onderwerp": "secret",
-    "views_per_uur": 79663,
-    "kanalen": 5,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Her Dad Is A Secret Billionaire #love #drama (Pulse Untamed, 578,257 views in 10 u)",
-     "The College Ka Secret Billionaire | Episode 2 😱#CollegeKaSecretBillionaire #Episode2 #HindiWebSeries (AI Zone 360, 241,870 views in 36 u)",
-     "LA FEMME DU MILLIARDAIRE CACHE UN SECRET ! 😱💰 (SISMA, 177,670 views in 28 u)"
-    ]
-   },
-   {
-    "onderwerp": "secret billionaire",
-    "views_per_uur": 65994,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Her Dad Is A Secret Billionaire #love #drama (Pulse Untamed, 578,257 views in 10 u)",
-     "The College Ka Secret Billionaire | Episode 2 😱#CollegeKaSecretBillionaire #Episode2 #HindiWebSeries (AI Zone 360, 241,870 views in 36 u)"
-    ]
-   },
-   {
-    "onderwerp": "love",
-    "views_per_uur": 61720,
-    "kanalen": 2,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Her Dad Is A Secret Billionaire #love #drama (Pulse Untamed, 578,257 views in 10 u)",
-     "A STRANGE WAY TO LOVE | A Hotel Mistake Put a Billionaire and a Stranger in One Room / Love story (The Hidden  Chapter , 112,417 views in 47 u)"
-    ]
-   },
-   {
-    "onderwerp": "carney",
-    "views_per_uur": 50999,
-    "kanalen": 3,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "Carney Brutally Trolls Trumps From Across The Table, Ridicules Tariffs In Front Of G-20 Leaders (The Financial Express, 1,746,160 views in 40 u)",
-     "Carney Goes Around Trump — Canada Strikes a MASSIVE Trade Deal With India (Valuetainment, 178,159 views in 38 u)",
-     "Mark Carney Addresses Reporters at the G20 Summit (iPolitics, 64,812 views in 21 u)"
-    ]
-   },
-   {
-    "onderwerp": "g20",
-    "views_per_uur": 48098,
-    "kanalen": 10,
-    "in_nieuws": false,
-    "sterk": false,
-    "al_gedaan": [],
-    "voorbeelden": [
-     "[이슈] \"달걀도 사치\" 울부짖은 '극악 경제난' 이란, G20개막 당일“해상 봉쇄 뚫겠다”/2026년 12월 15일(화)/KBS (KBS News, 228,377 views in 12 u)",
-     "JUST IN: Japan PM Sanae Takaichi Calls For Stable World Order To Foster Economic Growth At G20 (Forbes Breaking News, 244,017 views in 46 u)",
-     "Europe isn't buying Trump's G20 show | World News Tonight (TVP WORLD, 72,423 views in 19 u)"
-    ]
-   },
-   {
-    "onderwerp": "recession",
-    "views_per_uur": 37284,
+    "onderwerp": "trade",
+    "views_per_uur": 235413,
     "kanalen": 6,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "America Housing Recession (Omar Agamy, 73,447 views in 5 u)",
-     "The United States has entered a housing recession. (Aaron Parnas, 176,794 views in 41 u)",
-     "RECESSION WORRIES: CIO analyzes the likelihood of a recession (Fox Business, 184,092 views in 43 u)"
+     "First Trade 17th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 547,955 views in 4 u)",
+     "First Trade 16th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 599,019 views in 28 u)",
+     "Who is really behind the massive EU-India trade deal? | DW News (DW News, 686,794 views in 33 u)"
+    ]
+   },
+   {
+    "onderwerp": "17th",
+    "views_per_uur": 211250,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 17th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 547,955 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Anuj Singhal | India-EU FTA | 17th December 2026 (CNBC Awaaz., 562,290 views in 14 u)",
+     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | India-EU Trade Deal | 17th December 2026 (CNBC Awaaz., 45,026 views in 2 u)"
+    ]
+   },
+   {
+    "onderwerp": "updates",
+    "views_per_uur": 206453,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 17th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 547,955 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Anuj Singhal | India-EU FTA | 17th December 2026 (CNBC Awaaz., 562,290 views in 14 u)",
+     "First Trade 16th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 599,019 views in 28 u)"
+    ]
+   },
+   {
+    "onderwerp": "17th december",
+    "views_per_uur": 193063,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 17th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 547,955 views in 4 u)",
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Anuj Singhal | India-EU FTA | 17th December 2026 (CNBC Awaaz., 562,290 views in 14 u)",
+     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | India-EU Trade Deal | 17th December 2026 (CNBC Awaaz., 45,026 views in 2 u)"
+    ]
+   },
+   {
+    "onderwerp": "share",
+    "views_per_uur": 164089,
+    "kanalen": 3,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 17th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 547,955 views in 4 u)",
+     "First Trade 16th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 599,019 views in 28 u)",
+     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 82,900 views in 14 u)"
+    ]
+   },
+   {
+    "onderwerp": "share updates",
+    "views_per_uur": 161808,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "First Trade 17th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 547,955 views in 4 u)",
+     "First Trade 16th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News (Zee Business, 599,019 views in 28 u)",
+     "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz (Zee Business, 82,900 views in 14 u)"
     ]
    },
    {
     "onderwerp": "final",
-    "views_per_uur": 33008,
-    "kanalen": 2,
+    "views_per_uur": 121546,
+    "kanalen": 3,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Final Trade 16th Dec 2026 | बनाएं आखिरी डेढ़ घंटे में कमाई की स्ट्रैटेजी #AnilSinghvi के साथ... (Zee Business, 82,168 views in 5 u)",
-     "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz (CNBC Awaaz., 63,886 views in 7 u)",
-     "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz (CNBC Awaaz., 67,376 views in 23 u)"
+     "🔴SARA DUTERTE IMPEACHMENT TRIAL LIVE: Final Arguments Today | Verdict & Senate Voting December 17 (moneycontrol, 1,768,227 views in 18 u)",
+     "Final Trade 17th Dec 2026 | बनाएं आखिरी डेढ़ घंटे में कमाई की स्ट्रैटेजी #AnilSinghvi के साथ (Zee Business, 81,379 views in 4 u)",
+     "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz (CNBC Awaaz., 78,933 views in 22 u)"
     ]
    },
    {
-    "onderwerp": "final trade",
-    "views_per_uur": 33008,
+    "onderwerp": "india",
+    "views_per_uur": 119319,
+    "kanalen": 9,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Anuj Singhal | India-EU FTA | 17th December 2026 (CNBC Awaaz., 562,290 views in 14 u)",
+     "Who is really behind the massive EU-India trade deal? | DW News (DW News, 686,794 views in 33 u)",
+     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | India-EU Trade Deal | 17th December 2026 (CNBC Awaaz., 45,026 views in 2 u)"
+    ]
+   },
+   {
+    "onderwerp": "voting",
+    "views_per_uur": 103731,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "al_gedaan": [],
     "voorbeelden": [
-     "Final Trade 16th Dec 2026 | बनाएं आखिरी डेढ़ घंटे में कमाई की स्ट्रैटेजी #AnilSinghvi के साथ... (Zee Business, 82,168 views in 5 u)",
-     "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz (CNBC Awaaz., 63,886 views in 7 u)",
-     "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz (CNBC Awaaz., 67,376 views in 23 u)"
+     "🔴SARA DUTERTE IMPEACHMENT TRIAL LIVE: Final Arguments Today | Verdict & Senate Voting December 17 (moneycontrol, 1,768,227 views in 18 u)",
+     "Bihar Politics : Cross Voting में Lalu Tejashwi की सहमति से Congress नाराज़ #laluyadav #rahulgandhi (ABP NEWS, 178,021 views in 45 u)"
+    ]
+   },
+   {
+    "onderwerp": "poor",
+    "views_per_uur": 96076,
+    "kanalen": 5,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "“Where Did You Get That Bracelet?” A Billionaire Asked a Poor Boy—His Answer Shocked Her (Recap Hub, 1,434,364 views in 22 u)",
+     "A Billionaire Dropped $15,000 to Test a Poor Watchmaker — But He Tested the Wrong Woman (Secret of Soul Love, 367,859 views in 25 u)",
+     "From Poor Golf Caddy to Billionaire Queen! ⛳🔥 #Shorts #ViralStory #SuccessStory #Drama (FLICKMINT, 306,564 views in 32 u)"
+    ]
+   },
+   {
+    "onderwerp": "secret",
+    "views_per_uur": 73748,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Her Dad Is A Secret Billionaire #love #drama (Pulse Untamed, 1,674,967 views in 34 u)",
+     "LE SECRET DE LA MILLIARDAIRE ! 🤫💰 (SISMA FAMILY, 552,414 views in 23 u)"
+    ]
+   },
+   {
+    "onderwerp": "dad",
+    "views_per_uur": 61598,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Her Dad Is A Secret Billionaire #love #drama (Pulse Untamed, 1,674,967 views in 34 u)",
+     "\"My Dad Wants to Know If You Meant It\"—The Billionaire Froze, Then Found His Friend Scaling Fish (商业大棋局, 315,446 views in 26 u)"
+    ]
+   },
+   {
+    "onderwerp": "deal",
+    "views_per_uur": 60458,
+    "kanalen": 5,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Who is really behind the massive EU-India trade deal? | DW News (DW News, 686,794 views in 33 u)",
+     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | India-EU Trade Deal | 17th December 2026 (CNBC Awaaz., 45,026 views in 2 u)",
+     "INDIA-US TRADE DEAL | GUKESH WORLD TITLE| GOLD IMPORTS FALL 40%– DEC 16, INDIA NEWS (Prabhjot Speaks, 244,151 views in 31 u)"
+    ]
+   },
+   {
+    "onderwerp": "trade deal",
+    "views_per_uur": 60458,
+    "kanalen": 5,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Who is really behind the massive EU-India trade deal? | DW News (DW News, 686,794 views in 33 u)",
+     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | India-EU Trade Deal | 17th December 2026 (CNBC Awaaz., 45,026 views in 2 u)",
+     "INDIA-US TRADE DEAL | GUKESH WORLD TITLE| GOLD IMPORTS FALL 40%– DEC 16, INDIA NEWS (Prabhjot Speaks, 244,151 views in 31 u)"
+    ]
+   },
+   {
+    "onderwerp": "india trade",
+    "views_per_uur": 60458,
+    "kanalen": 5,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Who is really behind the massive EU-India trade deal? | DW News (DW News, 686,794 views in 33 u)",
+     "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | India-EU Trade Deal | 17th December 2026 (CNBC Awaaz., 45,026 views in 2 u)",
+     "INDIA-US TRADE DEAL | GUKESH WORLD TITLE| GOLD IMPORTS FALL 40%– DEC 16, INDIA NEWS (Prabhjot Speaks, 244,151 views in 31 u)"
+    ]
+   },
+   {
+    "onderwerp": "drama",
+    "views_per_uur": 59091,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Her Dad Is A Secret Billionaire #love #drama (Pulse Untamed, 1,674,967 views in 34 u)",
+     "From Poor Golf Caddy to Billionaire Queen! ⛳🔥 #Shorts #ViralStory #SuccessStory #Drama (FLICKMINT, 306,564 views in 32 u)"
+    ]
+   },
+   {
+    "onderwerp": "love",
+    "views_per_uur": 55528,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "al_gedaan": [],
+    "voorbeelden": [
+     "Her Dad Is A Secret Billionaire #love #drama (Pulse Untamed, 1,674,967 views in 34 u)",
+     "Ipo epdi iruka ?❤️🧿 #beingsrivarshan #love #transition #aeroplanesong #paaldabba #tamilsong (Sri, 165,174 views in 28 u)"
     ]
    }
   ],
   "top_videos": [
    {
-    "id": "DTyvDo3dvCA",
-    "titel": "First Trade 16th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
+    "id": "KlF8pLOUf5c",
+    "titel": "Acted Like a Billionaire… Until the Real Owner Pulled Up! 😂🚗 #nostalgic #comedy #shorts",
+    "kanaal": "Crazy Narrator ",
+    "views": 651327,
+    "per_uur": 230531,
+    "uren_oud": 3,
+    "short": true
+   },
+   {
+    "id": "9_9uc_pkhBQ",
+    "titel": "First Trade 17th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
     "kanaal": "Zee Business",
-    "views": 580253,
-    "per_uur": 137492,
+    "views": 547955,
+    "per_uur": 131947,
     "uren_oud": 4,
     "short": false
    },
    {
-    "id": "C4srbK-x41g",
-    "titel": "Приложение для донатов от миллиардеров",
-    "kanaal": "Новостной Гусь",
-    "views": 2044985,
-    "per_uur": 93311,
-    "uren_oud": 22,
+    "id": "vS9oYAPhfYA",
+    "titel": "🔴SARA DUTERTE IMPEACHMENT TRIAL LIVE: Final Arguments Today | Verdict & Senate Voting December 17",
+    "kanaal": "moneycontrol",
+    "views": 1768227,
+    "per_uur": 99765,
+    "uren_oud": 18,
+    "short": false
+   },
+   {
+    "id": "n78HW0uxp0U",
+    "titel": "Борьба с миллиардерами: как НЕ надо этого делать",
+    "kanaal": "i11ushenka",
+    "views": 1477764,
+    "per_uur": 72287,
+    "uren_oud": 20,
     "short": true
+   },
+   {
+    "id": "l8yeUgfGwfc",
+    "titel": "“Where Did You Get That Bracelet?” A Billionaire Asked a Poor Boy—His Answer Shocked Her",
+    "kanaal": "Recap Hub",
+    "views": 1434364,
+    "per_uur": 64545,
+    "uren_oud": 22,
+    "short": false
    },
    {
     "id": "9sTS1L3w3pU",
     "titel": "Her Dad Is A Secret Billionaire #love #drama",
     "kanaal": "Pulse Untamed",
-    "views": 578257,
-    "per_uur": 59324,
-    "uren_oud": 10,
+    "views": 1674967,
+    "per_uur": 49632,
+    "uren_oud": 34,
     "short": true
    },
    {
-    "id": "5rysksZJMDY",
-    "titel": "Carney Brutally Trolls Trumps From Across The Table, Ridicules Tariffs In Front Of G-20 Leaders",
-    "kanaal": "The Financial Express",
-    "views": 1746160,
-    "per_uur": 43215,
-    "uren_oud": 40,
-    "short": true
-   },
-   {
-    "id": "_Ac9IRZMDl4",
-    "titel": "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Anuj Singhal | Crude Oil | 16th December 2026",
+    "id": "Bs1ko81TXWg",
+    "titel": "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Anuj Singhal | India-EU FTA | 17th December 2026",
     "kanaal": "CNBC Awaaz.",
-    "views": 563812,
-    "per_uur": 41438,
+    "views": 562290,
+    "per_uur": 41051,
     "uren_oud": 14,
     "short": false
    },
    {
-    "id": "GHLDQjmk-Cw",
-    "titel": "LITTLE SHERU–MY DAD IS A BILLIONAIRE! PART-02 #sheru #littlesheru #sheruthekingofrayal",
-    "kanaal": "SMILEY TOON VIBES ",
-    "views": 964550,
-    "per_uur": 38052,
-    "uren_oud": 25,
+    "id": "24diQ5hxrgI",
+    "titel": "Trung bình đại chiến tỷ phú #shorts",
+    "kanaal": "Super Hoang Long",
+    "views": 1077891,
+    "per_uur": 36579,
+    "uren_oud": 29,
     "short": true
    },
    {
-    "id": "5jOAYUbM4Rw",
-    "titel": "ഇന്ത്യ ഗേറ്റ് ബസ്മതി അരിയിൽ വിഷാംശം കണ്ടെത്തി; ബാച്ച് തിരിച്ചുവിളിക്കാൻ ഉത്തരവ് | FSSAI",
-    "kanaal": "Mathrubhumi News",
-    "views": 1084904,
-    "per_uur": 31631,
-    "uren_oud": 34,
+    "id": "guxB6jPMoEU",
+    "titel": "Memahami Penyebab Kehancuran Bitcoin",
+    "kanaal": "Ferry Irwandi",
+    "views": 825111,
+    "per_uur": 31757,
+    "uren_oud": 26,
+    "short": false
+   },
+   {
+    "id": "X34PKq0ujew",
+    "titel": "Largest U.S. Banks PLUMMET OVER 20% In MAJOR CRASH",
+    "kanaal": "Breaking Points",
+    "views": 610896,
+    "per_uur": 27880,
+    "uren_oud": 22,
+    "short": false
+   },
+   {
+    "id": "fF9Y1QaXpbQ",
+    "titel": "미 ‘기술주 중심’ 상승.. 오늘 국내 증시 영향은?",
+    "kanaal": "장르만 여의도",
+    "views": 217913,
+    "per_uur": 27527,
+    "uren_oud": 8,
+    "short": false
+   },
+   {
+    "id": "PGtOFdJ8QK4",
+    "titel": "Siddharth Joon Viral Video : 'पहली Salary पापा को दूंगा', IPL में ₹19 करोड़ में बिके खिलाड़ी का दावा",
+    "kanaal": "ABP NEWS",
+    "views": 634312,
+    "per_uur": 27235,
+    "uren_oud": 23,
     "short": true
+   },
+   {
+    "id": "Pr2-xLPBvpI",
+    "titel": "LE SECRET DE LA MILLIARDAIRE ! 🤫💰",
+    "kanaal": "SISMA FAMILY",
+    "views": 552414,
+    "per_uur": 24116,
+    "uren_oud": 23,
+    "short": true
+   },
+   {
+    "id": "TYFkTvbbR-s",
+    "titel": "Dow, Nasdaq WIPE OUT 2026 gains",
+    "kanaal": "MS NOW",
+    "views": 511948,
+    "per_uur": 21575,
+    "uren_oud": 24,
+    "short": false
+   },
+   {
+    "id": "DTyvDo3dvCA",
+    "titel": "First Trade 16th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
+    "kanaal": "Zee Business",
+    "views": 599019,
+    "per_uur": 21227,
+    "uren_oud": 28,
+    "short": false
    },
    {
     "id": "_tZVQdw1k3I",
     "titel": "Who is really behind the massive EU-India trade deal? | DW News",
     "kanaal": "DW News",
-    "views": 229247,
-    "per_uur": 26052,
-    "uren_oud": 9,
+    "views": 686794,
+    "per_uur": 20939,
+    "uren_oud": 33,
     "short": false
    },
    {
-    "id": "rdQvFTWnm1Y",
-    "titel": "First Trade 15th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
-    "kanaal": "Zee Business",
-    "views": 670349,
-    "per_uur": 23827,
-    "uren_oud": 28,
-    "short": false
-   },
-   {
-    "id": "TDytoRppDOI",
-    "titel": "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | India-EU Trade Deal | 16th December 2026",
+    "id": "aPxKBDEkQHU",
+    "titel": "Stock Market LIVE: आज किन सेक्टर्स में बनेगा बड़ा पैसा? | India-EU Trade Deal | 17th December 2026",
     "kanaal": "CNBC Awaaz.",
-    "views": 53043,
-    "per_uur": 23607,
+    "views": 45026,
+    "per_uur": 18282,
     "uren_oud": 2,
     "short": false
    },
    {
-    "id": "xqcPgQTcDSw",
-    "titel": "“계란프라이도 사치, 난방도 끊겼다”…벼랑 끝 이란 경제 [경제콘서트] / KBS 2026.12.15.",
-    "kanaal": "KBS News",
-    "views": 651617,
-    "per_uur": 22172,
-    "uren_oud": 29,
-    "short": false
-   },
-   {
-    "id": "BSTP5NeDmwQ",
-    "titel": "[이슈] \"달걀도 사치\" 울부짖은 '극악 경제난' 이란, G20개막 당일“해상 봉쇄 뚫겠다”/2026년 12월 15일(화)/KBS",
-    "kanaal": "KBS News",
-    "views": 228377,
-    "per_uur": 19137,
-    "uren_oud": 12,
-    "short": false
-   },
-   {
-    "id": "Q_e7RwCreKs",
-    "titel": "Richest Country in the World 🌍 #rich #money #facts #shorts #billionaire",
-    "kanaal": "IamSandeep Patel",
-    "views": 637363,
-    "per_uur": 18466,
-    "uren_oud": 35,
+    "id": "DLbK_NIts5U",
+    "titel": "Bihar Politics : 'Congress RJD से गठबंधन तोड़ना चाहता है तो तोड़ ले' #laluyadav #rahulgandhi #patna",
+    "kanaal": "ABP NEWS",
+    "views": 665765,
+    "per_uur": 18241,
+    "uren_oud": 36,
     "short": true
    },
    {
-    "id": "-1CaudCBv6k",
-    "titel": "Final Trade 16th Dec 2026 | बनाएं आखिरी डेढ़ घंटे में कमाई की स्ट्रैटेजी #AnilSinghvi के साथ...",
+    "id": "ILNJ14ayii4",
+    "titel": "Final Trade 17th Dec 2026 | बनाएं आखिरी डेढ़ घंटे में कमाई की स्ट्रैटेजी #AnilSinghvi के साथ",
     "kanaal": "Zee Business",
-    "views": 82168,
-    "per_uur": 18116,
-    "uren_oud": 5,
+    "views": 81379,
+    "per_uur": 18187,
+    "uren_oud": 4,
     "short": false
    },
    {
-    "id": "u_fJnWVsSeU",
-    "titel": "POV: She humbled a billionaire on day one 😏#shorts",
-    "kanaal": "Reviews076",
-    "views": 477059,
-    "per_uur": 16889,
-    "uren_oud": 28,
-    "short": true
+    "id": "ZkrOYyQKv9Y",
+    "titel": "Superfast News LIVE: बड़ी खबरें फटाफट अंदाज में | UP Elections | PM Modi | Rahul Gandhi | Breaking",
+    "kanaal": "Aaj Tak",
+    "views": 238265,
+    "per_uur": 17603,
+    "uren_oud": 14,
+    "short": false
+   },
+   {
+    "id": "WqJ-uihqgRM",
+    "titel": "4 states sue Anthropic, Google, other AI companies over ‘out-of-control’ models",
+    "kanaal": "CNN",
+    "views": 310200,
+    "per_uur": 17515,
+    "uren_oud": 18,
+    "short": false
    },
    {
     "id": "WPwcemXtCsg",
     "titel": "America Housing Recession",
     "kanaal": "Omar Agamy",
-    "views": 73447,
-    "per_uur": 15677,
-    "uren_oud": 5,
+    "views": 456148,
+    "per_uur": 15902,
+    "uren_oud": 29,
     "short": true
    },
    {
-    "id": "s9U900dA9BU",
-    "titel": "India-US Trade Deal: 17% Tariff & $500 Billion Target! What's in It for India? Ankit Avasthi Sir।",
-    "kanaal": "Ankit Avasthi Insights",
-    "views": 351857,
-    "per_uur": 14415,
-    "uren_oud": 24,
+    "id": "id27Y3LET1c",
+    "titel": "'TIP OF THE ICEBERG': Kudlow warns something MUCH bigger could be coming",
+    "kanaal": "Fox Business",
+    "views": 303839,
+    "per_uur": 15860,
+    "uren_oud": 19,
     "short": false
    },
    {
-    "id": "M1ge7MzwC7c",
-    "titel": "Billionaire Grocery CEO Responds To Mamdani - THREATENS To Shut Down NYC Stores!",
-    "kanaal": "Caleb Chan",
-    "views": 329404,
-    "per_uur": 12383,
-    "uren_oud": 27,
+    "id": "3Yt__A3PDi8",
+    "titel": "Arise News Live",
+    "kanaal": "Arise News",
+    "views": 124341,
+    "per_uur": 15620,
+    "uren_oud": 8,
     "short": false
    },
    {
-    "id": "ZPkk_gykCyQ",
-    "titel": "He kissed her passionately — but blocked her slap | Mrs. Blaire | Billionaire Romance",
-    "kanaal": "Pull of You",
-    "views": 210525,
-    "per_uur": 11754,
-    "uren_oud": 18,
-    "short": true
-   },
-   {
-    "id": "vyIt3np8uds",
-    "titel": "Dow Jones and Nasdaq wipe out gains for 2026 as inflation and AI fears loom",
-    "kanaal": "NBC News",
-    "views": 144329,
-    "per_uur": 9859,
-    "uren_oud": 15,
-    "short": false
-   },
-   {
-    "id": "4EjyepSLhBU",
-    "titel": "🔴 Final Trade Live Updates: Stock Market Update | Crude Oil | Latest Business News | CNBC Awaaz",
-    "kanaal": "CNBC Awaaz.",
-    "views": 63886,
-    "per_uur": 9827,
-    "uren_oud": 7,
-    "short": false
-   },
-   {
-    "id": "T9qAAzjkL0Y",
-    "titel": "🚨 O mercado DERRETEU: onde coloquei meu dinheiro",
-    "kanaal": "Economista Sincero",
-    "views": 159198,
-    "per_uur": 8879,
-    "uren_oud": 18,
-    "short": false
-   },
-   {
-    "id": "lW5lr3pIDvI",
-    "titel": "Maddow: Trump's 'lame duck factor' drags down everyone from his billionaires to his Cabinet",
-    "kanaal": "MS NOW",
-    "views": 260341,
-    "per_uur": 7972,
-    "uren_oud": 33,
-    "short": false
-   },
-   {
-    "id": "4VNIyR5pigA",
-    "titel": "Billionaire Trump Donor UNRAVELS Under INTENSE Grilling",
-    "kanaal": "TYT Investigates",
-    "views": 178927,
-    "per_uur": 7481,
-    "uren_oud": 24,
-    "short": false
-   },
-   {
-    "id": "2KGOvKyZdGc",
-    "titel": "കുപ്രസിദ്ധ കുറ്റവാളി വീരപ്പൻ സന്തോഷിനെ സാഹസികമായി പിടികൂടി പോലീസ് | Kerala Police",
-    "kanaal": "Mathrubhumi News",
-    "views": 253315,
-    "per_uur": 7462,
-    "uren_oud": 34,
+    "id": "dnNzEmcDTLA",
+    "titel": "주식 폭락 후 회 먹는 투자전문가 #shorts",
+    "kanaal": "숏플레이",
+    "views": 445488,
+    "per_uur": 14893,
+    "uren_oud": 30,
     "short": true
    }
   ],
   "kanalen_zoals_wij": [
    {
+    "id": "x30_deipx-w",
+    "titel": "The Wells Fargo Banking Scandal",
+    "kanaal": "ColdFusion",
+    "views": 459113,
+    "uren_oud": 23,
+    "per_uur": 20275,
+    "keer_gewoon": 19.0,
+    "uitschieter": true
+   },
+   {
     "id": "2zsPXbWKMwE",
     "titel": "It Turns Out Layoffs Have Consequences",
     "kanaal": "How Money Works",
-    "views": 2658999,
-    "uren_oud": 121,
-    "per_uur": 22062,
-    "keer_gewoon": 18.8,
+    "views": 2715644,
+    "uren_oud": 145,
+    "per_uur": 18790,
+    "keer_gewoon": 16.4,
     "uitschieter": true
    },
    {
     "id": "JQqLCcgOxfo",
     "titel": "The Temu Situation Gets Worse…",
     "kanaal": "Logically Answered",
-    "views": 521357,
-    "uren_oud": 115,
-    "per_uur": 4537,
-    "keer_gewoon": 7.0,
-    "uitschieter": true
-   },
-   {
-    "id": "2tRjQD1WKLI",
-    "titel": "going to zero...",
-    "kanaal": "Meet Kevin",
-    "views": 127233,
-    "uren_oud": 20,
-    "per_uur": 6450,
-    "keer_gewoon": 4.9,
+    "views": 545692,
+    "uren_oud": 139,
+    "per_uur": 3928,
+    "keer_gewoon": 5.0,
     "uitschieter": true
    },
    {
     "id": "FDueQHp7oCU",
     "titel": "This Could Be the World’s First Commercial Psychedelic Drug | WSJ",
     "kanaal": "The Wall Street Journal",
-    "views": 133733,
-    "uren_oud": 19,
-    "per_uur": 7072,
-    "keer_gewoon": 4.7,
+    "views": 355693,
+    "uren_oud": 43,
+    "per_uur": 8289,
+    "keer_gewoon": 3.9,
     "uitschieter": true
    },
    {
-    "id": "x53jkS5fxvg",
-    "titel": "The Satisfying Collapse Of Bird Scooters",
-    "kanaal": "Logically Answered",
-    "views": 84133,
-    "uren_oud": 43,
-    "per_uur": 1961,
+    "id": "2tRjQD1WKLI",
+    "titel": "going to zero...",
+    "kanaal": "Meet Kevin",
+    "views": 148319,
+    "uren_oud": 44,
+    "per_uur": 3392,
     "keer_gewoon": 3.0,
     "uitschieter": true
    },
@@ -892,49 +855,39 @@
     "id": "atln6cb8CDM",
     "titel": "The UNTHINKABLE is About to Happen to Housing.",
     "kanaal": "Meet Kevin",
-    "views": 83519,
-    "uren_oud": 22,
-    "per_uur": 3784,
-    "keer_gewoon": 2.9,
+    "views": 113344,
+    "uren_oud": 46,
+    "per_uur": 2460,
+    "keer_gewoon": 2.2,
     "uitschieter": true
+   },
+   {
+    "id": "x53jkS5fxvg",
+    "titel": "The Satisfying Collapse Of Bird Scooters",
+    "kanaal": "Logically Answered",
+    "views": 98725,
+    "uren_oud": 67,
+    "per_uur": 1475,
+    "keer_gewoon": 1.9,
+    "uitschieter": false
+   },
+   {
+    "id": "c6D5CBmrJ58",
+    "titel": "Why It’s So Hard To Fix Air Travel In The U.S.",
+    "kanaal": "CNBC",
+    "views": 103497,
+    "uren_oud": 24,
+    "per_uur": 4329,
+    "keer_gewoon": 1.7,
+    "uitschieter": false
    },
    {
     "id": "jXmH4PNBKms",
     "titel": "The Debt Collapse is Coming Due | Stocks are NOT Prepared.",
     "kanaal": "Meet Kevin",
-    "views": 109520,
-    "uren_oud": 44,
-    "per_uur": 2500,
-    "keer_gewoon": 1.9,
-    "uitschieter": false
-   },
-   {
-    "id": "djCVju_IQfg",
-    "titel": "Amazon’s Plan To Bring Robots To Our Homes",
-    "kanaal": "CNBC",
-    "views": 296205,
-    "uren_oud": 72,
-    "per_uur": 4119,
-    "keer_gewoon": 1.6,
-    "uitschieter": false
-   },
-   {
-    "id": "zNHFkkK6s1w",
-    "titel": "Stock Market: Anthropic Lockups & Oracle's Bottom",
-    "kanaal": "Meet Kevin",
-    "views": 48261,
-    "uren_oud": 22,
-    "per_uur": 2173,
-    "keer_gewoon": 1.6,
-    "uitschieter": false
-   },
-   {
-    "id": "Ai307DLL4rY",
-    "titel": "Why The Largest U.S. Car Auction Isn’t Worried About Rivals Like Carvana",
-    "kanaal": "CNBC",
-    "views": 355413,
-    "uren_oud": 96,
-    "per_uur": 3706,
+    "views": 110911,
+    "uren_oud": 68,
+    "per_uur": 1636,
     "keer_gewoon": 1.5,
     "uitschieter": false
    },
@@ -942,49 +895,69 @@
     "id": "W7kGc3RzpDM",
     "titel": "liquidated.",
     "kanaal": "Meet Kevin",
-    "views": 230448,
-    "uren_oud": 116,
-    "per_uur": 1986,
+    "views": 230987,
+    "uren_oud": 140,
+    "per_uur": 1650,
     "keer_gewoon": 1.5,
+    "uitschieter": false
+   },
+   {
+    "id": "djCVju_IQfg",
+    "titel": "Amazon’s Plan To Bring Robots To Our Homes",
+    "kanaal": "CNBC",
+    "views": 308681,
+    "uren_oud": 96,
+    "per_uur": 3218,
+    "keer_gewoon": 1.3,
+    "uitschieter": false
+   },
+   {
+    "id": "Ai307DLL4rY",
+    "titel": "Why The Largest U.S. Car Auction Isn’t Worried About Rivals Like Carvana",
+    "kanaal": "CNBC",
+    "views": 368620,
+    "uren_oud": 120,
+    "per_uur": 3074,
+    "keer_gewoon": 1.2,
     "uitschieter": false
    },
    {
     "id": "_kehORy5wEU",
     "titel": "OpenAI is Collapsing.",
     "kanaal": "Meet Kevin",
-    "views": 147420,
-    "uren_oud": 94,
-    "per_uur": 1575,
-    "keer_gewoon": 1.2,
-    "uitschieter": false
-   },
-   {
-    "id": "hMJfxEyXGuQ",
-    "titel": "BREAKING: The Federal Reserve Just Broke The Stock Market",
-    "kanaal": "Graham Stephan",
-    "views": 752884,
-    "uren_oud": 162,
-    "per_uur": 4640,
+    "views": 148102,
+    "uren_oud": 118,
+    "per_uur": 1259,
     "keer_gewoon": 1.1,
     "uitschieter": false
    },
    {
-    "id": "QUsAt3BaAKQ",
-    "titel": "New U.S. Permitting Law Could Accelerate Energy Projects. What’s The Trade-Off?",
+    "id": "uz6G6hncV0I",
+    "titel": "Why Amazon Is Threatening NYC Residents It Will Increase Delivery Costs",
     "kanaal": "CNBC",
-    "views": 360631,
-    "uren_oud": 143,
-    "per_uur": 2515,
+    "views": 7470,
+    "uren_oud": 3,
+    "per_uur": 2565,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
    {
-    "id": "I8buV4e5Fus",
-    "titel": "What North Korea’s Massive Hacker Army Reveals About the Regime | WSJ",
+    "id": "oqKlMSxGU0Y",
+    "titel": "How Japan’s New Tech Could Change How We Age | WSJ",
     "kanaal": "The Wall Street Journal",
-    "views": 211010,
-    "uren_oud": 141,
-    "per_uur": 1492,
+    "views": 40825,
+    "uren_oud": 19,
+    "per_uur": 2103,
+    "keer_gewoon": 1.0,
+    "uitschieter": false
+   },
+   {
+    "id": "zNHFkkK6s1w",
+    "titel": "Stock Market: Anthropic Lockups & Oracle's Bottom",
+    "kanaal": "Meet Kevin",
+    "views": 50805,
+    "uren_oud": 46,
+    "per_uur": 1099,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -992,9 +965,9 @@
     "id": "DLXD36Rx5tw",
     "titel": "The UNTHINKABLE is About to Happen to Stocks (Emergency Update)",
     "kanaal": "Meet Kevin",
-    "views": 177352,
-    "uren_oud": 134,
-    "per_uur": 1319,
+    "views": 177654,
+    "uren_oud": 158,
+    "per_uur": 1121,
     "keer_gewoon": 1.0,
     "uitschieter": false
    },
@@ -1002,39 +975,39 @@
     "id": "kogjyJTh9fg",
     "titel": "Your Wealth Is About To Be Extracted",
     "kanaal": "Andrei Jikh",
-    "views": 767050,
-    "uren_oud": 21,
-    "per_uur": 37316,
+    "views": 962997,
+    "uren_oud": 45,
+    "per_uur": 21613,
     "keer_gewoon": 1.0,
+    "uitschieter": false
+   },
+   {
+    "id": "QUsAt3BaAKQ",
+    "titel": "New U.S. Permitting Law Could Accelerate Energy Projects. What’s The Trade-Off?",
+    "kanaal": "CNBC",
+    "views": 367072,
+    "uren_oud": 167,
+    "per_uur": 2193,
+    "keer_gewoon": 0.9,
     "uitschieter": false
    },
    {
     "id": "WQy6xkwdmb0",
     "titel": "Stock Market: A LUTNICK'in week.",
     "kanaal": "Meet Kevin",
-    "views": 56762,
-    "uren_oud": 46,
-    "per_uur": 1232,
-    "keer_gewoon": 0.9,
+    "views": 57197,
+    "uren_oud": 70,
+    "per_uur": 816,
+    "keer_gewoon": 0.7,
     "uitschieter": false
    },
    {
-    "id": "-6l9j7431kM",
-    "titel": "HOLY SH*T NVIDIA'S SCANDAL FILING IS OUT",
-    "kanaal": "Meet Kevin",
-    "views": 118775,
-    "uren_oud": 157,
-    "per_uur": 756,
-    "keer_gewoon": 0.6,
-    "uitschieter": false
-   },
-   {
-    "id": "8dM7PMkYHnc",
-    "titel": "The Fed *JUST* F**Ked Christmas!",
-    "kanaal": "Meet Kevin",
-    "views": 125318,
-    "uren_oud": 161,
-    "per_uur": 777,
+    "id": "I8buV4e5Fus",
+    "titel": "What North Korea’s Massive Hacker Army Reveals About the Regime | WSJ",
+    "kanaal": "The Wall Street Journal",
+    "views": 219386,
+    "uren_oud": 165,
+    "per_uur": 1326,
     "keer_gewoon": 0.6,
     "uitschieter": false
    },
@@ -1042,9 +1015,9 @@
     "id": "5hGmTgGonhE",
     "titel": "The Stock Market Crash Resumes.",
     "kanaal": "Meet Kevin",
-    "views": 84530,
-    "uren_oud": 137,
-    "per_uur": 619,
+    "views": 84815,
+    "uren_oud": 161,
+    "per_uur": 528,
     "keer_gewoon": 0.5,
     "uitschieter": false
    },
@@ -1052,40 +1025,30 @@
     "id": "V_JGGLLJllc",
     "titel": "well then...",
     "kanaal": "Meet Kevin",
-    "views": 68887,
-    "uren_oud": 143,
-    "per_uur": 481,
+    "views": 69093,
+    "uren_oud": 167,
+    "per_uur": 413,
     "keer_gewoon": 0.4,
-    "uitschieter": false
-   },
-   {
-    "id": "zfHRUBceFmI",
-    "titel": "How Wall Street Is Trading on Prediction Markets",
-    "kanaal": "CNBC",
-    "views": 31714,
-    "uren_oud": 48,
-    "per_uur": 662,
-    "keer_gewoon": 0.3,
     "uitschieter": false
    },
    {
     "id": "jh7NmSAP4s0",
     "titel": "Stock Market: The Last Catalyst",
     "kanaal": "Meet Kevin",
-    "views": 54296,
-    "uren_oud": 118,
-    "per_uur": 458,
+    "views": 54606,
+    "uren_oud": 142,
+    "per_uur": 383,
     "keer_gewoon": 0.3,
     "uitschieter": false
    },
    {
-    "id": "jP-uYXFmZlE",
-    "titel": "How a WSJ Report on Autism-Therapy Billing Led to a Congressional Probe",
-    "kanaal": "The Wall Street Journal",
-    "views": 5025,
-    "uren_oud": 158,
-    "per_uur": 32,
-    "keer_gewoon": 0.0,
+    "id": "zfHRUBceFmI",
+    "titel": "How Wall Street Is Trading on Prediction Markets",
+    "kanaal": "CNBC",
+    "views": 34602,
+    "uren_oud": 72,
+    "per_uur": 481,
+    "keer_gewoon": 0.2,
     "uitschieter": false
    }
   ]
@@ -2024,7 +1987,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "165 GB vrij"
+   "tekst": "173 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2039,7 +2002,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-17 15:33)"
+   "tekst": "draait nu (2026-12-17 16:03)"
   },
   {
    "naam": "Git",
@@ -2059,7 +2022,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 15:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2076,8 +2039,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-17 15:33",
-   "volgende": "2026-12-17 16:03"
+   "laatst": "2026-12-17 16:03",
+   "volgende": "2026-12-17 16:33"
   },
   "hype": {
    "aan": true,
@@ -2091,8 +2054,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-17 15:18",
-   "volgende": "2026-12-17 15:48"
+   "laatst": "2026-12-17 15:48",
+   "volgende": "2026-12-17 16:18"
   },
   "titels": {
    "aan": true,
@@ -2394,7 +2357,7 @@
   "geplande": 2,
   "runs": {
    "goed": 1,
-   "totaal": 18,
+   "totaal": 17,
    "procent": 6
   },
   "fouten": 1,
@@ -2422,20 +2385,13 @@
   "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [
-   "stem inspreken (OmniVoice)"
-  ],
+  "taken": [],
   "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 58,
-  "geheugen_mb": 5491,
+  "bezig_procent": 25,
+  "geheugen_mb": 856,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2523,12 +2479,6 @@
  "logboek": [
   {
    "tijd": "2026-12-16 07:22",
-   "tekst": "bewaker: keten gestart voor troje",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-16 07:22",
    "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
@@ -2604,12 +2554,18 @@
    "tekst": "sitecontrole: opgelost: de keten maakt nog kerst-loopgraven-1914, maar dat staat niet bij 'daarna' op de site",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-17 15:45",
+   "tekst": "nieuwswacht: GROOT Nvidia (2026-12-17) LANG: The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters. -> BlackswanVault: Short + lange video? (eigenaar ",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-17 15:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-17 16:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4690,11 +4646,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-17 15:34",
+  "bijgewerkt": "2026-12-17 16:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 333608,
+    "5uur": 211799,
     "week": 111470613,
     "per_dag": {
      "Mon 14-12": 33625899,
@@ -4708,27 +4664,27 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 22110,
+    "stap_kost": 22090,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 7361958,
-    "week": 67702026,
+    "5uur": 7130439,
+    "week": 68053775,
     "per_dag": {
-     "Thu 17-12": 17667576,
+     "Thu 17-12": 18084677,
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
-     "Thu 10-12": 2915255,
+     "Thu 10-12": 2849904,
      "Wed 16-12": 20912240,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28647,
+    "stap_kost": 28615,
     "naam": "oud",
     "week_reset": ""
    }
