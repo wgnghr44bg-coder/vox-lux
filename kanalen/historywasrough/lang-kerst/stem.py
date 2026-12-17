@@ -32,7 +32,7 @@ for i, z in enumerate(zinnen, 1):
 t = 0.6; delen = [np.zeros(int(t * SR), np.float32)]; rij = ["#\tstart\tend\timage\ttext"]
 for k, (z, c) in enumerate(zip(zinnen, clips), 1):
     rij.append(f"{k}\t{t:.2f}\t{t + len(c) / SR:.2f}\t\t{z}")
-    p = 1.2 if k == len(zinnen) else (0.45 if z.endswith("?") else 0.2)
+    p = 1.2 if k == len(zinnen) else (0.6 if z.endswith("?") else 0.4)   # lange video: 0.4 (Whisper-uitlijning + rustiger)
     delen += [c, np.zeros(int(p * SR), np.float32)]; t += len(c) / SR + p
 sf.write(H / "voice.wav", np.concatenate(delen), SR)
 (H / "voice-times.tsv").write_text("\n".join(rij) + "\n", encoding="utf-8")
