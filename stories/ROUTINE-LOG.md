@@ -865,3 +865,8 @@ ValueError: empty separator)
 - 2026-12-16 14:04 troje: geüpload https://youtu.be/2CxxvKuoVEc (privé, publiek 2026-12-17T20:00:00Z), kanaal Sleep Archives gecontroleerd
 - 2026-12-16 14:09 troje: KLAAR
 - 2026-12-16 14:09 routine-lokaal: troje: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-17 21:00
+- 2026-12-17 22:46 routine-lokaal: kerst-loopgraven-1914: beeldcontrole brak af zonder uitslag, opnieuw (tFoundError: [Errno 2] No such file or directory: 'C:\\Users\\rane\\Documents\\vox-lux-routine\\stories\\kerst-loopgraven-1914\\afbeeldingen\\041.png')
+- 2026-12-17 23:32 routine-lokaal: kerst-loopgraven-1914: 6 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 008, 018, 043, 061
+- 2026-12-17 23:32 routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 1 beelden lijken op een ander beeld (023), nieuwe maken
+- 2026-12-17 23:39 routine-lokaal: kerst-loopgraven-1914: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 023
+- 2026-12-18 00:40 routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
