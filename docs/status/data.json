@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17 01:33",
+ "bijgewerkt": "2026-12-17 02:03",
  "kanalen": {
   "weken": [
    {
@@ -1958,7 +1958,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-17 01:33)"
+   "tekst": "draait nu (2026-12-17 02:03)"
   },
   {
    "naam": "Git",
@@ -1978,7 +1978,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 01:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 01:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1995,8 +1995,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-17 01:33",
-   "volgende": "2026-12-17 02:03"
+   "laatst": "2026-12-17 02:03",
+   "volgende": "2026-12-17 02:33"
   },
   "hype": {
    "aan": false,
@@ -2010,8 +2010,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-17 01:18",
-   "volgende": "2026-12-17 01:48"
+   "laatst": "2026-12-17 01:48",
+   "volgende": "2026-12-17 02:18"
   },
   "titels": {
    "aan": false,
@@ -2059,7 +2059,7 @@
     "duur": "2:00:46",
     "privacy": "public",
     "publiceer": "2026-12-13T20:00:11Z",
-    "views": 105,
+    "views": 102,
     "verwerkt": "processed"
    },
    {
@@ -2526,8 +2526,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-17 01:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 01:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-17 02:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 01:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4608,11 +4608,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-17 01:34",
+  "bijgewerkt": "2026-12-17 02:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 689308,
+    "5uur": 443764,
     "week": 118864848,
     "per_dag": {
      "Mon 14-12": 33625899,
@@ -4631,7 +4631,7 @@
    },
    {
     "account": "oud",
-    "5uur": 5097096,
+    "5uur": 4297956,
     "week": 57840153,
     "per_dag": {
      "Mon 14-12": 5759904,
@@ -4644,7 +4644,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27268,
+    "stap_kost": 27586,
     "naam": "oud",
     "week_reset": ""
    }
