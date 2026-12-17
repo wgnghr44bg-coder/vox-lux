@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17 09:03",
+ "bijgewerkt": "2026-12-17 09:33",
  "kanalen": {
   "weken": [
    {
@@ -32,6 +32,14 @@
      {
       "datum": "2026-12-17",
       "items": [
+       {
+        "kanaal": "BlackswanVault",
+        "datum": "2026-12-17",
+        "tijd": "19:00",
+        "titel": "Why Stores Love Your Gift Cards",
+        "stand": "gepland",
+        "youtube": "wg78D4hgbrs"
+       },
        {
         "kanaal": "Sleep Archives",
         "datum": "2026-12-17",
@@ -1656,40 +1664,16 @@
   ],
   "daarna": [
    {
-    "wanneer": "zo 20-12 09:00 (routine staat UIT)",
-    "wat": "Vrije plek: de routine kiest een populair onderwerp",
-    "map": "",
-    "detail": "routine maakt de video voor za 26-12 21:00"
+    "wanneer": "na Bethlehem",
+    "wat": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
+    "map": "kerst-loopgraven-1914",
+    "detail": "keten maakt de video voor zo 20-12 21:00"
    },
    {
-    "wanneer": "di 22-12 09:00 (routine staat UIT)",
-    "wat": "Vrije plek: de routine kiest een populair onderwerp",
-    "map": "",
-    "detail": "routine maakt de video voor za 2-1 21:00"
-   },
-   {
-    "wanneer": "do 24-12 09:00 (routine staat UIT)",
-    "wat": "Life Aboard the Mary Celeste, November 1872 | History for Sleep",
-    "map": "mary-celeste-1872",
-    "detail": "routine maakt de video voor zo 3-1 21:00"
-   },
-   {
-    "wanneer": "zo 27-12 09:00 (routine staat UIT)",
-    "wat": "Life in Rome When Caesar Ruled, 44 BC | History for Sleep",
-    "map": "rome-44-vc",
-    "detail": "routine maakt de video voor do 7-1 21:00"
-   },
-   {
-    "wanneer": "di 29-12 09:00 (routine staat UIT)",
-    "wat": "Vrije plek: de routine kiest een populair onderwerp",
-    "map": "",
-    "detail": "routine maakt de video voor za 9-1 21:00"
-   },
-   {
-    "wanneer": "do 31-12 09:00 (routine staat UIT)",
-    "wat": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
-    "map": "dansplaag-1518",
-    "detail": "routine maakt de video voor zo 10-1 21:00"
+    "wanneer": "na Kerst",
+    "wat": "A Winter in a Medieval Village, 1300 | History for Sleep",
+    "map": "boeren-winter-1300",
+    "detail": "keten maakt de video voor do 31-12 21:00"
    }
   ],
   "publicaties": [
@@ -1958,7 +1942,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-17 09:03)"
+   "tekst": "draait nu (2026-12-17 09:33)"
   },
   {
    "naam": "Git",
@@ -1978,7 +1962,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 08:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 09:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1995,28 +1979,28 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-17 09:03",
-   "volgende": "2026-12-17 09:33"
+   "laatst": "2026-12-17 09:33",
+   "volgende": "2026-12-17 10:03"
   },
   "hype": {
-   "aan": false,
+   "aan": true,
    "laatst": "2026-12-16 08:30",
    "volgende": "2026-12-18 08:30"
   },
   "bewaker": {
-   "aan": false,
+   "aan": true,
    "laatst": "2026-12-16 21:10",
-   "volgende": "2026-12-17 09:10"
+   "volgende": "2026-12-17 10:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-17 08:48",
-   "volgende": "2026-12-17 09:18"
+   "laatst": "2026-12-17 09:18",
+   "volgende": "2026-12-17 09:48"
   },
   "titels": {
-   "aan": false,
+   "aan": true,
    "laatst": "2026-12-16 19:25",
-   "volgende": "2026-12-17 09:25"
+   "volgende": "2026-12-17 11:25"
   }
  },
  "kanaal": {
@@ -2059,7 +2043,7 @@
     "duur": "2:00:46",
     "privacy": "public",
     "publiceer": "2026-12-13T20:00:11Z",
-    "views": 119,
+    "views": 128,
     "verwerkt": "processed"
    },
    {
@@ -2526,8 +2510,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-17 09:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 08:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-17 09:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 09:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4608,45 +4592,45 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-17 09:04",
+  "bijgewerkt": "2026-12-17 09:35",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 353909,
-    "week": 118893326,
+    "5uur": 613396,
+    "week": 118703923,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
      "Wed 16-12": 6197929,
      "Fri 11-12": 152752,
-     "Thu 10-12": 9299564,
-     "Sat 12-12": 22786351,
-     "Thu 17-12": 353909
+     "Thu 10-12": 8850673,
+     "Thu 17-12": 613396,
+     "Sat 12-12": 22786351
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 22315,
+    "stap_kost": 22826,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 7745393,
-    "week": 64024691,
+    "5uur": 8232811,
+    "week": 64521922,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
-     "Thu 10-12": 9160103,
+     "Thu 10-12": 8749898,
      "Wed 16-12": 20912240,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Thu 17-12": 7745393
+     "Thu 17-12": 8652829
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28784,
+    "stap_kost": 29119,
     "naam": "oud",
     "week_reset": ""
    }
