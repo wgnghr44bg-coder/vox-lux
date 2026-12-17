@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17 23:33",
+ "bijgewerkt": "2026-12-18 00:03",
  "kanalen": {
   "weken": [
    {
@@ -1611,21 +1611,21 @@
  "werkplanning": {
   "nu": [
    {
-    "wat": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
-    "map": "kerst-loopgraven-1914",
-    "detail": "Beelden maken · 98%",
+    "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
+    "map": "bethlehem",
+    "detail": "Video bouwen",
     "soort": "nu"
    }
   ],
   "daarna": [
    {
-    "wanneer": "na Kerst",
-    "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
-    "map": "bethlehem",
-    "detail": "keten maakt de video voor do 24-12 21:00"
+    "wanneer": "na Bethlehem",
+    "wat": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
+    "map": "kerst-loopgraven-1914",
+    "detail": "keten maakt de video voor zo 20-12 21:00"
    },
    {
-    "wanneer": "na Bethlehem",
+    "wanneer": "na Kerst",
     "wat": "A Winter in a Medieval Village, 1300 | History for Sleep",
     "map": "boeren-winter-1300",
     "detail": "keten maakt de video voor do 31-12 21:00"
@@ -1633,19 +1633,11 @@
   ],
   "publicaties": [
    {
-    "datum": "2026-12-17",
-    "dag": "do",
-    "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
-    "map": "troje",
-    "stand": "online",
-    "kleur": "goed"
-   },
-   {
     "datum": "2026-12-19",
     "dag": "za",
     "titel": "—",
     "map": "",
-    "stand": "vrije plek: de routine kiest een onderwerp",
+    "stand": "geen video (te weinig tijd om er nog een te maken)",
     "kleur": "zacht"
    },
    {
@@ -1718,19 +1710,6 @@
  "scripts": {
   "klaar_tot": "2027-01-10",
   "rij": [
-   {
-    "datum": "2026-12-17",
-    "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
-    "map": "troje",
-    "klaar": true,
-    "stand": "video staat klaar",
-    "controle": "GOED",
-    "flesch": 82,
-    "niveau": 4.4,
-    "leesbaar": "MAKKELIJK",
-    "toon": "TOON GOED",
-    "afspraken": null
-   },
    {
     "datum": "2026-12-20",
     "titel": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
@@ -1882,7 +1861,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "168 GB vrij"
+   "tekst": "167 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1897,17 +1876,17 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-17 23:33)"
+   "tekst": "draait nu (2026-12-18 00:03)"
   },
   {
    "naam": "Git",
-   "ok": false,
-   "tekst": "1 commit(s) nog niet gepusht"
+   "ok": true,
+   "tekst": "alles gepusht"
   },
   {
-   "naam": "Video 2026-12-17 (troje)",
-   "ok": true,
-   "tekst": "staat op YouTube ingepland"
+   "naam": "Video 2026-12-20 (kerst-loopgraven-1914)",
+   "ok": false,
+   "tekst": "nog NIET op YouTube (minder dan 2 dagen tot publicatie)"
   },
   {
    "naam": "Stem en muziek (B1 + W3)",
@@ -1917,7 +1896,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 23:18: alles klopt"
+   "tekst": "laatste ronde 23:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1934,8 +1913,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-17 23:33",
-   "volgende": "2026-12-18 00:03"
+   "laatst": "2026-12-18 00:03",
+   "volgende": "2026-12-18 00:33"
   },
   "hype": {
    "aan": true,
@@ -1949,8 +1928,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-17 23:18",
-   "volgende": "2026-12-17 23:48"
+   "laatst": "2026-12-17 23:48",
+   "volgende": "2026-12-18 00:18"
   },
   "titels": {
    "aan": true,
@@ -1964,13 +1943,13 @@
   "views_totaal": 5321,
   "video_aantal": 23,
   "week": {
-   "views": 390,
-   "uren": 67,
-   "abonnees": 1
+   "views": 345,
+   "uren": 49,
+   "abonnees": 0
   },
   "vorige_week": {
-   "views": 389,
-   "uren": 74,
+   "views": 490,
+   "uren": 77,
    "abonnees": 1
   },
   "recent": [
@@ -2066,11 +2045,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-19",
-    "views": 87,
-    "abonnees": 2
-   },
    {
     "dag": "2026-11-20",
     "views": 66,
@@ -2203,13 +2177,13 @@
    }
   ],
   "maand": {
-   "views": 2224,
-   "uren": 415,
-   "abonnees": 10
+   "views": 2137,
+   "uren": 402,
+   "abonnees": 8
   },
   "vorige_maand": {
-   "views": 2615,
-   "uren": 585,
+   "views": 2588,
+   "uren": 550,
    "abonnees": 12
   },
   "jaar": {
@@ -2222,8 +2196,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1213,
-    "uren": 224
+    "views": 1158,
+    "uren": 212
    },
    {
     "id": "9MScU0VBy30",
@@ -2247,10 +2221,10 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 14.3,
-   "tempo_abonnees_per_dag": 0.36,
-   "datum_uren": "2027-07-07",
-   "datum_abonnees": "2034-05-31"
+   "tempo_uren_per_dag": 13.8,
+   "tempo_abonnees_per_dag": 0.29,
+   "datum_uren": "2027-07-16",
+   "datum_abonnees": "2036-04-12"
   }
  },
  "kpi": {
@@ -2275,19 +2249,21 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 2,
+ "stap": 4,
  "huidig": {
-  "map": "kerst-loopgraven-1914",
-  "titel": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
-  "datum": "2026-12-20",
-  "thumb": "thumbs/kerst-loopgraven-1914.jpg",
-  "stap": 2,
-  "stapnaam": "Beelden maken",
-  "voortgang": 98,
-  "detail": "86 van 88 beelden",
+  "map": "bethlehem",
+  "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
+  "datum": "2026-12-24",
+  "thumb": "thumbs/bethlehem.jpg",
+  "stap": 4,
+  "stapnaam": "Video bouwen",
+  "voortgang": null,
+  "detail": "bezig",
   "taken": [
    "routine zonder Claude",
-   "beelden maken (ComfyUI)"
+   "video bouwen",
+   "beelden en geluid samenvoegen",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2297,12 +2273,20 @@
    "stap": 0
   },
   {
-   "naam": "beelden maken (ComfyUI)",
-   "stap": 2
+   "naam": "video bouwen",
+   "stap": 4
+  },
+  {
+   "naam": "beelden en geluid samenvoegen",
+   "stap": 4
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 3,
+  "bezig_procent": 25,
   "geheugen_mb": 563,
   "totaal_mb": 8192
  },
@@ -2346,12 +2330,6 @@
  "gpu_slot": false,
  "week": [
   {
-   "datum": "2026-12-17",
-   "plek": false,
-   "video": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
-   "soort": "online"
-  },
-  {
    "datum": "2026-12-18",
    "plek": false,
    "video": "",
@@ -2386,15 +2364,15 @@
    "plek": false,
    "video": "",
    "soort": ""
+  },
+  {
+   "datum": "2026-12-24",
+   "plek": false,
+   "video": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
+   "soort": "bezig"
   }
  ],
  "logboek": [
-  {
-   "tijd": "2026-12-16 01:26",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
-   "fout": false,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-16 07:22",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
@@ -2472,12 +2450,18 @@
    "tekst": "routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 1 beelden lijken op een ander beeld (023), nieuwe maken",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-17 23:39",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 023",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-17 23:33",
-   "tekst": "Zelfcontrole: Git: 1 commit(s) nog niet gepusht",
+   "tijd": "2026-12-18 00:03",
+   "tekst": "Zelfcontrole: Video 2026-12-20 (kerst-loopgraven-1914): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
  ],
@@ -4035,16 +4019,7 @@
    "soort": "online",
    "id": "2CxxvKuoVEc",
    "afspeellijst": "oudheid",
-   "opening": "mythe",
-   "stappen": [
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "gereed": 100,
-   "thumb": "thumbs/troje.jpg"
+   "opening": "mythe"
   },
   {
    "map": "tudor-1520",
@@ -4558,7 +4533,7 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-17 23:38",
+  "bijgewerkt": "2026-12-18 00:04",
   "accounts": [
    {
     "account": "hoofd",
@@ -4575,14 +4550,14 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 17178,
+    "stap_kost": 16517,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
     "5uur": 10139695,
-    "week": 78072813,
+    "week": 77891883,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Mon 14-12": 5759904,
@@ -4590,12 +4565,11 @@
      "Sat 12-12": 0,
      "Wed 16-12": 20912240,
      "Sun 13-12": 454246,
-     "Tue 15-12": 18722165,
-     "Thu 10-12": 180931
+     "Tue 15-12": 18722165
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28573,
+    "stap_kost": 28546,
     "naam": "oud",
     "week_reset": ""
    }
