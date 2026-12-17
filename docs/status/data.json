@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17 03:33",
+ "bijgewerkt": "2026-12-17 04:03",
  "kanalen": {
   "weken": [
    {
@@ -1943,7 +1943,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "200 GB vrij"
+   "tekst": "199 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1958,7 +1958,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-17 03:33)"
+   "tekst": "draait nu (2026-12-17 04:03)"
   },
   {
    "naam": "Git",
@@ -1978,7 +1978,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 03:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 03:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1995,8 +1995,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-17 03:33",
-   "volgende": "2026-12-17 04:03"
+   "laatst": "2026-12-17 04:03",
+   "volgende": "2026-12-17 04:33"
   },
   "hype": {
    "aan": false,
@@ -2010,8 +2010,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-17 03:18",
-   "volgende": "2026-12-17 03:48"
+   "laatst": "2026-12-17 03:48",
+   "volgende": "2026-12-17 04:18"
   },
   "titels": {
    "aan": false,
@@ -2526,8 +2526,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-17 03:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 03:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-17 04:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 03:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4608,11 +4608,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-17 03:33",
+  "bijgewerkt": "2026-12-17 04:03",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 144662,
+    "5uur": 96441,
     "week": 118864848,
     "per_dag": {
      "Mon 14-12": 33625899,
@@ -4631,7 +4631,7 @@
    },
    {
     "account": "oud",
-    "5uur": 1482631,
+    "5uur": 196401,
     "week": 57840153,
     "per_dag": {
      "Mon 14-12": 5759904,
