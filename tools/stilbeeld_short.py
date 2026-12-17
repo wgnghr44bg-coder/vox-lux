@@ -62,6 +62,7 @@ BEELD = _Beeld()
 ANIM = None
 if CF.get("anim"):                                                   # alles met code getekend en bewegend (tools/inkanim.py + <map>/anim.py)
     sys.path.insert(0, str(M)); import anim as ANIM
+    if CF.get("dia"): import inkanim; inkanim.DIA = True              # diashow: één stilstaand eindbeeld per scène
 LEV = None
 if CF.get("levend"):
     sys.path.insert(0, str(Path(__file__).resolve().parent)); from levend import Levend; LEV = Levend(M, CF, W, HH)
@@ -70,7 +71,7 @@ if CF.get("levend"):
 def frame(t):
     i = max(j for j, s in enumerate(STARTS) if s <= t); naam = SC[i][1]
     t0, t1 = STARTS[i], (STARTS[i + 1] if i + 1 < len(STARTS) else EIND); u = (t - t0) / max(.1, t1 - t0)
-    if ANIM: img = ANIM.beeld(i, naam, t, t0, t1).convert("RGBA")
+    if ANIM: img = ANIM.beeld(i, naam, t1 - .02 if CF.get("dia") else t, t0, t1).convert("RGBA")
     else: img = None
     im = None if ANIM else BEELD[naam]
     z = (1.0 + ZOOM * u) if i % 2 == 0 else (1.0 + ZOOM - ZOOM * u)          # rustig in- of uitzoomen

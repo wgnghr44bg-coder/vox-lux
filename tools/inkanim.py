@@ -21,7 +21,12 @@ KNIP = {"blij", "neutraal", "sluw", "vastberaden", "verbaasd", "verdrietig", "on
 def F(n): return ImageFont.truetype(HAND, n)
 
 
-def ease(u): u = max(0.0, min(1.0, u)); return u * u * (3 - 2 * u)
+DIA = False   # diashow (eigenaar 17 dec 2026: "laat zien en dan praat je erover"): alles meteen af, geen knipperen
+
+
+def ease(u):
+    if DIA and u >= 0: return 1.0
+    u = max(0.0, min(1.0, u)); return u * u * (3 - 2 * u)
 
 
 class Woorden:
@@ -53,7 +58,7 @@ def plop(t, tw, duur=.2, sterk=.18):
 
 def pop(img, x, voet, hoogte, t, schaal=1.0, spiegel=False, fase=0.0, adem=True, schaduw=True, **kw):
     kw.setdefault("seed", 3)
-    dicht = (t + fase * 1.7) % 3.4 < .13 and kw.get("emotie", "bang") in KNIP and not kw.get("knipper")
+    dicht = not DIA and (t + fase * 1.7) % 3.4 < .13 and kw.get("emotie", "bang") in KNIP and not kw.get("knipper")
     p = _pop(hoogte, spiegel, dicht, tuple(sorted(kw.items())))
     if adem: schaal *= 1 + .012 * math.sin(t * 2 * math.pi / 2.8 + fase)
     if schaal != 1: p = p.resize((max(1, round(p.width * schaal)), max(1, round(p.height * schaal))), Image.BILINEAR)

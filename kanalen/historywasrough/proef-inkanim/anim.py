@@ -62,20 +62,25 @@ def beeld(i, naam, t, t0, t1):
         wolken(img, t, WOLK); tb = w(1, "bishop")
         if t < 2.9:
             x = -150 + 530 * ease((t - .2) / 2.7); ps, sp = loop_stap(t) if .2 < t < 2.85 else ("staan", False)
-            pop(img, x, VOET, 520, t, emotie="blij", pose=ps, spiegel=sp, adem=False, **JONGEN)
-        elif t < tb: pop(img, 380, VOET, 520, t, emotie="blij", pose="staan", **JONGEN)
-        else: pop(img, 380, VOET, 520, t, plop(t, tb), emotie="lachen", pose="juichen", **JONGEN)
+            pop(img, x, VOET, 520, t, emotie="neutraal", pose=ps, spiegel=sp, adem=False, **JONGEN)
+        elif t < tb: pop(img, 380, VOET, 520, t, emotie="neutraal", pose="staan", **JONGEN)
+        else: pop(img, 380, VOET, 520, t, plop(t, tb), emotie="verbaasd", pose="staan", **JONGEN)
         sneeuw(img, t); return camera(img, 1 + .05 * u)
 
     if naam == "geengrap":                                            # "Not as a joke": rood kruis
-        pop(img, 540, VOET, 640, t, emotie="lachen", pose="juichen", **JONGEN); kruis(img, t, w(2, "Not")); return img
+        ti = w(2, "In")
+        if t < ti:
+            schrijf(img, "A JOKE?", 540, 900, t, t0, 150, duur=.3)
+            tj = w(2, "joke"); lijn(img, (200, 720), (880, 1080), t, tj, .15, 18, ROOD); lijn(img, (880, 720), (200, 1080), t, tj + .17, .15, 18, ROOD)
+            return img
+        img = bg("keuze").copy(); pop(img, 540, VOET, 600, t, plop(t, ti), emotie="vastberaden", pose="handen_zij", **JONGEN); return img
 
     if naam == "keuze":                                               # koorjongens wijzen één jongen aan
         tk, te = w(3, "picked"), w(3, "one")
         wijs = t >= tk
         pop(img, 220, VOET, 440, t, plop(t, tk), emotie="lachen", haar="rommel", haarkleur=(110, 70, 35), pose="wijzen" if wijs else "staan", seed=21)
-        pop(img, 860, VOET, 440, t, plop(t, tk), spiegel=True, fase=1, emotie="sluw", haar="stekel", haarkleur=(225, 185, 70), pose="wijzen" if wijs else "staan", seed=22)
-        pop(img, 540, VOET, 440, t, plop(t, te), fase=2, emotie="ongemakkelijk" if t >= te else "neutraal", haar="krul", pose="staan", seed=23)
+        pop(img, 860, VOET, 440, t, plop(t, tk), spiegel=True, fase=1, emotie="blij", haar="stekel", haarkleur=(225, 185, 70), pose="wijzen" if wijs else "staan", seed=22)
+        pop(img, 540, VOET, 440, t, plop(t, te), fase=2, emotie="verbaasd" if t >= te else "neutraal", haar="krul", pose="staan", seed=23)
         if t >= te:
             sp = tekst_sprite("?!", 110, ROOD); s = plop(t, te, .25, .5); sp = sp.resize((round(sp.width * s), round(sp.height * s)))
             img.paste(sp, (540 - sp.width // 2, 900 - sp.height // 2), sp)
@@ -83,7 +88,7 @@ def beeld(i, naam, t, t0, t1):
 
     if naam == "spullen":                                             # robes, hoge hoed, staf met labels
         th, ts, tr = w(4, "tall"), w(4, "staff"), w(4, "robes")
-        kw = dict(emotie="blij" if t < ts else "sluw", pose="staf" if t >= ts else "staan", seed=11)
+        kw = dict(emotie="neutraal" if t < th else "blij", pose="staf" if t >= ts else "staan", seed=11)
         if t >= th: kw["haar"] = "mijter"
         if t >= ts: kw["voorwerp"] = "staf"
         pop(img, 480, 1400, 720, t, plop(t, th) * plop(t, ts), **kw)
@@ -94,7 +99,7 @@ def beeld(i, naam, t, t0, t1):
 
     if naam == "preek":                                               # preekt vanaf de preekstoel
         tp = w(5, "sermon")
-        pop(img, 290, 1000, 470, t, plop(t, tp), emotie="vastberaden" if t >= tp else "blij", pose="wijzen" if t >= tp else "staan", **JONGEN)
+        pop(img, 290, 1000, 470, t, plop(t, tp), emotie="vastberaden" if t >= tp else "neutraal", pose="wijzen" if t >= tp else "staan", **JONGEN)
         ImageDraw.Draw(img).rectangle([150, 980, 430, 1330], fill=(160, 110, 70), outline=Z, width=3)   # preekstoel vóór de benen
         ImageDraw.Draw(img).rectangle([125, 960, 455, 1000], fill=(140, 95, 60), outline=Z, width=3)
         if t >= tp:
@@ -103,11 +108,9 @@ def beeld(i, naam, t, t0, t1):
 
     if naam == "bank":                                                # echte priesters op de jongensbank
         tz = w(6, "sit")
-        for x, emo, ext, f in ((330, "stoom", ("bril",), 0), (730, "verdrietig", ("snor",), 1.3)):
+        for x, emo, ext, f in ((330, "ongemakkelijk", ("bril",), 0), (730, "verdrietig", ("snor",), 1.3)):
             emo = emo if t >= tz else "verbaasd"
-            if emo == "verdrietig": emo = "fontein"
             pop(img, x, 1450, 560, t, plop(t, tz), fase=f, schaduw=False, emotie=emo, extra=ext, pose="handen_zij", seed=30 + int(f * 10))
-            if t >= tz and x == 330: stoom(img, x, 1080, t)
         d = ImageDraw.Draw(img); d.rectangle([120, 1310, 960, 1600], fill=(160, 110, 70), outline=Z, width=4)   # kerkbank vóór de benen: ze zitten
         d.rectangle([100, 1285, 980, 1320], fill=(140, 95, 60), outline=Z, width=4)
         for x in (330, 730): d.rectangle([x - 150, 1370, x + 150, 1540], outline=(120, 80, 50), width=4)
@@ -116,12 +119,10 @@ def beeld(i, naam, t, t0, t1):
     if naam == "dorp":                                                # van huis naar huis, geldzak bij "money"
         tc, tm = w(7, "collecting"), w(7, "money")
         sneeuw(img, t)
-        if t < tc:
-            x = 60 + 620 * ease((t - t0) / (tc - t0)); ps, sp = loop_stap(t)
-            pop(img, x, VOET, 460, t, emotie="blij", pose=ps, spiegel=sp, adem=False, **JONGEN)
-        else:
-            kw = dict(emotie="lachen", voorwerp="geldzak") if t >= tm else dict(emotie="blij")
-            pop(img, 680, VOET, 460, t, plop(t, tm), pose="staan", **kw, **JONGEN)
+        th2 = [x[2] for x in w.wo if x[0] == 7 and x[1].lower().startswith("house")][1]
+        x = 330 if t < th2 else 780
+        kw = dict(emotie="lachen", voorwerp="geldzak") if t >= tm else dict(emotie="blij")
+        pop(img, x, VOET, 460, t, plop(t, tm) * plop(t, th2), pose="staan", **kw, **JONGEN)
         return img
 
     if naam == "tijdlijn":                                            # tijdlijn tekent zich, jongen loopt mee
@@ -132,15 +133,14 @@ def beeld(i, naam, t, t0, t1):
             if k / (n - 1) <= v + 1e-6:
                 x = 120 + k * 38.6; g = 15 if k in (0, n - 1) else 9
                 d.ellipse([x - g, 1180 - g, x + g, 1180 + g], fill=ROOD if k in (0, n - 1) else (255, 255, 255), outline=Z, width=3)
-        bx = 120 + v * 22 * 38.6; ps, sp = loop_stap(t) if 0 < v < 1 else ("juichen" if v >= 1 else "staan", False)
-        pop(img, bx, 1140, 330, t, emotie="lachen" if v >= 1 else "blij", pose=ps, spiegel=sp, adem=v >= 1, **JONGEN)
+        pop(img, 540, 1140, 380, t, plop(t, te), emotie="verdrietig" if t >= te else "blij", pose="staan", **JONGEN)
         schrijf(img, "DEC 6", 125, 1260, t, t0 + .3, 46); schrijf(img, "DEC 28", 960, 1260, t, te, 46)
         return img
 
     if naam == "henry":                                               # Henry VIII voor zijn kasteel
         wolken(img, t, WOLK); vlag(img, 782, 815, t, 1.4)
-        pop(img, 540, VOET, 600, t, emotie="stoom", haar="kroon", haarkleur=(200, 105, 40), extra=("baard",), pose="handen_zij", seed=40)
-        stoom(img, 540, 1000, t); return camera(img, 1 + .06 * u, 540, 1100)
+        pop(img, 540, VOET, 600, t, emotie="vastberaden", haar="kroon", haarkleur=(200, 105, 40), extra=("baard",), pose="handen_zij", seed=40)
+        return camera(img, 1 + .06 * u, 540, 1100)
 
     if naam == "verbod":                                              # BANNED klapt erin
         d = ImageDraw.Draw(img)
