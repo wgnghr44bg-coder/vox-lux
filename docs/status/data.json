@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17 01:03",
+ "bijgewerkt": "2026-12-17 01:33",
  "kanalen": {
   "weken": [
    {
@@ -1943,7 +1943,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "201 GB vrij"
+   "tekst": "200 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1958,7 +1958,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-17 01:03)"
+   "tekst": "draait nu (2026-12-17 01:33)"
   },
   {
    "naam": "Git",
@@ -1973,12 +1973,12 @@
   {
    "naam": "Stem en muziek (B1 + W3)",
    "ok": true,
-   "tekst": "B1 GOED: stem en muziek zijn hetzelfde als het vaste voorbeeld"
+   "tekst": "B1 GOED: stem en muziek zijn hetzelfde als het vaste voorbeeld (nacht 2026-12-17)"
   },
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 00:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 01:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1995,8 +1995,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-17 01:03",
-   "volgende": "2026-12-17 01:33"
+   "laatst": "2026-12-17 01:33",
+   "volgende": "2026-12-17 02:03"
   },
   "hype": {
    "aan": false,
@@ -2006,17 +2006,17 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-16 21:10",
-   "volgende": "2026-12-17 01:10"
+   "volgende": "2026-12-17 02:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-17 00:48",
-   "volgende": "2026-12-17 01:18"
+   "laatst": "2026-12-17 01:18",
+   "volgende": "2026-12-17 01:48"
   },
   "titels": {
    "aan": false,
    "laatst": "2026-12-16 19:25",
-   "volgende": "2026-12-17 01:25"
+   "volgende": "2026-12-17 03:25"
   }
  },
  "kanaal": {
@@ -2059,7 +2059,7 @@
     "duur": "2:00:46",
     "privacy": "public",
     "publiceer": "2026-12-13T20:00:11Z",
-    "views": 102,
+    "views": 105,
     "verwerkt": "processed"
    },
    {
@@ -2526,8 +2526,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-17 01:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 00:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-17 01:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 01:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4608,7 +4608,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-17 01:05",
+  "bijgewerkt": "2026-12-17 01:34",
   "accounts": [
    {
     "account": "hoofd",
@@ -4631,7 +4631,7 @@
    },
    {
     "account": "oud",
-    "5uur": 5895099,
+    "5uur": 5097096,
     "week": 57840153,
     "per_dag": {
      "Mon 14-12": 5759904,
@@ -4644,7 +4644,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27230,
+    "stap_kost": 27268,
     "naam": "oud",
     "week_reset": ""
    }
