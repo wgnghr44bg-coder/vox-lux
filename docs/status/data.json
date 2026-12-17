@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17 08:03",
+ "bijgewerkt": "2026-12-17 08:33",
  "kanalen": {
   "weken": [
    {
@@ -127,7 +127,9 @@
    "Market Doodle": "Vaste dagen (eigenaar 23 nov avond): ma, wo, za lange What If-video 17:00 NL. ELKE DAG een Short 19:00 NL met een EIGEN nieuw What If-onderwerp, liefst in de lijn van de lange video (eigenaar 24 nov: 3 lang per week + elke dag Short; rond 22 dec evalueren). Simpele 2D, gezinnetje, Engels.",
    "Old Night Sleep": "Nieuw (eigenaar 15 dec 2026): ma, wo, vr 20:00 NL een slaapgeluid-video van 10 uur (historische plek, eigen gedownloade geluiden, geen stem). Vaste volgorde van 15 onderwerpen (kanalen/slaapgeluid/PLAN.md), de regisseur ruilt om voor hype. Eerste video pas online na OK eigenaar."
   },
-  "fouten": []
+  "fouten": [
+   "BlackswanVault: YouTube niet te lezen (HTTPSConnectionPool(host='oauth2.googleapis.com', port=443):)"
+  ]
  },
  "nieuws": {
   "bijgewerkt": "2026-12-16 20:00",
@@ -1943,7 +1945,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "178 GB vrij"
+   "tekst": "175 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1958,7 +1960,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-17 08:03)"
+   "tekst": "draait nu (2026-12-17 08:33)"
   },
   {
    "naam": "Git",
@@ -1978,7 +1980,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 07:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 08:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1995,23 +1997,23 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-17 08:03",
-   "volgende": "2026-12-17 08:33"
+   "laatst": "2026-12-17 08:33",
+   "volgende": "2026-12-17 09:03"
   },
   "hype": {
    "aan": false,
    "laatst": "2026-12-16 08:30",
-   "volgende": "2026-12-17 08:30"
+   "volgende": "2026-12-18 08:30"
   },
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-16 21:10",
-   "volgende": "2026-12-17 08:10"
+   "volgende": "2026-12-17 09:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-17 07:48",
-   "volgende": "2026-12-17 08:18"
+   "laatst": "2026-12-17 08:18",
+   "volgende": "2026-12-17 08:48"
   },
   "titels": {
    "aan": false,
@@ -2059,7 +2061,7 @@
     "duur": "2:00:46",
     "privacy": "public",
     "publiceer": "2026-12-13T20:00:11Z",
-    "views": 115,
+    "views": 128,
     "verwerkt": "processed"
    },
    {
@@ -2346,8 +2348,8 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 28,
-  "geheugen_mb": 835,
+  "bezig_procent": 100,
+  "geheugen_mb": 4931,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2526,8 +2528,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-17 08:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 07:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-17 08:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 08:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4608,12 +4610,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-17 08:05",
+  "bijgewerkt": "2026-12-17 08:37",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 196046,
-    "week": 118735464,
+    "5uur": 244267,
+    "week": 118783684,
     "per_dag": {
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
@@ -4622,31 +4624,31 @@
      "Fri 11-12": 152752,
      "Thu 10-12": 9299564,
      "Sat 12-12": 22786351,
-     "Thu 17-12": 196046
+     "Thu 17-12": 244267
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 21392,
+    "stap_kost": 21969,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 6462441,
-    "week": 63088960,
+    "5uur": 7152842,
+    "week": 63582569,
     "per_dag": {
      "Mon 14-12": 5759904,
      "Fri 11-12": 1270639,
      "Sat 12-12": 0,
-     "Thu 10-12": 9507324,
+     "Thu 10-12": 9310531,
      "Wed 16-12": 20912240,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Thu 17-12": 6462441
+     "Thu 17-12": 7152842
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28300,
+    "stap_kost": 28583,
     "naam": "oud",
     "week_reset": ""
    }
