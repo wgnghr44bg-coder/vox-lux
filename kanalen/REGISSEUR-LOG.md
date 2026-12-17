@@ -169,3 +169,11 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 - **Sleep Archives:** niets; Troje (do) en kerst-loopgraven (zo) staan nog NIET op YouTube. Hersteld: qc_video gaf valse tekst-overlap (Troje 3x afgekeurd), kerst-loopgraven 89 beelden vs 88 cues (oud beeld 005 eruit, hernummerd).
 - **Ask Studio:** geen Chrome hier -> overgedragen aan account nieuw (ask-studio). Ook Scott A/B-test daar.
 - **Controles (API, 6 kanalen):** alle uploads van 13-16 dec op het goede kanaal, titels zonder #, beschrijving met hashtags, geen dubbele. AI-label niet leesbaar (bekend). Zee v1 privé = bewust.
+
+## 2026-12-17 (do, account oud, terminal, ±10:00-10:30)
+- **Odd Little Towns:** short 20:00 "In this town, nobody ever feels pain, except me" (inhaal; HYPE-NU A: "Nobody Ever Gets Hurt" 64k/u; zin 1 van Studio 16 dec). Gift-face 9FO78zXFtZk 1.328 in 86 u.
+- **Sleep Archives:** Troje 2CxxvKuoVEc vanavond 21:00 (API goed, A/B-test staat). Kerst-loopgraven (zo 20) nog niet gemaakt: geen keten sinds 16 dec 14:09 (taken stonden 16 dec avond op pauze); bewaker start om 22:00. Plekken t/m 10 jan gevuld.
+- **Money Is Sneaky / History Was Rough:** kanalen leeggemaakt (eigenaar 16 dec), nieuwe cartoonstijl; vandaag elk 1 short openbaar met akkoord eigenaar (wg78D4hgbrs, Php8gQQsTF0). Lange Money-plek do 17:00 vervalt; eerste lange video per kanaal eerst privé naar de eigenaar.
+- **Market Doodle / Old Night Sleep:** niets (ritme). Vr 18: Doodle short + lange What If, ONS 20:00.
+- **Ask Studio:** geen Chrome verbonden -> overgedragen aan account nieuw (ask-studio, met Scott A/B-test).
+- **Controles (API, 6 kanalen):** uploads van 14-17 dec op het goede kanaal, titels zonder #, beschrijvingen kort met 4-5 hashtags, thumbnails aanwezig, geen dubbele. Geen zwakke video's in het 24-72 u-venster. Towns aOR-H90xpGM privé = bewust (zee v1). AI-label niet leesbaar via API (bekend).
