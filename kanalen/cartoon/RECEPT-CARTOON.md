@@ -37,7 +37,18 @@ personages/kleding in `kanalen/cartoon/personages.json` (held = blauw t-shirt; h
    geen thumbnail bij shorts). Controleer `status.containsSyntheticMedia`; is het leeg: zet het met videos.update (status met
    privacyStatus + publishAt + containsSyntheticMedia true). Videoregister + AUTOMAAT-LOG.
 
-## Lange video (16:9)
-Zelfde stappen, maar `cartoon.py <map>` zonder --staand, short.json met `"breed": true`, `"ondertitels": false`, geen titel in beeld.
-Tempo lang: ± 3-4 s per beeld. **De EERSTE lange video in deze stijl per kanaal eerst naar de eigenaar sturen (privé, zonder
-publicatietijd) voordat hij online gaat**; daarna volgens de planning automatisch.
+## Lange video (16:9) — eigenaar 17 dec 2026: "lange video mag je voor beide kanalen gewoon maken zonder ondertiteling en zorgen dat alles goed en vloeiend loopt"
+Gaat volgens de planning automatisch online (geen voorvertoning aan de eigenaar), maar alleen als ALLE controles goed zijn.
+1. Script, stem, woorden.py (STEM: GOED), plan.txt zoals bij de short, maar `diashow_plan.py <map>` ZONDER --staand en
+   `cartoon.py <map>` ZONDER --staand (16:9). Tempo ± 3-4 s per beeld, wissel op het woord, af en toe een witte kaart (getal/jaartal).
+   Veel beelden (± 300-500): start cartoon.py als LOS proces (`Start-Process ... --max-tijd 999999`, log naar een bestand) en
+   keur per vel zodra er beelden klaar zijn; GPU-lock zoals in de SKILL.
+2. BEELDKEUR precies als bij de short (elk vel groot bekijken), tot POORT OPEN.
+3. short.json: `"breed": true`, `"ondertitels": false`, GEEN "titel" (geen tekst in beeld), `"zoom": 0`, muziek + muziek_db -17
+   (het hele muziekstuk wordt gebruikt). `python tools/stilbeeld_short.py <map>` kiest dan zelf de snelle route
+   (ffmpeg concat, stil beeld, harde wissels: 30 min in een paar minuten), daarna eind_volume.py (-14 LUFS).
+4. VLOEIEND-controle: ffprobe duur video == duur audio (± 0,1 s); scènewissels (`select='gt(scene,0.2)'`) vallen op de geplande
+   tijden; strook per hoofdstuk bekijken (juiste beeld bij juiste zin, geen zwart beeld, geen dubbel beeld achter elkaar).
+5. Upload volgens de SKILL (privé + publishAt), thumbnail (held met grote emotie + 2-4 woorden, eigen cartoon 16:9 via cartoon.py
+   + tekst), hoofdstukken in de beschrijving, kanaal-id + AI-label via API. Daarna KOPPELEN: `python tools/short_links.py history|swan --doe`
+   en in Studio de lange video als gerelateerde video bij de shorts van hetzelfde thema.

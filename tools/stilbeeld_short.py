@@ -54,7 +54,11 @@ def laad(naam):
     return im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
 
 
-BEELD = {n: laad(n) for _, n in SC}
+import functools
+BEELD_LAAD = functools.lru_cache(maxsize=4)(laad)   # lazy: lange video's (500+ beelden) passen anders niet in het geheugen
+class _Beeld(dict):
+    def __getitem__(self, n): return BEELD_LAAD(n)
+BEELD = _Beeld()
 
 
 def frame(t):
@@ -90,7 +94,7 @@ def geluid():
     v, vsr = sf.read(M / "voice.wav", dtype="float32"); v = v.mean(1) if v.ndim > 1 else v
     v = np.interp(np.arange(int(len(v) * sr / vsr)) / sr, np.arange(len(v)) / vsr, v).astype(np.float32)
     stem = np.zeros(n, np.float32); stem[:min(n, len(v))] = v[:n]
-    m, msr = sf.read(CF["muziek"], dtype="float32", frames=int(90 * 48000)); m = m.mean(1) if m.ndim > 1 else m
+    m, msr = sf.read(CF["muziek"], dtype="float32", frames=-1 if EIND > 85 else int(90 * 48000))   # lang: hele stuk, niet 90 s herhalen; m = m.mean(1) if m.ndim > 1 else m
     if len(m) / msr < EIND: m = np.tile(m, int(EIND * msr / len(m)) + 1)
     m = np.interp(np.arange(n) / sr, np.arange(len(m)) / msr, m).astype(np.float32)
     tt = np.arange(n) / sr; m *= np.minimum(1, np.minimum(tt / .5, (EIND - tt) / 1.0))
@@ -108,6 +112,18 @@ if "--stills" in sys.argv:
     for j, im in enumerate(ims): o.paste(im, ((j % k) * 270, (j // k) * 480))
     o.save(M / "video/stills.jpg", quality=88); raise SystemExit
 geluid()
+SNEL = CF.get("breed") and not CF.get("ondertitels", True) and ZOOM == 0 and not CF.get("titel")
+if SNEL:   # lange video: stilstaande beelden + harde wissels -> ffmpeg concat (snel, geen haperingen)
+    tmp = M / "video/_kaders"; tmp.mkdir(exist_ok=True); regels = []
+    for i, (s0, naam) in enumerate(SC):
+        s1 = STARTS[i + 1] if i + 1 < len(STARTS) else EIND
+        kp = tmp / f"{i:04d}.png"; frame(s0 + .01).save(kp)
+        regels += [f"file '{kp.as_posix()}'", f"duration {s1 - s0:.3f}"]
+    regels.append(f"file '{kp.as_posix()}'"); (tmp / "lijst.txt").write_text("\n".join(regels) + "\n", encoding="utf-8")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(tmp / "lijst.txt"), "-i", str(M / "audio/mix.wav"),
+                    "-vf", f"fps={FPS},format=yuv420p,fade=t=out:st={EIND - .6:.2f}:d=0.6", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+                    "-tune", "stillimage", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(M / "video/proef.mp4")], check=True)
+    import shutil; shutil.rmtree(tmp); print("KLAAR", M / "video/proef.mp4", f"{EIND:.1f} s (snel)"); raise SystemExit
 p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{HH}", "-r", str(FPS), "-i", "-",
                       "-i", str(M / "audio/mix.wav"), "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
                       "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(M / "video/proef.mp4")], stdin=subprocess.PIPE)
