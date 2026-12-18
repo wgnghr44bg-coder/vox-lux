@@ -2444,6 +2444,12 @@
     1080,
     1095,
     1920
+   ],
+   "tafeltje": [
+    545,
+    700,
+    1060,
+    1105
    ]
   },
   "muur": [],
@@ -2860,6 +2866,23 @@
    "horizon": 600,
    "k": 1.2,
    "_uitleg": "18 dec 2026, respawnjaar: liggend zoals video-salaris (poppetje ±475 px op voet y 1000)"
+  }
+ },
+ "r-inv-voordeur": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1095,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 950,
+   "k": 1.01,
+   "_uitleg": "18 dec 2026, inventaris-short 5e plek (voordeur, sneeuw): maat zoals straat"
   }
  }
 }

@@ -53,7 +53,7 @@ def _script_woorden():
     return uit
 SW = _script_woorden()
 from lipsync import Lipsync; ps.LIPSYNC = Lipsync(SW)
-EIND = Z[-1][1] + 1.0
+EIND = Z[-1][1] + 0.55   # 18 dec: korter naslot (short max 42 s)
 AUD, SR = sf.read(HIER / "stem.wav", dtype="float32")
 if AUD.ndim > 1: AUD = AUD.mean(axis=1)
 LAYOUT = set()
@@ -165,8 +165,9 @@ FW = Figuurwachter()
 
 # ---------- tijden ----------
 def zi(tekst): return next(i for i, z in enumerate(Z) if z[2].startswith(tekst))
-I_OPEN, I_LIJST, I_MOM, I_WINK, I_KASSA = zi("Starting today"), zi("Phone, keys"), zi("Now how"), zi("At the toy"), zi("No wallet")
-I_OMA, I_GRAN, I_THUIS, I_DAD, I_TWIST, I_SLOT = zi("Outside"), zi("Thanks"), zi("At home"), zi("Fine"), zi("He grabs"), zi("So which")
+I_OPEN, I_LIJST, I_MOM, I_WINK, I_KASSA = zi("Starting today"), zi("Phone, keys"), zi("Now how"), zi("At the toy"), zi("Finders")
+I_OMA, I_GRAN, I_THUIS, I_DAD, I_TWIST, I_SLOT = zi("Outside"), zi("Thanks"), zi("Inside"), zi("Fine"), zi("He grabs"), zi("Your turn")
+I_DEUR = zi("Back home")
 def Zs(i): return Z[i][0] - 0.1
 T_SIXTH = kw(I_OPEN, "sixth", -0.1); T_DROPS0 = kw(I_OPEN, "drops", -0.1)
 T_LIJST = [kw(I_LIJST, w_, -0.05) for w_ in ("phone", "keys", "wallet", "coffee", "umbrella")]
@@ -175,10 +176,10 @@ T_CADEAU = kw(I_WINK, "present", -0.15); T_PORTE = kw(I_WINK, "wallet", -0.1)
 T_TAS = kw(I_OMA, "bag", -0.2); T_TEL = kw(I_OMA, "phone", -0.1)
 T_KALK = kw(I_THUIS, "turkey", -0.15); T_KAPOT = kw(I_THUIS, "smashes", -0.15)
 T_GRIJP = kw(I_TWIST, "grabs", -0.1); T_MOK = kw(I_TWIST, "mug", -0.1); T_LIMIET = kw(I_TWIST, "limit", -0.3)
-T_VRAAG = kw(I_SLOT, "phone", -0.4)
-SC = [dict(t=0, naam="gang"), dict(t=Zs(I_WINK), naam="winkel"), dict(t=Zs(I_OMA), naam="straat"), dict(t=Zs(I_THUIS), naam="kamer"),
+T_VRAAG = kw(I_SLOT, "phone", -0.4); T_OPEN = kw(I_DEUR, "door", -0.1); T_SNEEUW = kw(I_DEUR, "snow", -0.2)
+SC = [dict(t=0, naam="gang"), dict(t=Zs(I_WINK), naam="winkel"), dict(t=Zs(I_OMA), naam="straat"), dict(t=Zs(I_DEUR), naam="voordeur"), dict(t=Zs(I_THUIS), naam="kamer"),
       dict(t=Zs(I_SLOT), naam="slot")]
-BGN = {"gang": "gang", "winkel": "winkel", "straat": "straat", "kamer": "kamer", "slot": "kamer"}
+BGN = {"gang": "gang", "winkel": "winkel", "straat": "straat", "voordeur": "voordeur", "kamer": "kamer", "slot": "kamer"}
 def scene(t): return SC[max(i for i in range(len(SC)) if SC[i]["t"] <= t)]
 def nu_i(t): return max((i for i, z in enumerate(Z) if z[0] - 0.05 <= t <= z[1] + 0.25), default=None)
 def VERBAASD(naam, t):
@@ -188,7 +189,6 @@ def VERBAASD(naam, t):
     return False
 def BOOS(naam, t):
     if naam == "mom" and Zs(I_MOM) <= t < Zs(I_WINK): return True
-    if naam == "cashier" and Zs(I_KASSA) <= t: return True
     if naam == "dad" and Zs(I_DAD) <= t < T_GRIJP: return True
     return False
 
@@ -275,6 +275,8 @@ def figuren(n, t):
     if n == "straat":
         g_o = ("hoek", -40, 16) if t < T_TAS + 0.4 else ("duim" if Zs(I_GRAN) <= t else None)
         uit.append(("granny", 780, 1680, schaal("straat", "granny", 1680), g_o, -0.5, None))
+    if n == "voordeur":                                                       # 18 dec: 5e plek, mama schrikt van de open deur vol sneeuw
+        uit.append(("mom", 820, 1700, schaal("voordeur", "mom", 1700), "hoofdhanden" if t >= T_OPEN + 0.3 else None, -0.5, None))
     if n in ("kamer", "slot"):
         g_m = ("hoek", -30, 16) if Zs(I_THUIS) <= t < T_KALK + 0.3 else ("schrik" if t >= T_MOK and n == "kamer" else None)
         uit.append(("mom", 620, 1640, schaal("kamer", "mom", 1640, 0.8), g_m, -0.5, None))
@@ -298,8 +300,8 @@ def _maak_track():
     for i in range(int((EIND + 1) * FPS)):
         t = i / FPS; k, cx, cy, zm = shot(t)
         if k != vorige: t_shot = t
-        vorige = k; zm = zm + (min(0.10, (t - t_shot) * 0.06) if k[0] not in ("kamer", "slot") else 0.0)   # 18 dec: woonkamer wijd (iedereen heel in beeld)
-        CAMTRACK.append((cx + math.sin(t * 1.1) * 20, cy + math.sin(t * 0.8) * 12, zm))
+        vorige = k; zm = zm + (min(0.10, (t - t_shot) * 0.06) if k[0] not in ("kamer", "slot") else 0.035 + min(0.03, (t - t_shot) * 0.02))   # 18 dec: woonkamer wijd (iedereen heel in beeld)
+        CAMTRACK.append((cx + math.sin(t * 1.3) * 30, cy + math.sin(t * 0.9) * 22, zm))   # 18 dec: meer beweging (poort BEWEGING)
 _maak_track()
 def crop_bij(t):
     cx, cy, zm = CAMTRACK[min(len(CAMTRACK) - 1, int(t * FPS))]; bw, bh = W / zm, H / zm
@@ -334,15 +336,15 @@ ZIE = {"inventory": ["hud"], "keys": ["sleutels", "hud-sleutels", "sleutels-vloe
        "door": ["deur"], "toy": ["winkel"], "limit": ["dad-limiet", "hud"]}
 TW = Tekstwachter(Z, ZIE, lijf=LIJF)
 from momentwachter import Momentwachter
-MW = Momentwachter(SW, {"you have a five-item inventory": ["hud"], "the second you grab a sixth thing": ["zesde"], "something else drops": ["you:hoek"],
+MW = Momentwachter(SW, {"you have a five-item inventory": ["hud"], "the second you grab a sixth thing": ["zesde"], "a random one drops": ["you:hoek"],
                         "phone keys": ["hud-licht-0"], "keys wallet": ["hud-licht-1"], "wallet coffee": ["hud-licht-3"], "umbrella": ["hud-licht-4"],
-                        "you grab a candy cane": ["zuurstok"], "your keys hit the floor": ["sleutels-val"],
-                        "now how do we lock the door": ["mom:wijslinks", "deur"], "you pick up dad's present": ["cadeau"],
-                        "your wallet drops": ["portemonnee-val"], "no wallet no present honey": ["cashier:wijslinks", "portemonnee-vloer"],
+                        "you grab a candy cane": ["zuurstok"], "your keys drop": ["sleutels-val"],
+                        "now how do we lock the door": ["mom:wijslinks", "deur"], "you pay and grab dad's present": ["cadeau"],
+                        "your wallet drops": ["portemonnee-val"], "finders keepers": ["cashier:wijslinks", "portemonnee-vloer"], "the unlocked door blew open": ["deur-open"], "snow everywhere": ["sneeuw-gang"],
                         "grandma hands you her bag": ["tas"], "your phone falls into the snow": ["telefoon-val"], "thanks sweetie": ["granny:duim"],
-                        "mom passes you the turkey": ["kalkoen"], "dad's present smashes on the floor": ["cadeau-kapot-val"],
-                        "fine give me the turkey": ["dad:hoek"], "he grabs it": ["dad-kalkoen"], "his coffee mug drops": ["mok-val"],
-                        "dad has the limit too": ["dad-limiet"], "your phone or your keys": ["tekst:PHONE OR KEYS?", "keuze-telefoon", "keuze-sleutels"]})
+                        "mom passes you the turkey": ["kalkoen"], "dad's present smashes": ["cadeau-kapot-val"],
+                        "fine give me the turkey": ["dad:hoek"], "he grabs it": ["dad-kalkoen"], "his mug drops": ["mok-val"],
+                        "dad has the limit too": ["dad-limiet"], "phone or keys": ["tekst:PHONE OR KEYS?", "keuze-telefoon", "keuze-sleutels"]})
 EIND_VRAAG = "PHONE OR KEYS?"; EINDTEKSTEN = set()
 
 def koppen_nu(t):
@@ -382,6 +384,31 @@ def val(img, n, x0, y0, vloer, t, t0, breed, naam):
     STAAT.add(naam.replace("-vloer", "") + "-val" if g < 1 else naam)
     if g < 1: STAAT.add(naam.replace("-vloer", "-val")); GEB[n] = "val"   # 18 dec: het voorwerp zelf valt (tekstwachter 'falls')
 
+DEUR = (388, 664, 644, 1192)                                                  # deuropening in voordeur.png (1080 breed)
+def voordeur(img, t):
+    """18 dec: de deur (niet op slot) waait open, sneeuw waait de gang in en ligt op de mat"""
+    d = ImageDraw.Draw(img); x0, y0, x1, y1 = DEUR; g = ps.ease(max(0.0, min(1.0, (t - T_OPEN) / 0.5)))
+    if g > 0:
+        d.rectangle(DEUR, fill=(250, 214, 150), outline=INK, width=5)                       # warme gang achter de deur
+        d.rectangle((x0 + 6, y0 + 300, x1 - 6, y1 - 4), fill=(196, 140, 90))                # vloer van de gang
+        hoogte = 40 + 220 * ps.ease(max(0.0, min(1.0, (t - T_OPEN - 0.2) / 1.6)))          # sneeuwhoop in de gang groeit
+        d.pieslice((x0 - 40, y1 - hoogte, x1 + 40, y1 + hoogte), 180, 360, fill=(250, 252, 255), outline=(150, 170, 200), width=4)
+        STAAT.add("sneeuw-gang")
+    bw = (x1 - x0) * (1 - 0.82 * g)                                                         # deurblad draait naar binnen (scharnier links)
+    if g > 0:
+        d.polygon([(x0, y0), (x0 + bw, y0 + 40 * g), (x0 + bw, y1 - 40 * g), (x0, y1)], fill=(150, 95, 55), outline=INK)
+        STAAT.add("deur-open"); WACHT.plaats("deur-open", DEUR, op="beeld")
+    rnd = np.random.default_rng(7)
+    for k in range(70):                                                                     # sneeuw waait schuin naar de deur
+        sx, sy, sp = rnd.uniform(-200, W), rnd.uniform(0, H), rnd.uniform(0.6, 1.4)
+        x_ = (sx + t * 160 * sp) % (W + 200) - 100; y_ = (sy + t * 260 * sp) % H; r_ = 5 + 5 * sp
+        d.ellipse((x_ - r_, y_ - r_, x_ + r_, y_ + r_), fill=(255, 255, 255))
+def sneeuwval(img, t):
+    d = ImageDraw.Draw(img); rnd = np.random.default_rng(3)
+    for k in range(60):
+        sx, sy, sp = rnd.uniform(0, W), rnd.uniform(0, H), rnd.uniform(0.6, 1.4)
+        x_ = (sx + math.sin(t * 1.5 + k) * 30) % W; y_ = (sy + t * 220 * sp) % H; r_ = 4 + 5 * sp
+        d.ellipse((x_ - r_, y_ - r_, x_ + r_, y_ + r_), fill=(255, 255, 255))
 def frame(t):
     t_b = min(t, Z[-1][1] + 1.2)
     sc = scene(t_b); n = sc["naam"]; nu = nu_i(t_b); bgn = BGN[n]
@@ -390,6 +417,8 @@ def frame(t):
     if n == "gang": STAAT.add("deur")
     if n == "winkel": STAAT.add("winkel")
     if n == "straat": STAAT.add("sneeuw")
+    if n == "voordeur": STAAT.add("deur"); STAAT.add("sneeuw"); voordeur(img, t_b)
+    if n == "straat": sneeuwval(img, t_b)
     figs = figuren(n, t_b)
     if n == "gang" and t_b < T_SNOEP:                                       # snoepstok ligt op het tafeltje / in de pot
         ding(img, "zuurstok", POS_SNOEP[0], POS_SNOEP[1], 70, "tafeltje", naam="zuurstok")

@@ -529,6 +529,38 @@ if __name__ == "__main__":
         print("platen", (len(ims) + 23) // 24); print("LAYOUT:", sorted(LAYOUT) or "alles past"); sys.exit()
     if "--luid" in sys.argv: luidheid_herstel(HIER / f"{NAAM_MP4}.mp4"); sys.exit()
     if "--momenten" in sys.argv: momenten(HIER / f"{NAAM_MP4}.mp4"); sys.exit()
+    # 18 dec: parallel renderen (één proces = ±20 uur). --deel i n: beeld-stuk i van n (zonder geluid) -> delen/deel_i.mp4.
+    # --samen n: stukken aan elkaar + stem/geluid, daarna alle wachters (3 beelden/s, zoals --tekst) en dezelfde nacontroles.
+    if "--deel" in sys.argv:
+        i_, n_ = int(sys.argv[sys.argv.index("--deel") + 1]), int(sys.argv[sys.argv.index("--deel") + 2])
+        N_ = int(EIND * FPS); a_, b_ = N_ * i_ // n_, N_ * (i_ + 1) // n_
+        (HIER / "delen").mkdir(exist_ok=True)
+        p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                              "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(HIER / "delen" / f"deel_{i_:02d}.mp4")], stdin=subprocess.PIPE)
+        for i in range(a_, b_):
+            p.stdin.write(frame(i / FPS).tobytes())
+            if (i - a_) % (FPS * 20) == 0: print(f"deel {i_}: {(i - a_) / FPS:.0f} / {(b_ - a_) / FPS:.0f} s", flush=True)
+        p.stdin.close(); p.wait(); print("DEEL KLAAR", i_, flush=True); sys.exit()
+    if "--samen" in sys.argv:
+        n_ = int(sys.argv[sys.argv.index("--samen") + 1]); naam = f"{NAAM_MP4}.mp4"
+        lr = langregels(); print("SHORTREGELS:", "alles goed (lange-video-regels: begin = gekste gevolg, eindvraag in beeld en stem)" if not lr else lr)
+        geluid(); gf = geluidcheck(); print("GELUIDCHECK:", gf or "elk geluid hoort bij iets in beeld")
+        lijst = HIER / "delen" / "lijst.txt"
+        lijst.write_text("".join(f"file 'deel_{i:02d}.mp4'\n" for i in range(n_)), encoding="utf-8")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lijst), "-i", str(HIER / "stem.wav"), "-i", str(HIER / "sfx.wav"),
+                        "-filter_complex", "[1:a]apad[v];[2:a]volume=0.45[k];[v][k]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]",
+                        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-t", f"{EIND:.2f}", str(HIER / naam)], check=True)
+        for i in range(int(EIND * 3)): frame(i / 3)
+        print("LAYOUT:", sorted(LAYOUT) or "alles past")
+        print("SCENEWACHTER:", WACHT.schrijf(HIER / "SCENEWACHTER.md"), "fouten (zie SCENEWACHTER.md)")
+        print("TEKSTWACHTER:", TW.schrijf(HIER / "TEKSTWACHTER.md"), "fouten (zie TEKSTWACHTER.md)")
+        print("MOMENTWACHTER:", MW.schrijf(HIER / "MOMENTWACHTER.md"), "fouten (zie MOMENTWACHTER.md)")
+        print("FIGUURWACHTER:", FW.schrijf(HIER / "FIGUURWACHTER.md"), "fouten (zie FIGUURWACHTER.md)")
+        blad(HIER / naam, Z, HIER / "TEKSTCONTROLE.jpg", breed=400, hoog=225); print("TEKSTCONTROLE.jpg: per zin begin/midden/eind (zelf nakijken)")
+        momenten(HIER / naam); luidheid_herstel(HIER / naam)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(HIER / naam), "-vf", "scale=1280:720", "-c:v", "libx264", "-b:v", "1600k",
+                        "-c:a", "aac", "-b:a", "128k", str(HIER / f"{NAAM_MP4}-720.mp4")])
+        print("KLAAR", naam, round(EIND, 1), "s"); sys.exit()
     tot = EIND; naam = f"{NAAM_MP4}.mp4"
     if "--proef" in sys.argv: tot = min(EIND, float(sys.argv[sys.argv.index("--proef") + 1])); naam = "proef.mp4"
     lr = langregels(); print("SHORTREGELS:", "alles goed (lange-video-regels: begin = gekste gevolg, eindvraag in beeld en stem)" if not lr else lr)

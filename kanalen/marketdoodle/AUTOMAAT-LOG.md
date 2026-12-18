@@ -204,3 +204,6 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 - Script (13 zinnen, 5 plekken, 4 sprekers, hook = actie). Kijkerstest 4 rondes: 7, 7, 6, 7 (grens 8) -> volgens de regel NIET gemaakt: **mislukt: verhaal onduidelijk**. Geen stem, geen render, geen upload, geen TikTok (TikTok staat sowieso op pauze).
 - Les in Vaste lessen gezet (wending-regel al in zin 1). Advies volgende poging staat in short-saveload/kijkerstest.txt.
 - Controle achteraf: di 15 dec geen upload; PuMd9XijcEs (ma) openbaar op Market Doodle (1.295 views).
+- 2026-12-18 08:48 (OUD): bezig. Short inventaris: script + kijkerstest 8/10 + maak_short.py klaar; lang respawnjaar: script (2.9k woorden) + kijkerstest 8/10 + maak_lang.py klaar. Wacht op GPU-slot (Old Night Sleep rendert) voor beelden en stem.
+- 2026-12-18 14:10 (eigenaar): **DEZE SHORT MOET VANDAAG ONLINE** (laatste post 4 dagen geleden, vorige afgebroken). Voorrang op alles behalve Sleep Archives; niet uitstellen. Poort blijft verplicht: is hij dicht, meteen repareren en opnieuw, niet naar volgende week schuiven.
+- 2026-12-18 (eigenaar): pauze voorbij, alle taken weer aan; automaat opnieuw gestart om de short van vandaag af te maken (moet vandaag online).

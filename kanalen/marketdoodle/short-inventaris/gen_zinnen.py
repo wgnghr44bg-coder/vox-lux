@@ -1,6 +1,6 @@
 """18 dec: regels opnieuw inspreken met een eigen tempo PER ZIN (tempowachter: lijst-zin te traag, uitroepen te snel).
   <omnivoice-venv>/python gen_zinnen.py <regel>:<f_zin1>[,<f_zin2>...][:<seed-extra>] ..."""
-import sys, re
+import sys, re, os
 from pathlib import Path
 ROOT = Path(r"C:/Users/rane/Documents/vox-lux-routine")
 sys.path.insert(0, str(ROOT / "tools")); sys.path.insert(0, str(ROOT / "audio_engine"))
@@ -14,7 +14,7 @@ regels = [r.split("|", 2) for r in (H / "script.txt").read_text(encoding="utf-8"
 for arg in sys.argv[1:]:
     d = arg.split(":"); k = int(d[0]); fs = [float(x) for x in d[1].split(",")]; ex = int(d[2]) if len(d) > 2 else 0
     sp, sc, z = regels[k]; v, spd = STEM[sp]
-    zinnen_ = [z] if sp != "N" else [x for x in re.split(r'(?<=[.!?])\s+(?=["A-Z0-9])', z) if x.strip()]
+    zinnen_ = [z] if sp != "N" and not os.environ.get("SPLIT") else [x for x in re.split(r'(?<=[.!?])\s+(?=["A-Z0-9])', z) if x.strip()]
     stukken = []
     for q, zz in enumerate(zinnen_):
         f = fs[min(q, len(fs) - 1)]

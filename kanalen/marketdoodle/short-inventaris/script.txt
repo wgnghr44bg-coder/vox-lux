@@ -1,14 +1,15 @@
-# What If Real Life Had an Inventory Limit? (18 dec 2026, automaat account OUD). Kerst-inkopen, 1 dag, 4 plekken + slot.
+# What If Real Life Had an Inventory Limit? (18 dec 2026, automaat account OUD). Kerst-inkopen, 1 dag, 5 plekken + slot.
 # gang (5 dingen in de balk; snoepstok -> sleutels vallen) -> speelgoedwinkel (papa's cadeau -> portemonnee valt) -> besneeuwde straat (oma's tas -> telefoon in de sneeuw)
 # -> woonkamer (kalkoen -> papa's cadeau valt kapot) -> wending: papa pakt de kalkoen, zijn bril valt: hij heeft de limiet ook -> slot: PHONE OR KEYS? + loop.
-N|gang|Starting today, you have a five-item inventory, and the second you grab a sixth thing, something else drops.
-N|gang|Phone, keys, wallet, coffee, umbrella. You grab a candy cane, and your keys hit the floor.
+N|gang|Starting today, you have a five-item inventory, and the second you grab a sixth thing, a random one drops.
+N|gang|Phone, keys, wallet, coffee, umbrella. You grab a candy cane. Your keys drop.
 MOM|gang|Now how do we lock the door?
-N|winkel|At the toy store, you pick up Dad's present. Your wallet drops.
-KASSA|winkel|No wallet, no present, honey!
+N|winkel|At the toy store, you pay and grab Dad's present. Your wallet drops.
+KASSA|winkel|Finders keepers!
 N|straat|Outside, Grandma hands you her bag. Your phone falls into the snow.
 GRANNY|straat|Thanks, sweetie!
-N|kamer|At home, Mom passes you the turkey. Dad's present smashes on the floor.
+N|voordeur|Back home, the unlocked door blew open. Snow everywhere.
+N|kamer|Inside, Mom passes you the turkey. Dad's present smashes.
 DAD|kamer|Fine, give me the turkey!
-N|kamer|He grabs it, and his coffee mug drops. Dad has the limit too.
-N|slot|So which thing drops first, your phone or your keys?
+N|kamer|He grabs it, and his mug drops. Dad has the limit too.
+N|slot|Your turn. Which drops first, phone or keys?

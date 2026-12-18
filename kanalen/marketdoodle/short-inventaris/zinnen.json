@@ -1,78 +1,85 @@
 [
 [
 0.15,
-6.114,
-"Starting today, you have a five-item inventory, and the second you grab a sixth thing, something else drops.",
+5.992,
+"Starting today, you have a five-item inventory, and the second you grab a sixth thing, a random one drops.",
 "gang",
 "N"
 ],
 [
-6.344,
-11.363,
-"Phone, keys, wallet, coffee, umbrella. You grab a candy cane, and your keys hit the floor.",
+6.172,
+11.228,
+"Phone, keys, wallet, coffee, umbrella. You grab a candy cane. Your keys drop.",
 "gang",
 "N"
 ],
 [
-11.513,
-13.732,
+11.378,
+13.597,
 "Now how do we lock the door?",
 "gang",
 "MOM"
 ],
 [
-13.882,
-18.15,
-"At the toy store, you pick up Dad's present. Your wallet drops.",
+13.747,
+17.865,
+"At the toy store, you pay and grab Dad's present. Your wallet drops.",
 "winkel",
 "N"
 ],
 [
-18.3,
-20.221,
-"No wallet, no present, honey!",
+18.015,
+19.623,
+"Finders keepers!",
 "winkel",
 "KASSA"
 ],
 [
-20.371,
-24.534,
+19.773,
+23.759,
 "Outside, Grandma hands you her bag. Your phone falls into the snow.",
 "straat",
 "N"
 ],
 [
-24.684,
-26.133,
+23.909,
+25.358,
 "Thanks, sweetie!",
 "straat",
 "GRANNY"
 ],
 [
-26.283,
-30.598,
-"At home, Mom passes you the turkey. Dad's present smashes on the floor.",
+25.508,
+28.841,
+"Back home, the unlocked door blew open. Snow everywhere.",
+"voordeur",
+"N"
+],
+[
+29.021,
+32.526,
+"Inside, Mom passes you the turkey. Dad's present smashes.",
 "kamer",
 "N"
 ],
 [
-30.748,
-32.407,
+32.676,
+34.334,
 "Fine, give me the turkey!",
 "kamer",
 "DAD"
 ],
 [
-32.557,
-36.887,
-"He grabs it, and his coffee mug drops. Dad has the limit too.",
+34.484,
+38.553,
+"He grabs it, and his mug drops. Dad has the limit too.",
 "kamer",
 "N"
 ],
 [
-37.117,
-40.389,
-"So which thing drops first, your phone or your keys?",
+38.733,
+41.421,
+"Your turn. Which drops first, phone or keys?",
 "slot",
 "N"
 ]
