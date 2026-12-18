@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-18 01:33",
+ "bijgewerkt": "2026-12-18 02:03",
  "kanalen": {
   "weken": [
    {
@@ -1613,7 +1613,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Onderwerp & planning",
+    "detail": "Video bouwen",
     "soort": "nu"
    }
   ],
@@ -1861,7 +1861,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "168 GB vrij"
+   "tekst": "167 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1876,7 +1876,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-18 01:33)"
+   "tekst": "draait nu (2026-12-18 02:03)"
   },
   {
    "naam": "Git",
@@ -1896,7 +1896,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 01:18: alles klopt"
+   "tekst": "laatste ronde 01:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1913,8 +1913,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-18 01:33",
-   "volgende": "2026-12-18 02:03"
+   "laatst": "2026-12-18 02:03",
+   "volgende": "2026-12-18 02:33"
   },
   "hype": {
    "aan": true,
@@ -1928,8 +1928,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-18 01:18",
-   "volgende": "2026-12-18 01:48"
+   "laatst": "2026-12-18 01:48",
+   "volgende": "2026-12-18 02:18"
   },
   "titels": {
    "aan": true,
@@ -2249,19 +2249,21 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 0,
+ "stap": 4,
  "huidig": {
   "map": "bethlehem",
   "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
   "datum": "2026-12-24",
   "thumb": "thumbs/bethlehem.jpg",
-  "stap": 0,
-  "stapnaam": "Onderwerp & planning",
+  "stap": 4,
+  "stapnaam": "Video bouwen",
   "voortgang": null,
-  "detail": "",
+  "detail": "bezig",
   "taken": [
    "routine zonder Claude",
-   "stem inspreken (OmniVoice)"
+   "video bouwen",
+   "beelden en geluid samenvoegen",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
@@ -2271,12 +2273,20 @@
    "stap": 0
   },
   {
-   "naam": "stem inspreken (OmniVoice)",
+   "naam": "video bouwen",
+   "stap": 4
+  },
+  {
+   "naam": "beelden en geluid samenvoegen",
+   "stap": 4
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 11,
+  "bezig_procent": 25,
   "geheugen_mb": 563,
   "totaal_mb": 8192
  },
@@ -2364,12 +2374,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-16 08:30",
-   "tekst": "regisseur (acc. oud): **kerst-loopgraven-1914** stopte door \"88 cues maar 89 beelden\": beeld 005 (last-candles) hoorde bij een oudere scriptversie. 005 naar afgekeurd/, 006-089 hernummerd naar 005-088",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-16 09:48",
    "tekst": "sitecontrole: NIET GOED: troje moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-16, routine-lokaal))",
    "fout": true,
@@ -2446,11 +2450,17 @@
    "tekst": "routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 2 beelden lijken op een ander beeld (023, 041), nieuwe maken",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-18 01:33",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: 2 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 023, 041",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-18 01:33",
+   "tijd": "2026-12-18 02:03",
    "tekst": "Zelfcontrole: Video 2026-12-20 (kerst-loopgraven-1914): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4523,7 +4533,7 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-18 01:35",
+  "bijgewerkt": "2026-12-18 02:04",
   "accounts": [
    {
     "account": "hoofd",
@@ -4546,7 +4556,7 @@
    },
    {
     "account": "oud",
-    "5uur": 4968629,
+    "5uur": 2743288,
     "week": 77891883,
     "per_dag": {
      "Thu 17-12": 30772688,
