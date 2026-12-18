@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-18 18:03",
+ "bijgewerkt": "2026-12-18 18:33",
  "kanalen": {
   "weken": [
    {
@@ -2023,7 +2023,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-18 18:03)"
+   "tekst": "draait nu (2026-12-18 18:33)"
   },
   {
    "naam": "Git",
@@ -2043,7 +2043,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 17:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 18:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2060,8 +2060,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-18 18:03",
-   "volgende": "2026-12-18 18:33"
+   "laatst": "2026-12-18 18:33",
+   "volgende": "2026-12-18 19:03"
   },
   "hype": {
    "aan": true,
@@ -2070,13 +2070,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-18 17:10",
-   "volgende": "2026-12-18 18:10"
+   "laatst": "2026-12-18 18:10",
+   "volgende": "2026-12-18 19:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-18 17:48",
-   "volgende": "2026-12-18 18:18"
+   "laatst": "2026-12-18 18:18",
+   "volgende": "2026-12-18 18:48"
   },
   "titels": {
    "aan": true,
@@ -2412,7 +2412,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 1104,
+  "geheugen_mb": 1095,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2591,13 +2591,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-18 18:03",
+   "tijd": "2026-12-18 18:33",
    "tekst": "Zelfcontrole: Video 2026-12-20 (kerst-loopgraven-1914): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-18 18:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 17:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-18 18:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 18:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4653,7 +4653,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-18 18:04",
+  "bijgewerkt": "2026-12-18 18:35",
   "accounts": [
    {
     "account": "hoofd",
@@ -4677,7 +4677,7 @@
    },
    {
     "account": "oud",
-    "5uur": 5326328,
+    "5uur": 4667345,
     "week": 89720488,
     "per_dag": {
      "Thu 17-12": 30772688,
@@ -4691,7 +4691,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27547,
+    "stap_kost": 27534,
     "naam": "oud",
     "week_reset": ""
    }
