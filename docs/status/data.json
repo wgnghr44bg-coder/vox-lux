@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-18 18:33",
+ "bijgewerkt": "2026-12-18 19:03",
  "kanalen": {
   "weken": [
    {
@@ -2023,7 +2023,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-18 18:33)"
+   "tekst": "draait nu (2026-12-18 19:03)"
   },
   {
    "naam": "Git",
@@ -2043,7 +2043,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 18:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 18:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2060,8 +2060,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-18 18:33",
-   "volgende": "2026-12-18 19:03"
+   "laatst": "2026-12-18 19:03",
+   "volgende": "2026-12-18 19:33"
   },
   "hype": {
    "aan": true,
@@ -2075,8 +2075,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-18 18:18",
-   "volgende": "2026-12-18 18:48"
+   "laatst": "2026-12-18 18:48",
+   "volgende": "2026-12-18 19:18"
   },
   "titels": {
    "aan": true,
@@ -2412,7 +2412,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 1095,
+  "geheugen_mb": 1112,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2591,13 +2591,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-18 18:33",
+   "tijd": "2026-12-18 19:03",
    "tekst": "Zelfcontrole: Video 2026-12-20 (kerst-loopgraven-1914): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-18 18:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 18:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-18 19:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 18:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4653,7 +4653,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-18 18:35",
+  "bijgewerkt": "2026-12-18 19:05",
   "accounts": [
    {
     "account": "hoofd",
@@ -4677,7 +4677,7 @@
    },
    {
     "account": "oud",
-    "5uur": 4667345,
+    "5uur": 3997246,
     "week": 89720488,
     "per_dag": {
      "Thu 17-12": 30772688,
