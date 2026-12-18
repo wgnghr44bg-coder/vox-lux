@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-18 00:33",
+ "bijgewerkt": "2026-12-18 01:33",
  "kanalen": {
   "weken": [
    {
@@ -1613,7 +1613,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Video bouwen",
+    "detail": "Onderwerp & planning",
     "soort": "nu"
    }
   ],
@@ -1861,7 +1861,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "166 GB vrij"
+   "tekst": "168 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1876,7 +1876,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-18 00:33)"
+   "tekst": "draait nu (2026-12-18 01:33)"
   },
   {
    "naam": "Git",
@@ -1896,7 +1896,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 00:18: alles klopt"
+   "tekst": "laatste ronde 01:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1913,8 +1913,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-18 00:33",
-   "volgende": "2026-12-18 01:03"
+   "laatst": "2026-12-18 01:33",
+   "volgende": "2026-12-18 02:03"
   },
   "hype": {
    "aan": true,
@@ -1923,18 +1923,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-18 00:10",
-   "volgende": "2026-12-18 01:10"
+   "laatst": "2026-12-18 01:10",
+   "volgende": "2026-12-18 02:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-18 00:18",
-   "volgende": "2026-12-18 00:48"
+   "laatst": "2026-12-18 01:18",
+   "volgende": "2026-12-18 01:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-17 23:25",
-   "volgende": "2026-12-18 01:25"
+   "laatst": "2026-12-18 01:25",
+   "volgende": "2026-12-18 03:25"
   }
  },
  "kanaal": {
@@ -1968,7 +1968,7 @@
     "duur": "1:53:06",
     "privacy": "public",
     "publiceer": "2026-12-17T20:00:06Z",
-    "views": 1,
+    "views": 2,
     "verwerkt": "processed"
    },
    {
@@ -2231,8 +2231,8 @@
   "geplande": 1,
   "runs": {
    "goed": 1,
-   "totaal": 16,
-   "procent": 6
+   "totaal": 15,
+   "procent": 7
   },
   "fouten": 1,
   "zelfcontrole": {
@@ -2249,21 +2249,19 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 4,
+ "stap": 0,
  "huidig": {
   "map": "bethlehem",
   "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
   "datum": "2026-12-24",
   "thumb": "thumbs/bethlehem.jpg",
-  "stap": 4,
-  "stapnaam": "Video bouwen",
+  "stap": 0,
+  "stapnaam": "Onderwerp & planning",
   "voortgang": null,
-  "detail": "bezig",
+  "detail": "",
   "taken": [
    "routine zonder Claude",
-   "video bouwen",
-   "beelden en geluid samenvoegen",
-   "video samenvoegen (ffmpeg)"
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2273,20 +2271,12 @@
    "stap": 0
   },
   {
-   "naam": "video bouwen",
-   "stap": 4
-  },
-  {
-   "naam": "beelden en geluid samenvoegen",
-   "stap": 4
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
+   "naam": "stem inspreken (OmniVoice)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
+  "bezig_procent": 11,
   "geheugen_mb": 563,
   "totaal_mb": 8192
  },
@@ -2374,36 +2364,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-16 07:22",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-16 07:22",
-   "tekst": "bewaker: keten gestart voor troje",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-16 07:22",
-   "tekst": "routine-lokaal: troje: opnieuw maken voor 2026-12-17 21:00 (eigen stem, nieuwe toon)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-16 07:29",
-   "tekst": "routine-lokaal: beelden-wachter: SEINTJE troje: geen kenmerken voor 'Lion Gate' (beeld 050)",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-16 08:30",
-   "tekst": "regisseur (acc. oud): **troje** werd 3x afgekeurd op \"Text overlap\" (qc_video), maar motion.py schuift overlappende kaartjes bij het renderen zelf op; qc_video gebruikt nu dezelfde verschoven tijden (",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-16 08:30",
    "tekst": "regisseur (acc. oud): **kerst-loopgraven-1914** stopte door \"88 cues maar 89 beelden\": beeld 005 (last-candles) hoorde bij een oudere scriptversie. 005 naar afgekeurd/, 006-089 hernummerd naar 005-088",
    "fout": false,
@@ -2456,22 +2416,46 @@
    "tekst": "routine-lokaal: kerst-loopgraven-1914: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 023",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-18 00:40",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-18 00:41",
+   "tekst": "bewaker: keten gestart voor kerst-loopgraven-1914",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-18 00:41",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken voor 2026-12-20 21:00 (eigen stem, nieuwe toon)",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-18 01:24",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: 4 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 018, 041, 043",
+   "fout": false,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-18 01:24",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 2 beelden lijken op een ander beeld (023, 041), nieuwe maken",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-18 00:33",
+   "tijd": "2026-12-18 01:33",
    "tekst": "Zelfcontrole: Video 2026-12-20 (kerst-loopgraven-1914): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-15 05:01",
-   "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-15 11:02",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
@@ -2511,6 +2495,12 @@
   {
    "tijd": "2026-12-17 22:46",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: beeldcontrole brak af zonder uitslag, opnieuw (tFoundError: [Errno 2] No such file or directory: '…')",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-18 00:40",
+   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
    "fout": true,
    "klaar": false
   }
@@ -3306,7 +3296,7 @@
    "datum": "2026-12-20",
    "reserve": false,
    "titel": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
-   "status": "bezig (2026-12-17, routine-lokaal)",
+   "status": "bezig (2026-12-18, routine-lokaal)",
    "soort": "bezig",
    "id": "",
    "afspeellijst": "oorlog",
@@ -3314,11 +3304,11 @@
    "stappen": [
     true,
     true,
-    false,
+    true,
     false,
     false
    ],
-   "gereed": 40,
+   "gereed": 60,
    "thumb": "thumbs/kerst-loopgraven-1914.jpg"
   },
   {
@@ -4367,7 +4357,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-17 23:25",
+  "bijgewerkt": "2026-12-18 01:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4533,7 +4523,7 @@
   "model": "overgeslagen: kaart bezet"
  },
  "claude": {
-  "bijgewerkt": "2026-12-18 00:34",
+  "bijgewerkt": "2026-12-18 01:35",
   "accounts": [
    {
     "account": "hoofd",
@@ -4556,7 +4546,7 @@
    },
    {
     "account": "oud",
-    "5uur": 9254206,
+    "5uur": 4968629,
     "week": 77891883,
     "per_dag": {
      "Thu 17-12": 30772688,
