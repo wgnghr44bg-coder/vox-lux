@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-18 12:03",
+ "bijgewerkt": "2026-12-18 13:03",
  "kanalen": {
   "weken": [
    {
@@ -1871,7 +1871,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "153 GB vrij"
+   "tekst": "146 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1886,7 +1886,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-18 12:03)"
+   "tekst": "draait nu (2026-12-18 13:03)"
   },
   {
    "naam": "Git",
@@ -1906,7 +1906,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 11:48: alles klopt"
+   "tekst": "laatste ronde 12:48: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1923,8 +1923,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-18 12:03",
-   "volgende": "2026-12-18 12:33"
+   "laatst": "2026-12-18 13:03",
+   "volgende": "2026-12-18 13:33"
   },
   "hype": {
    "aan": true,
@@ -1933,13 +1933,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-18 11:10",
-   "volgende": "2026-12-18 12:10"
+   "laatst": "2026-12-18 12:10",
+   "volgende": "2026-12-18 13:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-18 11:48",
-   "volgende": "2026-12-18 12:18"
+   "laatst": "2026-12-18 12:48",
+   "volgende": "2026-12-18 13:18"
   },
   "titels": {
    "aan": true,
@@ -2041,7 +2041,7 @@
     "duur": "2:04:50",
     "privacy": "public",
     "publiceer": "2026-11-14T20:00:16Z",
-    "views": 23,
+    "views": 24,
     "verwerkt": "processed"
    },
    {
@@ -2273,7 +2273,8 @@
    "routine zonder Claude",
    "video bouwen",
    "beweging en hoofdstuktitels",
-   "video samenvoegen (ffmpeg)"
+   "video samenvoegen (ffmpeg)",
+   "stem inspreken (OmniVoice)"
   ],
   "eind": null
  },
@@ -2293,11 +2294,15 @@
   {
    "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 4505,
+  "bezig_procent": 80,
+  "geheugen_mb": 7792,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2470,7 +2475,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-18 12:03",
+   "tijd": "2026-12-18 13:03",
    "tekst": "Zelfcontrole: Video 2026-12-20 (kerst-loopgraven-1914): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4521,7 +4526,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-18 12:05",
+  "bijgewerkt": "2026-12-18 13:06",
   "accounts": [
    {
     "account": "hoofd",
@@ -4545,21 +4550,21 @@
    },
    {
     "account": "oud",
-    "5uur": 6146319,
-    "week": 82767563,
+    "5uur": 6351558,
+    "week": 84394159,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Mon 14-12": 5759904,
-     "Fri 11-12": 0,
      "Sat 12-12": 0,
+     "Fri 18-12": 7772915,
      "Wed 16-12": 20912240,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Fri 18-12": 6146319
+     "Fri 11-12": 0
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27730,
+    "stap_kost": 27686,
     "naam": "oud",
     "week_reset": ""
    }
