@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-18 03:03",
+ "bijgewerkt": "2026-12-18 03:33",
  "kanalen": {
   "weken": [
    {
@@ -1861,7 +1861,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "162 GB vrij"
+   "tekst": "161 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1876,7 +1876,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-18 03:03)"
+   "tekst": "draait nu (2026-12-18 03:33)"
   },
   {
    "naam": "Git",
@@ -1896,7 +1896,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 02:48: alles klopt"
+   "tekst": "laatste ronde 03:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -1913,8 +1913,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-18 03:03",
-   "volgende": "2026-12-18 03:33"
+   "laatst": "2026-12-18 03:33",
+   "volgende": "2026-12-18 04:03"
   },
   "hype": {
    "aan": true,
@@ -1923,18 +1923,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-18 02:10",
-   "volgende": "2026-12-18 03:10"
+   "laatst": "2026-12-18 03:10",
+   "volgende": "2026-12-18 04:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-18 02:48",
-   "volgende": "2026-12-18 03:18"
+   "laatst": "2026-12-18 03:18",
+   "volgende": "2026-12-18 03:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-18 01:25",
-   "volgende": "2026-12-18 03:25"
+   "laatst": "2026-12-18 03:25",
+   "volgende": "2026-12-18 05:25"
   }
  },
  "kanaal": {
@@ -2286,7 +2286,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
+  "bezig_procent": 24,
   "geheugen_mb": 563,
   "totaal_mb": 8192
  },
@@ -2460,7 +2460,7 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-18 03:03",
+   "tijd": "2026-12-18 03:33",
    "tekst": "Zelfcontrole: Video 2026-12-20 (kerst-loopgraven-1914): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
@@ -4367,7 +4367,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-18 01:25",
+  "bijgewerkt": "2026-12-18 03:34",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4427,7 +4427,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-18"
    },
    {
     "map": "bethlehem",
@@ -4439,7 +4439,7 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-18"
    },
    {
     "map": "gettysburg-1863",
@@ -4479,7 +4479,7 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": ""
+    "bekeken": "2026-12-18"
    },
    {
     "map": "mary-celeste-1872",
@@ -4497,7 +4497,7 @@
       "per_dag": 1180
      }
     ],
-    "bekeken": ""
+    "bekeken": "2026-12-18"
    },
    {
     "map": "rome-44-vc",
@@ -4515,7 +4515,7 @@
       "per_dag": 1115
      }
     ],
-    "bekeken": ""
+    "bekeken": "2026-12-18"
    },
    {
     "map": "dansplaag-1518",
@@ -4523,17 +4523,17 @@
     "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
     "fouten": [],
     "let_op": [],
-    "voorstel": "",
-    "waarom": "",
+    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
+    "waarom": "bevat beroemde naam, plaats en jaar; belooft inhoud direct",
     "youtube": "",
     "concurrent": [],
-    "bekeken": ""
+    "bekeken": "2026-12-18"
    }
   ],
-  "model": "overgeslagen: kaart bezet"
+  "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-18 03:05",
+  "bijgewerkt": "2026-12-18 03:36",
   "accounts": [
    {
     "account": "hoofd",
@@ -4556,7 +4556,7 @@
    },
    {
     "account": "oud",
-    "5uur": 1147767,
+    "5uur": 403108,
     "week": 77891883,
     "per_dag": {
      "Thu 17-12": 30772688,
