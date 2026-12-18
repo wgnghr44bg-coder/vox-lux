@@ -301,7 +301,7 @@ def _maak_track():
         t = i / FPS; k, cx, cy, zm = shot(t)
         if k != vorige: t_shot = t
         vorige = k; zm = zm + (min(0.10, (t - t_shot) * 0.06) if k[0] not in ("kamer", "slot") else 0.035 + min(0.03, (t - t_shot) * 0.02))   # 18 dec: woonkamer wijd (iedereen heel in beeld)
-        CAMTRACK.append((cx + math.sin(t * 1.3) * 30, cy + math.sin(t * 0.9) * 22, zm))   # 18 dec: meer beweging (poort BEWEGING)
+        CAMTRACK.append((cx + math.sin(t * 1.3) * (8 if k[0] in ("kamer", "slot", "winkel") else 30), cy + math.sin(t * 0.9) * 22, zm))   # 18 dec: meer beweging (poort BEWEGING)
 _maak_track()
 def crop_bij(t):
     cx, cy, zm = CAMTRACK[min(len(CAMTRACK) - 1, int(t * FPS))]; bw, bh = W / zm, H / zm
