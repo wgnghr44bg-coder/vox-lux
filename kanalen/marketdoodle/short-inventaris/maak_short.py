@@ -223,7 +223,8 @@ def hud(img, t):
         d.rounded_rectangle(box, 20, fill=kl, outline=(255, 255, 255), width=4)
         if h[k]:
             s_ = sprite(h[k], 112); g = 1.0
-            img.paste(s_, (int(a + sl / 2 - s_.width / 2), int(yy + sl / 2 - s_.height / 2)), s_); STAAT.add("hud-" + h[k])
+            if s_.height > 128: s_ = sprite(h[k], int(112 * 128 / s_.height))   # 18 dec: lange dingen (telefoon, snoepstok) passen in het hokje
+            img.paste(s_, (int(a + sl / 2 - s_.width / 2), int(yy + sl / 2 - s_.height / 2)), s_); STAAT.add("hud-" + h[k]); HUDBOX.append(("hud-" + h[k], box))
         if kl == (255, 205, 60): STAAT.add("hud-licht-" + str(k))
     if zes:                                                                   # een zesde ding past niet: rood hokje knippert
         a = W - 40 - sl * 0.75; box = (a - 10, bx[3] + 14, a + sl * 0.75 - 10, bx[3] + 14 + sl * 0.75)
@@ -240,17 +241,19 @@ def mini_hud(img, x, y, t):
     d.rounded_rectangle(box, 16, fill=(34, 30, 52), outline=INK, width=5)
     d.text((x, y), "DAD 5/5", font=font(FB, int(42 * p)), fill=(255, 90, 80), anchor="mm", stroke_width=3, stroke_fill=INK)
     SCHERM.append("DAD 5/5"); STAAT.add("dad-limiet"); WACHT.plaats("dad-limiet", box, op="beeld"); BELLEN.append(("dad-limiet", box))
-BELLEN = []
+BELLEN = []; HUDBOX = []
 
 # ---------- scènes: wie staat waar ----------
 YX, YY = 330, 1700                                                            # jij, vooraan links
+LAAG = ("hoek", -16, 40)                                                      # 18 dec: dingen laag vasthouden, niet voor andermans gezicht
 def jouw_gebaar(t):
-    if t < T_SIXTH: return "vast"
+    if t < T_SIXTH: return LAAG
     for a, b in ((T_SIXTH, T_SLEUTEL + 0.8), (T_CADEAU, T_PORTE + 0.8), (T_TAS, T_TEL + 0.8), (T_KALK, T_KAPOT + 0.8)):
-        if a <= t < b: return ("hoek", -20, 80)
-    if T_GRIJP - 0.2 <= t < T_GRIJP + 0.6: return ("hoek", -20, 80)
-    if Zs(I_SLOT) <= t: return None
-    return "vast"
+        if a <= t < b: return ("hoek", -20, 80 if t < Zs(I_OMA) else 50)   # 18 dec: straat/woonkamer: niet tot bij andermans gezicht
+    if T_GRIJP - 0.2 <= t < T_GRIJP + 0.6: return ("hoek", -20, 25)   # papa pakt hem van je af: jouw arm blijft laag
+    if Zs(I_SLOT) <= t: return ("hoek", -30, 30)
+    if Zs(I_THUIS) <= t: return ("hoek", -16, 25)                             # 18 dec: woonkamer is vol: nog lager vasthouden   # 18 dec: slot 'drops' = armen iets open (tekstwachter)
+    return LAAG
 def in_hand(t):
     """wat jij nu in je rechterhand hebt (het nieuwste ding)"""
     if t < T_SNOEP: return "koffie"
@@ -266,21 +269,23 @@ def figuren(n, t):
     GROND.clear(); uit = []
     if n == "gang":
         g_m = ("wijslinks" if Zs(I_MOM) <= t < Zs(I_WINK) else None)
-        uit.append(("mom", 760, 1680, schaal("gang", "mom", 1680), g_m, -0.5, None))
+        uit.append(("mom", 830, 1680, schaal("gang", "mom", 1680), g_m, -0.5, None))
     if n == "winkel":
-        uit.append(("cashier", 770, 1680, schaal("winkel", "cashier", 1680), "wijs" if Zs(I_KASSA) <= t else "praat", -0.5, None))
+        uit.append(("cashier", 830, 1680, schaal("winkel", "cashier", 1680), "wijslinks" if Zs(I_KASSA) <= t else "praat", -0.5, None))
     if n == "straat":
-        g_o = ("hoek", -40, -60) if t < T_TAS + 0.4 else ("duim" if Zs(I_GRAN) <= t else None)
-        uit.append(("granny", 730, 1680, schaal("straat", "granny", 1680), g_o, -0.5, None))
+        g_o = ("hoek", -40, 16) if t < T_TAS + 0.4 else ("duim" if Zs(I_GRAN) <= t else None)
+        uit.append(("granny", 780, 1680, schaal("straat", "granny", 1680), g_o, -0.5, None))
     if n in ("kamer", "slot"):
-        g_m = ("hoek", -40, -55) if Zs(I_THUIS) <= t < T_KALK + 0.3 else ("schrik" if t >= T_MOK and n == "kamer" else None)
-        uit.append(("mom", 920, 1640, schaal("kamer", "mom", 1640, 0.8), g_m, -0.5, None))
-        if T_GRIJP <= t < T_MOK: g_d = ("hoek", -60, 70)
-        elif t >= T_MOK and n == "kamer": g_d = ("hoek", -20, 70)
-        elif Zs(I_DAD) <= t: g_d = "armen-open"
-        else: g_d = ("hoek", -60, None)
-        uit.append(("dad", 650, 1660, schaal("kamer", "dad", 1660, 0.8), g_d, -0.4, None))
-    uit.append(("you", YX if n not in ("kamer", "slot") else 280, YY, schaal(BGN[n], "you", YY), jouw_gebaar(t), 0.4, None))
+        g_m = ("hoek", -30, 16) if Zs(I_THUIS) <= t < T_KALK + 0.3 else ("schrik" if t >= T_MOK and n == "kamer" else None)
+        uit.append(("mom", 620, 1640, schaal("kamer", "mom", 1640, 0.8), g_m, -0.5, None))
+        # 18 dec: papa pakt de kalkoen met LINKS (naar het midden), de mok zit rechts en valt rechts (niets buiten beeld)
+        if T_GRIJP <= t < T_MOK: g_d = ("hoek", -10, 10)
+        elif t >= T_MOK and n == "kamer": g_d = ("hoek", -10, 25)
+        elif n == "slot": g_d = ("hoek", -10, 10)
+        elif Zs(I_DAD) <= t: g_d = ("hoek", -70, 10)
+        else: g_d = ("hoek", -16, 10)   # 18 dec: None liet pop_short crashen
+        uit.append(("dad", 890, 1660, schaal("kamer", "dad", 1660, 0.8), g_d, -0.4, None))
+    uit.append(("you", YX if n not in ("kamer", "slot") else 230, YY, schaal(BGN[n], "you", YY, 0.85 if n not in ("kamer", "slot") else 0.8), jouw_gebaar(t), 0.4, None))
     return uit
 
 # ---------- camera: wijd + langzaam inzoomen ----------
@@ -293,7 +298,7 @@ def _maak_track():
     for i in range(int((EIND + 1) * FPS)):
         t = i / FPS; k, cx, cy, zm = shot(t)
         if k != vorige: t_shot = t
-        vorige = k; zm = zm + min(0.10, (t - t_shot) * 0.06)
+        vorige = k; zm = zm + (min(0.10, (t - t_shot) * 0.06) if k[0] not in ("kamer", "slot") else 0.0)   # 18 dec: woonkamer wijd (iedereen heel in beeld)
         CAMTRACK.append((cx + math.sin(t * 1.1) * 20, cy + math.sin(t * 0.8) * 12, zm))
 _maak_track()
 def crop_bij(t):
@@ -323,20 +328,20 @@ def _drukste(x, dur):
 def _fade(x, f=0.04):
     k = min(len(x) // 3, int(f * GSR)); x = x.copy(); x[:k] *= np.linspace(0, 1, k); x[-k:] *= np.linspace(1, 0, k); return x
 
-ZIE = {"inventory": ["hud"], "keys": ["sleutels", "hud-sleutels", "sleutels-vloer"], "wallet": ["portemonnee", "hud-portemonnee", "portemonnee-vloer"],
+ZIE = {"inventory": ["hud"], "keys": ["sleutels", "hud-sleutels", "sleutels-vloer", "keuze-sleutels"], "wallet": ["portemonnee", "hud-portemonnee", "portemonnee-vloer"],
        "phone": ["telefoon", "hud-telefoon", "telefoon-vloer", "keuze-telefoon"], "coffee": ["koffie", "hud-koffie", "mok"], "umbrella": ["hud-paraplu"],
-       "candy": ["zuurstok"], "present": ["cadeau", "cadeau-kapot"], "bag": ["tas"], "turkey": ["kalkoen"], "mug": ["mok"], "snow": ["sneeuw"],
+       "candy": ["zuurstok"], "present": ["cadeau", "cadeau-kapot", "cadeau-kapot-vloer", "hud-cadeau"], "bag": ["tas"], "turkey": ["kalkoen"], "mug": ["mok"], "snow": ["sneeuw"],
        "door": ["deur"], "toy": ["winkel"], "limit": ["dad-limiet", "hud"]}
 TW = Tekstwachter(Z, ZIE, lijf=LIJF)
 from momentwachter import Momentwachter
 MW = Momentwachter(SW, {"you have a five-item inventory": ["hud"], "the second you grab a sixth thing": ["zesde"], "something else drops": ["you:hoek"],
-                        "phone": ["hud-licht-0"], "keys wallet": ["hud-licht-1"], "coffee": ["hud-licht-3"], "umbrella": ["hud-licht-4"],
+                        "phone keys": ["hud-licht-0"], "keys wallet": ["hud-licht-1"], "wallet coffee": ["hud-licht-3"], "umbrella": ["hud-licht-4"],
                         "you grab a candy cane": ["zuurstok"], "your keys hit the floor": ["sleutels-val"],
                         "now how do we lock the door": ["mom:wijslinks", "deur"], "you pick up dad's present": ["cadeau"],
-                        "your wallet drops": ["portemonnee-val"], "no wallet no present honey": ["cashier:wijs", "portemonnee-vloer"],
+                        "your wallet drops": ["portemonnee-val"], "no wallet no present honey": ["cashier:wijslinks", "portemonnee-vloer"],
                         "grandma hands you her bag": ["tas"], "your phone falls into the snow": ["telefoon-val"], "thanks sweetie": ["granny:duim"],
                         "mom passes you the turkey": ["kalkoen"], "dad's present smashes on the floor": ["cadeau-kapot-val"],
-                        "fine give me the turkey": ["dad:armen-open"], "he grabs it": ["dad-kalkoen"], "his coffee mug drops": ["mok-val"],
+                        "fine give me the turkey": ["dad:hoek"], "he grabs it": ["dad-kalkoen"], "his coffee mug drops": ["mok-val"],
                         "dad has the limit too": ["dad-limiet"], "your phone or your keys": ["tekst:PHONE OR KEYS?", "keuze-telefoon", "keuze-sleutels"]})
 EIND_VRAAG = "PHONE OR KEYS?"; EINDTEKSTEN = set()
 
@@ -375,12 +380,12 @@ def val(img, n, x0, y0, vloer, t, t0, breed, naam):
     img.paste(s_, (int(box[0]), int(box[1])), s_)
     WACHT.plaats(naam, box, op="vloer" if g >= 1 else "beeld"); STAAT.add(naam); STAAT.add(n)
     STAAT.add(naam.replace("-vloer", "") + "-val" if g < 1 else naam)
-    if g < 1: STAAT.add(naam.replace("-vloer", "-val"))
+    if g < 1: STAAT.add(naam.replace("-vloer", "-val")); GEB[n] = "val"   # 18 dec: het voorwerp zelf valt (tekstwachter 'falls')
 
 def frame(t):
     t_b = min(t, Z[-1][1] + 1.2)
     sc = scene(t_b); n = sc["naam"]; nu = nu_i(t_b); bgn = BGN[n]
-    img = bg(bgn).copy(); WACHT.begin("r-inv-" + bgn, t_b); GEZ.clear(); GEB.clear(); SCHERM.clear(); STAAT.clear(); FW.begin(t); BELLEN.clear()
+    img = bg(bgn).copy(); WACHT.begin("r-inv-" + bgn, t_b); GEZ.clear(); GEB.clear(); SCHERM.clear(); STAAT.clear(); HUDBOX.clear(); FW.begin(t); BELLEN.clear()
     if n == "slot": img = Image.blend(img, Image.new("RGB", img.size, (10, 14, 50)), 0.5)
     if n == "gang": STAAT.add("deur")
     if n == "winkel": STAAT.add("winkel")
@@ -393,22 +398,22 @@ def frame(t):
     # vallende voorwerpen (uit jouw linkerhand: wat in de balk vervangen wordt)
     for nm, scn, t0, _ in VAL:
         if n == scn and t_b >= t0:
-            y_ = F["you"]; x0, y0 = YX if scn != "kamer" else 280, y_[2] - 175 * y_[3]
+            y_ = F["you"]; x0, y0 = YX if scn != "kamer" else 230, y_[2] - 175 * y_[3]
             val(img, nm, (y_[1]) - 70, y0, y_[2] + 8, t_b, t0, 120 if nm != "cadeau-kapot" else 170, nm + "-vloer")
     for naam, x, y, s, g, kijk_, loop in figs:
         if naam == "you":
             ih = in_hand(t_b)
             if ih and not (n == "slot"):
-                vast_in(img, ih, "you", x, y, s, g if g not in (None,) else "vast", {"tas": 95, "kalkoen": 100, "cadeau": 80, "zuurstok": 55, "koffie": 50}.get(ih, 60))
+                vast_in(img, ih, "you", x, y, s, g if g not in (None,) else "vast", {"tas": 75, "kalkoen": 90, "cadeau": 80, "zuurstok": 55, "koffie": 50}.get(ih, 60))
         if naam == "granny" and t_b < T_TAS:
-            vast_in(img, "tas", "granny", x, y, s, g, 95, links=False)
+            vast_in(img, "tas", "granny", x, y, s, g, 70, links=True)   # 18 dec: oma geeft de tas met links (naar jou toe)
         if naam == "mom" and n == "kamer" and t_b < T_KALK:
-            vast_in(img, "kalkoen", "mom", x, y, s, g, 95, links=False)
+            vast_in(img, "kalkoen", "mom", x, y, s, g, 75, links=True)
         if naam == "dad" and n in ("kamer", "slot"):
-            if t_b < T_MOK: vast_in(img, "mok", "dad", x, y, s, g, 40, links=True)
-            if t_b >= T_GRIJP: vast_in(img, "kalkoen", "dad", x, y, s, g if isinstance(g, tuple) and g[2] is not None else ("hoek", -60, 70), 95); STAAT.add("dad-kalkoen")
+            if t_b < T_MOK: vast_in(img, "mok", "dad", x, y, s, g, 40, links=False)
+            if t_b >= T_GRIJP: vast_in(img, "kalkoen", "dad", x, y, s, g, 75, links=True); STAAT.add("dad-kalkoen")
             if t_b >= T_MOK:
-                hx, hy = lhand("dad", x, y, s, ("hoek", -60, 70)); val(img, "mok", hx, hy, y + 8, t_b, T_MOK, 70, "mok-vloer")
+                hx, hy = rhand("dad", x, y, s, ("hoek", -10, 10)); val(img, "mok", hx - 70, hy, y + 8, t_b, T_MOK, 70, "mok-vloer")
             if t_b >= T_LIMIET and n == "kamer": mini_hud(img, x, y - 290 * s * ps.C["dad"].get("groot", 1.0) - 40, t_b)
     if n == "slot" and t_b >= T_VRAAG - 0.5:
         p_ = ps.ease((t_b - T_VRAAG + 0.5) / 0.4); d = ImageDraw.Draw(img)
@@ -435,7 +440,7 @@ def frame(t):
         if t <= Z[-1][1] + 0.3: ondertitel(img, t)
     img = flits(img, t_b)
     WACHT.einde(gezichten={k_: (v[0], v[1] + 60 * v[2], 60 * v[2]) for k_, v in GEZ.items()})
-    TW.zie(t, nu_i(t), voorwerpen=WACHT.dit_frame, teksten=list(SCHERM), koppen={k_: (v[0], v[1] + 60 * v[2]) for k_, v in GEZ.items()},
+    TW.zie(t, nu_i(t), voorwerpen=list(WACHT.dit_frame) + HUDBOX + [(x_, (0, 0, W, H)) for x_ in ("deur", "winkel", "sneeuw") if x_ in STAAT], teksten=list(SCHERM), koppen={k_: (v[0], v[1] + 60 * v[2]) for k_, v in GEZ.items()},
            gebaren=dict(GEB), crop=CROP[0])
     MW.zie(t, STAAT | {x[0] for x in WACHT.dit_frame} | {f"{k_}:{g_}" for k_, g_ in GEB.items() if isinstance(g_, str)} | {"tekst:" + x for x in SCHERM} | set(GEZ))
     return img
