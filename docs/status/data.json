@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-18 21:03",
+ "bijgewerkt": "2026-12-18 21:33",
  "kanalen": {
   "weken": [
    {
@@ -2023,7 +2023,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-18 21:03)"
+   "tekst": "draait nu (2026-12-18 21:33)"
   },
   {
    "naam": "Git",
@@ -2043,7 +2043,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 21:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2060,8 +2060,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-18 21:03",
-   "volgende": "2026-12-18 21:33"
+   "laatst": "2026-12-18 21:33",
+   "volgende": "2026-12-18 22:03"
   },
   "hype": {
    "aan": true,
@@ -2070,18 +2070,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-18 20:10",
-   "volgende": "2026-12-18 21:10"
+   "laatst": "2026-12-18 21:10",
+   "volgende": "2026-12-18 22:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-18 20:48",
-   "volgende": "2026-12-18 21:18"
+   "laatst": "2026-12-18 21:18",
+   "volgende": "2026-12-18 21:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-18 19:25",
-   "volgende": "2026-12-18 21:25"
+   "laatst": "2026-12-18 21:25",
+   "volgende": "2026-12-18 23:25"
   }
  },
  "kanaal": {
@@ -2115,7 +2115,7 @@
     "duur": "1:53:06",
     "privacy": "public",
     "publiceer": "2026-12-17T20:00:06Z",
-    "views": 37,
+    "views": 43,
     "verwerkt": "processed"
    },
    {
@@ -2417,7 +2417,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 1112,
+  "geheugen_mb": 1109,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2596,13 +2596,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-18 21:03",
+   "tijd": "2026-12-18 21:33",
    "tekst": "Zelfcontrole: Video 2026-12-20 (kerst-loopgraven-1914): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-18 21:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-18 21:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 21:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4492,7 +4492,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-18 19:25",
+  "bijgewerkt": "2026-12-18 21:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4658,7 +4658,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-18 21:05",
+  "bijgewerkt": "2026-12-18 21:35",
   "accounts": [
    {
     "account": "hoofd",
@@ -4670,9 +4670,9 @@
      "Tue 15-12": 21354223,
      "Sun 13-12": 25122700,
      "Wed 16-12": 6197929,
-     "Fri 11-12": 0,
      "Thu 17-12": 1205768,
-     "Sat 12-12": 22786351
+     "Sat 12-12": 22786351,
+     "Fri 11-12": 0
     },
     "script_kost": 0,
     "metingen": 0,
@@ -4696,7 +4696,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25929,
+    "stap_kost": 25971,
     "naam": "oud",
     "week_reset": ""
    }
