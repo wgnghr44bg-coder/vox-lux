@@ -1,0 +1,67 @@
+{
+ "nr": 3,
+ "titel": "Lighthouse Keeper's Room, 1890 | Ocean Waves, Wind & Warm Stove for Sleeping | 10 Hours",
+ "beschrijving": "A quiet keeper's room high in an old lighthouse, on a winter night long ago. The sea rolls against the rocks below while a small stove keeps the room warm.\n\n#oceanwaves #sleepsounds #lighthouse #ambience #10hours",
+ "tags": "ocean waves,lighthouse ambience,sea sounds for sleeping,wind sounds,stove fire,sleep sounds,10 hours,cozy ambience,deep sleep,winter night",
+ "beeld_prompt": "Cinematic digital painting, cozy lighthouse keeper's room in 1890 at night, small cast iron stove with a warm glowing fire on the left, wooden table with an old brass oil lamp, logbook and a cup, stone walls, bare wooden plank floor, round window on the right showing a dark stormy sea with waves under blue moonlight, warm orange firelight and cool blue window light, calm and quiet, no people, no text, no electric lights, no cables, no wires, no lettering",
+ "regen_op_raam": false,
+ "uren": 10,
+ "blok_min": 10,
+ "bliksem_per_blok": 0,
+ "geluid": {
+  "doel_lufs": -28,
+  "profiel": "../../referentie/profiel.json",
+  "profiel_bron": "ref-T9ZhIoVL5eY",
+  "gelijkmatig": true,
+  "lagen": [
+   {
+    "bestand": [
+     "~/vox-lux-geluiden/sonniss-extra/Sonniss.com - GDC 2020 - Game Audio Bundle Part12of14/Sound Spark LLC - Ocean Ambience 1 Caves, Crevices and Waves/Ocean_Shoreline_Wide_General_Perspective_Distant_01.wav",
+     "~/vox-lux-geluiden/sonniss-extra/Sonniss.com - GDC 2020 - Game Audio Bundle Part11of14/Sonik Sound Library - Spatial Shores/Ambience, Seashore, Constant Sea Wash, Cliff Perspective, No Voices, Sunset-Stereo.wav",
+     "~/vox-lux-geluiden/sonniss-extra/Sonniss.com - GDC 2020 - Game Audio Bundle Part13of14/Systematic-Sound - General Ambience Series - Coastal 01/AMB COAST Beach Surf Calm Close.wav",
+     "~/vox-lux-geluiden/sonniss-extra/sonniss/Soundopolis - Water Ambiences 01/Beach_Ocean_Waves_Fienup_001.wav",
+     "~/vox-lux-geluiden/sonniss-extra/Sonniss.com - GDC 2020 - Game Audio Bundle Part13of14/Systematic-Sound - General Ambience Series - Coastal 01/AMB COAST Beach Surf Calm Far 01.wav"
+    ],
+    "korrels": true,
+    "korrel_s": [
+     12,
+     20
+    ],
+    "dichtheid": 8,
+    "seed": 3,
+    "hoog_weg": 6000,
+    "db": 0
+   },
+   {
+    "bestand": [
+     "~/vox-lux-geluiden/sonniss-extra/Sonniss.com - GDC 2020 - Game Audio Bundle Part3of14/Coll Anderson - Gentle Wind/EFX SD Fire in Metal Stove 03.wav",
+     "~/vox-lux-geluiden/open-haard.mp3"
+    ],
+    "korrels": true,
+    "korrel_s": [
+     6,
+     12
+    ],
+    "dichtheid": 2,
+    "seed": 31,
+    "db": -7
+   },
+   {
+    "bestand": [
+     "~/vox-lux-geluiden/sonniss-extra/Sonniss.com - GDC 2020 - Game Audio Bundle Part3of14/Coll Anderson - Gentle Wind/EFX SD Sheltered from the Wind 02.wav",
+     "~/vox-lux-geluiden/sonniss-extra/Sonniss.com - GDC 2020 - Game Audio Bundle Part3of14/Coll Anderson - Gentle Wind/EFX SD Wind Soft Whistling Gusts 04.wav"
+    ],
+    "korrels": true,
+    "korrel_s": [
+     8,
+     16
+    ],
+    "dichtheid": 2,
+    "seed": 33,
+    "hoog_weg": 2500,
+    "laag_weg": 40,
+    "db": -17
+   }
+  ]
+ }
+}
