@@ -3,12 +3,12 @@
 # Eén vraag, één regel (zin 1-2). Begin midden in het gekste gevolg (les 3): je komt terug van Mars in je pyjama in je eigen bed. Dan terug naar dag 1.
 # Elke 30-60 s een wending die uit DEZE regel volgt: slaapplek = respawnpunt (dutje in de les, bed verkocht, ontvoerders laten je in hun busje slapen, Mars).
 # Doodgaan is altijd cartoon (POEF + respawn-geluid), nooit expres om iets te ontlopen; stunts en redden. Running gags: DEATHS-teller boven je hoofd, pyjama, mama in de deur.
-# Formaat: SPREKER|scène|tekst. Sprekers: N, YOU, MOM, DAD, SIS, AGENT (generaal), ZUSTER (dokter Lane), RADIO (nieuwslezer), BUUR (Gary), PIRAAT (Viktor), BAAS (chef).
+# Formaat: SPREKER|scène|tekst. Sprekers: N, YOU, MOM, DAD, SIS, AGENT (generaal), ZUSTER (dokter Lane), RADIO (tv-presentator), BUUR (Gary), PIRAAT (Viktor), TEACH (juf), OBER (regisseur).
 N|mars|You are standing on Mars, your oxygen just ran out, and honestly, you're relieved. Because this is the fastest way home.
 N|slaapkamer|Poof. You wake up in your own bed, in your pajamas, two hundred million kilometers away from your spaceship.
-MOM|slaapkamer|Did you die on Mars again?! Your breakfast is cold!
-N|slaapkamer|This year, one strange rule decided your whole life. Every time you die, you respawn wherever you last slept, totally unharmed.
-N|slaapkamer|No scratches. No pain. Just a pop, a little sparkle, and you're back. So how did a normal person end up dying on Mars? Let's go back to day one.
+MOM|slaapkamer|Did you just die on Mars?! Your breakfast is cold!
+N|slaapkamer|For one whole year, one strange rule decided your life. Every time you die, you respawn wherever you last slept, totally unharmed.
+N|slaapkamer|No scratches. Just one tiny second of ouch, a pop, a little sparkle, and you're back, in the clothes you slept in. So how did a normal person end up dying on Mars? Let's go back to day one.
 N|keuken|Day one. January first. You slip on a banana peel on the kitchen stairs, and the world goes black.
 N|slaapkamer|Poof. You're back in bed. Not a scratch on you. Downstairs, the banana peel is still on the step.
 YOU|slaapkamer|Wait, I'm back in bed?!
@@ -17,9 +17,15 @@ MOM|keuken|I just saw you fall down the stairs! You were gone!
 YOU|keuken|I know! And then I wasn't!
 N|keuken|And above your head, a little number appears. Like in a video game. DEATHS: ONE.
 DAD|keuken|Does it hurt?
-YOU|keuken|Not even a little.
+YOU|keuken|For one second. Then nothing.
 N|keuken|Your dad looks at you for a very long time. Then he grabs his phone.
 DAD|keuken|We need to film this.
+N|dokter|Day two. Your mom drags you to the doctor anyway. Just to be sure.
+ZUSTER|dokter|Heart, perfect. Lungs, perfect. Bones, perfect. Honestly, you're healthier than me.
+MOM|dokter|But yesterday he fell down the stairs and disappeared!
+ZUSTER|dokter|Ma'am, I can only check what is in front of me. And what is in front of me is a very healthy young person in pajamas.
+N|dokter|You look down. You are still wearing your pajamas. Because you came back in them, and you forgot to change.
+N|dokter|The doctor writes one word on her clipboard. Unusual. Then she underlines it three times.
 N|skatepark|Day three. The skatepark. Your dad has a camera, your sister has popcorn, and you have a bike and ten school buses.
 SIS|skatepark|You're going to make it?
 YOU|skatepark|No. But that's not the point.
@@ -28,15 +34,22 @@ N|slaapkamer|Poof. Back in bed. DEATHS: TWO. Your phone buzzes. The video alread
 DAD|slaapkamer|Do it again! I missed the landing!
 N|straat|By the end of the week, everyone knows your face. People call you the Respawn Kid. Kids ask for your autograph. Grown men ask you to test their homemade rockets.
 BUUR|straat|Just one test flight! It's totally safe! For you!
-N|straat|It is not safe. Gary's rocket goes up, turns around, and lands in his own pool.
+N|straat|It is not safe. Gary's rocket goes up, turns around, and crashes into his own garage.
 N|slaapkamer|Poof. Back in bed. DEATHS: SEVEN. And for the first time, you notice something.
-N|slaapkamer|You always come back to your bed. Not your house. Your bed. The last place you slept.
+N|slaapkamer|It's not your house that brings you back. It's the exact spot where you last slept.
 N|klas|Week two, and you test it. In math class, you fall asleep on your desk for ten minutes.
 N|klas|That afternoon, a falling flower pot hits you on the way home.
-N|klas|Poof. You respawn on your desk, in the middle of the math test, in your pajamas.
-BAAS|klas|Is this a joke to you?!
+N|klas|Poof. You respawn on your desk, in the middle of the math test.
+TEACH|klas|Is this a joke to you?!
 YOU|klas|Technically, I just died.
-N|klas|So now you know the real rule. The place you sleep is your save point. And that changes everything.
+N|klas|So now you really get it. The place you sleep is your save point. And that changes everything.
+N|klas|You start planning every nap like a video game player. Sleep in the right place, and you can come back anywhere.
+N|klas|Fall asleep in the school library, and the library becomes your checkpoint. Sleep on the bus, and the bus becomes your checkpoint, until it drives away without you.
+YOU|klas|Okay. Rule number one. Never sleep on anything with wheels.
+N|klas|At school, everybody wants to sit next to you. Not because you're nice. Because when you're around, the teacher is too scared to give a pop quiz.
+SIS|klas|My brother died four times this week. What did your brother do?
+N|klas|Your sister has never been this proud of you. She makes a poster. It says, my brother, the save point.
+N|klas|You will forget rule number one. Twice.
 N|lab|Week three. A black car stops in front of your house, and a general in a very big hat knocks on your door.
 AGENT|lab|We need someone who can't stay dead.
 N|lab|They take you to a secret lab in the desert. Doctor Lane puts sticky wires all over your head.
@@ -44,7 +57,7 @@ ZUSTER|lab|Please die in the green room. Not the red room. The red room has our 
 N|lab|For one week, you test parachutes that don't open, cars without brakes, and a jetpack made by an intern.
 N|lab|Every time, you respawn on the little cot they gave you, right next to the coffee machine. DEATHS: FORTY ONE.
 AGENT|lab|Son, you just saved us four years of testing.
-N|lab|But at night, you can't sleep on that cot. You keep thinking about home. And about one question nobody asks.
+N|lab|But at night, lying on that cot, you keep thinking about home. And about one question nobody asks.
 YOU|lab|What if I fall asleep somewhere dangerous?
 N|lab|Doctor Lane stops writing.
 ZUSTER|lab|Then that's where you come back. Every single time.
@@ -59,15 +72,22 @@ N|straat|Because that is the other part of the rule. You come back. Your stuff d
 N|straat|Your phone is somewhere at the bottom of a lake. Your shoes are on a roof. You own nine wallets, and eight of them are in places you will never go again.
 MOM|straat|That's the third phone this month!
 YOU|straat|Technically, I died saving it!
+N|straat|So you make a new habit. Before every rescue, you empty your pockets into a little box by your bed. Keys, phone, wallet, a pack of gum.
+N|straat|Your mom calls it the Death Box. Your dad calls it the Lost and Found. Your sister calls it free gum.
+N|tvstudio|Then the biggest TV show in the country calls. They want something no show has ever done. A live respawn.
+RADIO|tvstudio|Ladies and gentlemen, tonight, live on air, the Respawn Kid!
+N|tvstudio|The plan is simple. The night before, you sleep on the couch in the studio. That makes the couch your save point.
+N|tvstudio|Then, during the show, you stand under a giant stage light, and the crew lets it drop.
+N|tvstudio|Ten million people watch the light fall. The screen goes white.
+N|tvstudio|Poof. You sit up on the studio couch, right next to the host, and wave at the camera.
+RADIO|tvstudio|He's... he's right here! He's on my couch! Can somebody get me a glass of water?
+N|tvstudio|The host faints. The ratings break every record. And the couch is sold at an auction for one hundred thousand dollars, because people think it's magic.
+N|tvstudio|It is not magic. It's just a couch you slept on. But you don't tell them that.
 N|keuken|March. Things get weird at home. Your sister starts charging money to watch you sleep.
 SIS|keuken|Five dollars to see the save point! Ten dollars if he snores!
 N|keuken|Your mom puts a sign on your door. Do not move the bed. Your dad builds a tiny fence around it.
 DAD|keuken|If anyone moves that bed, we lose him.
-N|keuken|And that is exactly what happens. On a Saturday, you fall asleep at a sleepover on Gary's couch.
-N|straat|The next morning, Gary's dog takes a nap on that couch. You trip over the dog. Down the stairs.
-N|straat|Poof. You respawn on Gary's couch, right under the dog.
-BUUR|straat|Get off my couch! And give me back my dog!
-N|straat|Lesson learned. Wherever you sleep, you might wake up there again. So you stop sleeping anywhere strange.
+N|straat|Lesson learned. Wherever you sleep, you might wake up there again. So you try to stop sleeping in strange places. You will not be very good at it.
 N|tuinverkoop|April. Your parents decide to finally clean the garage. They have a garage sale.
 N|tuinverkoop|Old lamps. Old skis. And a very comfortable bed that "nobody really uses anymore."
 MOM|tuinverkoop|Wait. Which bed did you just sell?
@@ -80,41 +100,82 @@ N|vreemdekamer|It takes three hours, two police officers, and one very long phon
 N|keuken|And now the whole world knows the trick. If they want the Respawn Kid, they don't need to catch him. They just need him to fall asleep.
 N|busje|May. A bad man named Viktor sends you a gift. Free concert tickets. Front row.
 N|busje|After the show, a van is waiting. Free ride home. You are so tired.
-N|busje|You fall asleep on the back seat for just five minutes. And when you wake up, the doors are locked.
+N|busje|You fall asleep on the back seat for just five minutes. A van. With wheels. Rule number one, forgotten. And when you wake up, the doors are locked.
 PIRAAT|busje|Welcome to your new save point, Respawn Kid.
 N|busje|Viktor smiles. Because now he understands. You can escape a hundred times, and every time you die, you come right back to his van.
 PIRAAT|busje|You're going to rob the bank for me. If you get caught, no problem. Poof. You come back to me.
-N|busje|You try to run. You fall out of the moving van. Poof. Back in the van.
+N|busje|You escape at a gas station, slip on a puddle of oil, and fall into a deep ditch. Poof. Back in the van.
 N|busje|You try again. Poof. Back in the van. DEATHS: ONE HUNDRED TWELVE.
 N|busje|Then you remember the rule. Wherever you last slept.
 YOU|busje|Viktor. I'm going to take a nap.
-N|busje|Viktor laughs. But you don't sleep in the van. You stay awake, for two whole days, until they drive past the police station.
-N|bureau|And there, in a police cell, you finally lie down on the little bench and sleep like a baby.
-N|bureau|The new save point is a police station. Viktor's van is empty the next time you die, and the police are waiting for him when he comes looking.
+N|busje|Viktor laughs. But you don't sleep in the van. You stay awake, for two whole days. Then Viktor drops you at the bank.
+N|bureau|You don't rob it. You walk straight to the guard and say, please arrest me. And in a police cell, you finally lie down on the little bench and sleep like a baby.
+N|bureau|Now your save point is a police station, not Viktor's van. He can't use you anymore. And you tell the police exactly where his van is parked.
 AGENT|bureau|Kid, you just caught the most wanted man in the country by taking a nap.
+N|bureau|The police chief gives you a medal. You put it straight into the Death Box, just to be safe.
 N|keuken|June. You are home again, in your own bed, behind your dad's little fence. And you're starting to get tired.
 N|keuken|Not sleepy tired. Something else. Everybody treats you like you can't get hurt.
-MOM|keuken|Can you run into traffic and get my bag? I left it on the bus.
+MOM|keuken|Can you taste this milk? It's three weeks old.
 YOU|keuken|Mom!
 MOM|keuken|What? You'll come back!
 N|keuken|And that is the thing nobody tells you about coming back. You still feel every single fall, for a tiny second. Two hundred times.
 N|dak|So one night in July, you sit on the roof with your sister, and you tell her.
+
 YOU|dak|I'm not scared of dying anymore. I'm scared that everyone thinks I'm not a person.
 SIS|dak|You're a person. You're just a person who keeps coming back.
 N|dak|She gives back all the money she made from your bed. Forty three dollars.
-N|lancering|August. The general calls again. This time it's not a test. It's a mission.
+N|berg|August. Summer vacation. Your family goes camping on a mountain, three hundred kilometers from home.
+N|berg|The first night, you sleep in a little orange tent, right on the edge of a cliff with the best view in the world.
+DAD|berg|Isn't this nice? No stunts. No helicopters. Just nature.
+N|berg|Two days later, you're home again. You trip over the garden hose and hit your head on the barbecue.
+N|berg|Poof. You wake up in the little orange tent. On the mountain. At night. Alone. Three hundred kilometers from home.
+N|berg|Outside the tent, something big is sniffing your marshmallows.
+YOU|berg|Hello? Mister bear? I'm just going to walk home now. Very slowly.
+N|berg|The bear is not interested in you. The bear is interested in the marshmallows. You leave him all of them.
+N|berg|It takes you two days, three trucks, and one very kind farmer to get home. And the first thing you do is sleep in your own bed for fourteen hours.
+MOM|berg|From now on, you sleep at home. Every night. No exceptions.
+YOU|berg|Deal. Unless I'm on Mars.
+MOM|berg|Why would you be on Mars?
+N|berg|Nobody knows it yet. But in four months, you will be.
+N|filmset|So in September, you try something fun. Something where dying is just pretend. You become a stunt double in Hollywood.
+N|filmset|The director wants a car to fly off a bridge. Normally that takes three days, two dummies, and a lot of money.
+OBER|filmset|Can you do it again? The light was wrong.
+N|filmset|You do it again. And again. In one afternoon, you fly off the same bridge twenty two times.
+N|filmset|Every time, you respawn on the couch in your trailer, where you took a nap after lunch. Every time, the makeup lady screams.
+N|filmset|By the end of the day, the movie is finished. It's the most realistic car crash in history. And the director wants you in every movie he will ever make.
+OBER|filmset|Kid, you're a star! Also, please never sleep in my trailer again. My couch is ruined.
+
+N|halloween|October. Something you didn't expect. Kids online start doing the Respawn Challenge. Jumping off sheds. Riding bikes off ramps. Screaming, I'll respawn!
+N|halloween|They don't respawn. They get casts, stitches, and very angry parents.
+N|halloween|So on Halloween, while everyone else dresses up as you, you film one video. No stunts. Just you, sitting on your bed.
+YOU|halloween|Listen. I come back. You don't. Nobody does. This is not a game for you. Please, stay on the ground.
+N|halloween|It becomes the most watched video you ever made. More than the buses. More than the fire. And the challenge stops in a week.
+N|vliegtuig|November. Thanksgiving. The whole family flies to Grandma's. And remember rule number one? Never sleep on anything with wheels?
+N|vliegtuig|Airplanes have wheels.
+N|vliegtuig|You fall asleep in seat twenty three B for one hour. Then you land, wave goodbye to the plane, and go to Grandma's house.
+N|vliegtuig|After dinner, a giant icicle falls off Grandma's roof, right on your head.
+N|vliegtuig|Poof. You wake up in seat twenty three B. But the plane is not at Grandma's airport anymore. It's halfway to Tokyo.
+YOU|vliegtuig|Excuse me. Where is this plane going?
+N|vliegtuig|The flight attendant drops her tray. Two hundred people stare at the person with gravy on their shirt who was not on the plane five seconds ago.
+N|vliegtuig|You land in Tokyo with no passport, no phone, no shoes, and a very confused pilot.
+N|vliegtuig|It takes four days and a lot of paperwork to get home. Your mom saved you a plate of turkey. You are scared to eat it.
+N|lancering|December. The general calls again. This time it's not a test. It's a mission.
 AGENT|lancering|We're sending one person to Mars. No return ticket. Because you don't need one.
-N|lancering|And this is the best part. The ship only has to go one way. To come home, you just sleep in your own bed, then stay awake until you reach Mars.
+N|lancering|And this is the best part. The ship only has to go one way. You sleep in your own bed the night before, and you stay awake the whole trip. Coming home is the easy part.
 N|lancering|So the night before launch, you sleep in your own bed. Your mom tucks you in. Your dad checks the fence twice.
 DAD|lancering|Sleep tight. See you on Mars. Or here. Probably here.
 N|mars|The new rocket takes three days, and you stay awake the whole trip, like in Viktor's van. Then you take the first human steps on Mars. You plant a flag. You film everything. You collect rocks.
 N|mars|Then your oxygen runs out, and you are not scared at all.
 N|slaapkamer|Poof. Your own bed. In your pajamas. Two hundred million kilometers in less than one second.
-MOM|slaapkamer|Did you die on Mars again?! Your breakfast is cold!
+MOM|slaapkamer|Did you just die on Mars?! Your breakfast is cold!
 N|slaapkamer|Which is where you came in. But the rocks you collected? They are still on Mars. Remember, your stuff never comes back.
-N|slaapkamer|So the space agency does the only logical thing. They send a second ship. With a bed.
+N|slaapkamer|So the space agency sends a robot to pick them up. It takes two years. The robot does not respawn.
 N|feest|December thirty first. The last night of the year. You have died three hundred and sixty five times. Once for every day.
-N|feest|You have been to Mars, to jail, to a stranger's bedroom, and to Gary's couch. You saved two hundred people and one very angry cat.
+N|feest|You have been to Mars, to a police cell, to Tokyo without shoes, and to a stranger's bedroom. You saved two hundred people and one very angry cat.
+N|feest|You learned that your stuff never comes back, that a bed is more important than a house, and that you should never, ever sleep on anything with wheels.
+N|feest|And you learned something else. Being able to come back doesn't mean nothing matters. Every time you came back, the people at home were still waiting at the door.
+MOM|feest|You know what I'll miss? Nothing. I'll miss absolutely nothing.
+DAD|feest|I'll miss the views. Sixty million views, kid.
 N|feest|At midnight, the whole family counts down. Ten. Nine. Eight.
 N|feest|And above your head, the little number blinks. DEATHS: THREE HUNDRED SIXTY FIVE.
 N|feest|Three. Two. One.
