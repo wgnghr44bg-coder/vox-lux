@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-18 16:03",
+ "bijgewerkt": "2026-12-18 16:33",
  "kanalen": {
   "weken": [
    {
@@ -1011,225 +1011,212 @@
   ]
  },
  "nl_hype": {
-  "bijgewerkt": "2026-12-18 08:21",
+  "bijgewerkt": "2026-12-18 16:05",
   "markt": [
    {
     "naam": "AEX",
-    "pct": 1.6,
+    "pct": 0.9,
     "groot": false,
     "grens": 2.5
    },
    {
     "naam": "ASML",
-    "pct": 2.4,
+    "pct": 0.9,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Shell",
-    "pct": -0.5,
+    "pct": 2.2,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "ING",
-    "pct": -1.8,
+    "pct": 1.1,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Adyen",
-    "pct": -0.9,
+    "pct": 1.0,
     "groot": false,
     "grens": 10
    },
    {
     "naam": "Prosus",
-    "pct": -1.6,
-    "groot": false,
-    "grens": 8
-   },
-   {
-    "naam": "Unilever",
-    "pct": -0.7,
-    "groot": false,
-    "grens": 6
-   },
-   {
-    "naam": "Ahold Delhaize",
-    "pct": -1.0,
-    "groot": false,
-    "grens": 6
-   },
-   {
-    "naam": "Heineken",
-    "pct": -0.8,
-    "groot": false,
-    "grens": 7
-   },
-   {
-    "naam": "Philips",
-    "pct": 0.2,
-    "groot": false,
-    "grens": 8
-   },
-   {
-    "naam": "ABN AMRO",
-    "pct": -0.6,
-    "groot": false,
-    "grens": 7
-   },
-   {
-    "naam": "BESI",
-    "pct": 1.4,
-    "groot": false,
-    "grens": 10
-   },
-   {
-    "naam": "Bitcoin",
-    "pct": 0.1,
-    "groot": false,
-    "grens": 10
-   },
-   {
-    "naam": "S&P 500",
-    "pct": 3.2,
-    "groot": true,
-    "grens": 2.5
-   },
-   {
-    "naam": "Nasdaq",
-    "pct": 4.1,
-    "groot": true,
-    "grens": 2.5
-   },
-   {
-    "naam": "Dow Jones",
-    "pct": 2.2,
-    "groot": false,
-    "grens": 2.5
-   },
-   {
-    "naam": "Nvidia",
-    "pct": 11.8,
-    "groot": true,
-    "grens": 8
-   },
-   {
-    "naam": "Apple",
     "pct": 0.7,
     "groot": false,
     "grens": 8
    },
    {
+    "naam": "Unilever",
+    "pct": 0.1,
+    "groot": false,
+    "grens": 6
+   },
+   {
+    "naam": "Ahold Delhaize",
+    "pct": 1.6,
+    "groot": false,
+    "grens": 6
+   },
+   {
+    "naam": "Heineken",
+    "pct": -1.2,
+    "groot": false,
+    "grens": 7
+   },
+   {
+    "naam": "Philips",
+    "pct": 1.6,
+    "groot": false,
+    "grens": 8
+   },
+   {
+    "naam": "ABN AMRO",
+    "pct": 0.7,
+    "groot": false,
+    "grens": 7
+   },
+   {
+    "naam": "BESI",
+    "pct": 0.0,
+    "groot": false,
+    "grens": 10
+   },
+   {
+    "naam": "Bitcoin",
+    "pct": 0.4,
+    "groot": false,
+    "grens": 10
+   },
+   {
+    "naam": "S&P 500",
+    "pct": 0.2,
+    "groot": false,
+    "grens": 2.5
+   },
+   {
+    "naam": "Nasdaq",
+    "pct": 0.0,
+    "groot": false,
+    "grens": 2.5
+   },
+   {
+    "naam": "Dow Jones",
+    "pct": 0.5,
+    "groot": false,
+    "grens": 2.5
+   },
+   {
+    "naam": "Nvidia",
+    "pct": -1.7,
+    "groot": false,
+    "grens": 8
+   },
+   {
+    "naam": "Apple",
+    "pct": 0.8,
+    "groot": false,
+    "grens": 8
+   },
+   {
     "naam": "Microsoft",
-    "pct": 4.0,
+    "pct": 1.3,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Alphabet",
-    "pct": 5.2,
+    "pct": -0.9,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Amazon",
-    "pct": 3.7,
+    "pct": 1.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Meta",
-    "pct": 3.8,
+    "pct": 1.1,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Tesla",
-    "pct": 3.4,
+    "pct": 3.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Broadcom",
-    "pct": 7.9,
+    "pct": -1.0,
     "groot": false,
     "grens": 8
    },
    {
     "naam": "Berkshire",
-    "pct": 1.5,
+    "pct": 1.0,
     "groot": false,
     "grens": 6
    },
    {
     "naam": "JPMorgan",
-    "pct": 3.0,
-    "groot": false,
-    "grens": 7
-   },
-   {
-    "naam": "Walmart",
     "pct": 0.6,
     "groot": false,
     "grens": 7
    },
    {
+    "naam": "Walmart",
+    "pct": 1.0,
+    "groot": false,
+    "grens": 7
+   },
+   {
     "naam": "Olie",
-    "pct": -1.1,
+    "pct": -0.8,
     "groot": false,
     "grens": 7
    },
    {
     "naam": "Goud",
-    "pct": -1.2,
+    "pct": -2.3,
     "groot": false,
     "grens": 4
    }
   ],
   "nieuws": [
    {
-    "onderwerp": "Nvidia",
-    "punten": 10,
+    "onderwerp": "ECB",
+    "punten": 6,
     "bronnen": [
-     "koers"
+     "NOS",
+     "nu.nl"
     ],
     "wat": [
-     "+11.8% op één dag"
+     "rente/economie"
     ],
-    "koppen": [],
-    "groot": true
-   },
-   {
-    "onderwerp": "Nasdaq",
-    "punten": 10,
-    "bronnen": [
-     "koers"
+    "koppen": [
+     {
+      "titel": "ECB verhoogt rente voor derde keer dit jaar, ditmaal met 0,25 procentpunt",
+      "bron": "nu.nl",
+      "link": "https://www.nu.nl/economie/6420201/ecb-verhoogt-rente-voor-derde-keer-dit-jaar-ditmaal-met-025-procentpunt.html"
+     },
+     {
+      "titel": "ECB verhoogt opnieuw de rente, inflatie nog altijd niet onder controle",
+      "bron": "NOS",
+      "link": "https://nos.nl/l/2644353"
+     }
     ],
-    "wat": [
-     "+4.1% op één dag"
-    ],
-    "koppen": [],
-    "groot": true
-   },
-   {
-    "onderwerp": "S&P 500",
-    "punten": 10,
-    "bronnen": [
-     "koers"
-    ],
-    "wat": [
-     "+3.2% op één dag"
-    ],
-    "koppen": [],
-    "groot": true
+    "groot": false
    },
    {
     "onderwerp": "Rente",
-    "punten": 8,
+    "punten": 6,
     "bronnen": [
-     "FD",
      "NOS",
      "nu.nl"
     ],
@@ -1246,35 +1233,6 @@
       "titel": "Bank of England verrast met ongewijzigde rente van 4 procent",
       "bron": "nu.nl",
       "link": "https://www.nu.nl/economie/6420214/bank-of-england-verrast-met-ongewijzigde-rente-van-4-procent.html"
-     },
-     {
-      "titel": "Live: Lichte plus op Aziatische beurzen, Japanse rente opnieuw omhoog",
-      "bron": "FD",
-      "link": "https://fd.nl/financiele-markten/1623130/live-lichte-plus-op-aziatische-beurzen-japanse-rente-opnieuw-omhoog"
-     },
-     {
-      "titel": "ECB verhoogt opnieuw de rente, inflatie nog altijd niet onder controle",
-      "bron": "NOS",
-      "link": "https://nos.nl/l/2644353"
-     }
-    ],
-    "groot": true
-   },
-   {
-    "onderwerp": "ECB",
-    "punten": 6,
-    "bronnen": [
-     "NOS",
-     "nu.nl"
-    ],
-    "wat": [
-     "rente/economie"
-    ],
-    "koppen": [
-     {
-      "titel": "ECB verhoogt rente voor derde keer dit jaar, ditmaal met 0,25 procentpunt",
-      "bron": "nu.nl",
-      "link": "https://www.nu.nl/economie/6420201/ecb-verhoogt-rente-voor-derde-keer-dit-jaar-ditmaal-met-025-procentpunt.html"
      },
      {
       "titel": "ECB verhoogt opnieuw de rente, inflatie nog altijd niet onder controle",
@@ -1301,24 +1259,6 @@
      }
     ],
     "groot": false
-   },
-   {
-    "onderwerp": "Nike",
-    "punten": 2,
-    "bronnen": [
-     "nu.nl"
-    ],
-    "wat": [
-     "cijfers"
-    ],
-    "koppen": [
-     {
-      "titel": "Opnieuw fors minder winst en omzet voor Nike",
-      "bron": "nu.nl",
-      "link": "https://www.nu.nl/economie/6420281/opnieuw-fors-minder-winst-en-omzet-voor-nike.html"
-     }
-    ],
-    "groot": false
    }
   ],
   "kanalen_zoals_wij": [
@@ -1326,99 +1266,129 @@
     "id": "HryYejH0aTA",
     "titel": "AANDELEN VLIEGEN OMHOOG... DIT MOET JE WETEN!",
     "kanaal": "Geld op Geld",
-    "views": 5186,
-    "uren_oud": 15,
-    "per_uur": 348,
-    "keer_gewoon": 19.3,
+    "views": 6242,
+    "uren_oud": 23,
+    "per_uur": 276,
+    "keer_gewoon": 15.3,
+    "uitschieter": true
+   },
+   {
+    "id": "CVwrNgrk1Uc",
+    "titel": "Slecht nieuws voor Oekraïne, het knelt wat",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 16819,
+    "uren_oud": 5,
+    "per_uur": 3410,
+    "keer_gewoon": 11.4,
+    "uitschieter": true
+   },
+   {
+    "id": "ClWyNHSeE6A",
+    "titel": "PORTFOLIO €270.000: TWEE AANDELEN DEFINITIEF VERKOCHT || PORTFOLIO SHOW #224",
+    "kanaal": "Focuss Op Financiën",
+    "views": 1176,
+    "uren_oud": 3,
+    "per_uur": 380,
+    "keer_gewoon": 10.6,
     "uitschieter": true
    },
    {
     "id": "D2wy8gWLn4c",
     "titel": "IK GA ÉÉN VAN MIJN AANDELEN VERKOPEN... (EN 1 KOPEN!)",
     "kanaal": "Investeren doe je zo",
-    "views": 2429,
-    "uren_oud": 118,
-    "per_uur": 21,
-    "keer_gewoon": 7.0,
+    "views": 2441,
+    "uren_oud": 126,
+    "per_uur": 19,
+    "keer_gewoon": 6.3,
     "uitschieter": true
    },
    {
     "id": "chluDw9yysw",
     "titel": "Krijgen We Nog Een Einderjaars Rally!??",
     "kanaal": "DoopieCash",
-    "views": 9482,
-    "uren_oud": 11,
-    "per_uur": 852,
-    "keer_gewoon": 6.3,
+    "views": 12523,
+    "uren_oud": 19,
+    "per_uur": 664,
+    "keer_gewoon": 5.1,
     "uitschieter": true
    },
    {
     "id": "v39TRhCDrcU",
     "titel": "PORTFOLIO UPDATE - MIJN PORTFOLIO IS FLINK GEDAALD!",
     "kanaal": "Geld op Geld",
-    "views": 8271,
-    "uren_oud": 83,
-    "per_uur": 99,
-    "keer_gewoon": 5.5,
+    "views": 8335,
+    "uren_oud": 91,
+    "per_uur": 91,
+    "keer_gewoon": 5.1,
     "uitschieter": true
    },
    {
     "id": "h5jCqNElvNQ",
     "titel": "AANDELEN DALEN HARD... 7 KOOPKANSEN!",
     "kanaal": "Geld op Geld",
-    "views": 10799,
-    "uren_oud": 117,
-    "per_uur": 92,
-    "keer_gewoon": 5.1,
+    "views": 10825,
+    "uren_oud": 125,
+    "per_uur": 87,
+    "keer_gewoon": 4.8,
     "uitschieter": true
    },
    {
     "id": "G6zxKpvL8V0",
     "titel": "De SCHOKKENDE kosten van een hogere hypotheekrente!",
     "kanaal": "DoopieCash",
-    "views": 25119,
-    "uren_oud": 37,
-    "per_uur": 672,
-    "keer_gewoon": 4.9,
+    "views": 27124,
+    "uren_oud": 45,
+    "per_uur": 601,
+    "keer_gewoon": 4.7,
     "uitschieter": true
    },
    {
     "id": "QkJOYzLz8sw",
     "titel": "Hoe ze elkaars zwaktes tegen elkaar gebruiken",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 32070,
-    "uren_oud": 22,
-    "per_uur": 1467,
-    "keer_gewoon": 4.6,
+    "views": 33886,
+    "uren_oud": 30,
+    "per_uur": 1145,
+    "keer_gewoon": 3.8,
     "uitschieter": true
    },
    {
     "id": "pIqPETPW-Vo",
     "titel": "BOX 3 IS EEN GROTERE RAMP DAN JE DENKT",
     "kanaal": "Focuss Op Financiën",
-    "views": 5861,
-    "uren_oud": 43,
-    "per_uur": 135,
-    "keer_gewoon": 4.2,
+    "views": 6145,
+    "uren_oud": 51,
+    "per_uur": 120,
+    "keer_gewoon": 3.3,
+    "uitschieter": true
+   },
+   {
+    "id": "tWzC69XncRs",
+    "titel": "Is dit HET moment om aandelen te kopen? | De Aandeelhouder Podcast Afl. 311",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 3420,
+    "uren_oud": 6,
+    "per_uur": 562,
+    "keer_gewoon": 3.0,
     "uitschieter": true
    },
    {
     "id": "HPaPvYdp4u0",
     "titel": "Gifbeker Nog Niet Leeg..... Markten Weer Rood....",
     "kanaal": "DoopieCash",
-    "views": 20461,
-    "uren_oud": 59,
-    "per_uur": 347,
-    "keer_gewoon": 2.6,
+    "views": 20616,
+    "uren_oud": 67,
+    "per_uur": 309,
+    "keer_gewoon": 2.4,
     "uitschieter": true
    },
    {
     "id": "JYq41q1omAE",
     "titel": "Het derde deel van operatie Whale",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 52355,
-    "uren_oud": 70,
-    "per_uur": 748,
+    "views": 52793,
+    "uren_oud": 78,
+    "per_uur": 680,
     "keer_gewoon": 2.3,
     "uitschieter": true
    },
@@ -1426,29 +1396,19 @@
     "id": "RVH-rtuma4g",
     "titel": "De spoorbrug bij Krasnojarsk is een sleutelpunt",
     "kanaal": "Tom Lassing - Beursbox",
-    "views": 39353,
-    "uren_oud": 65,
-    "per_uur": 607,
-    "keer_gewoon": 1.9,
-    "uitschieter": false
-   },
-   {
-    "id": "VG78rLifXUM",
-    "titel": "Oekraïne heeft rusland figuurlijk bij de strot",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 98190,
-    "uren_oud": 165,
-    "per_uur": 594,
-    "keer_gewoon": 1.9,
+    "views": 39868,
+    "uren_oud": 73,
+    "per_uur": 549,
+    "keer_gewoon": 1.8,
     "uitschieter": false
    },
    {
     "id": "STEg4V8xR9E",
     "titel": "12 uur Live! Kerst Special DoopieCash X Spieren Voor Spieren.",
     "kanaal": "DoopieCash",
-    "views": 30841,
-    "uren_oud": 133,
-    "per_uur": 233,
+    "views": 30861,
+    "uren_oud": 140,
+    "per_uur": 220,
     "keer_gewoon": 1.7,
     "uitschieter": false
    },
@@ -1456,9 +1416,9 @@
     "id": "x7M2_-AhUHA",
     "titel": "BOX 3 en CRYPTO: Wat Staat Ons ALLEMAAL te Wachten?",
     "kanaal": "DoopieCash",
-    "views": 25687,
-    "uren_oud": 117,
-    "per_uur": 219,
+    "views": 25817,
+    "uren_oud": 125,
+    "per_uur": 206,
     "keer_gewoon": 1.6,
     "uitschieter": false
    },
@@ -1466,19 +1426,9 @@
     "id": "_r5OitbueuA",
     "titel": "WAT JIJ GELUK NOEMT IS 20 JAAR DISCIPLINE",
     "kanaal": "Focuss Op Financiën",
-    "views": 6802,
-    "uren_oud": 139,
-    "per_uur": 49,
-    "keer_gewoon": 1.5,
-    "uitschieter": false
-   },
-   {
-    "id": "H8R_5p2BLOU",
-    "titel": "Onze Favoriete Beleggingstips Voor 2027 | Beurs Update",
-    "kanaal": "DeAandeelHouder TV",
-    "views": 9568,
-    "uren_oud": 46,
-    "per_uur": 206,
+    "views": 6823,
+    "uren_oud": 147,
+    "per_uur": 46,
     "keer_gewoon": 1.3,
     "uitschieter": false
    },
@@ -1486,29 +1436,9 @@
     "id": "ggfL7xbTpnI",
     "titel": "De FED grijpt opnieuw in: wat betekent dit voor jouw aandelen? | De Beurstafel #54",
     "kanaal": "DoopieCash",
-    "views": 13488,
-    "uren_oud": 85,
-    "per_uur": 158,
-    "keer_gewoon": 1.2,
-    "uitschieter": false
-   },
-   {
-    "id": "BXeyZ445oj4",
-    "titel": "DE BESTE BEURSDAGEN VAN HET JAAR MOETEN NOG KOMEN? (EINDEJAARSRALLY)",
-    "kanaal": "Focuss Op Financiën",
-    "views": 3554,
-    "uren_oud": 91,
-    "per_uur": 39,
-    "keer_gewoon": 1.2,
-    "uitschieter": false
-   },
-   {
-    "id": "dS0aBVwK04Y",
-    "titel": "Wordt 2027 een goed beleggingsjaar?",
-    "kanaal": "Tom Lassing - Beursbox",
-    "views": 6962,
-    "uren_oud": 21,
-    "per_uur": 338,
+    "views": 13570,
+    "uren_oud": 93,
+    "per_uur": 146,
     "keer_gewoon": 1.1,
     "uitschieter": false
    },
@@ -1516,30 +1446,189 @@
     "id": "Bz62x3_k4Mc",
     "titel": "12 uur Live! Kerst Special DoopieCash X Spieren Voor Spieren. #2",
     "kanaal": "DoopieCash",
-    "views": 17582,
-    "uren_oud": 129,
-    "per_uur": 136,
+    "views": 17608,
+    "uren_oud": 137,
+    "per_uur": 129,
+    "keer_gewoon": 1.0,
+    "uitschieter": false
+   },
+   {
+    "id": "BXeyZ445oj4",
+    "titel": "DE BESTE BEURSDAGEN VAN HET JAAR MOETEN NOG KOMEN? (EINDEJAARSRALLY)",
+    "kanaal": "Focuss Op Financiën",
+    "views": 3578,
+    "uren_oud": 99,
+    "per_uur": 36,
     "keer_gewoon": 1.0,
     "uitschieter": false
    }
   ],
-  "groot": [
-   "Nvidia",
-   "Nasdaq",
-   "S&P 500",
-   "Rente"
-  ],
-  "aantal_koppen": 57,
+  "groot": [],
+  "aantal_koppen": 68,
   "youtube": [
    {
-    "onderwerp": "ineens",
-    "views_per_uur": 1,
+    "onderwerp": "per",
+    "views_per_uur": 1635,
     "kanalen": 2,
     "in_nieuws": false,
     "sterk": false,
     "voorbeelden": [
-     "Waarom heeft AI ineens lasers nodig? #shorts (Beleggenbeginthier, 21 views)",
-     "Kwispelen maar: Thailand is ineens de grootste exporteur van honden- en kattenvoer ter wereld (Olleke Bolleke in Thailand, 1 views)"
+     "Supermarkten maken 3 cent winst per euro (NOS, 78,984 views)",
+     "Een huis werd €37 per dag meer waard 🏠 #economie #meeswijnants #geld #inflatie #staatsschuld (mwijnantsgrind, 16 views)"
+    ]
+   },
+   {
+    "onderwerp": "maken",
+    "views_per_uur": 1625,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Supermarkten maken 3 cent winst per euro (NOS, 78,984 views)",
+     "Sparen vs. beleggen: de fout die de meeste mensen maken met hun geld (Jeroen Gelling, 174 views)"
+    ]
+   },
+   {
+    "onderwerp": "winst",
+    "views_per_uur": 1621,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Supermarkten maken 3 cent winst per euro (NOS, 78,984 views)",
+     "Hoe Een 'Gratis' Website Bijna 50% Winst Maakt Op De Huizenmarkt (Bedrijfsgeheim, 87 views)"
+    ]
+   },
+   {
+    "onderwerp": "box",
+    "views_per_uur": 1322,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Box 3: Eerste Kamer stemt in met vermogenswinstbelasting (LangzaamRijker, 85,350 views)",
+     "Dwingt box 3 beleggers om meer risico te nemen? (BNR Beurs, 2,031 views)"
+    ]
+   },
+   {
+    "onderwerp": "kosten",
+    "views_per_uur": 660,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "De SCHOKKENDE kosten van een hogere hypotheekrente! (DoopieCash - Traden & Investeren, 27,124 views)",
+     "Beleggen in dividend: deze fouten kosten je duizenden euro's (Kim De Graeve, 2,673 views)"
+    ]
+   },
+   {
+    "onderwerp": "portfolio",
+    "views_per_uur": 397,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "PORTFOLIO €270.000: TWEE AANDELEN DEFINITIEF VERKOCHT || PORTFOLIO SHOW #224 (Focuss Op Financiën, 1,176 views)",
+     "MIJN GROOTSTE CASH POSITIE OOIT - PORTFOLIO UPDATE - €15.700 (leren investeren, 60 views)"
+    ]
+   },
+   {
+    "onderwerp": "goed",
+    "views_per_uur": 277,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Wordt 2027 een goed beleggingsjaar? (Tom Lassing - Beursbox, 7,850 views)",
+     "Chipfabrieken in Amerika: goed nieuws voor ASML, ASMI en Besi? (Beleggenbeginthier, 8 views)"
+    ]
+   },
+   {
+    "onderwerp": "omhoog",
+    "views_per_uur": 276,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "AANDELEN VLIEGEN OMHOOG... DIT MOET JE WETEN! (Geld op Geld, 6,242 views)",
+     "Waarom schoten ASMI, Besi en ASML omhoog? #shorts (Beleggenbeginthier, 9 views)"
+    ]
+   },
+   {
+    "onderwerp": "update",
+    "views_per_uur": 201,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Onze Favoriete Beleggingstips Voor 2027 | Beurs Update (DeAandeelHouder TV, 10,010 views)",
+     "MIJN GROOTSTE CASH POSITIE OOIT - PORTFOLIO UPDATE - €15.700 (leren investeren, 60 views)"
+    ]
+   },
+   {
+    "onderwerp": "dividend",
+    "views_per_uur": 121,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Verlies je geld op de beurs? Deze 5 aandelen zijn de oplossing! | Dividend Podcast #69 (Dividend Community, 1,529 views)",
+     "Beleggen in dividend: deze fouten kosten je duizenden euro's (Kim De Graeve, 2,673 views)"
+    ]
+   },
+   {
+    "onderwerp": "huis",
+    "views_per_uur": 36,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Live call: beleggen of sparen voor een huis? (Kim De Graeve, 1,106 views)",
+     "Een huis werd €37 per dag meer waard 🏠 #economie #meeswijnants #geld #inflatie #staatsschuld (mwijnantsgrind, 16 views)"
+    ]
+   },
+   {
+    "onderwerp": "sparen",
+    "views_per_uur": 26,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Live call: beleggen of sparen voor een huis? (Kim De Graeve, 1,106 views)",
+     "Sparen vs. beleggen: de fout die de meeste mensen maken met hun geld (Jeroen Gelling, 174 views)"
+    ]
+   },
+   {
+    "onderwerp": "amerikaanse",
+    "views_per_uur": 18,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Amerikaanse aandelen verslaan Europa ruim (DeAandeelHouder TV, 1,121 views)",
+     "De Amerikaanse huizenmarkt loopt vast. Volgt Nederland? (GeldKompas, 128 views)"
+    ]
+   },
+   {
+    "onderwerp": "grootste",
+    "views_per_uur": 16,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "MIJN GROOTSTE CASH POSITIE OOIT - PORTFOLIO UPDATE - €15.700 (leren investeren, 60 views)",
+     "Kwispelen maar: Thailand is ineens de grootste exporteur van honden- en kattenvoer ter wereld (Olleke Bolleke in Thailand, 3 views)"
+    ]
+   },
+   {
+    "onderwerp": "business",
+    "views_per_uur": 10,
+    "kanalen": 2,
+    "in_nieuws": false,
+    "sterk": false,
+    "voorbeelden": [
+     "Wees inhalig als er veel angst in de wereld is | Business Class #Shorts (Gini Capital, 250 views)",
+     "Hoe verdient Funda eigenlijk geld?  #ondernemen #geldverdienen#makelaar #bedrijven #business (De Geldfabriek, 28 views)"
     ]
    }
   ],
@@ -1548,73 +1637,121 @@
     "id": "7V8nzTZ83aM",
     "titel": "Supermarkten maken 3 cent winst per euro",
     "kanaal": "NOS",
-    "views": 77512,
-    "per_uur": 1887,
-    "uren_oud": 41
+    "views": 78984,
+    "per_uur": 1619,
+    "uren_oud": 49
+   },
+   {
+    "id": "uc4GcMoJO3s",
+    "titel": "Box 3: Eerste Kamer stemt in met vermogenswinstbelasting",
+    "kanaal": "LangzaamRijker",
+    "views": 85350,
+    "per_uur": 1284,
+    "uren_oud": 66
+   },
+   {
+    "id": "G6zxKpvL8V0",
+    "titel": "De SCHOKKENDE kosten van een hogere hypotheekrente!",
+    "kanaal": "DoopieCash - Traden & Investeren",
+    "views": 27124,
+    "per_uur": 602,
+    "uren_oud": 45
+   },
+   {
+    "id": "tWzC69XncRs",
+    "titel": "Is dit HET moment om aandelen te kopen? | De Aandeelhouder Podcast Afl. 311",
+    "kanaal": "DeAandeelHouder TV",
+    "views": 3420,
+    "per_uur": 563,
+    "uren_oud": 6
+   },
+   {
+    "id": "ClWyNHSeE6A",
+    "titel": "PORTFOLIO €270.000: TWEE AANDELEN DEFINITIEF VERKOCHT || PORTFOLIO SHOW #224",
+    "kanaal": "Focuss Op Financiën",
+    "views": 1176,
+    "per_uur": 381,
+    "uren_oud": 3
+   },
+   {
+    "id": "dS0aBVwK04Y",
+    "titel": "Wordt 2027 een goed beleggingsjaar?",
+    "kanaal": "Tom Lassing - Beursbox",
+    "views": 7850,
+    "per_uur": 277,
+    "uren_oud": 28
    },
    {
     "id": "HryYejH0aTA",
     "titel": "AANDELEN VLIEGEN OMHOOG... DIT MOET JE WETEN!",
     "kanaal": "Geld op Geld",
-    "views": 5186,
-    "per_uur": 348,
-    "uren_oud": 15
+    "views": 6242,
+    "per_uur": 276,
+    "uren_oud": 23
    },
    {
     "id": "H8R_5p2BLOU",
     "titel": "Onze Favoriete Beleggingstips Voor 2027 | Beurs Update",
     "kanaal": "DeAandeelHouder TV",
-    "views": 9568,
-    "per_uur": 206,
-    "uren_oud": 46
+    "views": 10010,
+    "per_uur": 185,
+    "uren_oud": 54
    },
    {
     "id": "J-iniKpnc4o",
     "titel": "Oracle heeft het nog niet gebouwd en OpenAI kan het nog niet betalen | BNR Beurs",
     "kanaal": "BNR Beurs",
-    "views": 4072,
-    "per_uur": 82,
-    "uren_oud": 49
+    "views": 4092,
+    "per_uur": 72,
+    "uren_oud": 57
+   },
+   {
+    "id": "_VO3ejGUeXo",
+    "titel": "Welk bedrijf heeft mijn voorkeur?",
+    "kanaal": "Rowan Nijboer",
+    "views": 1543,
+    "per_uur": 70,
+    "uren_oud": 22
+   },
+   {
+    "id": "zKHbX3xgT_0",
+    "titel": "Verlies je geld op de beurs? Deze 5 aandelen zijn de oplossing! | Dividend Podcast #69",
+    "kanaal": "Dividend Community",
+    "views": 1529,
+    "per_uur": 63,
+    "uren_oud": 24
+   },
+   {
+    "id": "bqgrtIAGnBU",
+    "titel": "Beleggen in dividend: deze fouten kosten je duizenden euro's",
+    "kanaal": "Kim De Graeve",
+    "views": 2673,
+    "per_uur": 58,
+    "uren_oud": 46
    },
    {
     "id": "EfSqrYB4IN0",
     "titel": "DCA Dinsdag - Wereldhave kopen en mijlpaal bereikt",
     "kanaal": "Leven van Dividend",
-    "views": 2644,
-    "per_uur": 43,
-    "uren_oud": 62
+    "views": 2676,
+    "per_uur": 38,
+    "uren_oud": 70
+   },
+   {
+    "id": "PkovFJJla9o",
+    "titel": "Dwingt box 3 beleggers om meer risico te nemen?",
+    "kanaal": "BNR Beurs",
+    "views": 2031,
+    "per_uur": 38,
+    "uren_oud": 53
    },
    {
     "id": "ox7IjuBNBJs",
     "titel": "Tom Lassing: 3 harde lessen uit 39 jaar beleggen",
     "kanaal": "Tegen de Stroom | goud999",
-    "views": 1539,
-    "per_uur": 40,
-    "uren_oud": 38
-   },
-   {
-    "id": "Y_vNUHaSkcs",
-    "titel": "China kan ASML niet zomaar kopiëren",
-    "kanaal": "DeAandeelHouder TV",
-    "views": 1123,
-    "per_uur": 16,
-    "uren_oud": 70
-   },
-   {
-    "id": "zAcp3YJChwI",
-    "titel": "Waarom heeft AI ineens lasers nodig? #shorts",
-    "kanaal": "Beleggenbeginthier",
-    "views": 21,
-    "per_uur": 1,
-    "uren_oud": 35
-   },
-   {
-    "id": "Keiph3lqpRA",
-    "titel": "Kwispelen maar: Thailand is ineens de grootste exporteur van honden- en kattenvoer ter wereld",
-    "kanaal": "Olleke Bolleke in Thailand",
-    "views": 1,
-    "per_uur": 0,
-    "uren_oud": 5
+    "views": 1721,
+    "per_uur": 37,
+    "uren_oud": 46
    }
   ]
  },
@@ -1886,7 +2023,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-18 16:03)"
+   "tekst": "draait nu (2026-12-18 16:33)"
   },
   {
    "naam": "Git",
@@ -1906,7 +2043,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 15:48: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 16:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1923,8 +2060,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-18 16:03",
-   "volgende": "2026-12-18 16:33"
+   "laatst": "2026-12-18 16:33",
+   "volgende": "2026-12-18 17:03"
   },
   "hype": {
    "aan": true,
@@ -1933,13 +2070,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-18 15:10",
-   "volgende": "2026-12-18 16:10"
+   "laatst": "2026-12-18 16:10",
+   "volgende": "2026-12-18 17:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-18 15:48",
-   "volgende": "2026-12-18 16:18"
+   "laatst": "2026-12-18 16:18",
+   "volgende": "2026-12-18 16:48"
   },
   "titels": {
    "aan": true,
@@ -2275,7 +2412,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 1083,
+  "geheugen_mb": 1100,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2454,13 +2591,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-18 16:03",
+   "tijd": "2026-12-18 16:33",
    "tekst": "Zelfcontrole: Video 2026-12-20 (kerst-loopgraven-1914): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-18 16:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:48: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-18 16:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4510,7 +4647,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-18 16:04",
+  "bijgewerkt": "2026-12-18 16:35",
   "accounts": [
    {
     "account": "hoofd",
@@ -4548,7 +4685,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27981,
+    "stap_kost": 28125,
     "naam": "oud",
     "week_reset": ""
    }
