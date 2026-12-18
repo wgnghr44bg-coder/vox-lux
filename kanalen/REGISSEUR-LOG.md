@@ -4,6 +4,15 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 
 
 
+## 2026-12-18 07:30-08:10 (account oud, terminal)
+- **Verbruik:** niet te lezen in de terminal. Account oud liep do 17 dec 23:00 tegen de 5-uurslimiet (Old Night Sleep-automaat stopte meteen). History Was Rough en Money Is Sneaky op pauze, TikTok op pauze.
+- **Market Doodle:** short 16:30 "What If Real Life Had an Inventory Limit?" (experiment game-regel + kerst-cadeaus). Vrijdag-run: eerste echte lange What If "What If You Respawned for a Whole Year?" voor za 17:00. Wo 16 dec Save/Load-short kwam NIET online (kijkerstest 7/7/6/7).
+- **Odd Little Towns:** niets vandaag. Pain-short bMZGG44TA5s 1.311 views in 12 u. Za: lang 18:00 kerst-wens-dorp + short 20:00 uit hetzelfde dorp.
+- **Sleep Archives:** Troje 2CxxvKuoVEc gisteren 21:00 openbaar (goed). Kerst-loopgraven (zo 20) in de montage. Gettysburg ingepland 27 dec.
+- **Old Night Sleep:** video van vandaag ontbrak (automaat gestopt op limiet) -> nr 3 Lighthouse 1890 als `uitgesteld` in het dagplan, de verbruik-wachter maakt hem.
+- **Studio:** Chrome niet verbonden -> ask-studio overgedragen aan account nieuw.
+- **Controles (API):** alle uploads 16-17 dec op het goede kanaal, openbaar op tijd, thumbnail, geen # in titels. Geen zwakke video's in het 24-72 u-venster (Every Language 1.365, gift-face 1.332). Niets hersteld nodig.
+
 ## 2026-12-13 07:40-08:05 (account nieuw, -2-taak; claim DOEN; verbruik nieuw 3% 5 uur / 23% week; oud 99% week, vernieuwt vanavond 21:00)
 - **Gisteren:** alles gelukt: Towns sneeze-short Fyrsj6TXX6k (1.321 views na 12 u, 62% bleef kijken, gemiddeld 51%), Towns reserve-verzamelvideo pWT-RoBprYw, Doodle-verzamelvideo kRq_1UpvVco. Gift-short van 11 dec nooit gemaakt -> vandaag.
 - **Odd Little Towns:** short 20:00 "In this town, your Christmas gift face stays forever". Ask Studio (Browser 1, authuser=4): kandidaat 1 (gift-face) beste, titel + eerste zin met regel + gevolg; 20:00 houden; wending eerder (0:20-0:25). Groeiers niche 48 u: "What If You Grew Up in 100x Gravity?" 2,6 mln, "What If You Could Pass Any Test Without Studying?" 388k.
