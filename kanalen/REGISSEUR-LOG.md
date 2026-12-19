@@ -186,3 +186,4 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 - **Market Doodle / Old Night Sleep:** niets (ritme). Vr 18: Doodle short + lange What If, ONS 20:00.
 - **Ask Studio:** geen Chrome verbonden -> overgedragen aan account nieuw (ask-studio, met Scott A/B-test).
 - **Controles (API, 6 kanalen):** uploads van 14-17 dec op het goede kanaal, titels zonder #, beschrijvingen kort met 4-5 hashtags, thumbnails aanwezig, geen dubbele. Geen zwakke video's in het 24-72 u-venster. Towns aOR-H90xpGM privé = bewust (zee v1). AI-label niet leesbaar via API (bekend).
+- 2026-12-19 (eigenaar): Sleep Archives = hoofdkanaal, 3x per week di/do/zo 21:00. Market Doodle + Odd Little Towns alleen nog shorts (geen lange). Old Night Sleep op pauze. History + Money op pauze tot 26 dec, dan kiezen (gladiator vs pay later) welk kanaal het tweede lange-video-kanaal wordt. Geen shorts voor Sleep.
