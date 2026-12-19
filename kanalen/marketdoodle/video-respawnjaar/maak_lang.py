@@ -111,7 +111,7 @@ CAST = {"mars": [("you", 760)], "slaapkamer": [("you", 1250), ("mom", 520), ("da
         "lab": [("you", 700), ("general", 1150), ("lane", 1500)], "brand": [("you", 760), ("girl", 1150)], "tvstudio": [("you", 760), ("host", 1350)],
         "tuinverkoop": [("mom", 620), ("dad", 1000)], "vreemdekamer": [("you", 760), ("vreemde", 1250)], "busje": [("you", 700), ("viktor", 1250)],
         "bureau": [("you", 1250), ("general", 600)], "filmset": [("you", 760), ("director", 1250)], "halloween": [("you", 1050)],
-        "vliegtuig": [("you", 760), ("steward", 1200)], "berg": [("you", 900), ("dad", 1300), ("mom", 1550)], "dak": [("you", 760), ("sis", 1100)],
+        "vliegtuig": [("you", 760), ("steward", 1200)], "berg": [("you", 900), ("dad", 1300), ("mom", 1550)], "dak": [("you", 760), ("sis", 1300)],
         "lancering": [("you", 560), ("general", 900), ("dad", 1200), ("mom", 1430)], "feest": [("you", 700), ("mom", 1050), ("dad", 1300), ("sis", 1550)],
         "slot": [("you", 960)], "strand": [("you", 900)]}   # 19 dec: strandzin (golf) eigen decor, anders zie je je dood niet
 # alleen in beeld tijdens bepaalde regels (begint met ...): bv. mama komt in de deur staan
@@ -169,13 +169,13 @@ def teller(t):
 # ---------- voorwerpen: genoemd = in beeld, OP dat moment ----------
 # woord -> (sprite, plek): "hand:<naam>", ("vloer", x), ("lucht", x, y), ("decor", box) = staat al in het decor (nagekeken in decors.jpg)
 DING = [
- (r"\bbanana", "banaan", ("vloer", 980)), (r"\bhis phone\b", "telefoon", "hand:dad"), (r"\bphone is somewhere\b", "telefoon", ("val", 1350, 250)), (r"(?<!his )\bphone\b(?! is somewhere)", "telefoon", "hand:you"), (r"\bcamera\b|\bfilm this\b", "camera", "hand:dad"),
+ (r"\bbanana", "banaan", ("vloer", 980)), (r"\bhis phone\b", "telefoon", "hand:dad"), (r"\bphone is somewhere\b", "telefoon", ("val", 1350, 250)), (r"(?<!his )(?<!no )\bphone\b(?! is somewhere)", "telefoon", "hand:you"), (r"\bcamera\b|\bfilm this\b", "camera", "hand:dad"),
  (r"\bpopcorn\b", "popcorn", "hand:sis"), (r"\bbikes?\b", "fiets", ("vloer", 430)), (r"\brocket", "raket", ("lucht", 1500, 520)),
  (r"\bflower pot\b", "bloempot", ("val", 700, 300)), (r"\bparachutes?\b", "parachute", ("lucht", 1000, 420)), (r"\bjetpack\b", "jetpack", ("lucht", 1400, 440)),
  (r"\bcars? without brakes\b", "auto", ("vloer", 1300)), (r"\bcat\b", "kat", ("vloer", 1350)), (r"\bmedals\b", "medaille", ("lucht", 1500, 380)),
  (r"\bcakes?\b", "taart", ("lucht", 1700, 520)), (r"\bkey to the city\b|\bthe key\b", "sleutel", ("lucht", 1300, 380)), (r"\bdeath box\b|\blittle box\b", "doos", ("vloer", 1150)),
  (r"\btickets\b", "kaartjes", "hand:you"), (r"\bstage light\b", "podiumlamp", ("hangval", 760, 330, "drop")), (r"\bthe light\b", "podiumlamp", ("vloer", 760)), (r"\bblack car\b", "auto-zwart", ("vloer", 1690)), (r"(?<!black )\bcar\b", "auto", ("rij", 300, 1700, 430)),
- (r"\bicicle\b", "ijspegel", ("val", 760, 200)), (r"\btray\b", "dienblad", "hand:steward"), (r"\bbear\b", "beer", ("vloer", 1500)),
+ (r"\bicicle\b", "ijspegel", ("val", 760, 200)), (r"\btray\b", "dienblad", ("val", 1330, 640)), (r"\bbear\b", "beer", ("vloer", 1500)),
  (r"\bmarshmallows\b", "marshmallow", ("vloer", 1150)), (r"\bflag\b", "vlag", ("vloer", 1150)), (r"\brocks\b", "steen", ("vloer", 1350)),
  (r"\brobot\b", "robot", ("vloer", 1400)), (r"\bmilk\b", "melk", "lhand:mom"), (r"\bclipboard\b", "medicijn", "hand:lane"), (r"\bturkey\b", "kalkoen", ("lucht", 1200, 500)),
  (r"\bmedal\b", "medaille", "hand:you"), (r"\bbuses\b", "decor-bussen", ("decor", (700, 420, 1900, 800))), (r"\bbed\b", "decor-bed", ("decor", None)),
@@ -309,7 +309,7 @@ def sprite(n, breed):
         im = los(Image.open(p)); SPR[k] = im.resize((max(1, int(breed)), max(1, int(im.height * breed / im.width))), Image.LANCZOS)
     return SPR[k]
 BREED = {"banaan": 120, "telefoon": 60, "camera": 90, "popcorn": 80, "fiets": 260, "raket": 170, "bloempot": 110, "parachute": 260, "jetpack": 170,
-         "auto": 380, "auto-zwart": 380, "kat": 130, "medaille": 110, "taart": 150, "sleutel": 150, "doos": 150, "kaartjes": 110, "lamp": 200, "podiumlamp": 190, "ijspegel": 60, "dienblad": 110,
+         "auto": 380, "auto-zwart": 380, "kat": 130, "medaille": 110, "taart": 150, "sleutel": 150, "doos": 150, "kaartjes": 110, "lamp": 200, "podiumlamp": 190, "ijspegel": 120, "dienblad": 110,
          "beer": 330, "marshmallow": 110, "vlag": 120, "steen": 150, "robot": 220, "melk": 60, "medicijn": 80, "kalkoen": 150}
 def ding(img, n, cx, voet, op, naam=None, hoek=0, punt=None):
     s_ = sprite(n, BREED.get(n, 120))
