@@ -885,3 +885,5 @@ ValueError: empty separator)
 - 2026-12-18 22:53 routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 2 beelden lijken op een ander beeld (023, 043), nieuwe maken
 - 2026-12-18 23:01 routine-lokaal: kerst-loopgraven-1914: 2 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 023, 043
 - 2026-12-19 08:15 kerst-loopgraven-1914: geüpload https://youtu.be/CGyoZM4T6fc (privé, publiek 2026-12-20T20:00:00Z), kanaal Sleep Archives gecontroleerd
+- 2026-12-19 08:25 kerst-loopgraven-1914: KLAAR
+- 2026-12-19 08:25 routine-lokaal: kerst-loopgraven-1914: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-20 21:00
