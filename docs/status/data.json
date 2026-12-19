@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-19 21:03",
+ "bijgewerkt": "2026-12-19 22:33",
  "kanalen": {
   "weken": [
    {
@@ -2033,7 +2033,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "169 GB vrij"
+   "tekst": "166 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2048,7 +2048,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-19 21:03)"
+   "tekst": "draait nu (2026-12-19 22:33)"
   },
   {
    "naam": "Git",
@@ -2067,8 +2067,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": true,
-   "tekst": "laatste ronde 20:48: alles klopt"
+   "ok": false,
+   "tekst": "laatste ronde 22:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2085,8 +2085,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-19 21:03",
-   "volgende": "2026-12-19 21:33"
+   "laatst": "2026-12-19 22:33",
+   "volgende": "2026-12-19 23:03"
   },
   "hype": {
    "aan": false,
@@ -2096,17 +2096,17 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-19 18:10",
-   "volgende": "2026-12-19 21:10"
+   "volgende": "2026-12-19 23:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-19 20:48",
-   "volgende": "2026-12-19 21:18"
+   "laatst": "2026-12-19 22:18",
+   "volgende": "2026-12-19 22:48"
   },
   "titels": {
    "aan": false,
    "laatst": "2026-12-19 17:25",
-   "volgende": "2026-12-19 21:25"
+   "volgende": "2026-12-19 23:25"
   }
  },
  "kanaal": {
@@ -2115,7 +2115,7 @@
   "views_totaal": 5393,
   "video_aantal": 23,
   "week": {
-   "views": 300,
+   "views": 299,
    "uren": 52,
    "abonnees": 0
   },
@@ -2339,7 +2339,7 @@
    },
    {
     "dag": "2026-12-15",
-    "views": 25,
+    "views": 24,
     "abonnees": 0
    },
    {
@@ -2354,7 +2354,7 @@
    }
   ],
   "maand": {
-   "views": 2158,
+   "views": 2157,
    "uren": 408,
    "abonnees": 8
   },
@@ -2364,7 +2364,7 @@
    "abonnees": 12
   },
   "jaar": {
-   "views": 6044,
+   "views": 6043,
    "uren": 1128,
    "abonnees": 28
   },
@@ -2408,12 +2408,12 @@
   "geplande": 2,
   "runs": {
    "goed": 2,
-   "totaal": 17,
-   "procent": 12
+   "totaal": 19,
+   "procent": 11
   },
-  "fouten": 0,
+  "fouten": 4,
   "zelfcontrole": {
-   "goed": 12,
+   "goed": 11,
    "totaal": 12
   }
  },
@@ -2441,8 +2441,8 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 1015,
+  "bezig_procent": 26,
+  "geheugen_mb": 1009,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2529,24 +2529,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-18 22:52",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: 4 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 018, 023, 041, 043",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-18 22:53",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 2 beelden lijken op een ander beeld (023, 043), nieuwe maken",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-18 23:01",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: 2 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 023, 043",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-19 08:15",
    "tekst": "kerst-loopgraven-1914: geüpload https://youtu.be/CGyoZM4T6fc (privé, publiek 2026-12-20T20:00:00Z), kanaal Sleep Archives gecontroleerd",
    "fout": false,
@@ -2611,9 +2593,51 @@
    "tekst": "sitecontrole: opgelost: de keten maakt nog boeren-winter-1300, maar dat staat niet bij 'daarna' op de site",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-19 21:20",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-19 21:20",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963 op bezig staat (taak 'Sleep Archives bewaker' kijken)",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-19 21:20",
+   "tekst": "sitecontrole: NIET GOED: de keten maakt nog boeren-winter-1300, maar dat staat niet bij 'daarna' op de site",
+   "fout": true,
+   "klaar": false
   }
  ],
- "fouten": [],
+ "fouten": [
+  {
+   "tijd": "2026-12-19 21:20",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-19 21:20",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963 op bezig staat (taak 'Sleep Archives bewaker' kijken)",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-19 21:20",
+   "tekst": "sitecontrole: NIET GOED: de keten maakt nog boeren-winter-1300, maar dat staat niet bij 'daarna' op de site",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-19 22:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 22:18: 3 ding(en) klopt niet, zie meldingen",
+   "fout": true
+  }
+ ],
  "opgelost": [
   {
    "tijd": "2026-12-17 22:46",
@@ -4666,12 +4690,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-19 21:04",
+  "bijgewerkt": "2026-12-19 22:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 15447335,
-    "week": 122196298,
+    "5uur": 9943694,
+    "week": 121044267,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
@@ -4679,12 +4703,12 @@
      "Sun 13-12": 25122700,
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
-     "Sat 19-12": 29966778,
-     "Sat 12-12": 4723002
+     "Sat 19-12": 31798732,
+     "Sat 12-12": 1739017
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28405,
+    "stap_kost": 28622,
     "naam": "hoofd",
     "week_reset": ""
    },
