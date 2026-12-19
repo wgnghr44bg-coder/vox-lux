@@ -115,7 +115,7 @@ CAST = {"mars": [("you", 760)], "slaapkamer": [("you", 1250), ("mom", 520), ("da
         "lancering": [("you", 560), ("general", 900), ("dad", 1200), ("mom", 1430)], "feest": [("you", 700), ("mom", 1050), ("dad", 1300), ("sis", 1550)],
         "slot": [("you", 960)], "strand": [("you", 900)]}   # 19 dec: strandzin (golf) eigen decor, anders zie je je dood niet
 # alleen in beeld tijdens bepaalde regels (begint met ...): bv. mama komt in de deur staan
-ALLEEN = {("slaapkamer", "mom"): ("Did you just die", "This year", "For one whole year", "No scratches", "So how did"),
+ALLEEN = {("slaapkamer", "mom"): ("Did you just die", "This year", "For one whole year", "No scratches", "So how did", "From now on", "Deal.", "Why would you"),
           ("slaapkamer", "dad"): ("Do it again!",), ("keuken", "sis"): ("March.", "Five dollars", "Your mom puts", "If anyone moves", "And now the whole"),
           ("straat", "mom"): ("That's the third", "Technically, I died saving", "So you make a new", "Your mom calls it"),
           ("straat", "general"): ("Week three",),   # 19 dec: zwarte auto + generaal klopt aan = bij jouw huis, niet in het lab
