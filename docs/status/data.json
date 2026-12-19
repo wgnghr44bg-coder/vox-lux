@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-19 01:03",
+ "bijgewerkt": "2026-12-19 01:33",
  "kanalen": {
   "weken": [
    {
@@ -2047,7 +2047,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-19 01:03)"
+   "tekst": "draait nu (2026-12-19 01:33)"
   },
   {
    "naam": "Git",
@@ -2067,7 +2067,7 @@
   {
    "naam": "Sitecontrole",
    "ok": true,
-   "tekst": "laatste ronde 00:48: alles klopt"
+   "tekst": "laatste ronde 01:18: alles klopt"
   }
  ],
  "automatisering": false,
@@ -2084,8 +2084,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-19 01:03",
-   "volgende": "2026-12-19 01:33"
+   "laatst": "2026-12-19 01:33",
+   "volgende": "2026-12-19 02:03"
   },
   "hype": {
    "aan": true,
@@ -2094,18 +2094,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-19 00:10",
-   "volgende": "2026-12-19 01:10"
+   "laatst": "2026-12-19 01:10",
+   "volgende": "2026-12-19 02:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-19 00:48",
-   "volgende": "2026-12-19 01:18"
+   "laatst": "2026-12-19 01:18",
+   "volgende": "2026-12-19 01:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-18 23:25",
-   "volgende": "2026-12-19 01:25"
+   "laatst": "2026-12-19 01:25",
+   "volgende": "2026-12-19 03:25"
   }
  },
  "kanaal": {
@@ -2433,7 +2433,7 @@
   "taken": [
    "routine zonder Claude",
    "video bouwen",
-   "beelden en geluid samenvoegen",
+   "beweging en hoofdstuktitels",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
@@ -2448,7 +2448,7 @@
    "stap": 4
   },
   {
-   "naam": "beelden en geluid samenvoegen",
+   "naam": "beweging en hoofdstuktitels",
    "stap": 4
   },
   {
@@ -2631,18 +2631,12 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-19 01:03",
+   "tijd": "2026-12-19 01:33",
    "tekst": "Zelfcontrole: Video 2026-12-20 (kerst-loopgraven-1914): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-16 01:19",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-16 07:22",
    "tekst": "routine-lokaal: troje: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
@@ -4516,7 +4510,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-18 23:25",
+  "bijgewerkt": "2026-12-19 01:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4682,7 +4676,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-19 01:05",
+  "bijgewerkt": "2026-12-19 01:34",
   "accounts": [
    {
     "account": "hoofd",
