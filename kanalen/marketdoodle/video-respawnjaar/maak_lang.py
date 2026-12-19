@@ -115,8 +115,8 @@ CAST = {"mars": [("you", 760)], "slaapkamer": [("you", 1250), ("mom", 520), ("da
         "lancering": [("you", 560), ("general", 900), ("dad", 1200), ("mom", 1430)], "feest": [("you", 700), ("mom", 1050), ("dad", 1300), ("sis", 1550)],
         "slot": [("you", 960)], "strand": [("you", 900)]}   # 19 dec: strandzin (golf) eigen decor, anders zie je je dood niet
 # alleen in beeld tijdens bepaalde regels (begint met ...): bv. mama komt in de deur staan
-ALLEEN = {("slaapkamer", "mom"): ("Did you just die", "This year", "For one whole year", "No scratches", "So how did", "From now on", "Deal.", "Why would you"),
-          ("slaapkamer", "dad"): ("Do it again!",), ("keuken", "sis"): ("March.", "Five dollars", "Your mom puts", "If anyone moves", "And now the whole"),
+ALLEEN = {("slaapkamer", "mom"): ("Did you just die", "This year", "For one whole year", "No scratches", "So how did", "From now on", "Deal.", "Why would you", "So the night before launch", "Sleep tight"),
+          ("slaapkamer", "dad"): ("Do it again!", "So the night before launch", "Sleep tight"), ("keuken", "sis"): ("March.", "Five dollars", "Your mom puts", "If anyone moves", "And now the whole"),
           ("straat", "mom"): ("That's the third", "Technically, I died saving", "So you make a new", "Your mom calls it"),
           ("straat", "general"): ("Week three",),   # 19 dec: zwarte auto + generaal klopt aan = bij jouw huis, niet in het lab
           ("straat", "gary"): ("By the end of the week", "Just one test", "It is not safe"),
@@ -177,7 +177,7 @@ DING = [
  (r"\btickets\b", "kaartjes", "hand:you"), (r"\bstage light\b", "podiumlamp", ("hangval", 760, 330, "drop")), (r"\bthe light\b", "podiumlamp", ("vloer", 760)), (r"\bblack car\b", "auto-zwart", ("vloer", 1690)), (r"(?<!black )\bcar\b", "auto", ("rij", 300, 1700, 430)),
  (r"\bicicle\b", "ijspegel", ("val", 760, 200)), (r"\btray\b", "dienblad", ("val", 1330, 640)), (r"\bbear\b", "beer", ("vloer", 1500)),
  (r"\bmarshmallows\b", "marshmallow", ("vloer", 1150)), (r"\bflag\b", "vlag", ("vloer", 1150)), (r"\brocks\b", "steen", ("vloer", 1350)),
- (r"\brobot\b", "robot", ("vloer", 1400)), (r"\bmilk\b", "melk", "lhand:mom"), (r"\bclipboard\b", "medicijn", "hand:lane"), (r"\bturkey\b", "kalkoen", ("lucht", 1200, 500)),
+ (r"\brobot\b", "robot", ("vloer", 1400)), (r"\bmilk\b", "melk", "lhand:mom"), (r"\bclipboard\b", "medicijn", "hand:lane"), (r"\bturkey\b", "kalkoen", "lhand:mom"),
  (r"\bmedal\b", "medaille", "hand:you"), (r"\bbuses\b", "decor-bussen", ("decor", (700, 420, 1900, 800))), (r"\bbed\b", "decor-bed", ("decor", None)),
  (r"\bcouch\b", "decor-bank", ("decor", None)), (r"\bvan\b", "decor-busje", ("decor", None)), (r"\btent\b", "decor-tent", ("decor", None)),
  (r"\bspaceship\b|\bship\b", "decor-schip", ("decor", None)), (r"\bplane\b|\bseat\b", "decor-vliegtuig", ("decor", None)), (r"\bfire\b|\bburning\b|\bsmoke\b", "decor-brand", ("decor", None)),
