@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-19 18:33",
+ "bijgewerkt": "2026-12-19 19:03",
  "kanalen": {
   "weken": [
    {
@@ -2033,7 +2033,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "174 GB vrij"
+   "tekst": "186 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2048,7 +2048,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-19 18:33)"
+   "tekst": "draait nu (2026-12-19 19:03)"
   },
   {
    "naam": "Git",
@@ -2068,7 +2068,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 18:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 18:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2085,8 +2085,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-19 18:33",
-   "volgende": "2026-12-19 19:03"
+   "laatst": "2026-12-19 19:03",
+   "volgende": "2026-12-19 19:33"
   },
   "hype": {
    "aan": false,
@@ -2100,8 +2100,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-19 18:18",
-   "volgende": "2026-12-19 18:48"
+   "laatst": "2026-12-19 18:48",
+   "volgende": "2026-12-19 19:18"
   },
   "titels": {
    "aan": false,
@@ -2406,7 +2406,7 @@
    "totaal": 16,
    "procent": 12
   },
-  "fouten": 2,
+  "fouten": 1,
   "zelfcontrole": {
    "goed": 11,
    "totaal": 12
@@ -2448,8 +2448,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 10,
-  "geheugen_mb": 824,
+  "bezig_procent": 26,
+  "geheugen_mb": 844,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2536,12 +2536,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-18 16:48",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914 op bezig staat (taak 'Sleep Archives bewaker' ",
-   "fout": true,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-18 22:10",
    "tekst": "bewaker: keten gestart voor kerst-loopgraven-1914",
    "fout": false,
@@ -2618,18 +2612,18 @@
    "tekst": "sitecontrole: NIET GOED: website is sinds 2026-12-19 15:33 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-19 18:48",
+   "tekst": "sitecontrole: opgelost: website is sinds 2026-12-19 15:33 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-19 17:48",
-   "tekst": "sitecontrole: NIET GOED: website is sinds 2026-12-19 15:33 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-19 18:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 18:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-19 19:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 18:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -2667,6 +2661,12 @@
   {
    "tijd": "2026-12-19 10:48",
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963 op bezig staat (taak 'Sleep Archives bewaker' kijken)",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-19 17:48",
+   "tekst": "sitecontrole: NIET GOED: website is sinds 2026-12-19 15:33 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)",
    "fout": true,
    "klaar": false
   }
@@ -4673,12 +4673,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-19 18:38",
+  "bijgewerkt": "2026-12-19 19:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 22337103,
-    "week": 123746931,
+    "5uur": 22614363,
+    "week": 124416794,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
@@ -4686,12 +4686,12 @@
      "Sun 13-12": 25122700,
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
-     "Sat 12-12": 8791154,
-     "Sat 19-12": 27449259
+     "Sat 12-12": 8114294,
+     "Sat 19-12": 28795981
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27699,
+    "stap_kost": 28121,
     "naam": "hoofd",
     "week_reset": ""
    },
