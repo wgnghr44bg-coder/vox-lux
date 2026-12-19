@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-19 09:33",
+ "bijgewerkt": "2026-12-19 10:03",
  "kanalen": {
   "weken": [
    {
@@ -2009,7 +2009,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-19 09:33)"
+   "tekst": "draait nu (2026-12-19 10:03)"
   },
   {
    "naam": "Git",
@@ -2028,8 +2028,8 @@
   },
   {
    "naam": "Sitecontrole",
-   "ok": true,
-   "tekst": "laatste ronde 09:18: alles klopt"
+   "ok": false,
+   "tekst": "laatste ronde 09:48: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2046,8 +2046,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-19 09:33",
-   "volgende": "2026-12-19 10:03"
+   "laatst": "2026-12-19 10:03",
+   "volgende": "2026-12-19 10:33"
   },
   "hype": {
    "aan": true,
@@ -2061,8 +2061,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-19 09:18",
-   "volgende": "2026-12-19 09:48"
+   "laatst": "2026-12-19 09:48",
+   "volgende": "2026-12-19 10:18"
   },
   "titels": {
    "aan": true,
@@ -2110,7 +2110,7 @@
     "duur": "1:53:06",
     "privacy": "public",
     "publiceer": "2026-12-17T20:00:06Z",
-    "views": 51,
+    "views": 52,
     "verwerkt": "processed"
    },
    {
@@ -2364,12 +2364,12 @@
   "geplande": 2,
   "runs": {
    "goed": 2,
-   "totaal": 15,
-   "procent": 13
+   "totaal": 16,
+   "procent": 12
   },
-  "fouten": 0,
+  "fouten": 2,
   "zelfcontrole": {
-   "goed": 12,
+   "goed": 11,
    "totaal": 12
   }
  },
@@ -2398,7 +2398,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 733,
+  "geheugen_mb": 687,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2485,12 +2485,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-18 01:24",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 2 beelden lijken op een ander beeld (023, 041), nieuwe maken",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-18 01:33",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: 2 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 023, 041",
    "fout": false,
@@ -2567,16 +2561,28 @@
    "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw gemaakt (nieuwe toon, eigen stem), gepland op 2026-12-20 21:00",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-19 09:48",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
+   "fout": true,
+   "klaar": false
   }
  ],
- "fouten": [],
- "opgelost": [
+ "fouten": [
   {
-   "tijd": "2026-12-16 09:48",
-   "tekst": "sitecontrole: NIET GOED: troje moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-16, routine-lokaal))",
+   "tijd": "2026-12-19 09:48",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
    "klaar": false
   },
+  {
+   "tijd": "2026-12-19 10:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 09:48: 1 ding(en) klopt niet, zie meldingen",
+   "fout": true
+  }
+ ],
+ "opgelost": [
   {
    "tijd": "2026-12-17 22:46",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: beeldcontrole brak af zonder uitslag, opnieuw (tFoundError: [Errno 2] No such file or directory: '…')",
@@ -4604,7 +4610,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-19 09:35",
+  "bijgewerkt": "2026-12-19 10:04",
   "accounts": [
    {
     "account": "hoofd",
@@ -4642,7 +4648,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26182,
+    "stap_kost": 23942,
     "naam": "oud",
     "week_reset": ""
    }
