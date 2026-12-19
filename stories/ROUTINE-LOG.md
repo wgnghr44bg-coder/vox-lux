@@ -870,3 +870,18 @@ ValueError: empty separator)
 - 2026-12-17 23:32 routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 1 beelden lijken op een ander beeld (023), nieuwe maken
 - 2026-12-17 23:39 routine-lokaal: kerst-loopgraven-1914: 1 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 023
 - 2026-12-18 00:40 routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan
+- 2026-12-18 00:41 bewaker: keten gestart voor kerst-loopgraven-1914
+- 2026-12-18 00:41 routine-lokaal: kerst-loopgraven-1914: opnieuw maken voor 2026-12-20 21:00 (eigen stem, nieuwe toon)
+- 2026-12-18 01:24 routine-lokaal: kerst-loopgraven-1914: 4 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 018, 041, 043
+- 2026-12-18 01:24 routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 2 beelden lijken op een ander beeld (023, 041), nieuwe maken
+- 2026-12-18 01:33 routine-lokaal: kerst-loopgraven-1914: 2 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 023, 041
+- 2026-12-18 15:48 sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten
+- 2026-12-18 16:48 sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914 op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-18 22:10 bewaker: keten gestart voor kerst-loopgraven-1914
+- 2026-12-18 22:10 routine-lokaal: kerst-loopgraven-1914: opnieuw maken voor 2026-12-20 21:00 (eigen stem, nieuwe toon)
+- 2026-12-18 22:18 sitecontrole: opgelost: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten
+- 2026-12-18 22:18 sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914 op bezig staat (taak 'Sleep Archives bewaker' kijken)
+- 2026-12-18 22:52 routine-lokaal: kerst-loopgraven-1914: 4 beelden (fout) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 018, 023, 041, 043
+- 2026-12-18 22:53 routine-lokaal: kerst-loopgraven-1914: beelden-wachter: 2 beelden lijken op een ander beeld (023, 043), nieuwe maken
+- 2026-12-18 23:01 routine-lokaal: kerst-loopgraven-1914: 2 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 023, 043
+- 2026-12-19 08:15 kerst-loopgraven-1914: geüpload https://youtu.be/CGyoZM4T6fc (privé, publiek 2026-12-20T20:00:00Z), kanaal Sleep Archives gecontroleerd
