@@ -169,12 +169,12 @@ def teller(t):
 # ---------- voorwerpen: genoemd = in beeld, OP dat moment ----------
 # woord -> (sprite, plek): "hand:<naam>", ("vloer", x), ("lucht", x, y), ("decor", box) = staat al in het decor (nagekeken in decors.jpg)
 DING = [
- (r"\bbanana", "banaan", ("vloer", 980)), (r"\bhis phone\b", "telefoon", "hand:dad"), (r"(?<!his )\bphone\b", "telefoon", "hand:you"), (r"\bcamera\b|\bfilm this\b", "camera", "hand:dad"),
+ (r"\bbanana", "banaan", ("vloer", 980)), (r"\bhis phone\b", "telefoon", "hand:dad"), (r"\bphone is somewhere\b", "telefoon", ("val", 1350, 250)), (r"(?<!his )\bphone\b(?! is somewhere)", "telefoon", "hand:you"), (r"\bcamera\b|\bfilm this\b", "camera", "hand:dad"),
  (r"\bpopcorn\b", "popcorn", "hand:sis"), (r"\bbikes?\b", "fiets", ("vloer", 430)), (r"\brocket", "raket", ("lucht", 1500, 520)),
  (r"\bflower pot\b", "bloempot", ("val", 700, 300)), (r"\bparachutes?\b", "parachute", ("lucht", 1000, 420)), (r"\bjetpack\b", "jetpack", ("lucht", 1400, 440)),
  (r"\bcars? without brakes\b", "auto", ("vloer", 1300)), (r"\bcat\b", "kat", ("vloer", 1350)), (r"\bmedals?\b", "medaille", ("lucht", 1500, 380)),
  (r"\bcakes?\b", "taart", ("lucht", 1700, 520)), (r"\bkey to the city\b|\bthe key\b", "sleutel", ("lucht", 1300, 380)), (r"\bdeath box\b|\blittle box\b", "doos", ("vloer", 1150)),
- (r"\btickets\b", "kaartjes", "hand:you"), (r"\bstage light\b|\bthe light\b", "lamp", ("lucht", 760, 160)), (r"\bblack car\b", "auto-zwart", ("rij", 300, 1700)), (r"(?<!black )\bcar\b", "auto", ("rij", 300, 1700)),
+ (r"\btickets\b", "kaartjes", "hand:you"), (r"\bstage light\b", "podiumlamp", ("hangval", 760, 330, "drop")), (r"\bthe light\b", "podiumlamp", ("vloer", 760)), (r"\bblack car\b", "auto-zwart", ("vloer", 1690)), (r"(?<!black )\bcar\b", "auto", ("rij", 300, 1700)),
  (r"\bicicle\b", "ijspegel", ("val", 760, 200)), (r"\btray\b", "dienblad", "hand:steward"), (r"\bbear\b", "beer", ("vloer", 1500)),
  (r"\bmarshmallows\b", "marshmallow", ("vloer", 1150)), (r"\bflag\b", "vlag", ("vloer", 1150)), (r"\brocks\b", "steen", ("vloer", 1350)),
  (r"\brobot\b", "robot", ("vloer", 1400)), (r"\bmilk\b", "melk", "hand:mom"), (r"\bclipboard\b", "medicijn", "hand:lane"), (r"\bturkey\b", "kalkoen", ("lucht", 1200, 500)),
@@ -309,7 +309,7 @@ def sprite(n, breed):
         im = los(Image.open(p)); SPR[k] = im.resize((max(1, int(breed)), max(1, int(im.height * breed / im.width))), Image.LANCZOS)
     return SPR[k]
 BREED = {"banaan": 120, "telefoon": 60, "camera": 90, "popcorn": 80, "fiets": 260, "raket": 170, "bloempot": 110, "parachute": 260, "jetpack": 170,
-         "auto": 380, "auto-zwart": 380, "kat": 130, "medaille": 110, "taart": 150, "sleutel": 150, "doos": 150, "kaartjes": 110, "lamp": 200, "ijspegel": 60, "dienblad": 110,
+         "auto": 380, "auto-zwart": 380, "kat": 130, "medaille": 110, "taart": 150, "sleutel": 150, "doos": 150, "kaartjes": 110, "lamp": 200, "podiumlamp": 190, "ijspegel": 60, "dienblad": 110,
          "beer": 330, "marshmallow": 110, "vlag": 120, "steen": 150, "robot": 220, "melk": 60, "medicijn": 80, "kalkoen": 150}
 def ding(img, n, cx, voet, op, naam=None, hoek=0, punt=None):
     s_ = sprite(n, BREED.get(n, 120))
@@ -418,6 +418,13 @@ def frame(t):
     figs, sp, ri = figuren(t, B, nu)
     for nm_, box in DECORBOX.get(bgn, {}).items():
         if any(x[0] == nm_ for x in REGEL_DING.get(ri, [])): WACHT.plaats(nm_, box, op="beeld"); STAAT.add(nm_)
+    # 19 dec: wie iets in de hand heeft, houdt de arm ook echt in de 'vast'-stand (anders zweeft het ding naast de hand)
+    for sp_, plek, t_, w_ in REGEL_DING.get(ri, []):
+        if isinstance(plek, str) and t_ <= t <= Z[ri][1] + 0.5 and figs:
+            nms = [f["n"] for f in figs]; n_ = plek.split(":")[1]
+            if n_ not in nms: n_ = "you" if "you" in nms else nms[0]
+            for f in figs:
+                if f["n"] == n_ and f.get("geb") in (None, "praat") and "tilt" not in f: f["geb"] = "vast"
     koppen = teken_figuren(img, figs, t, sp)
     # voorwerpen van deze regel, vanaf het woord tot het eind van de regel (+0.5 s)
     for sp_, plek, t_, w_ in REGEL_DING.get(ri, []):
@@ -433,6 +440,11 @@ def frame(t):
         elif plek[0] == "lucht": ding(img, sp_, plek[1], plek[2] + 10 * math.sin(t * 2.5) + 160 * (1 - ps.ease(g)) * 0, "beeld")
         elif plek[0] == "val":
             yv = plek[2] + (900 - plek[2]) * min(1, g * g); ding(img, sp_, plek[1], yv, "beeld" if g < 1 else "vloer", hoek=-120 * min(1, g))
+        elif plek[0] == "hangval":   # 19 dec: hangt boven je tot het woord (bv. "drop"), valt dan pas
+            td = kw(ri, plek[3], -0.05)
+            if t < td: ding(img, sp_, plek[1], plek[2] + 6 * math.sin(t * 2.5), "beeld")
+            else:
+                g2 = (t - td) / 0.35; ding(img, sp_, plek[1], plek[2] + (985 - plek[2]) * min(1, g2 * g2), "beeld" if g2 < 1 else "vloer")
         elif plek[0] == "rij":
             x_ = plek[1] + (plek[2] - plek[1]) * min(1, g / 2.4); ding(img, sp_, x_, 760 + 120 * max(0, g / 2.4 - 0.8) ** 2 * 6, "beeld")
     # wolkjes
