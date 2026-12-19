@@ -174,7 +174,7 @@ DING = [
  (r"\bflower pot\b", "bloempot", ("val", 700, 300)), (r"\bparachutes?\b", "parachute", ("lucht", 1000, 420)), (r"\bjetpack\b", "jetpack", ("lucht", 1400, 440)),
  (r"\bcars? without brakes\b", "auto", ("vloer", 1300)), (r"\bcat\b", "kat", ("vloer", 1350)), (r"\bmedals\b", "medaille", ("lucht", 1500, 380)),
  (r"\bcakes?\b", "taart", ("lucht", 1700, 520)), (r"\bkey to the city\b|\bthe key\b", "sleutel", ("lucht", 1300, 380)), (r"\bdeath box\b|\blittle box\b", "doos", ("vloer", 1150)),
- (r"\btickets\b", "kaartjes", "hand:you"), (r"\bstage light\b", "podiumlamp", ("hangval", 760, 330, "drop")), (r"\bthe light\b", "podiumlamp", ("vloer", 760)), (r"\bblack car\b", "auto-zwart", ("vloer", 1690)), (r"(?<!black )\bcar\b", "auto", ("rij", 300, 1700)),
+ (r"\btickets\b", "kaartjes", "hand:you"), (r"\bstage light\b", "podiumlamp", ("hangval", 760, 330, "drop")), (r"\bthe light\b", "podiumlamp", ("vloer", 760)), (r"\bblack car\b", "auto-zwart", ("vloer", 1690)), (r"(?<!black )\bcar\b", "auto", ("rij", 300, 1700, 430)),
  (r"\bicicle\b", "ijspegel", ("val", 760, 200)), (r"\btray\b", "dienblad", "hand:steward"), (r"\bbear\b", "beer", ("vloer", 1500)),
  (r"\bmarshmallows\b", "marshmallow", ("vloer", 1150)), (r"\bflag\b", "vlag", ("vloer", 1150)), (r"\brocks\b", "steen", ("vloer", 1350)),
  (r"\brobot\b", "robot", ("vloer", 1400)), (r"\bmilk\b", "melk", "lhand:mom"), (r"\bclipboard\b", "medicijn", "hand:lane"), (r"\bturkey\b", "kalkoen", ("lucht", 1200, 500)),
@@ -448,7 +448,8 @@ def frame(t):
             else:
                 g2 = (t - td) / 0.35; ding(img, sp_, plek[1], plek[2] + (985 - plek[2]) * min(1, g2 * g2), "beeld" if g2 < 1 else "vloer")
         elif plek[0] == "rij":
-            x_ = plek[1] + (plek[2] - plek[1]) * min(1, g / 2.4); ding(img, sp_, x_, 760 + 120 * max(0, g / 2.4 - 0.8) ** 2 * 6, "beeld")
+            x_ = plek[1] + (plek[2] - plek[1]) * min(1, g / 2.4); y_ = plek[3] if len(plek) > 3 else 760   # 19 dec: filmset-auto rijdt over de brug, niet door de mensen
+            ding(img, sp_, x_, y_ + 120 * max(0, g / 2.4 - 0.8) ** 2 * 6, "beeld")
     # wolkjes
     for tp, i in POEF:
         if 0 <= t - tp < 0.5 and "you" in dict((p["n"], 1) for p in figs):
