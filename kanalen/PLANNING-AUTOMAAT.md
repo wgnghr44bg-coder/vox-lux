@@ -41,7 +41,7 @@ Ritme 2 dec (eigenaar): elk kanaal behalve Sleep elke dag een Short en 1 lange v
 | 2026-12-19 | Odd Little Towns | short | Uit het dorp van de lange video van vandaag (kerst-wens): één scène met cliffhanger, eindzin + tekst in beeld "The full story of this town is on the channel.", beschrijving "Full story: <link lange video>". | 20:00 | Ritme di/do/za; brug short -> lang. | ingepland g7sbQbo9DWU 20:00 ("In this town, early presents make you shrink", nieuw kerstverhaal na mislukte kerstwens: kijkerstest 8/10, BEELD/GELIJK/BEWEGING GOED, AI-label gezet; eerdere poging "mislukt: verhaal onduidelijk" vervangen) |
 | Market Doodle | short 16:30 | short 16:30 | short 16:30 | short 16:30 | short 16:30 | **lang 17:00** + short 17:30 | short 14:00 |
 | Money Is Sneaky (was BlackswanVault; eigenaar 14 dec: 1 lang + 4 shorts, automatisch online na alle controles; Shorts ook TikTok @blackswanvault) | short 19:00 | | short 19:00 | **lang 17:00** | short 19:00 | | short 19:00 |
-| Sleep Archives | | | | **slaapvideo 21:00** | | | **slaapvideo 21:00** |
+| Sleep Archives (eigenaar 19 dec: 3x per week, hoofdkanaal) | | **slaapvideo 21:00** | | **slaapvideo 21:00** | | | **slaapvideo 21:00** |
 | Odd Little Towns | short 20:00 | short 20:00 | short 20:00 | short 20:00 | short 20:00 | short 20:00 + **lang 18:00** | short 20:00 |
 | How Is That Possible? (YouTube + TikTok @howisthatpossible_hq) | short 19:00 | short 19:00 | short 19:00 | short 19:00 | short 19:00 | short 19:00 | short 19:00 |
 | Old Night Sleep (nieuw 15 dec, 10-uur slaapgeluid, eigen Sonniss-geluiden; plan kanalen/slaapgeluid/PLAN.md; automaat \Claude-oud\old-night-sleep-automaat zo/di/do 23:00; eerste video wo 16 dec kerst-winterhut) | **lang 20:00** | | **lang 20:00** | | **lang 20:00** | | |
