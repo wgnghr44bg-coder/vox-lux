@@ -172,12 +172,12 @@ DING = [
  (r"\bbanana", "banaan", ("vloer", 980)), (r"\bhis phone\b", "telefoon", "hand:dad"), (r"\bphone is somewhere\b", "telefoon", ("val", 1350, 250)), (r"(?<!his )\bphone\b(?! is somewhere)", "telefoon", "hand:you"), (r"\bcamera\b|\bfilm this\b", "camera", "hand:dad"),
  (r"\bpopcorn\b", "popcorn", "hand:sis"), (r"\bbikes?\b", "fiets", ("vloer", 430)), (r"\brocket", "raket", ("lucht", 1500, 520)),
  (r"\bflower pot\b", "bloempot", ("val", 700, 300)), (r"\bparachutes?\b", "parachute", ("lucht", 1000, 420)), (r"\bjetpack\b", "jetpack", ("lucht", 1400, 440)),
- (r"\bcars? without brakes\b", "auto", ("vloer", 1300)), (r"\bcat\b", "kat", ("vloer", 1350)), (r"\bmedals?\b", "medaille", ("lucht", 1500, 380)),
+ (r"\bcars? without brakes\b", "auto", ("vloer", 1300)), (r"\bcat\b", "kat", ("vloer", 1350)), (r"\bmedals\b", "medaille", ("lucht", 1500, 380)),
  (r"\bcakes?\b", "taart", ("lucht", 1700, 520)), (r"\bkey to the city\b|\bthe key\b", "sleutel", ("lucht", 1300, 380)), (r"\bdeath box\b|\blittle box\b", "doos", ("vloer", 1150)),
  (r"\btickets\b", "kaartjes", "hand:you"), (r"\bstage light\b", "podiumlamp", ("hangval", 760, 330, "drop")), (r"\bthe light\b", "podiumlamp", ("vloer", 760)), (r"\bblack car\b", "auto-zwart", ("vloer", 1690)), (r"(?<!black )\bcar\b", "auto", ("rij", 300, 1700)),
  (r"\bicicle\b", "ijspegel", ("val", 760, 200)), (r"\btray\b", "dienblad", "hand:steward"), (r"\bbear\b", "beer", ("vloer", 1500)),
  (r"\bmarshmallows\b", "marshmallow", ("vloer", 1150)), (r"\bflag\b", "vlag", ("vloer", 1150)), (r"\brocks\b", "steen", ("vloer", 1350)),
- (r"\brobot\b", "robot", ("vloer", 1400)), (r"\bmilk\b", "melk", "hand:mom"), (r"\bclipboard\b", "medicijn", "hand:lane"), (r"\bturkey\b", "kalkoen", ("lucht", 1200, 500)),
+ (r"\brobot\b", "robot", ("vloer", 1400)), (r"\bmilk\b", "melk", "lhand:mom"), (r"\bclipboard\b", "medicijn", "hand:lane"), (r"\bturkey\b", "kalkoen", ("lucht", 1200, 500)),
  (r"\bmedal\b", "medaille", "hand:you"), (r"\bbuses\b", "decor-bussen", ("decor", (700, 420, 1900, 800))), (r"\bbed\b", "decor-bed", ("decor", None)),
  (r"\bcouch\b", "decor-bank", ("decor", None)), (r"\bvan\b", "decor-busje", ("decor", None)), (r"\btent\b", "decor-tent", ("decor", None)),
  (r"\bspaceship\b|\bship\b", "decor-schip", ("decor", None)), (r"\bplane\b|\bseat\b", "decor-vliegtuig", ("decor", None)), (r"\bfire\b|\bburning\b|\bsmoke\b", "decor-brand", ("decor", None)),
@@ -424,7 +424,8 @@ def frame(t):
             nms = [f["n"] for f in figs]; n_ = plek.split(":")[1]
             if n_ not in nms: n_ = "you" if "you" in nms else nms[0]
             for f in figs:
-                if f["n"] == n_ and f.get("geb") in (None, "praat") and "tilt" not in f: f["geb"] = "vast"
+                if f["n"] == n_ and plek.startswith("lhand") and "tilt" not in f: f["geb"] = "wijslinks"   # naar links aanbieden (melk naar jou)
+                elif f["n"] == n_ and f.get("geb") in (None, "praat") and "tilt" not in f: f["geb"] = "vast"
     koppen = teken_figuren(img, figs, t, sp)
     # voorwerpen van deze regel, vanaf het woord tot het eind van de regel (+0.5 s)
     for sp_, plek, t_, w_ in REGEL_DING.get(ri, []):
@@ -435,6 +436,7 @@ def frame(t):
             if n_ not in koppen: n_ = "you" if "you" in koppen else (next(iter(koppen)) if koppen else None)
             if n_ is None: continue
             c = koppen[n_]; GEB[n_] = GEB.get(n_) or "vast"; hx, hy = rhand(n_, c[3], c[4], c[5], "vast" if GEB[n_] in (None, "praat") else GEB[n_])
+            if plek.startswith("lhand"): hx, hy = _handen(n_, c[3], c[4], c[5], "wijslinks")[0][:2]
             box = ding(img, sp_, hx, hy + 30, "hand:" + n_, punt=(hx, hy)); FW.vast(n_, sp_, box, [(hx, hy)])
         elif plek[0] == "vloer": ding(img, sp_, plek[1], 985 - 12 * (1 - min(1, g)) * math.sin(min(1, g) * math.pi), "vloer")
         elif plek[0] == "lucht": ding(img, sp_, plek[1], plek[2] + 10 * math.sin(t * 2.5) + 160 * (1 - ps.ease(g)) * 0, "beeld")
