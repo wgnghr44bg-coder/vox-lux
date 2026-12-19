@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-19 10:33",
+ "bijgewerkt": "2026-12-19 11:03",
  "kanalen": {
   "weken": [
    {
@@ -2009,7 +2009,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-19 10:33)"
+   "tekst": "draait nu (2026-12-19 11:03)"
   },
   {
    "naam": "Git",
@@ -2029,7 +2029,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 10:18: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 10:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2046,8 +2046,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-19 10:33",
-   "volgende": "2026-12-19 11:03"
+   "laatst": "2026-12-19 11:03",
+   "volgende": "2026-12-19 11:33"
   },
   "hype": {
    "aan": true,
@@ -2061,8 +2061,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-19 10:18",
-   "volgende": "2026-12-19 10:48"
+   "laatst": "2026-12-19 10:48",
+   "volgende": "2026-12-19 11:18"
   },
   "titels": {
    "aan": true,
@@ -2110,7 +2110,7 @@
     "duur": "1:53:06",
     "privacy": "public",
     "publiceer": "2026-12-17T20:00:06Z",
-    "views": 52,
+    "views": 57,
     "verwerkt": "processed"
    },
    {
@@ -2398,7 +2398,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 691,
+  "geheugen_mb": 690,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2485,12 +2485,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-18 01:33",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: 2 beelden (lijkt) opnieuw gemaakt met een andere opbouw, geen kopieën; nog nakijken: 023, 041",
-   "fout": false,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-18 15:48",
    "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
@@ -2567,18 +2561,24 @@
    "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-19 10:48",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963 op bezig staat (taak 'Sleep Archives bewaker' kijken)",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-19 09:48",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
+   "tijd": "2026-12-19 10:48",
+   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963 op bezig staat (taak 'Sleep Archives bewaker' kijken)",
    "fout": true,
    "klaar": false
   },
   {
-   "tijd": "2026-12-19 10:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 10:18: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-19 11:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 10:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -2604,6 +2604,12 @@
   {
    "tijd": "2026-12-18 16:48",
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914 op bezig staat (taak 'Sleep Archives bewaker' ",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-19 09:48",
+   "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
    "fout": true,
    "klaar": false
   }
@@ -4610,12 +4616,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-19 10:34",
+  "bijgewerkt": "2026-12-19 11:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 0,
-    "week": 110292869,
+    "5uur": 438840,
+    "week": 110731710,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
@@ -4624,11 +4630,11 @@
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
      "Sat 12-12": 22786351,
-     "Sat 19-12": 0
+     "Sat 19-12": 438840
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 0,
+    "stap_kost": 7699,
     "naam": "hoofd",
     "week_reset": ""
    },
