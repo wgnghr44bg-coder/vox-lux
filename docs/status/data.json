@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-19 10:03",
+ "bijgewerkt": "2026-12-19 10:33",
  "kanalen": {
   "weken": [
    {
@@ -2009,7 +2009,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-19 10:03)"
+   "tekst": "draait nu (2026-12-19 10:33)"
   },
   {
    "naam": "Git",
@@ -2029,7 +2029,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 09:48: 1 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 10:18: 1 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2046,8 +2046,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-19 10:03",
-   "volgende": "2026-12-19 10:33"
+   "laatst": "2026-12-19 10:33",
+   "volgende": "2026-12-19 11:03"
   },
   "hype": {
    "aan": true,
@@ -2056,13 +2056,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-19 09:10",
-   "volgende": "2026-12-19 10:10"
+   "laatst": "2026-12-19 10:10",
+   "volgende": "2026-12-19 11:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-19 09:48",
-   "volgende": "2026-12-19 10:18"
+   "laatst": "2026-12-19 10:18",
+   "volgende": "2026-12-19 10:48"
   },
   "titels": {
    "aan": true,
@@ -2398,7 +2398,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 687,
+  "geheugen_mb": 691,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2577,8 +2577,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-19 10:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 09:48: 1 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-19 10:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 10:18: 1 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4610,7 +4610,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-19 10:04",
+  "bijgewerkt": "2026-12-19 10:34",
   "accounts": [
    {
     "account": "hoofd",
@@ -4648,7 +4648,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 23942,
+    "stap_kost": 24059,
     "naam": "oud",
     "week_reset": ""
    }
