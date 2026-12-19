@@ -106,8 +106,8 @@ def blok(t): return next(b for b in reversed(BLOK) if b["t"] <= t)
 # ---------- wie staat waar (spreker altijd in beeld) ----------
 Y0, S0 = 1000, 1.55
 CAST = {"mars": [("you", 760)], "slaapkamer": [("you", 1250), ("mom", 520), ("dad", 300)], "keuken": [("you", 820), ("mom", 1180), ("dad", 1450), ("sis", 1700)],
-        "dokter": [("you", 900), ("mom", 520), ("lane", 1350)], "skatepark": [("you", 700), ("dad", 1250), ("sis", 1500)],
-        "straat": [("you", 700), ("gary", 1150), ("mom", 1500)], "klas": [("you", 700), ("teach", 1450), ("sis", 380)],
+        "dokter": [("you", 900), ("mom", 520), ("lane", 1350)], "skatepark": [("you", 700), ("dad", 1200), ("sis", 1620)],
+        "straat": [("you", 700), ("gary", 1150), ("mom", 1500), ("general", 1350)], "klas": [("you", 700), ("teach", 1450), ("sis", 380)],
         "lab": [("you", 700), ("general", 1150), ("lane", 1500)], "brand": [("you", 760), ("girl", 1150)], "tvstudio": [("you", 760), ("host", 1350)],
         "tuinverkoop": [("mom", 620), ("dad", 1000)], "vreemdekamer": [("you", 760), ("vreemde", 1250)], "busje": [("you", 700), ("viktor", 1250)],
         "bureau": [("you", 1250), ("general", 600)], "filmset": [("you", 760), ("director", 1250)], "halloween": [("you", 1050)],
@@ -118,6 +118,7 @@ CAST = {"mars": [("you", 760)], "slaapkamer": [("you", 1250), ("mom", 520), ("da
 ALLEEN = {("slaapkamer", "mom"): ("Did you just die", "This year", "For one whole year", "No scratches", "So how did"),
           ("slaapkamer", "dad"): ("Do it again!",), ("keuken", "sis"): ("March.", "Five dollars", "Your mom puts", "If anyone moves", "And now the whole"),
           ("straat", "mom"): ("That's the third", "Technically, I died saving", "So you make a new", "Your mom calls it"),
+          ("straat", "general"): ("Week three",),   # 19 dec: zwarte auto + generaal klopt aan = bij jouw huis, niet in het lab
           ("straat", "gary"): ("By the end of the week", "Just one test", "It is not safe"),
           ("klas", "sis"): ("At school, everybody", "My brother died", "Your sister has never"),
           ("berg", "mom"): ("From now on", "Deal.", "Why would you", "Nobody knows it yet"), ("berg", "dad"): ("The first night", "Isn't this nice", "August."),
@@ -168,12 +169,12 @@ def teller(t):
 # ---------- voorwerpen: genoemd = in beeld, OP dat moment ----------
 # woord -> (sprite, plek): "hand:<naam>", ("vloer", x), ("lucht", x, y), ("decor", box) = staat al in het decor (nagekeken in decors.jpg)
 DING = [
- (r"\bbanana", "banaan", ("vloer", 980)), (r"\bphone\b", "telefoon", "hand:you"), (r"\bcamera\b|\bfilm this\b", "camera", "hand:dad"),
- (r"\bpopcorn\b", "popcorn", "hand:sis"), (r"\bbikes?\b", "fiets", ("vloer", 430)), (r"\brocket", "raket", ("lucht", 1150, 560)),
+ (r"\bbanana", "banaan", ("vloer", 980)), (r"\bhis phone\b", "telefoon", "hand:dad"), (r"(?<!his )\bphone\b", "telefoon", "hand:you"), (r"\bcamera\b|\bfilm this\b", "camera", "hand:dad"),
+ (r"\bpopcorn\b", "popcorn", "hand:sis"), (r"\bbikes?\b", "fiets", ("vloer", 430)), (r"\brocket", "raket", ("lucht", 1500, 520)),
  (r"\bflower pot\b", "bloempot", ("val", 700, 300)), (r"\bparachutes?\b", "parachute", ("lucht", 1000, 420)), (r"\bjetpack\b", "jetpack", ("lucht", 1400, 440)),
  (r"\bcars? without brakes\b", "auto", ("vloer", 1300)), (r"\bcat\b", "kat", ("vloer", 1350)), (r"\bmedals?\b", "medaille", ("lucht", 1500, 380)),
  (r"\bcakes?\b", "taart", ("lucht", 1700, 520)), (r"\bkey to the city\b|\bthe key\b", "sleutel", ("lucht", 1300, 380)), (r"\bdeath box\b|\blittle box\b", "doos", ("vloer", 1150)),
- (r"\btickets\b", "kaartjes", "hand:you"), (r"\bstage light\b|\bthe light\b", "lamp", ("lucht", 760, 160)), (r"\bcar\b", "auto", ("rij", 300, 1700)),
+ (r"\btickets\b", "kaartjes", "hand:you"), (r"\bstage light\b|\bthe light\b", "lamp", ("lucht", 760, 160)), (r"\bblack car\b", "auto-zwart", ("rij", 300, 1700)), (r"(?<!black )\bcar\b", "auto", ("rij", 300, 1700)),
  (r"\bicicle\b", "ijspegel", ("val", 760, 200)), (r"\btray\b", "dienblad", "hand:steward"), (r"\bbear\b", "beer", ("vloer", 1500)),
  (r"\bmarshmallows\b", "marshmallow", ("vloer", 1150)), (r"\bflag\b", "vlag", ("vloer", 1150)), (r"\brocks\b", "steen", ("vloer", 1350)),
  (r"\brobot\b", "robot", ("vloer", 1400)), (r"\bmilk\b", "melk", "hand:mom"), (r"\bclipboard\b", "medicijn", "hand:lane"), (r"\bturkey\b", "kalkoen", ("lucht", 1200, 500)),
@@ -236,10 +237,10 @@ def rhand(n, x, y, s, geb):
 SPIJT = ("could've", "could have", "lose", "lost", "sold", "why", "needed", "never", "broke", "missed", "should've")
 def gebaar_spreker(tekst):
     if tekst.startswith(("Just one test", "Kid, you just caught", "Son, you just saved", "Welcome back")): return "duim"
-    if tekst.startswith(("Do it again", "Did you just die", "I just saw you", "Get off", "That's the third", "Is this a joke", "Five dollars", "Wait. Which bed",
+    if tekst.startswith(("Did you just die", "I just saw you", "Get off", "That's the third", "Is this a joke", "Five dollars", "Wait. Which bed",
                          "Can you taste", "Mom!", "He's... he's right")): return "armen-open"
     if tekst.startswith(("Wait, I'm back", "I'm so sorry", "Excuse me", "Hello? Mister bear")): return "schrik"
-    if tekst.startswith(("Welcome to your new", "You're going to rob")): return "wijs"
+    if tekst.startswith(("Do it again", "Welcome to your new", "You're going to rob")): return "wijs"
     if tekst.startswith(("Listen. I come back", "I'm not scared", "Viktor. I'm never")): return "praat"
     if tekst.endswith("?"): return "schouders"
     return "praat"
@@ -263,6 +264,7 @@ def figuren(t, B, nu):
 
 def teken_figuren(img, figs, t, sp):
     koppen = {}
+    poef_nu = you_staat(t)[0] == "poef"   # 19 dec: halfdoorzichtige 'you' + wolk verwarren de figuurwachter bij anderen
     for p in figs:
         n = p["n"]; x = p["x"]; y = Y0; s = S0; geb = p["geb"]; rot = 0; dy = 0; alfa = 1.0
         if n == "you":
@@ -289,7 +291,7 @@ def teken_figuren(img, figs, t, sp):
         koppen[n] = (hx, hy, S, x, y, s); GEB[n] = geb; GEZ[n] = (hx, hy + 60 * S, S)
         if not rot: WACHT.persoon(n, y, 306 * S)
         lijf = (x - 48 * S, y - 197 * S, x + 48 * S, y - 92 * S)
-        if not rot and alfa >= 1: FW.figuur(n, laag, (hx, hy + 60 * S, 60 * S), lijf, _handen(n, x, y, s, geb), kleur=ps.C[n]["shirt"], diepte=y)
+        if not rot and alfa >= 1 and not poef_nu: FW.figuur(n, laag, (hx, hy + 60 * S, 60 * S), lijf, _handen(n, x, y, s, geb), kleur=ps.C[n]["shirt"], diepte=y)
     return koppen
 
 # ---------- tekenwerk ----------
@@ -307,7 +309,7 @@ def sprite(n, breed):
         im = los(Image.open(p)); SPR[k] = im.resize((max(1, int(breed)), max(1, int(im.height * breed / im.width))), Image.LANCZOS)
     return SPR[k]
 BREED = {"banaan": 120, "telefoon": 60, "camera": 90, "popcorn": 80, "fiets": 260, "raket": 170, "bloempot": 110, "parachute": 260, "jetpack": 170,
-         "auto": 380, "kat": 130, "medaille": 110, "taart": 150, "sleutel": 150, "doos": 150, "kaartjes": 110, "lamp": 200, "ijspegel": 60, "dienblad": 110,
+         "auto": 380, "auto-zwart": 380, "kat": 130, "medaille": 110, "taart": 150, "sleutel": 150, "doos": 150, "kaartjes": 110, "lamp": 200, "ijspegel": 60, "dienblad": 110,
          "beer": 330, "marshmallow": 110, "vlag": 120, "steen": 150, "robot": 220, "melk": 60, "medicijn": 80, "kalkoen": 150}
 def ding(img, n, cx, voet, op, naam=None, hoek=0, punt=None):
     s_ = sprite(n, BREED.get(n, 120))
