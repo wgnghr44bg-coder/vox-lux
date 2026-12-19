@@ -96,15 +96,18 @@ class Tekstwachter:
                 uit.append((t, "gevoel", f'"{tekst}" is spijt/schrik, maar {z[4]} juicht ({", ".join(sorted(set(g) & JUICH))})'))
             if any(w in laag for w in BLIJ) and not any(w in laag for w in SPIJT) and any(x in WEE for x in g):
                 uit.append((t, "gevoel", f'"{tekst}" is blij, maar {z[4]} doet {", ".join(sorted(set(g) & WEE))}'))
-            if any(w in laag for w in RIJDEN) and not any(g.startswith("in:") and "auto" in g.split("@")[1] for g in P["gezien"]):
+            if any(w in laag for w in RIJDEN) and not re.search(r"\bdrives? away without\b", laag) and not any(g.startswith("in:") and "auto" in g.split("@")[1] for g in P["gezien"]):
                 uit.append((t, "rijden", f'"{tekst}": er rijdt iemand, maar niemand zit in een auto'))
             for woord, nodig in DOEN.items():
                 if woord in ("drops",) and re.search(r"\bdrops (down |\w+ )?to\b", laag): continue   # 2 dec: "drops to twelve" / 6 dec "drops Dad to 20%" = een getal zakt, niemand laat iets vallen
                 if woord in ("fall", "falls") and re.search(r"\bfalls? asleep\b", laag): continue   # 6 dec: "fall asleep" = inslapen, geen val (momentwachter eist dat de slaper in beeld is)
+                if woord in ("drops",) and re.search(r"\bdrops (you|him|her|me|us|them) (at|off)\b", laag): continue   # 19 dec: "drops you at the bank" = iemand wegbrengen, niets laten vallen
+                if woord in ("trip", "trips") and re.search(r"\b(the|a|whole|this|that|your|our|road|long) trip\b", laag): continue   # 19 dec: "the whole trip" = reis, geen struikelpartij
+                if woord in ("counts",) and re.search(r"\bcounts? down\b", laag): continue   # 19 dec: "counts down" = aftellen, niets vasthouden
                 if re.search(r"\b" + re.escape(woord) + r"\b", laag) and not (nodig & P["alle"]):
                     uit.append((t, "doen", f'zegt "{woord}" maar niemand in beeld doet dat ({" / ".join(sorted(nodig))})'))
             for woord, nodig in self.regels.items():
-                if woord in laag:
+                if re.search(r"(?<![a-z])" + re.escape(woord) + r"(?:s|es)?(?![a-z])", laag):   # 19 dec: hele woorden ("car" niet in "scared", "cat" niet in "vacation"), meervoud mag
                     ok = any((n[6:] in " ".join(P["teksten"])) if n.startswith("tekst:") else (n in P["gezien"]) for n in nodig)
                     if not ok: uit.append((t, "genoemd", f'zegt "{woord}" maar er is geen {" / ".join(nodig)} in beeld'))
         return uit

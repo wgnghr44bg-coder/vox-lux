@@ -34,7 +34,7 @@ ps.C.update({
  "director": dict(broek=(60, 60, 70), shirt=(200, 170, 60), haar=(80, 60, 40), kapsel="krul", pet=(40, 40, 40), groot=1.1),
  "steward":  dict(broek=(30, 50, 90), shirt=(40, 70, 130), haar=(90, 60, 40), kapsel="paard", groot=1.05),
  "vreemde":  dict(broek=(80, 70, 60), shirt=(230, 230, 200), haar=(110, 80, 50), kapsel="kort", baard=True, groot=1.12),
- "girl":     dict(broek=(240, 120, 160), shirt=(250, 150, 190), haar=(110, 70, 40), kapsel="staartjes", jurk=True, groot=0.7),
+ "girl":     dict(broek=(240, 120, 160), shirt=(250, 150, 190), haar=(110, 70, 40), kapsel="staartjes", jurk=True, groot=0.8),
 })
 ps.C["teach"] = dict(ps.C["teach"])
 
@@ -113,7 +113,7 @@ CAST = {"mars": [("you", 760)], "slaapkamer": [("you", 1250), ("mom", 520), ("da
         "bureau": [("you", 1250), ("general", 600)], "filmset": [("you", 760), ("director", 1250)], "halloween": [("you", 1050)],
         "vliegtuig": [("you", 760), ("steward", 1200)], "berg": [("you", 900), ("dad", 1300), ("mom", 1550)], "dak": [("you", 760), ("sis", 1100)],
         "lancering": [("you", 560), ("general", 900), ("dad", 1200), ("mom", 1430)], "feest": [("you", 700), ("mom", 1050), ("dad", 1300), ("sis", 1550)],
-        "slot": [("you", 960)]}
+        "slot": [("you", 960)], "strand": [("you", 900)]}   # 19 dec: strandzin (golf) eigen decor, anders zie je je dood niet
 # alleen in beeld tijdens bepaalde regels (begint met ...): bv. mama komt in de deur staan
 ALLEEN = {("slaapkamer", "mom"): ("Did you just die", "This year", "For one whole year", "No scratches", "So how did"),
           ("slaapkamer", "dad"): ("Do it again!",), ("keuken", "sis"): ("March.", "Five dollars", "Your mom puts", "If anyone moves", "And now the whole"),
@@ -122,6 +122,16 @@ ALLEEN = {("slaapkamer", "mom"): ("Did you just die", "This year", "For one whol
           ("klas", "sis"): ("At school, everybody", "My brother died", "Your sister has never"),
           ("berg", "mom"): ("From now on", "Deal.", "Why would you", "Nobody knows it yet"), ("berg", "dad"): ("The first night", "Isn't this nice", "August."),
           ("vreemdekamer", "vreemde"): (), ("brand", "girl"): ("You run up eight",)}
+# 19 dec: handelingen van wie NIET praat, op het woord (tekstwachter DOEN): zin-begin -> (wie, gebaar, woord); "tilt" = jij doet de val even na
+ACTIE = {"You walk into the kitchen": ("mom", ("hoek", -35, 55), "drops"), "I just saw you fall": ("you", "tilt", "fall"),
+         "And that is the thing nobody tells": ("you", "tilt", "fall"), "Wait. If I fall now": ("you", "tilt", "fall"),
+         "The flight attendant drops": ("steward", ("hoek", -35, 55), "drops"), "You look at the banana peel": ("dad", ("hoek", -20, 25), "picks")}
+def actie(i, n, t):
+    for s_, (wie, g_, w_) in ACTIE.items():
+        if wie == n and Z[i][2].startswith(s_):
+            t0 = kw(i, w_, -0.1)
+            if t0 <= t <= t0 + 1.3: return g_, (t - t0) / 1.3
+    return None, 0
 def in_regel(sc, naam, i):
     if (sc, naam) not in ALLEEN: return True
     lst = ALLEEN[(sc, naam)]
@@ -159,7 +169,7 @@ def teller(t):
 # woord -> (sprite, plek): "hand:<naam>", ("vloer", x), ("lucht", x, y), ("decor", box) = staat al in het decor (nagekeken in decors.jpg)
 DING = [
  (r"\bbanana", "banaan", ("vloer", 980)), (r"\bphone\b", "telefoon", "hand:you"), (r"\bcamera\b|\bfilm this\b", "camera", "hand:dad"),
- (r"\bpopcorn\b", "popcorn", "hand:sis"), (r"\bbike\b", "fiets", ("vloer", 430)), (r"\brocket", "raket", ("lucht", 1150, 560)),
+ (r"\bpopcorn\b", "popcorn", "hand:sis"), (r"\bbikes?\b", "fiets", ("vloer", 430)), (r"\brocket", "raket", ("lucht", 1150, 560)),
  (r"\bflower pot\b", "bloempot", ("val", 700, 300)), (r"\bparachutes?\b", "parachute", ("lucht", 1000, 420)), (r"\bjetpack\b", "jetpack", ("lucht", 1400, 440)),
  (r"\bcars? without brakes\b", "auto", ("vloer", 1300)), (r"\bcat\b", "kat", ("vloer", 1350)), (r"\bmedals?\b", "medaille", ("lucht", 1500, 380)),
  (r"\bcakes?\b", "taart", ("lucht", 1700, 520)), (r"\bkey to the city\b|\bthe key\b", "sleutel", ("lucht", 1300, 380)), (r"\bdeath box\b|\blittle box\b", "doos", ("vloer", 1150)),
@@ -200,6 +210,7 @@ for i, z in enumerate(Z):
         if plek[0] == "decor" if isinstance(plek, tuple) else False:
             if sp_ not in DECORBOX.get(z[3], {}): continue
         eerste = m.group(0).split()[0]
+        if z[2].startswith("You look at the banana peel") and sp_ == "banaan": plek = ("vloer", 1200)   # 19 dec: bij papa's voeten, hij raapt hem op
         REGEL_DING.setdefault(i, []).append((sp_, plek, kw(i, eerste, -0.15), eerste))
     for pat, s_ in TEKST:
         m = re.search(pat, z[2])
@@ -224,8 +235,8 @@ def rhand(n, x, y, s, geb):
     h = _handen(n, x, y, s, geb); return h[-1][:2] if h else (x + 50 * s, y - 120 * s)
 SPIJT = ("could've", "could have", "lose", "lost", "sold", "why", "needed", "never", "broke", "missed", "should've")
 def gebaar_spreker(tekst):
-    if tekst.startswith(("Do it again", "Just one test", "Kid, you're a star", "Kid, you just caught", "Son, you just saved", "Welcome back")): return "duim"
-    if tekst.startswith(("Did you just die", "I just saw you", "Get off", "That's the third", "Is this a joke", "Five dollars", "Wait. Which bed",
+    if tekst.startswith(("Just one test", "Kid, you just caught", "Son, you just saved", "Welcome back")): return "duim"
+    if tekst.startswith(("Do it again", "Did you just die", "I just saw you", "Get off", "That's the third", "Is this a joke", "Five dollars", "Wait. Which bed",
                          "Can you taste", "Mom!", "He's... he's right")): return "armen-open"
     if tekst.startswith(("Wait, I'm back", "I'm so sorry", "Excuse me", "Hello? Mister bear")): return "schrik"
     if tekst.startswith(("Welcome to your new", "You're going to rob")): return "wijs"
@@ -243,6 +254,9 @@ def figuren(t, B, nu):
         if not in_regel(sc, n, i): continue
         geb = None
         if n == sp: geb = gebaar_spreker(Z[i][2])
+        a_, ag = actie(i, n, t)
+        if a_ == "tilt": uit.append(dict(n=n, x=x, geb=geb, tilt=ag)); continue
+        if a_: geb = a_
         uit.append(dict(n=n, x=x, geb=geb))
     if sp and not any(f["n"] == sp for f in uit): LAYOUT.add(f"spreker {sp} niet in scène {sc} (zin {i})")
     return uit, sp, i
@@ -255,7 +269,8 @@ def teken_figuren(img, figs, t, sp):
             st, g = you_staat(t)
             if st == "weg": continue
             if st == "val": rot = -85 * ps.ease(g); dy = 40 * g; geb = "val"
-            if st == "poef": alfa = min(1.0, g * 1.6)
+            if st == "poef": alfa = min(0.999, g * 1.6)   # 19 dec: tijdens het wolkje geen figuurwachter (wolk ligt bewust over je heen)
+            if st == "er" and "tilt" in p: rot = -28 * math.sin(math.pi * p["tilt"]); dy = 25 * math.sin(math.pi * p["tilt"]); geb = "val"
         loopt = n == "you" and any(Z[k][2].startswith(("You walk into the kitchen", "You run up eight")) and Z[k][0] - 0.1 <= t <= Z[k][1] for k in range(len(Z)))
         if loopt: x = x - 260 + 260 * min(1, (t - Z[nu_i(t) or 0][0]) / 1.5); geb = "rennen"
         if sp is not None and sp != n: kijk = 0.9 if dict((q["n"], q["x"]) for q in figs).get(sp, x) > x else -0.9
@@ -353,10 +368,12 @@ MWR = {}
 for i, z in enumerate(Z):
     for sp_, plek, t_, w_ in REGEL_DING.get(i, []):
         ws = [x for x in SW if x[0] == i]; k_ = next((q for q, x in enumerate(ws) if _norm(x[1]).startswith(_norm(w_))), 0)
-        deel = " ".join(x[1] for x in ws[max(0, k_ - 1):k_ + 2])
+        deel = " ".join(x[1] for x in ws[max(0, k_ - 2):k_ + 2])   # 19 dec: 4 woorden, anders telt "on Mars, your" ook in "die on Mars?! Your"
         MWR.setdefault(deel, []).append(sp_)
     if "Poof" in z[2]:
-        ws = [x for x in SW if x[0] == i]; MWR.setdefault(" ".join(x[1] for x in ws[:3]), []).append("poef")
+        ws = [x for x in SW if x[0] == i]
+        for q, x in enumerate(ws):
+            if x[1].startswith("Poof"): MWR.setdefault(" ".join(y[1] for y in ws[q:q + 3]), []).append("poef")   # 19 dec: rond het woord Poof, niet de eerste 3 woorden
     if "DEATHS:" in z[2]:
         ws = [x for x in SW if x[0] == i]; k_ = next(q for q, x in enumerate(ws) if x[1].startswith("DEATHS"))
         MWR.setdefault(" ".join(x[1] for x in ws[k_:k_ + 2]), []).append("teller")
@@ -365,7 +382,7 @@ for i, z in enumerate(Z):
 for (t_d, i) in DOOD:
     w_ = next(w for s_, w in DOODWOORD.items() if Z[i][2].startswith(s_)); ws = [x for x in SW if x[0] == i]
     k_ = next((q for q, x in enumerate(ws) if _norm(x[1]).startswith(_norm(w_))), 0)
-    MWR.setdefault(" ".join(x[1] for x in ws[max(0, k_ - 1):k_ + 1]), []).append("you:val")
+    MWR.setdefault(" ".join(x[1] for x in ws[max(0, k_ - 2):k_ + 1]), []).append("you:val")
 MW = Momentwachter(SW, {k: sorted(set(v)) for k, v in MWR.items() if k})
 ZIE = {}
 for pat, sp_, plek in DING:
