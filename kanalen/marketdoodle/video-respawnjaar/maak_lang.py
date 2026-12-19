@@ -119,6 +119,7 @@ ALLEEN = {("slaapkamer", "mom"): ("Did you just die", "This year", "For one whol
           ("slaapkamer", "dad"): ("Do it again!", "So the night before launch", "Sleep tight"), ("keuken", "sis"): ("March.", "Five dollars", "Your mom puts", "If anyone moves", "And now the whole"),
           ("straat", "mom"): ("That's the third", "Technically, I died saving", "So you make a new", "Your mom calls it"),
           ("straat", "general"): ("Week three",),   # 19 dec: zwarte auto + generaal klopt aan = bij jouw huis, niet in het lab
+          ("mars", "you"): ("You are standing on Mars", "The new rocket", "Then your oxygen"),   # 19 dec: robot haalt stenen op Mars, jij bent thuis
           ("straat", "gary"): ("By the end of the week", "Just one test", "It is not safe"),
           ("klas", "sis"): ("At school, everybody", "My brother died", "Your sister has never"),
           ("berg", "mom"): ("From now on", "Deal.", "Why would you", "Nobody knows it yet"), ("berg", "dad"): ("The first night", "Isn't this nice", "August."),
@@ -176,7 +177,7 @@ DING = [
  (r"\bcakes?\b", "taart", ("lucht", 1700, 520)), (r"\bkey to the city\b|\bthe key\b", "sleutel", ("lucht", 1300, 380)), (r"\bdeath box\b|\blittle box\b", "doos", ("vloer", 1150)),
  (r"\btickets\b", "kaartjes", "hand:you"), (r"\bstage light\b", "podiumlamp", ("hangval", 760, 330, "drop")), (r"\bthe light\b", "podiumlamp", ("vloer", 760)), (r"\bblack car\b", "auto-zwart", ("vloer", 1690)), (r"(?<!black )\bcar\b", "auto", ("rij", 300, 1700, 430)),
  (r"\bicicle\b", "ijspegel", ("val", 760, 200)), (r"\btray\b", "dienblad", ("val", 1330, 640)), (r"\bbear\b", "beer", ("vloer", 1500)),
- (r"\bmarshmallows\b", "marshmallow", ("vloer", 1150)), (r"\bflag\b", "vlag", ("vloer", 1150)), (r"\brocks\b", "steen", ("vloer", 1350)),
+ (r"\bmarshmallows\b", "marshmallow", ("vloer", 1150)), (r"\bflag\b", "vlag", ("vloer", 1150)), (r"\brocks\b(?! you collected)", "steen", ("vloer", 1350)), (r"\bpick them up\b", "steen", ("vloer", 1660)),
  (r"\brobot\b", "robot", ("vloer", 1400)), (r"\bmilk\b", "melk", "lhand:mom"), (r"\bclipboard\b", "medicijn", "hand:lane"), (r"\bturkey\b", "kalkoen", "lhand:mom"),
  (r"\bmedal\b", "medaille", "hand:you"), (r"\bbuses\b", "decor-bussen", ("decor", (700, 420, 1900, 800))), (r"\bbed\b", "decor-bed", ("decor", None)),
  (r"\bcouch\b", "decor-bank", ("decor", None)), (r"\bvan\b", "decor-busje", ("decor", None)), (r"\btent\b", "decor-tent", ("decor", None)),
@@ -195,7 +196,7 @@ TEKST = [(r"\bDEATHS: ", None), (r"\bone million views\b", "1,000,000 VIEWS"), (
          (r"\bFive dollars\b", "$5"), (r"\btwenty three B\b", "SEAT 23B"), (r"\bTokyo\b", "TOKYO"), (r"\bTwenty bucks\b", "$20"), (r"\btwo hundred dollars\b", "$200"),
          (r"\bForty three dollars\b", "$43"), (r"\bone hundred thousand dollars\b", "$100,000"), (r"\bsave point\b", "SAVE POINT"), (r"\bRule number one\b", "RULE #1: NO WHEELS"),
          (r"\bthree hundred kilometers\b", "300 KM"), (r"\bTen million people\b", "10,000,000 WATCHING"), (r"\bSixty million views\b", "60,000,000 VIEWS"),
-         (r"\bYes or no\?", "YES OR NO?"), (r"\btwo hundred million kilometers\b", "200,000,000 KM")]
+         (r"\btwo hundred million kilometers\b", "200,000,000 KM")]   # 19 dec: YES OR NO? alleen via de eindvraag (stond er dubbel)
 HOOFDSTUK = [("Day one.", "DAY 1"), ("Day two.", "DAY 2"), ("Day three.", "DAY 3"), ("By the end of the week", "WEEK 1"), ("Week two", "WEEK 2"), ("Week three.", "WEEK 3"),
              ("February.", "FEBRUARY"), ("Then the biggest TV show", "FEBRUARY"), ("March.", "MARCH"), ("April.", "APRIL"), ("May.", "MAY"), ("June.", "JUNE"),
              ("So one night in July", "JULY"), ("August.", "AUGUST"), ("So in September", "SEPTEMBER"), ("October.", "OCTOBER"), ("November.", "NOVEMBER"),
