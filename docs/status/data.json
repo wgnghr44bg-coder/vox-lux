@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-19 14:33",
+ "bijgewerkt": "2026-12-19 15:03",
  "kanalen": {
   "weken": [
    {
@@ -1994,7 +1994,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "156 GB vrij"
+   "tekst": "180 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2009,7 +2009,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-19 14:33)"
+   "tekst": "draait nu (2026-12-19 15:03)"
   },
   {
    "naam": "Git",
@@ -2029,7 +2029,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 14:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 14:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2046,8 +2046,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-19 14:33",
-   "volgende": "2026-12-19 15:03"
+   "laatst": "2026-12-19 15:03",
+   "volgende": "2026-12-19 15:33"
   },
   "hype": {
    "aan": true,
@@ -2061,8 +2061,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-19 14:18",
-   "volgende": "2026-12-19 14:48"
+   "laatst": "2026-12-19 14:48",
+   "volgende": "2026-12-19 15:18"
   },
   "titels": {
    "aan": true,
@@ -2404,8 +2404,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 30,
-  "geheugen_mb": 7651,
+  "bezig_procent": 25,
+  "geheugen_mb": 447,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2584,8 +2584,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-19 14:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 14:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-19 15:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 14:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4623,12 +4623,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-19 14:37",
+  "bijgewerkt": "2026-12-19 15:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 8110131,
-    "week": 106247648,
+    "5uur": 8525896,
+    "week": 106541433,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
@@ -4636,12 +4636,12 @@
      "Sun 13-12": 25122700,
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
-     "Sat 12-12": 10630999,
-     "Sat 19-12": 8110131
+     "Sat 12-12": 10509019,
+     "Sat 19-12": 8525896
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 22591,
+    "stap_kost": 22555,
     "naam": "hoofd",
     "week_reset": ""
    },
@@ -4661,7 +4661,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 19220,
+    "stap_kost": 17982,
     "naam": "oud",
     "week_reset": ""
    }
