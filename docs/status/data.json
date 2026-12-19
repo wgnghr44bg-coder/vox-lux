@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-19 23:03",
+ "bijgewerkt": "2026-12-20 00:33",
  "kanalen": {
   "weken": [
    {
@@ -91,7 +91,7 @@
         "datum": "2026-12-20",
         "tijd": "21:00",
         "titel": "Life in the Trenches During the 1914 Christmas Truce",
-        "stand": "gepland",
+        "stand": "online",
         "youtube": "CGyoZM4T6fc"
        }
       ]
@@ -1781,19 +1781,11 @@
   ],
   "publicaties": [
    {
-    "datum": "2026-12-19",
-    "dag": "za",
-    "titel": "—",
-    "map": "",
-    "stand": "geen video (te weinig tijd om er nog een te maken)",
-    "kleur": "zacht"
-   },
-   {
     "datum": "2026-12-20",
     "dag": "zo",
     "titel": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
     "map": "kerst-loopgraven-1914",
-    "stand": "staat klaar op YouTube",
+    "stand": "online",
     "kleur": "goed"
    },
    {
@@ -1858,6 +1850,14 @@
     "titel": "—",
     "map": "",
     "stand": "vrije plek: de routine kiest een onderwerp",
+    "kleur": "zacht"
+   },
+   {
+    "datum": "2027-01-10",
+    "dag": "zo",
+    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "map": "dansplaag-1518",
+    "stand": "script klaar, video volgt",
     "kleur": "zacht"
    }
   ],
@@ -2033,7 +2033,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "165 GB vrij"
+   "tekst": "175 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2048,7 +2048,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-19 23:03)"
+   "tekst": "draait nu (2026-12-20 00:33)"
   },
   {
    "naam": "Git",
@@ -2068,7 +2068,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 22:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 00:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2085,8 +2085,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-19 23:03",
-   "volgende": "2026-12-19 23:33"
+   "laatst": "2026-12-20 00:33",
+   "volgende": "2026-12-20 01:03"
   },
   "hype": {
    "aan": false,
@@ -2096,17 +2096,17 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-19 18:10",
-   "volgende": "2026-12-19 23:10"
+   "volgende": "2026-12-20 01:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-19 22:48",
-   "volgende": "2026-12-19 23:18"
+   "laatst": "2026-12-20 00:18",
+   "volgende": "2026-12-20 00:48"
   },
   "titels": {
    "aan": false,
    "laatst": "2026-12-19 17:25",
-   "volgende": "2026-12-19 23:25"
+   "volgende": "2026-12-20 01:25"
   }
  },
  "kanaal": {
@@ -2115,13 +2115,13 @@
   "views_totaal": 5393,
   "video_aantal": 23,
   "week": {
-   "views": 299,
-   "uren": 52,
+   "views": 268,
+   "uren": 45,
    "abonnees": 0
   },
   "vorige_week": {
-   "views": 466,
-   "uren": 68,
+   "views": 530,
+   "uren": 81,
    "abonnees": 1
   },
   "recent": [
@@ -2149,7 +2149,7 @@
     "duur": "1:53:06",
     "privacy": "public",
     "publiceer": "2026-12-17T20:00:06Z",
-    "views": 60,
+    "views": 61,
     "verwerkt": "processed"
    },
    {
@@ -2217,11 +2217,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-21",
-    "views": 81,
-    "abonnees": 0
-   },
    {
     "dag": "2026-11-22",
     "views": 106,
@@ -2354,13 +2349,13 @@
    }
   ],
   "maand": {
-   "views": 2157,
-   "uren": 408,
+   "views": 2076,
+   "uren": 385,
    "abonnees": 8
   },
   "vorige_maand": {
-   "views": 2585,
-   "uren": 540,
+   "views": 2595,
+   "uren": 536,
    "abonnees": 12
   },
   "jaar": {
@@ -2373,8 +2368,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1103,
-    "uren": 199
+    "views": 1046,
+    "uren": 193
    },
    {
     "id": "9MScU0VBy30",
@@ -2398,10 +2393,10 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 13.8,
+   "tempo_uren_per_dag": 13.1,
    "tempo_abonnees_per_dag": 0.29,
-   "datum_uren": "2027-07-16",
-   "datum_abonnees": "2036-04-13"
+   "datum_uren": "2027-07-27",
+   "datum_abonnees": "2036-04-14"
   }
  },
  "kpi": {
@@ -2436,20 +2431,13 @@
   "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [
-   "video samenvoegen (ffmpeg)"
-  ],
+  "taken": [],
   "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "video samenvoegen (ffmpeg)",
-   "stap": -1
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 1007,
+  "bezig_procent": 26,
+  "geheugen_mb": 1006,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2492,16 +2480,10 @@
  "gpu_slot": false,
  "week": [
   {
-   "datum": "2026-12-19",
-   "plek": true,
-   "video": "",
-   "soort": "vrij"
-  },
-  {
    "datum": "2026-12-20",
    "plek": false,
    "video": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
-   "soort": "gepland"
+   "soort": "online"
   },
   {
    "datum": "2026-12-21",
@@ -2532,6 +2514,12 @@
    "plek": false,
    "video": "",
    "soort": ""
+  },
+  {
+   "datum": "2026-12-26",
+   "plek": true,
+   "video": "",
+   "soort": "vrij"
   }
  ],
  "logboek": [
@@ -2640,8 +2628,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-19 23:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 22:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-20 00:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 00:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -3487,7 +3475,7 @@
    "reserve": false,
    "titel": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
    "status": "klaar",
-   "soort": "gepland",
+   "soort": "online",
    "id": "CGyoZM4T6fc",
    "afspeellijst": "oorlog",
    "opening": "scène",
@@ -4697,25 +4685,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-19 23:04",
+  "bijgewerkt": "2026-12-20 00:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6198601,
-    "week": 120745494,
+    "5uur": 5128663,
+    "week": 121857584,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
-     "Sun 13-12": 25122700,
+     "Sun 13-12": 24797809,
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
-     "Sat 19-12": 32261864,
-     "Sat 12-12": 977112
+     "Sat 19-12": 34042830,
+     "Sun 20-12": 633128
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28754,
+    "stap_kost": 29042,
     "naam": "hoofd",
     "week_reset": ""
    },
@@ -4730,8 +4718,7 @@
      "Wed 16-12": 20912240,
      "Sun 13-12": 454246,
      "Tue 15-12": 18722165,
-     "Sat 19-12": 0,
-     "Sat 12-12": 0
+     "Sat 19-12": 0
     },
     "script_kost": 0,
     "metingen": 0,
