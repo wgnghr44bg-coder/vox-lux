@@ -1,105 +1,9 @@
 {
- "bijgewerkt": "2026-12-20 23:33",
+ "bijgewerkt": "2026-12-21 00:03",
  "kanalen": {
   "weken": [
    {
     "label": "Deze week",
-    "van": "2026-12-14",
-    "tot": "2026-12-20",
-    "week": 51,
-    "dagen": [
-     {
-      "datum": "2026-12-14",
-      "items": [
-       {
-        "kanaal": "Market Doodle",
-        "datum": "2026-12-14",
-        "tijd": "16:30",
-        "titel": "What If You Could Understand Every Language? 🗣️",
-        "stand": "online",
-        "youtube": "PuMd9XijcEs"
-       }
-      ]
-     },
-     {
-      "datum": "2026-12-15",
-      "items": []
-     },
-     {
-      "datum": "2026-12-16",
-      "items": []
-     },
-     {
-      "datum": "2026-12-17",
-      "items": [
-       {
-        "kanaal": "BlackswanVault",
-        "datum": "2026-12-17",
-        "tijd": "09:40",
-        "titel": "Why Stores Love Your Gift Cards",
-        "stand": "online",
-        "youtube": "wg78D4hgbrs"
-       },
-       {
-        "kanaal": "Sleep Archives",
-        "datum": "2026-12-17",
-        "tijd": "21:00",
-        "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC",
-        "stand": "online",
-        "youtube": "2CxxvKuoVEc"
-       }
-      ]
-     },
-     {
-      "datum": "2026-12-18",
-      "items": []
-     },
-     {
-      "datum": "2026-12-19",
-      "items": [
-       {
-        "kanaal": "BlackswanVault",
-        "datum": "2026-12-19",
-        "tijd": "16:29",
-        "titel": "I Bought $80 Sneakers With Pay Later. It Cost Me $203",
-        "stand": "online",
-        "youtube": "UZfdHlB58RM"
-       },
-       {
-        "kanaal": "BlackswanVault",
-        "datum": "2026-12-19",
-        "tijd": "16:57",
-        "titel": "The Free App That Cost Me $180",
-        "stand": "online",
-        "youtube": "xjDQNEo7L5o"
-       },
-       {
-        "kanaal": "Market Doodle",
-        "datum": "2026-12-19",
-        "tijd": "17:05",
-        "titel": "What If Real Life Had an Inventory Limit? 🎒",
-        "stand": "online",
-        "youtube": "ECumV5EsLYI"
-       }
-      ]
-     },
-     {
-      "datum": "2026-12-20",
-      "items": [
-       {
-        "kanaal": "Sleep Archives",
-        "datum": "2026-12-20",
-        "tijd": "21:00",
-        "titel": "Life in the Trenches During the 1914 Christmas Truce",
-        "stand": "online",
-        "youtube": "CGyoZM4T6fc"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "label": "Volgende week",
     "van": "2026-12-21",
     "tot": "2026-12-27",
     "week": 52,
@@ -156,6 +60,60 @@
         "titel": "Life in Gettysburg, July 1863",
         "stand": "gepland",
         "youtube": "4i-gOILazVQ"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Volgende week",
+    "van": "2026-12-28",
+    "tot": "2027-01-03",
+    "week": 53,
+    "dagen": [
+     {
+      "datum": "2026-12-28",
+      "items": []
+     },
+     {
+      "datum": "2026-12-29",
+      "items": []
+     },
+     {
+      "datum": "2026-12-30",
+      "items": []
+     },
+     {
+      "datum": "2026-12-31",
+      "items": [
+       {
+        "kanaal": "Sleep Archives",
+        "datum": "2026-12-31",
+        "tijd": "21:00",
+        "titel": "A Winter in a Medieval Village, 1300",
+        "stand": "wordt gemaakt",
+        "youtube": ""
+       }
+      ]
+     },
+     {
+      "datum": "2027-01-01",
+      "items": []
+     },
+     {
+      "datum": "2027-01-02",
+      "items": []
+     },
+     {
+      "datum": "2027-01-03",
+      "items": [
+       {
+        "kanaal": "Sleep Archives",
+        "datum": "2027-01-03",
+        "tijd": "21:00",
+        "titel": "Life Aboard the Mary Celeste, November 1872",
+        "stand": "script klaar",
+        "youtube": ""
        }
       ]
      }
@@ -1647,7 +1605,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Video bouwen · 82%",
+    "detail": "Video bouwen · 90%",
     "soort": "nu"
    }
   ],
@@ -1666,14 +1624,6 @@
    }
   ],
   "publicaties": [
-   {
-    "datum": "2026-12-20",
-    "dag": "zo",
-    "titel": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
-    "map": "kerst-loopgraven-1914",
-    "stand": "online",
-    "kleur": "goed"
-   },
    {
     "datum": "2026-12-22",
     "dag": "di",
@@ -1752,19 +1702,6 @@
  "scripts": {
   "klaar_tot": "2027-01-10",
   "rij": [
-   {
-    "datum": "2026-12-20",
-    "titel": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
-    "map": "kerst-loopgraven-1914",
-    "klaar": true,
-    "stand": "video staat klaar",
-    "controle": "GOED",
-    "flesch": 67,
-    "niveau": 7.2,
-    "leesbaar": "GOED",
-    "toon": "TOON GOED",
-    "afspraken": null
-   },
    {
     "datum": "2026-12-22",
     "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
@@ -1919,7 +1856,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "146 GB vrij"
+   "tekst": "157 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1934,7 +1871,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-20 23:33)"
+   "tekst": "draait nu (2026-12-21 00:03)"
   },
   {
    "naam": "Git",
@@ -1947,11 +1884,6 @@
    "tekst": "nog NIET op YouTube (minder dan 2 dagen tot publicatie)"
   },
   {
-   "naam": "Video 2026-12-20 (kerst-loopgraven-1914)",
-   "ok": true,
-   "tekst": "staat op YouTube ingepland"
-  },
-  {
    "naam": "Stem en muziek (B1 + W3)",
    "ok": true,
    "tekst": "B1 GOED: stem en muziek zijn hetzelfde als het vaste voorbeeld (nacht 2026-12-20)"
@@ -1959,7 +1891,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 23:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 23:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1976,8 +1908,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-20 23:33",
-   "volgende": "2026-12-21 00:03"
+   "laatst": "2026-12-21 00:03",
+   "volgende": "2026-12-21 00:33"
   },
   "hype": {
    "aan": true,
@@ -1991,8 +1923,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-20 23:18",
-   "volgende": "2026-12-20 23:48"
+   "laatst": "2026-12-20 23:48",
+   "volgende": "2026-12-21 00:18"
   },
   "titels": {
    "aan": true,
@@ -2006,13 +1938,13 @@
   "views_totaal": 5402,
   "video_aantal": 24,
   "week": {
-   "views": 297,
-   "uren": 58,
+   "views": 216,
+   "uren": 43,
    "abonnees": 0
   },
   "vorige_week": {
-   "views": 530,
-   "uren": 81,
+   "views": 557,
+   "uren": 77,
    "abonnees": 1
   },
   "recent": [
@@ -2108,11 +2040,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-22",
-    "views": 106,
-    "abonnees": 1
-   },
    {
     "dag": "2026-11-23",
     "views": 101,
@@ -2245,14 +2172,14 @@
    }
   ],
   "maand": {
-   "views": 2105,
-   "uren": 398,
-   "abonnees": 8
+   "views": 1999,
+   "uren": 381,
+   "abonnees": 7
   },
   "vorige_maand": {
-   "views": 2595,
-   "uren": 536,
-   "abonnees": 12
+   "views": 2549,
+   "uren": 538,
+   "abonnees": 14
   },
   "jaar": {
    "views": 6072,
@@ -2264,8 +2191,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 1046,
-    "uren": 193
+    "views": 981,
+    "uren": 186
    },
    {
     "id": "9MScU0VBy30",
@@ -2289,10 +2216,10 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 13.6,
-   "tempo_abonnees_per_dag": 0.29,
-   "datum_uren": "2027-07-19",
-   "datum_abonnees": "2036-04-14"
+   "tempo_uren_per_dag": 12.5,
+   "tempo_abonnees_per_dag": 0.25,
+   "datum_uren": "2027-08-07",
+   "datum_abonnees": "2037-08-14"
   }
  },
  "kpi": {
@@ -2304,8 +2231,8 @@
   },
   "fouten": 2,
   "zelfcontrole": {
-   "goed": 11,
-   "totaal": 13
+   "goed": 10,
+   "totaal": 12
   }
  },
  "stappen": [
@@ -2325,17 +2252,16 @@
   "thumb": "thumbs/bethlehem.jpg",
   "stap": 4,
   "stapnaam": "Video bouwen",
-  "voortgang": 82,
+  "voortgang": 90,
   "detail": "beweging",
   "taken": [
    "video bouwen",
    "beweging en hoofdstuktitels",
-   "video samenvoegen (ffmpeg)",
-   "stem inspreken (OmniVoice)"
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": {
-   "klaar": "2026-12-21 01:36",
-   "youtube": "2026-12-21 01:56"
+   "klaar": "2026-12-21 01:44",
+   "youtube": "2026-12-21 02:04"
   }
  },
  "nu_bezig": [
@@ -2350,15 +2276,11 @@
   {
    "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
-  },
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 99,
-  "geheugen_mb": 7735,
+  "bezig_procent": 26,
+  "geheugen_mb": 1206,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2401,12 +2323,6 @@
  "gpu_slot": true,
  "week": [
   {
-   "datum": "2026-12-20",
-   "plek": false,
-   "video": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
-   "soort": "online"
-  },
-  {
    "datum": "2026-12-21",
    "plek": false,
    "video": "",
@@ -2441,6 +2357,12 @@
    "plek": true,
    "video": "",
    "soort": "vrij"
+  },
+  {
+   "datum": "2026-12-27",
+   "plek": false,
+   "video": "Life in Gettysburg, July 1863 | History for Sleep",
+   "soort": "gepland"
   }
  ],
  "logboek": [
@@ -2531,13 +2453,13 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-20 23:33",
+   "tijd": "2026-12-21 00:03",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-20 23:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 23:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-21 00:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 23:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -3356,16 +3278,7 @@
    "soort": "online",
    "id": "CGyoZM4T6fc",
    "afspeellijst": "oorlog",
-   "opening": "scène",
-   "stappen": [
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "gereed": 100,
-   "thumb": "thumbs/kerst-loopgraven-1914.jpg"
+   "opening": "scène"
   },
   {
    "map": "klooster-1150",
@@ -4563,32 +4476,31 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-20 23:35",
+  "bijgewerkt": "2026-12-21 00:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 13882478,
-    "week": 135641520,
+    "5uur": 12869364,
+    "week": 135616162,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
-     "Sun 20-12": 39073224,
+     "Sun 20-12": 39189514,
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
-     "Sat 19-12": 34042830,
-     "Sun 13-12": 141648
+     "Sat 19-12": 34042830
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 30366,
+    "stap_kost": 30307,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 3251287,
-    "week": 92623641,
+    "5uur": 3435374,
+    "week": 92701615,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Mon 14-12": 5759904,
@@ -4596,12 +4508,12 @@
      "Wed 16-12": 20912240,
      "Tue 15-12": 18722165,
      "Sat 19-12": 0,
-     "Sun 13-12": 106112,
-     "Sun 20-12": 3251287
+     "Sun 20-12": 3404975,
+     "Mon 21-12": 30399
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29557,
+    "stap_kost": 29615,
     "naam": "oud",
     "week_reset": ""
    }
