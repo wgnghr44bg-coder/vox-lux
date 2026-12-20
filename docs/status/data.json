@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20 10:33",
+ "bijgewerkt": "2026-12-20 11:03",
  "kanalen": {
   "weken": [
    {
@@ -2033,7 +2033,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "169 GB vrij"
+   "tekst": "167 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2048,7 +2048,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-20 10:33)"
+   "tekst": "draait nu (2026-12-20 11:03)"
   },
   {
    "naam": "Git",
@@ -2068,7 +2068,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 10:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 10:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2085,8 +2085,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-20 10:33",
-   "volgende": "2026-12-20 11:03"
+   "laatst": "2026-12-20 11:03",
+   "volgende": "2026-12-20 11:33"
   },
   "hype": {
    "aan": false,
@@ -2100,8 +2100,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-20 10:18",
-   "volgende": "2026-12-20 10:48"
+   "laatst": "2026-12-20 10:48",
+   "volgende": "2026-12-20 11:18"
   },
   "titels": {
    "aan": false,
@@ -2110,297 +2110,10 @@
   }
  },
  "kanaal": {
-  "naam": "Sleep Archives",
-  "abonnees": 28,
-  "views_totaal": 5397,
-  "video_aantal": 23,
-  "week": {
-   "views": 268,
-   "uren": 45,
-   "abonnees": 0
-  },
-  "vorige_week": {
-   "views": 530,
-   "uren": 81,
-   "abonnees": 1
-  },
-  "recent": [
-   {
-    "id": "4i-gOILazVQ",
-    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
-    "duur": "2:17:38",
-    "privacy": "private",
-    "publiceer": "2026-12-27T20:00:00Z",
-    "views": 0,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "CGyoZM4T6fc",
-    "titel": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
-    "duur": "2:06:04",
-    "privacy": "private",
-    "publiceer": "2026-12-20T20:00:00Z",
-    "views": 0,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "2CxxvKuoVEc",
-    "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
-    "duur": "1:53:06",
-    "privacy": "public",
-    "publiceer": "2026-12-17T20:00:06Z",
-    "views": 62,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "jv5G8BiIx4s",
-    "titel": "A Quiet Christmas Eve in Victorian London, 1843 | History for Sleep",
-    "duur": "2:00:46",
-    "privacy": "public",
-    "publiceer": "2026-12-13T20:00:11Z",
-    "views": 144,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "9MScU0VBy30",
-    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "duur": "2:02:43",
-    "privacy": "public",
-    "publiceer": "2026-12-10T20:00:20Z",
-    "views": 238,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "7v6ibNyBaRw",
-    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
-    "duur": "2:07:05",
-    "privacy": "public",
-    "publiceer": "2026-12-06T20:00:16Z",
-    "views": 186,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "z1E4tQDqMG0",
-    "titel": "A Winter Night in the Ice Age, 20,000 BC | History for Sleep",
-    "duur": "1:57:49",
-    "privacy": "public",
-    "publiceer": "2026-11-28T20:00:31Z",
-    "views": 136,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "KU6eoe5vy-U",
-    "titel": "The First Thanksgiving, Plymouth 1621 | History for Sleep",
-    "duur": "2:06:10",
-    "privacy": "public",
-    "publiceer": "2026-11-21T20:00:12Z",
-    "views": 135,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "YZ4sZ_EivLc",
-    "titel": "A Year in the Great Depression, 1933 | History for Sleep",
-    "duur": "2:10:23",
-    "privacy": "public",
-    "publiceer": "2026-11-17T20:00:19Z",
-    "views": 95,
-    "verwerkt": "processed"
-   },
-   {
-    "id": "Y46Rpy4703k",
-    "titel": "Life in Egypt When Tutankhamun Was King, 1330 BC | History for Sleep",
-    "duur": "2:04:50",
-    "privacy": "public",
-    "publiceer": "2026-11-14T20:00:16Z",
-    "views": 24,
-    "verwerkt": "processed"
-   }
-  ],
-  "dagen": [
-   {
-    "dag": "2026-11-22",
-    "views": 106,
-    "abonnees": 1
-   },
-   {
-    "dag": "2026-11-23",
-    "views": 101,
-    "abonnees": 2
-   },
-   {
-    "dag": "2026-11-24",
-    "views": 147,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-25",
-    "views": 125,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-26",
-    "views": 147,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-27",
-    "views": 114,
-    "abonnees": 2
-   },
-   {
-    "dag": "2026-11-28",
-    "views": 128,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-11-29",
-    "views": 162,
-    "abonnees": 1
-   },
-   {
-    "dag": "2026-11-30",
-    "views": 83,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-01",
-    "views": 91,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-02",
-    "views": 52,
-    "abonnees": 1
-   },
-   {
-    "dag": "2026-12-03",
-    "views": 31,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-04",
-    "views": 55,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-05",
-    "views": 17,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-06",
-    "views": 48,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-07",
-    "views": 100,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-08",
-    "views": 67,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-09",
-    "views": 26,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-10",
-    "views": 45,
-    "abonnees": 1
-   },
-   {
-    "dag": "2026-12-11",
-    "views": 132,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-12",
-    "views": 31,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-13",
-    "views": 81,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-14",
-    "views": 75,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-15",
-    "views": 24,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-16",
-    "views": 45,
-    "abonnees": 0
-   },
-   {
-    "dag": "2026-12-17",
-    "views": 43,
-    "abonnees": 0
-   }
-  ],
-  "maand": {
-   "views": 2076,
-   "uren": 385,
-   "abonnees": 8
-  },
-  "vorige_maand": {
-   "views": 2595,
-   "uren": 536,
-   "abonnees": 12
-  },
-  "jaar": {
-   "views": 6043,
-   "uren": 1128,
-   "abonnees": 28
-  },
-  "top": [
-   {
-    "id": "_duWLxwIEss",
-    "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
-    "duur": "2:03:36",
-    "views": 1046,
-    "uren": 193
-   },
-   {
-    "id": "9MScU0VBy30",
-    "titel": "Captain Scott's Expedition to the South Pole, 1911 | History for Sleep",
-    "duur": "2:02:43",
-    "views": 238,
-    "uren": 48
-   },
-   {
-    "id": "7v6ibNyBaRw",
-    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
-    "duur": "2:07:05",
-    "views": 186,
-    "uren": 14
-   }
-  ],
-  "partner": {
-   "uren": 1128,
-   "uren_doel": 4000,
-   "abonnees": 28,
-   "abonnees_doel": 1000,
-   "eerste_uren": "2026-09-18",
-   "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 13.1,
-   "tempo_abonnees_per_dag": 0.29,
-   "datum_uren": "2027-07-27",
-   "datum_abonnees": "2036-04-14"
-  }
+  "fout": "HTTPSConnectionPool(host='youtubeanalytics.googleapis.com', port=443): Read timed out. (read timeout=30)"
  },
  "kpi": {
-  "geplande": 2,
+  "geplande": 0,
   "runs": {
    "goed": 2,
    "totaal": 19,
@@ -2443,7 +2156,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 26,
+  "bezig_procent": 29,
   "geheugen_mb": 1032,
   "totaal_mb": 8192
  },
@@ -2481,7 +2194,7 @@
   {
    "naam": "YouTube",
    "wat": "API",
-   "ok": true
+   "ok": false
   }
  ],
  "gpu_slot": false,
@@ -2635,8 +2348,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-20 10:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 10:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-20 11:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 10:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4692,25 +4405,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-20 10:34",
+  "bijgewerkt": "2026-12-20 11:07",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2955918,
-    "week": 122129040,
+    "5uur": 4964132,
+    "week": 124021621,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
-     "Sun 13-12": 19954269,
+     "Sun 13-12": 19838636,
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830,
-     "Sun 20-12": 5748123
+     "Sun 20-12": 7756337
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29023,
+    "stap_kost": 29243,
     "naam": "hoofd",
     "week_reset": ""
    },
