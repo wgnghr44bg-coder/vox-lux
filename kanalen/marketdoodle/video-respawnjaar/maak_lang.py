@@ -499,6 +499,10 @@ def frame(t):
     # voorwerpen van deze regel, vanaf het woord tot het eind van de regel (+0.5 s)
     for sp_, plek, t_, w_ in REGEL_DING.get(ri, []):
         if not (t_ <= t <= Z[ri][1] + 0.5) or (isinstance(plek, tuple) and plek[0] == "decor"): continue
+        if sp_ == "sleutel" and "lose the key" in Z[ri][2] and t >= kw(ri, "next"):   # 20 dec beeldcontrole: "You lose the key the next day" -> sleutel weg (poef)
+            tv = kw(ri, "next")
+            if t - tv < 0.5: wolk(img, 1450, 330, (t - tv) / 0.5, 70)
+            continue
         g = (t - t_) / 0.5
         if isinstance(plek, str):
             n_ = plek.split(":")[1]
