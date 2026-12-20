@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20 02:03",
+ "bijgewerkt": "2026-12-20 02:33",
  "kanalen": {
   "weken": [
    {
@@ -2048,7 +2048,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-20 02:03)"
+   "tekst": "draait nu (2026-12-20 02:33)"
   },
   {
    "naam": "Git",
@@ -2068,7 +2068,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 01:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 02:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2085,8 +2085,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-20 02:03",
-   "volgende": "2026-12-20 02:33"
+   "laatst": "2026-12-20 02:33",
+   "volgende": "2026-12-20 03:03"
   },
   "hype": {
    "aan": false,
@@ -2096,12 +2096,12 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-19 18:10",
-   "volgende": "2026-12-20 02:10"
+   "volgende": "2026-12-20 03:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-20 01:48",
-   "volgende": "2026-12-20 02:18"
+   "laatst": "2026-12-20 02:18",
+   "volgende": "2026-12-20 02:48"
   },
   "titels": {
    "aan": false,
@@ -2437,7 +2437,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 26,
-  "geheugen_mb": 897,
+  "geheugen_mb": 978,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2628,8 +2628,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-20 02:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 01:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-20 02:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 02:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4685,12 +4685,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-20 02:04",
+  "bijgewerkt": "2026-12-20 02:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 5407840,
-    "week": 121085247,
+    "5uur": 4253696,
+    "week": 121343288,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
@@ -4699,11 +4699,11 @@
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830,
-     "Sun 20-12": 1331788
+     "Sun 20-12": 1589829
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29091,
+    "stap_kost": 28993,
     "naam": "hoofd",
     "week_reset": ""
    },
