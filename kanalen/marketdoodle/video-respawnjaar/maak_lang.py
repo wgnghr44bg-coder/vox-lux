@@ -208,7 +208,7 @@ TEKST = [(r"\bDEATHS: ", None), (r"\bone million views\b", "1,000,000 VIEWS"), (
          (r"\bFive dollars\b", "$5"), (r"\btwenty three B\b", "SEAT 23B"), (r"\bTokyo\b", "TOKYO"), (r"\bTwenty bucks\b", "$20"), (r"\btwo hundred dollars\b", "$200"),
          (r"\bForty three dollars\b", "$43"), (r"\bone hundred thousand dollars\b", "$100,000"), (r"\bsave point\b", "SAVE POINT"), (r"\bRule number one\b", "RULE #1: NO WHEELS"),
          (r"\bthree hundred kilometers\b", "300 KM"), (r"\bTen million people\b", "10,000,000 WATCHING"), (r"\bSixty million views\b", "60,000,000 VIEWS"),
-         (r"\btwo hundred million kilometers\b", "200,000,000 KM"), (r"\bfall asleep on your desk\b", "ZZZ...")]   # 19 dec: YES OR NO? alleen via de eindvraag (stond er dubbel)
+         (r"\btwo hundred million kilometers\b", "200,000,000 KM"), (r"\bfall asleep on (?:your desk|the back seat)\b", "ZZZ..."), (r"\bsleep like a baby\b", "ZZZ...")]   # 19 dec: YES OR NO? alleen via de eindvraag (stond er dubbel)
 HOOFDSTUK = [("Day one.", "DAY 1"), ("Day two.", "DAY 2"), ("Day three.", "DAY 3"), ("By the end of the week", "WEEK 1"), ("Week two", "WEEK 2"), ("Week three.", "WEEK 3"),
              ("February.", "FEBRUARY"), ("Then the biggest TV show", "FEBRUARY"), ("March.", "MARCH"), ("April.", "APRIL"), ("May.", "MAY"), ("June.", "JUNE"),
              ("So one night in July", "JULY"), ("August.", "AUGUST"), ("So in September", "SEPTEMBER"), ("October.", "OCTOBER"), ("November.", "NOVEMBER"),
@@ -290,7 +290,8 @@ def schreeuwt(t):   # 20 dec: "The man screams. You scream." -> open mond, gesch
 
 def slaapt(t):   # 20 dec: "you fall asleep on your desk" -> ogen dicht (+ ZZZ in beeld via TEKST)
     for i, z in enumerate(Z):
-        if z[2].startswith("Week two, and you test it") and kw(i, "asleep", -0.1) <= t <= z[1] + 0.3: return True
+        if z[2].startswith(("Week two, and you test it", "You fall asleep on the back seat")) and kw(i, "asleep", -0.1) <= t <= (kw(i, "wake", -0.1) or z[1] + 0.3): return True
+        if z[2].startswith("You don't rob it") and kw(i, "lie", -0.1) <= t <= z[1] + 0.3: return True
     return False
 
 def sprong(t):
