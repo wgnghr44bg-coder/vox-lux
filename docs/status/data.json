@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20 19:03",
+ "bijgewerkt": "2026-12-20 20:03",
  "kanalen": {
   "weken": [
    {
@@ -1638,7 +1638,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Video bouwen",
+    "detail": "Video bouwen · 6%",
     "soort": "nu"
    }
   ],
@@ -1910,7 +1910,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "147 GB vrij"
+   "tekst": "155 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1925,7 +1925,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-20 19:03)"
+   "tekst": "draait nu (2026-12-20 20:03)"
   },
   {
    "naam": "Git",
@@ -1950,7 +1950,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 18:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1967,8 +1967,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-20 19:03",
-   "volgende": "2026-12-20 19:33"
+   "laatst": "2026-12-20 20:03",
+   "volgende": "2026-12-20 20:33"
   },
   "hype": {
    "aan": true,
@@ -1977,18 +1977,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-20 18:10",
-   "volgende": "2026-12-20 19:10"
+   "laatst": "2026-12-20 19:10",
+   "volgende": "2026-12-20 20:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-20 18:48",
-   "volgende": "2026-12-20 19:18"
+   "laatst": "2026-12-20 19:48",
+   "volgende": "2026-12-20 20:18"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-20 17:25",
-   "volgende": "2026-12-20 19:25"
+   "laatst": "2026-12-20 19:25",
+   "volgende": "2026-12-20 21:25"
   }
  },
  "kanaal": {
@@ -2282,7 +2282,7 @@
   }
  },
  "kpi": {
-  "geplande": 2,
+  "geplande": 1,
   "runs": {
    "goed": 2,
    "totaal": 13,
@@ -2311,17 +2311,17 @@
   "thumb": "thumbs/bethlehem.jpg",
   "stap": 4,
   "stapnaam": "Video bouwen",
-  "voortgang": null,
-  "detail": "bezig",
+  "voortgang": 6,
+  "detail": "beweging",
   "taken": [
    "video bouwen",
-   "beelden en geluid samenvoegen",
+   "stem inspreken (OmniVoice)",
    "video samenvoegen (ffmpeg)",
-   "stem inspreken (OmniVoice)"
+   "beweging en hoofdstuktitels"
   ],
   "eind": {
-   "klaar": "2026-12-21 01:49",
-   "youtube": "2026-12-21 02:09"
+   "klaar": "2026-12-21 02:56",
+   "youtube": "2026-12-21 03:16"
   }
  },
  "nu_bezig": [
@@ -2330,21 +2330,21 @@
    "stap": 4
   },
   {
-   "naam": "beelden en geluid samenvoegen",
-   "stap": 4
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
   },
   {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
+   "naam": "beweging en hoofdstuktitels",
+   "stap": 4
   }
  ],
  "videokaart": {
-  "bezig_procent": 21,
-  "geheugen_mb": 4308,
+  "bezig_procent": 24,
+  "geheugen_mb": 1438,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2517,13 +2517,13 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-20 19:03",
+   "tijd": "2026-12-20 20:03",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-20 19:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 18:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-20 20:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4389,20 +4389,8 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-06 13:31",
+  "bijgewerkt": "2026-12-20 19:39",
   "titels": [
-   {
-    "map": "ijstijd-20000-vc",
-    "datum": "2026-11-28",
-    "titel": "How People Survived the Ice Age | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "op YouTube staat 'A Winter Night in the Ice Age, 20,000 BC | History for Sleep'",
-    "concurrent": [],
-    "bekeken": ""
-   },
    {
     "map": "pearl-harbor-1941",
     "datum": "2026-12-06",
@@ -4436,52 +4424,36 @@
     "voorstel": "",
     "waarom": "",
     "youtube": "",
-    "concurrent": [
-     {
-      "titel": "Weird Things Rich Victorian Women Did Every Day | History for Sleep",
-      "kanaal": "Sleepy Lost World",
-      "per_dag": 3203
-     },
-     {
-      "titel": "The Room Rented for One Year | A Cozy Victorian Sleep Story",
-      "kanaal": "Sleepy Victorian",
-      "per_dag": 1599
-     },
-     {
-      "titel": "The Stranger Who Stayed in a Yorkshire Village | Cozy Victorian Sleep Story",
-      "kanaal": "The Quiet Inn",
-      "per_dag": 1520
-     }
-    ],
-    "bekeken": "2026-12-03"
+    "concurrent": [],
+    "bekeken": ""
    },
    {
     "map": "troje",
     "datum": "2026-12-17",
-    "titel": "Life in Troy Before the Fall, 1200 BC | History for Sleep",
+    "titel": "Life in Ancient Troy Before the Trojan War, 1200 BC | History for Sleep",
     "fouten": [],
     "let_op": [],
     "voorstel": "",
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "kerst-loopgraven-1914",
     "datum": "2026-12-20",
-    "titel": "A Silent Night in the Trenches, Christmas 1914 | History for Sleep",
+    "titel": "Life in the Trenches During the 1914 Christmas Truce | History for Sleep",
     "fouten": [],
     "let_op": [],
     "voorstel": "",
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "bethlehem",
-    "datum": "2026-12-24",
+    "datum": "2026-12-22",
     "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "fouten": [],
     "let_op": [],
@@ -4489,19 +4461,19 @@
     "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-20"
    },
    {
-    "map": "dansplaag-1518",
+    "map": "gettysburg-1863",
     "datum": "2026-12-27",
-    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "titel": "Life in Gettysburg, July 1863 | History for Sleep",
     "fouten": [],
     "let_op": [],
-    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
-    "waarom": "bevat bekende naam, plaats en jaar; belooft inhoud direct",
+    "voorstel": "",
+    "waarom": "",
     "youtube": "",
     "concurrent": [],
-    "bekeken": "2026-12-03"
+    "bekeken": ""
    },
    {
     "map": "boeren-winter-1300",
@@ -4529,7 +4501,7 @@
       "per_dag": 1520
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-20"
    },
    {
     "map": "mary-celeste-1872",
@@ -4547,7 +4519,7 @@
       "per_dag": 1180
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-20"
    },
    {
     "map": "rome-44-vc",
@@ -4565,31 +4537,43 @@
       "per_dag": 1115
      }
     ],
-    "bekeken": "2026-12-03"
+    "bekeken": "2026-12-20"
+   },
+   {
+    "map": "dansplaag-1518",
+    "datum": "2027-01-10",
+    "titel": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "fouten": [],
+    "let_op": [],
+    "voorstel": "The Dancing Plague of Strasbourg, 1518 | History for Sleep",
+    "waarom": "bevat beroemde naam, plaats en jaar, belooft inhoud direct",
+    "youtube": "",
+    "concurrent": [],
+    "bekeken": "2026-12-20"
    }
   ],
-  "model": "niet nodig"
+  "model": "gebruikt"
  },
  "claude": {
-  "bijgewerkt": "2026-12-20 19:07",
+  "bijgewerkt": "2026-12-20 20:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 15514042,
-    "week": 129667469,
+    "5uur": 17671109,
+    "week": 133231448,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
      "Wed 16-12": 6197929,
-     "Sun 20-12": 26410415,
-     "Sun 13-12": 6830406,
+     "Sun 20-12": 30237613,
+     "Sun 13-12": 6567188,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 30795,
+    "stap_kost": 31729,
     "naam": "hoofd",
     "week_reset": ""
    },
