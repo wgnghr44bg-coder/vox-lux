@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20 06:03",
+ "bijgewerkt": "2026-12-20 06:33",
  "kanalen": {
   "weken": [
    {
@@ -2048,7 +2048,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-20 06:03)"
+   "tekst": "draait nu (2026-12-20 06:33)"
   },
   {
    "naam": "Git",
@@ -2068,7 +2068,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 05:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 06:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2085,8 +2085,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-20 06:03",
-   "volgende": "2026-12-20 06:33"
+   "laatst": "2026-12-20 06:33",
+   "volgende": "2026-12-20 07:03"
   },
   "hype": {
    "aan": false,
@@ -2096,12 +2096,12 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-19 18:10",
-   "volgende": "2026-12-20 06:10"
+   "volgende": "2026-12-20 07:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-20 05:48",
-   "volgende": "2026-12-20 06:18"
+   "laatst": "2026-12-20 06:18",
+   "volgende": "2026-12-20 06:48"
   },
   "titels": {
    "aan": false,
@@ -2628,8 +2628,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-20 06:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 05:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-20 06:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 06:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4685,7 +4685,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-20 06:04",
+  "bijgewerkt": "2026-12-20 06:34",
   "accounts": [
    {
     "account": "hoofd",
