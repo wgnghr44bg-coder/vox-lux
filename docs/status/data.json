@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20 07:33",
+ "bijgewerkt": "2026-12-20 08:03",
  "kanalen": {
   "weken": [
    {
@@ -2048,7 +2048,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-20 07:33)"
+   "tekst": "draait nu (2026-12-20 08:03)"
   },
   {
    "naam": "Git",
@@ -2068,7 +2068,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 07:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 07:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2085,8 +2085,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-20 07:33",
-   "volgende": "2026-12-20 08:03"
+   "laatst": "2026-12-20 08:03",
+   "volgende": "2026-12-20 08:33"
   },
   "hype": {
    "aan": false,
@@ -2100,8 +2100,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-20 07:18",
-   "volgende": "2026-12-20 07:48"
+   "laatst": "2026-12-20 07:48",
+   "volgende": "2026-12-20 08:18"
   },
   "titels": {
    "aan": false,
@@ -2628,8 +2628,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-20 07:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 07:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-20 08:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 07:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4685,17 +4685,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-20 07:34",
+  "bijgewerkt": "2026-12-20 08:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1202376,
-    "week": 122379802,
+    "5uur": 614880,
+    "week": 121295014,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
-     "Sun 13-12": 23160949,
+     "Sun 13-12": 22076161,
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830,
@@ -4703,7 +4703,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28800,
+    "stap_kost": 28845,
     "naam": "hoofd",
     "week_reset": ""
    },
