@@ -150,11 +150,11 @@ def in_regel(sc, naam, i):
     return (not lst) or any(Z[i][2].startswith(p) for p in lst)
 
 # ---------- dood en terugkomst ----------
-# 20 dec: tv-studio: je gaat dood op "drop" (lamp valt op je), niet pas 2 s later op "fall"
+# 20 dec: tv-studio: lamp hangt bij "drop", valt op "fall" op je (zelfde moment als je dood)
 DOODWOORD = {"You are standing on Mars": "ran", "Day one. January first.": "slip", "You fly over three buses": "fourth", "It is not safe.": "crashes",
              "Ten minutes later, in the hallway": "hits", "Then the stairs fall away": "fall", "You escape at a gas station": "fall",
              "Two days later, you're home again": "trip", "After dinner, a giant icicle": "falls", "Then your oxygen is gone": "gone",
-             "Then, during the show": "drop", "You are at the beach": "knocks"}
+             "Ten million people watch": "fall", "You are at the beach": "knocks"}
 DOOD, POEF = [], []
 for i, z in enumerate(Z):
     for s_, w_ in DOODWOORD.items():
@@ -189,7 +189,7 @@ DING = [
  (r"\bflower pot\b", "bloempot", ("val", 700, 300)), (r"\bparachutes?\b", "parachute", ("lucht", 1000, 420)), (r"\bjetpack\b", "jetpack", ("lucht", 1400, 440)),
  (r"\bcars? without brakes\b", "auto", ("vloer", 360)), (r"\bcat\b", "kat", ("vloer", 1350)), (r"\bmedals\b", "medaille", ("lucht", 1000, 330)),
  (r"\bcakes?\b", "taart", ("lucht", 1650, 330)), (r"\bkey to the city\b|\bthe key\b", "sleutel", ("lucht", 1450, 330)), (r"\bdeath box\b|\blittle box\b", "doos", ("vloer", 1150)),
- (r"\btickets\b", "kaartjes", "hand:you"), (r"\bstage light\b", "podiumlamp", ("hangval", 760, 330, "drop")), (r"\bthe light\b", "podiumlamp", ("vloer", 760)), (r"\bblack car\b", "auto-zwart", ("vloer", 1690)), (r"(?<!black )\bcar\b", "auto", ("rij", 300, 1700, 430)),
+ (r"\btickets\b", "kaartjes", "hand:you"), (r"\bstage light\b", "podiumlamp", ("lucht", 760, 220)), (r"\bthe light\b", "podiumlamp", ("hangval", 760, 220, "fall")), (r"\bblack car\b", "auto-zwart", ("vloer", 1690)), (r"(?<!black )\bcar\b", "auto", ("rij", 300, 1700, 430)),
  (r"\bicicle\b", "ijspegel", ("val", 760, 200)), (r"\btray\b", "dienblad", ("val", 1330, 640)), (r"\bbear\b", "beer", ("vloer", 1500)),
  (r"\bmarshmallows\b", "marshmallow", ("vloer", 1150)), (r"\bflag\b", "vlag", ("vloer", 1150)), (r"\brocks\b(?! you collected)", "steen", ("vloer", 1350)), (r"\bpick them up\b", "steen", ("vloer", 1660)),
  (r"\brobot\b", "robot", ("vloer", 1400)), (r"\bmilk\b", "melk", "lhand:mom"), (r"\bclipboard\b", "medicijn", "hand:lane"), (r"\bturkey\b", "kalkoen", "lhand:mom"),
@@ -228,7 +228,7 @@ for i, z in enumerate(Z):
         eerste = m.group(0).split()[0]
         if z[2].startswith("You look at the banana peel") and sp_ == "banaan": plek = ("vloer", 1200)   # 19 dec: bij papa's voeten, hij raapt hem op
         if sp_ == "banaan" and z[3] == "slaapkamer": continue
-        if sp_ == "podiumlamp" and z[3] == "filmset": continue   # 20 dec: "the light was wrong" = belichting, geen vallende lamp voor je benen
+        if sp_ == "podiumlamp" and z[3] == "filmset": plek = ("vloer", 1600)   # 20 dec: "the light was wrong" = filmlamp naast de set, niet voor je benen
         if sp_ == "raket" and z[2].startswith("It is not safe"): plek = ("vlucht",)   # 20 dec: raket gaat omhoog, draait om, crasht in de garage   # 20 dec beeldcontrole: "Downstairs, the banana peel" -> geen schil in de slaapkamer
         REGEL_DING.setdefault(i, []).append((sp_, plek, kw(i, eerste, -0.15), eerste))
     for pat, s_ in TEKST:
@@ -285,6 +285,10 @@ PYJAMA = dict(broek=(150, 195, 230), shirt=(150, 195, 230), haar=(60, 45, 40), k
 PYJAMA_ZINNEN = [(1, 21), (157, 158), (161, 163)]
 def in_pyjama(t):
     return any(Z[a][0] - 0.6 <= t <= Z[b][1] + 0.8 for a, b in PYJAMA_ZINNEN)
+
+def trap_shot(t):
+    i = nu_i(t)
+    return i is not None and Z[i][2].startswith("Poof. You're back in bed. Not a scratch") and t >= kw(i, "Downstairs", -0.1)
 
 def op_dak(t):
     for i, z in enumerate(Z):
@@ -351,7 +355,7 @@ def teken_figuren(img, figs, t, sp):
         img.paste(laag, (0, 0), laag); hx += ox; hy += oy
         if sp_j: hy += int(dy)   # teller blijft boven je hoofd tijdens de sprong
         koppen[n] = (hx, hy, S, x, y, s); GEB[n] = geb; GEZ[n] = (hx, hy + 60 * S, S)
-        if not rot: WACHT.persoon(n, y, 306 * S)
+        if not rot and not op_dak(t): WACHT.persoon(n, y, 306 * S)   # 20 dec: op het dak geldt de vloer-maat niet
         lijf = (x - 48 * S, y - 197 * S, x + 48 * S, y - 92 * S)
         if not rot and alfa >= 1 and not poef_nu: FW.figuur(n, laag, (hx, hy + 60 * S, 60 * S), lijf, _handen(n, x, y, s, geb), kleur=(_kl_pj if n == "you" else ps.C[n])["shirt"], diepte=y)
     return koppen
@@ -478,6 +482,9 @@ def frame(t):
     if sc == "tvstudio" and any(Z[k][2].startswith("Ten million people") and kw(k, "white", -0.1) <= t <= Z[k][1] + 0.3 for k in range(len(Z))):
         img = Image.new("RGB", img.size, (255, 255, 255))
     figs, sp, ri = figuren(t, B, nu)
+    if trap_shot(t):   # 20 dec: "Downstairs, the banana peel is still on the step" -> kort shot van de keukentrap met de schil
+        img = bg("keuken").copy(); WACHT.begin("l-keuken", t); figs = []; bgn = "keuken"
+        ding(img, "banaan", 560, 835, "vloer")
     for nm_, box in DECORBOX.get(bgn, {}).items():
         if any(x[0] == nm_ for x in REGEL_DING.get(ri, [])): WACHT.plaats(nm_, box, op="beeld"); STAAT.add(nm_)
     # 19 dec: wie iets in de hand heeft, houdt de arm ook echt in de 'vast'-stand (anders zweeft het ding naast de hand)
@@ -527,7 +534,7 @@ def frame(t):
     for td, i in DOOD:
         if 0.45 <= t - td < 0.95 and "you" in dict((p["n"], 1) for p in figs):
             x = dict((p["n"], p["x"]) for p in figs)["you"]; sj = sprong(t); x = sj[0] if sj else x; wolk(img, x + 120, Y0 - 120, (t - td - 0.45) / 0.5, 90)
-    if "you" in koppen and teller(t) is not None and sc not in ("slot",) and not (sprong(t) or (0, 0, False))[2]:   # 20 dec: tijdens de sprong geen teller (viel boven uit beeld)
+    if "you" in koppen and teller(t) is not None and sc not in ("slot",) and not (sprong(t) or (0, 0, False))[2] and not op_dak(t):   # 20 dec: tijdens de sprong geen teller (viel boven uit beeld)
         c = koppen["you"]; teller_teken(img, c[0], c[1], c[2], teller(t))
     voor_camera = img
     CROP[0] = crop_bij(t); x0, y0, x1, y1 = CROP[0]; zm = W / (x1 - x0)
