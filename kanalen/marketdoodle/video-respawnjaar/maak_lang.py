@@ -141,10 +141,11 @@ def in_regel(sc, naam, i):
     return (not lst) or any(Z[i][2].startswith(p) for p in lst)
 
 # ---------- dood en terugkomst ----------
+# 20 dec: tv-studio: je gaat dood op "drop" (lamp valt op je), niet pas 2 s later op "fall"
 DOODWOORD = {"You are standing on Mars": "ran", "Day one. January first.": "slip", "You fly over three buses": "fourth", "It is not safe.": "crashes",
              "Ten minutes later, in the hallway": "hits", "Then the stairs fall away": "fall", "You escape at a gas station": "fall",
              "Two days later, you're home again": "trip", "After dinner, a giant icicle": "falls", "Then your oxygen is gone": "gone",
-             "Ten million people watch": "fall", "You are at the beach": "knocks"}
+             "Then, during the show": "drop", "You are at the beach": "knocks"}
 DOOD, POEF = [], []
 for i, z in enumerate(Z):
     for s_, w_ in DOODWOORD.items():
@@ -175,8 +176,8 @@ DING = [
  (r"\bbanana", "banaan", ("vloer", 980)), (r"\bhis phone\b", "telefoon", "hand:dad"), (r"\bphone is somewhere\b", "telefoon", ("val", 1350, 250)), (r"(?<!his )(?<!no )\bphone\b(?! is somewhere)", "telefoon", "hand:you"), (r"\bcamera\b|\bfilm this\b", "camera", "hand:dad"),
  (r"\bpopcorn\b", "popcorn", "hand:sis"), (r"\bbikes?\b", "fiets", ("vloer", 430)), (r"\brocket", "raket", ("lucht", 1500, 520)),
  (r"\bflower pot\b", "bloempot", ("val", 700, 300)), (r"\bparachutes?\b", "parachute", ("lucht", 1000, 420)), (r"\bjetpack\b", "jetpack", ("lucht", 1400, 440)),
- (r"\bcars? without brakes\b", "auto", ("vloer", 1300)), (r"\bcat\b", "kat", ("vloer", 1350)), (r"\bmedals\b", "medaille", ("lucht", 1500, 380)),
- (r"\bcakes?\b", "taart", ("lucht", 1700, 520)), (r"\bkey to the city\b|\bthe key\b", "sleutel", ("lucht", 1300, 380)), (r"\bdeath box\b|\blittle box\b", "doos", ("vloer", 1150)),
+ (r"\bcars? without brakes\b", "auto", ("vloer", 360)), (r"\bcat\b", "kat", ("vloer", 1350)), (r"\bmedals\b", "medaille", ("lucht", 1000, 330)),
+ (r"\bcakes?\b", "taart", ("lucht", 1650, 330)), (r"\bkey to the city\b|\bthe key\b", "sleutel", ("lucht", 1450, 330)), (r"\bdeath box\b|\blittle box\b", "doos", ("vloer", 1150)),
  (r"\btickets\b", "kaartjes", "hand:you"), (r"\bstage light\b", "podiumlamp", ("hangval", 760, 330, "drop")), (r"\bthe light\b", "podiumlamp", ("vloer", 760)), (r"\bblack car\b", "auto-zwart", ("vloer", 1690)), (r"(?<!black )\bcar\b", "auto", ("rij", 300, 1700, 430)),
  (r"\bicicle\b", "ijspegel", ("val", 760, 200)), (r"\btray\b", "dienblad", ("val", 1330, 640)), (r"\bbear\b", "beer", ("vloer", 1500)),
  (r"\bmarshmallows\b", "marshmallow", ("vloer", 1150)), (r"\bflag\b", "vlag", ("vloer", 1150)), (r"\brocks\b(?! you collected)", "steen", ("vloer", 1350)), (r"\bpick them up\b", "steen", ("vloer", 1660)),
