@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20 21:33",
+ "bijgewerkt": "2026-12-20 22:03",
  "kanalen": {
   "weken": [
    {
@@ -1638,7 +1638,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Video bouwen · 50%",
+    "detail": "Video bouwen · 58%",
     "soort": "nu"
    }
   ],
@@ -1925,7 +1925,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-20 21:33)"
+   "tekst": "draait nu (2026-12-20 22:03)"
   },
   {
    "naam": "Git",
@@ -1950,7 +1950,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 21:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1967,8 +1967,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-20 21:33",
-   "volgende": "2026-12-20 22:03"
+   "laatst": "2026-12-20 22:03",
+   "volgende": "2026-12-20 22:33"
   },
   "hype": {
    "aan": true,
@@ -1982,8 +1982,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-20 21:18",
-   "volgende": "2026-12-20 21:48"
+   "laatst": "2026-12-20 21:48",
+   "volgende": "2026-12-20 22:18"
   },
   "titels": {
    "aan": true,
@@ -2316,7 +2316,7 @@
   "thumb": "thumbs/bethlehem.jpg",
   "stap": 4,
   "stapnaam": "Video bouwen",
-  "voortgang": 50,
+  "voortgang": 58,
   "detail": "beweging",
   "taken": [
    "video bouwen",
@@ -2325,8 +2325,8 @@
    "stem inspreken (OmniVoice)"
   ],
   "eind": {
-   "klaar": "2026-12-21 00:37",
-   "youtube": "2026-12-21 00:57"
+   "klaar": "2026-12-21 00:58",
+   "youtube": "2026-12-21 01:18"
   }
  },
  "nu_bezig": [
@@ -2349,7 +2349,7 @@
  ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 1331,
+  "geheugen_mb": 1587,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2522,13 +2522,13 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-20 21:33",
+   "tijd": "2026-12-20 22:03",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-20 21:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 21:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-20 22:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 21:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4560,25 +4560,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-20 21:35",
+  "bijgewerkt": "2026-12-20 22:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 20450847,
-    "week": 136962531,
+    "5uur": 16848533,
+    "week": 137464416,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
-     "Sun 20-12": 35408464,
+     "Sun 20-12": 37121182,
      "Wed 16-12": 6197929,
-     "Sun 13-12": 5127419,
      "Thu 17-12": 1205768,
-     "Sat 19-12": 34042830
+     "Sat 19-12": 34042830,
+     "Sun 13-12": 3916587
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 31156,
+    "stap_kost": 31053,
     "naam": "hoofd",
     "week_reset": ""
    },
