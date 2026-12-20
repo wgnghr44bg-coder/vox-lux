@@ -16,6 +16,7 @@ De verbruik-wachter van het andere account ziet dat (open) en maakt de taak af. 
   python tools/accounts.py advies <oud|nieuw> <prio 1-6> [loopt]   mag ik nu starten? (exit 0 ja / 3 nee) - mikt op precies 100% bij de reset
   python tools/accounts.py open                        taken die iemand moet afmaken (overgedragen, vastgelopen, blijven liggen)
   python tools/accounts.py overzicht                   beide accounts + claims van vandaag
+  python tools/accounts.py voorrang-taak <taaknaam-begin> <oud|nieuw|uit>   eigen voorrang voor één taak (bv. odd-little-towns)
   python tools/accounts.py voorrang <oud|nieuw|uit>    één account doet ALLE planning; het andere is RESERVE (neemt over bij geen verbruik)
 
 <taak> = de naam zonder '-2', eventueel met een dagdeel erachter (bv. tiktok-cijfers-studio-avond). De datum komt er zelf bij.
@@ -106,6 +107,16 @@ def voorrang():
     return i.get("account") if i and i.get("account") in ACCOUNTS else None
 
 
+def voorrang_voor(taak):
+    """Eigenaar 20 dec 2026: "Jij doet de rest, ik laat Odd Towns door het andere account doen". Per taak (begin van de
+    naam) kan een eigen voorrang gelden; anders de algemene voorrang."""
+    i = lees(VOORRANG) if VOORRANG.exists() else None
+    for begin, acc in ((i or {}).get("per_taak") or {}).items():
+        if taak.startswith(begin) and acc in ACCOUNTS:
+            return acc
+    return voorrang()
+
+
 def vol(acc):
     """Reden als account acc nu geen verbruik meer heeft (week bijna op tot de reset, of 5-uurslimiet bijna op), anders ''."""
     i = lees_stand().get(acc)
@@ -178,7 +189,7 @@ def nieuwe_claim(p, data):
 
 def claim(acc, taak):
     CLAIMS.mkdir(parents=True, exist_ok=True)
-    vr = voorrang()
+    vr = voorrang_voor(taak)
     p = claimpad(taak)
     i = lees(p) if p.exists() else None
     st = toestand(i)
@@ -359,6 +370,8 @@ def overzicht():
         print(f"  {a:5}: 5 uur {i['vijfuur']}%, week {i['week']}%{sch}{r}  (gemeten {i['tijd'][:16].replace('T', ' ')}){leeftijd}")
     vr = voorrang()
     print(f"VOORRANG: account {vr} doet alle planning; account {ander(vr)} is reserve (neemt over als {vr} geen verbruik heeft)" if vr else "VOORRANG: uit (eerlijk verdelen)")
+    pt = ((lees(VOORRANG) if VOORRANG.exists() else None) or {}).get("per_taak") or {}
+    for begin, acc in pt.items(): print(f"  uitzondering: {begin}* -> account {acc}")
     print(f"TAKEN {nu():%Y-%m-%d}:")
     for p in sorted(CLAIMS.glob(f"{nu():%Y-%m-%d}_*.json")) if CLAIMS.exists() else []:
         i = lees(p) or {}
@@ -386,7 +399,14 @@ if __name__ == "__main__":
     if c == "voorrang" and len(a) == 2 and a[1] in ACCOUNTS + ("uit",):
         if a[1] == "uit":
             VOORRANG.unlink(missing_ok=True); print("voorrang uit: de accounts verdelen weer eerlijk"); sys.exit(0)
-        schrijf(VOORRANG, {"account": a[1], "sinds": nu().isoformat(timespec="seconds")})
+        oud_pt = ((lees(VOORRANG) if VOORRANG.exists() else None) or {}).get("per_taak") or {}
+        schrijf(VOORRANG, {"account": a[1], "sinds": nu().isoformat(timespec="seconds"), "per_taak": oud_pt})
         print(f"voorrang: account {a[1]} doet alle planning, account {ander(a[1])} pakt niets meer"); sys.exit(0)
+    if c == "voorrang-taak" and len(a) == 3 and a[2] in ACCOUNTS + ("uit",):
+        i = (lees(VOORRANG) if VOORRANG.exists() else None) or {"sinds": nu().isoformat(timespec="seconds")}
+        pt = i.get("per_taak") or {}
+        if a[2] == "uit": pt.pop(a[1], None)
+        else: pt[a[1]] = a[2]
+        i["per_taak"] = pt; schrijf(VOORRANG, i); print(f"voorrang per taak: {pt or 'geen'}"); sys.exit(0)
     if c == "overzicht": sys.exit(overzicht())
     sys.exit(__doc__)
