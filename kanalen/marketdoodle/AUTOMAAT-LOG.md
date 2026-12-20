@@ -208,3 +208,10 @@ Tussenweg (eigenaar 28 nov 2026): de taak `market-doodle-automaat` (elke dag 08:
 - 2026-12-18 14:10 (eigenaar): **DEZE SHORT MOET VANDAAG ONLINE** (laatste post 4 dagen geleden, vorige afgebroken). Voorrang op alles behalve Sleep Archives; niet uitstellen. Poort blijft verplicht: is hij dicht, meteen repareren en opnieuw, niet naar volgende week schuiven.
 - 2026-12-18 (eigenaar): pauze voorbij, alle taken weer aan; automaat opnieuw gestart om de short van vandaag af te maken (moet vandaag online).
 - 2026-12-19 17:45 (sessie pc, eigenaar: 'als ze klaar zijn mogen ze online'): short inventaris (gemaakt 18 dec, nooit geüpload) opnieuw door de poort: SCRIPTCHECK bij huidig script, gelijkwachter GOED, beeldcontrole 0 fouten -> POORT: OPEN. **ECumV5EsLYI** meteen openbaar, kanaal Market Doodle gecontroleerd, AI-label PUT. TikTok op pauze.
+
+## 2026-12-20 (automaat-2, account NIEUW)
+- Claim: DOEN (account nieuw, 5 uur 41%, week 43%; account oud week 100%). Advies START: ja.
+- Zondag = geen Doodle-short. YouTube (API): niets ingepland; laatste upload ECumV5EsLYI (19 dec, openbaar).
+- Lange video respawnjaar (zo 17:00 volgens weekschema 20 dec) stond gerenderd maar NIET geüpload: BEELDCONTROLE.md was leeg (722 beelden) en FIGUURWACHTER 1 fout -> poort dicht.
+- Alle 181 bladen zelf bekeken; ±20 fouten 'gezegd = niet gezien' hersteld (pyjama, koffie, bussprong, raketcrash, slapen, zelfde bed, dak, teller 365, lamp tv-studio, enz.; lijst in video-respawnjaar/VOORTGANG-20DEC.md). Alle 10 stukken opnieuw aan het renderen.
+- Niet online gezet: zo 17:00 gemist (beeldcontrole + render nog niet klaar). Volgende stap: --samen, beeldcontrole invullen, poort, upload op de eerstvolgende vrije plek.
