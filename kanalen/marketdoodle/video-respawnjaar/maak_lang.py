@@ -300,6 +300,7 @@ def slaapt(t):   # 20 dec: "you fall asleep on your desk" -> ogen dicht (+ ZZZ i
         if z[2].startswith(("Week two, and you test it", "You fall asleep on the back seat")) and kw(i, "asleep", -0.1) <= t <= (kw(i, "wake", -0.1) if "wake" in z[2] else z[1] + 0.3): return True
         if z[2].startswith("You don't rob it") and kw(i, "lie", -0.1) <= t <= z[1] + 0.3: return True
         if z[2].startswith("It takes you two days") and kw(i, "sleep", -0.1) <= t <= z[1] + 0.3: return True
+        if z[2].startswith("You fall asleep in seat") and kw(i, "asleep", -0.1) <= t <= kw(i, "land", -0.1): return True
     return False
 
 def sprong(t):
