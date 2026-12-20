@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20 10:03",
+ "bijgewerkt": "2026-12-20 10:33",
  "kanalen": {
   "weken": [
    {
@@ -2048,7 +2048,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-20 10:03)"
+   "tekst": "draait nu (2026-12-20 10:33)"
   },
   {
    "naam": "Git",
@@ -2068,7 +2068,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 09:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 10:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2085,8 +2085,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-20 10:03",
-   "volgende": "2026-12-20 10:33"
+   "laatst": "2026-12-20 10:33",
+   "volgende": "2026-12-20 11:03"
   },
   "hype": {
    "aan": false,
@@ -2096,12 +2096,12 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-19 18:10",
-   "volgende": "2026-12-20 10:10"
+   "volgende": "2026-12-20 11:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-20 09:48",
-   "volgende": "2026-12-20 10:18"
+   "laatst": "2026-12-20 10:18",
+   "volgende": "2026-12-20 10:48"
   },
   "titels": {
    "aan": false,
@@ -2431,13 +2431,20 @@
   "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [],
+  "taken": [
+   "video samenvoegen (ffmpeg)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 986,
+  "bezig_procent": 26,
+  "geheugen_mb": 1032,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2628,8 +2635,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-20 10:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 09:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-20 10:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 10:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4685,25 +4692,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-20 10:04",
+  "bijgewerkt": "2026-12-20 10:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2074965,
-    "week": 121833991,
+    "5uur": 2955918,
+    "week": 122129040,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
-     "Sun 13-12": 20540173,
+     "Sun 13-12": 19954269,
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830,
-     "Sun 20-12": 4867170
+     "Sun 20-12": 5748123
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28908,
+    "stap_kost": 29023,
     "naam": "hoofd",
     "week_reset": ""
    },
