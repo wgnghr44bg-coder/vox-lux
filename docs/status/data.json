@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20 22:33",
+ "bijgewerkt": "2026-12-20 23:03",
  "kanalen": {
   "weken": [
    {
@@ -1647,7 +1647,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Video bouwen · 65%",
+    "detail": "Video bouwen · 73%",
     "soort": "nu"
    }
   ],
@@ -1919,7 +1919,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "158 GB vrij"
+   "tekst": "146 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1934,7 +1934,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-20 22:33)"
+   "tekst": "draait nu (2026-12-20 23:03)"
   },
   {
    "naam": "Git",
@@ -1959,7 +1959,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 22:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 22:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1976,8 +1976,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-20 22:33",
-   "volgende": "2026-12-20 23:03"
+   "laatst": "2026-12-20 23:03",
+   "volgende": "2026-12-20 23:33"
   },
   "hype": {
    "aan": true,
@@ -1991,8 +1991,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-20 22:18",
-   "volgende": "2026-12-20 22:48"
+   "laatst": "2026-12-20 22:48",
+   "volgende": "2026-12-20 23:18"
   },
   "titels": {
    "aan": true,
@@ -2040,7 +2040,7 @@
     "duur": "1:53:06",
     "privacy": "public",
     "publiceer": "2026-12-17T20:00:06Z",
-    "views": 62,
+    "views": 63,
     "verwerkt": "processed"
    },
    {
@@ -2325,16 +2325,17 @@
   "thumb": "thumbs/bethlehem.jpg",
   "stap": 4,
   "stapnaam": "Video bouwen",
-  "voortgang": 65,
+  "voortgang": 73,
   "detail": "beweging",
   "taken": [
    "video bouwen",
    "beweging en hoofdstuktitels",
-   "video samenvoegen (ffmpeg)"
+   "video samenvoegen (ffmpeg)",
+   "stem inspreken (OmniVoice)"
   ],
   "eind": {
-   "klaar": "2026-12-21 01:18",
-   "youtube": "2026-12-21 01:38"
+   "klaar": "2026-12-21 01:30",
+   "youtube": "2026-12-21 01:50"
   }
  },
  "nu_bezig": [
@@ -2349,11 +2350,15 @@
   {
    "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 3,
-  "geheugen_mb": 1232,
+  "bezig_procent": 100,
+  "geheugen_mb": 7763,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2526,23 +2531,17 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-20 22:33",
+   "tijd": "2026-12-20 23:03",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-20 22:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 22:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-20 23:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 22:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-17 22:46",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: beeldcontrole brak af zonder uitslag, opnieuw (tFoundError: [Errno 2] No such file or directory: '…')",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-18 00:40",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
@@ -4564,32 +4563,32 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-20 22:34",
+  "bijgewerkt": "2026-12-20 23:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 14715938,
-    "week": 137086513,
+    "5uur": 14657379,
+    "week": 136665571,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
-     "Sun 20-12": 38117936,
+     "Sun 20-12": 38938947,
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830,
-     "Sun 13-12": 2541929
+     "Sun 13-12": 1299976
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 30670,
+    "stap_kost": 30616,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1381319,
-    "week": 90991374,
+    "5uur": 2321077,
+    "week": 91827270,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Mon 14-12": 5759904,
@@ -4597,12 +4596,12 @@
      "Wed 16-12": 20912240,
      "Tue 15-12": 18722165,
      "Sat 19-12": 0,
-     "Sun 13-12": 343813,
-     "Sun 20-12": 1381319
+     "Sun 13-12": 239951,
+     "Sun 20-12": 2321077
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29390,
+    "stap_kost": 27632,
     "naam": "oud",
     "week_reset": ""
    }
