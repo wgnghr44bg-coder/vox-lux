@@ -91,8 +91,17 @@ def Zs(i): return Z[i][0] - 0.1
 # ---------- achtergronden + blokken (een blok = aaneengesloten regels in dezelfde scène) ----------
 WACHT = Scenewachter(HIER.parent / "achtergronden.json")
 BG = {}
+BED_BLAUW = {"vreemdekamer": ((760, 680, 1620, 930), "wit"), "tuinverkoop": ((1300, 560, 1820, 800), "oranje")}
 def bg(n):
-    if n not in BG: BG[n] = Image.open(HIER / "afbeeldingen" / f"{n}.png").convert("RGB").resize((W, H), Image.LANCZOS)
+    if n not in BG:
+        im = Image.open(HIER / "afbeeldingen" / f"{n}.png").convert("RGB").resize((W, H), Image.LANCZOS)
+        if n in BED_BLAUW:   # 20 dec beeldcontrole: "the bed is the same" -> jouw bed heeft overal dezelfde blauwe deken
+            (x0, y0, x1, y1), soort = BED_BLAUW[n]; a_ = np.asarray(im).astype(np.float32); r_ = a_[y0:y1, x0:x1]
+            R, G, B_ = r_[..., 0], r_[..., 1], r_[..., 2]
+            m = (np.minimum(np.minimum(R, G), B_) > 205) & (np.max(r_, axis=2) - np.min(r_, axis=2) < 30) if soort == "wit" else (R > 190) & (G > 120) & (G < R - 18) & (B_ < 175) & (R - B_ > 50)
+            L = r_.mean(axis=2) / 255.0; nb = np.stack([L * 105, L * 165, L * 235], axis=2)
+            r_[m] = nb[m]; a_[y0:y1, x0:x1] = r_; im = Image.fromarray(a_.clip(0, 255).astype(np.uint8))
+        BG[n] = im
     return BG[n]
 BGN = lambda sc: "feest" if sc == "slot" else sc
 BLOK = []
@@ -274,6 +283,11 @@ PYJAMA_ZINNEN = [(1, 21), (157, 158), (161, 163)]
 def in_pyjama(t):
     return any(Z[a][0] - 0.6 <= t <= Z[b][1] + 0.8 for a, b in PYJAMA_ZINNEN)
 
+def schreeuwt(t):   # 20 dec: "The man screams. You scream." -> open mond, geschrokken
+    for i, z in enumerate(Z):
+        if z[2].startswith("The man screams") and z[0] - 0.1 <= t <= kw(i, "same", -0.2): return True
+    return False
+
 def slaapt(t):   # 20 dec: "you fall asleep on your desk" -> ogen dicht (+ ZZZ in beeld via TEKST)
     for i, z in enumerate(Z):
         if z[2].startswith("Week two, and you test it") and kw(i, "asleep", -0.1) <= t <= z[1] + 0.3: return True
@@ -311,7 +325,7 @@ def teken_figuren(img, figs, t, sp):
         S = s * ps.C[n].get("groot", 1.0)
         bw, bh = int(560 * S), int(560 * S); ox, oy = int(x - bw / 2), int(y - bh + 40 * S)
         laag_k = Image.new("RGBA", (bw * SS, bh * SS), (0, 0, 0, 0)); d = ImageDraw.Draw(laag_k)
-        emo_schrik = n == "you" and geb == "val" or (n == sp and geb in ("schrik", "armen-open"))
+        emo_schrik = n == "you" and geb == "val" or (n == sp and geb in ("schrik", "armen-open")) or (n in ("you", "vreemde") and schreeuwt(t))
         _kl_oud = ps.C["you"]
         if n == "you" and in_pyjama(t): ps.C["you"] = PYJAMA   # 20 dec beeldcontrole: "in your pajamas" moet je ook zien
         hx, hy = ps.poppetje(d, n, x - ox, y - oy, s, t, loop=(t * 2.2) if geb == "rennen" else None, kijk=kijk, mond=luid(t, n),
