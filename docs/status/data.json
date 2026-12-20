@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20 23:03",
+ "bijgewerkt": "2026-12-20 23:33",
  "kanalen": {
   "weken": [
    {
@@ -1647,7 +1647,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Video bouwen · 73%",
+    "detail": "Video bouwen · 82%",
     "soort": "nu"
    }
   ],
@@ -1934,7 +1934,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-20 23:03)"
+   "tekst": "draait nu (2026-12-20 23:33)"
   },
   {
    "naam": "Git",
@@ -1959,7 +1959,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 22:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 23:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1976,8 +1976,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-20 23:03",
-   "volgende": "2026-12-20 23:33"
+   "laatst": "2026-12-20 23:33",
+   "volgende": "2026-12-21 00:03"
   },
   "hype": {
    "aan": true,
@@ -1986,18 +1986,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-20 22:10",
-   "volgende": "2026-12-20 23:10"
+   "laatst": "2026-12-20 23:10",
+   "volgende": "2026-12-21 00:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-20 22:48",
-   "volgende": "2026-12-20 23:18"
+   "laatst": "2026-12-20 23:18",
+   "volgende": "2026-12-20 23:48"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-20 21:25",
-   "volgende": "2026-12-20 23:25"
+   "laatst": "2026-12-20 23:25",
+   "volgende": "2026-12-21 01:25"
   }
  },
  "kanaal": {
@@ -2325,7 +2325,7 @@
   "thumb": "thumbs/bethlehem.jpg",
   "stap": 4,
   "stapnaam": "Video bouwen",
-  "voortgang": 73,
+  "voortgang": 82,
   "detail": "beweging",
   "taken": [
    "video bouwen",
@@ -2334,8 +2334,8 @@
    "stem inspreken (OmniVoice)"
   ],
   "eind": {
-   "klaar": "2026-12-21 01:30",
-   "youtube": "2026-12-21 01:50"
+   "klaar": "2026-12-21 01:36",
+   "youtube": "2026-12-21 01:56"
   }
  },
  "nu_bezig": [
@@ -2357,8 +2357,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 100,
-  "geheugen_mb": 7763,
+  "bezig_procent": 99,
+  "geheugen_mb": 7735,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2531,13 +2531,13 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-20 23:03",
+   "tijd": "2026-12-20 23:33",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-20 23:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 22:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-20 23:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 23:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4397,7 +4397,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-20 21:25",
+  "bijgewerkt": "2026-12-20 23:25",
   "titels": [
    {
     "map": "pearl-harbor-1941",
@@ -4563,32 +4563,32 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-20 23:05",
+  "bijgewerkt": "2026-12-20 23:35",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 14657379,
-    "week": 136665571,
+    "5uur": 13882478,
+    "week": 135641520,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
-     "Sun 20-12": 38938947,
+     "Sun 20-12": 39073224,
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830,
-     "Sun 13-12": 1299976
+     "Sun 13-12": 141648
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 30616,
+    "stap_kost": 30366,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 2321077,
-    "week": 91827270,
+    "5uur": 3251287,
+    "week": 92623641,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Mon 14-12": 5759904,
@@ -4596,12 +4596,12 @@
      "Wed 16-12": 20912240,
      "Tue 15-12": 18722165,
      "Sat 19-12": 0,
-     "Sun 13-12": 239951,
-     "Sun 20-12": 2321077
+     "Sun 13-12": 106112,
+     "Sun 20-12": 3251287
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27632,
+    "stap_kost": 29557,
     "naam": "oud",
     "week_reset": ""
    }
