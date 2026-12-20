@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20 13:33",
+ "bijgewerkt": "2026-12-20 14:03",
  "kanalen": {
   "weken": [
    {
@@ -2033,7 +2033,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "165 GB vrij"
+   "tekst": "164 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -2048,7 +2048,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-20 13:33)"
+   "tekst": "draait nu (2026-12-20 14:03)"
   },
   {
    "naam": "Git",
@@ -2068,7 +2068,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 13:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 13:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2085,8 +2085,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-20 13:33",
-   "volgende": "2026-12-20 14:03"
+   "laatst": "2026-12-20 14:03",
+   "volgende": "2026-12-20 14:33"
   },
   "hype": {
    "aan": false,
@@ -2100,8 +2100,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-20 13:18",
-   "volgende": "2026-12-20 13:48"
+   "laatst": "2026-12-20 13:48",
+   "volgende": "2026-12-20 14:18"
   },
   "titels": {
    "aan": false,
@@ -2431,13 +2431,20 @@
   "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [],
+  "taken": [
+   "video samenvoegen (ffmpeg)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 24,
-  "geheugen_mb": 1187,
+  "bezig_procent": 33,
+  "geheugen_mb": 1059,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2628,8 +2635,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-20 13:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 13:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-20 14:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 13:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4685,25 +4692,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-20 13:34",
+  "bijgewerkt": "2026-12-20 14:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 6511432,
-    "week": 123045800,
+    "5uur": 6789215,
+    "week": 121430910,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
-     "Sun 13-12": 17071895,
+     "Sun 13-12": 14107890,
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830,
-     "Sun 20-12": 9547257
+     "Sun 20-12": 10896372
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 30037,
+    "stap_kost": 30422,
     "naam": "hoofd",
     "week_reset": ""
    },
