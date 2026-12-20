@@ -176,6 +176,8 @@ def teller(t):
     for i, z in enumerate(Z):
         m = re.search(r"DEATHS: ([A-Z ]+)", z[2])
         if m and kw(i, "DEATHS", -0.1) <= t: v = NUM.get(m.group(1).strip(), v)
+        if z[2].startswith("December thirty first") and kw(i, "sixty", -0.1) <= t: v = 365   # 20 dec: "you have died 365 times" -> teller ook 365
+        if z[2].startswith("The number disappears") and kw(i, "disappears", 0.1) <= t: return None   # 20 dec: "the number disappears" -> teller weg
     return v
 
 # ---------- voorwerpen: genoemd = in beeld, OP dat moment ----------
