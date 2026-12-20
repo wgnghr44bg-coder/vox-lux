@@ -2,7 +2,7 @@
 verkeerde beelden"). Doet wat stories/PROMPT-ROUTINE-PC.md beschrijft, met gewone programma's en lokale modellen:
 
  1. git pull; een hangende video (status "bezig (... routine-lokaal)") eerst afmaken
- 2. de eerstvolgende open plek kiezen (di/do/zo 21:00, minstens 2 dagen vooruit): een script-klaar met die datum, anders
+ 2. de eerstvolgende open plek kiezen (di/za 21:00, minstens 2 dagen vooruit): een script-klaar met die datum, anders
     (vrije plek) het eerste reservescript; nog niet omgebouwd -> tools/scriptgen/generator.py
  3. status "bezig", push
  4. ComfyUI starten indien nodig, beelden maken (comfy_batch), dubbele beeldcontrole (tools/beeldcheck.py)
@@ -99,7 +99,7 @@ def kies(alleen_kijken=False):
     bezet = {planning(m)[1] for m in STORIES.iterdir() if m.is_dir() and planning(m)[1]}
     dag = datetime.date.today() + datetime.timedelta(days=2)
     for _ in range(60):
-        if dag.weekday() in (1, 3, 6):                      # di + do + zo 21:00 (eigenaar 19 dec: 3x per week, Sleep = hoofdkanaal voor kijkuren)
+        if dag.weekday() in (1, 5):                         # di + za 21:00 (eigenaar 20 dec: 2x per week; was di/do/zo sinds 19 dec)
             d = dag.isoformat()
             klaar = [m for m in STORIES.iterdir() if m.is_dir() and planning(m)[1] == d and planning(m)[2].startswith("script-klaar")]
             if klaar:
