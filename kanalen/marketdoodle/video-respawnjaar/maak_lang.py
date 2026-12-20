@@ -123,6 +123,7 @@ ALLEEN = {("slaapkamer", "mom"): ("Did you just die", "This year", "For one whol
           ("straat", "gary"): ("By the end of the week", "Just one test", "It is not safe"),
           ("klas", "sis"): ("At school, everybody", "My brother died", "Your sister has never"),
           ("berg", "mom"): ("From now on", "Deal.", "Why would you", "Nobody knows it yet"), ("berg", "dad"): ("The first night", "Isn't this nice", "August."),
+          ("skatepark", "dad"): ("Day three.", "You're going to make it", "No. But that's"), ("skatepark", "sis"): ("Day three.", "You're going to make it", "No. But that's"),   # 20 dec: vrij baan voor de sprong
           ("vreemdekamer", "vreemde"): (), ("brand", "girl"): ("You run up eight",)}
 # 19 dec: handelingen van wie NIET praat, op het woord (tekstwachter DOEN): zin-begin -> (wie, gebaar, woord); "tilt" = jij doet de val even na
 ACTIE = {"You walk into the kitchen": ("mom", ("hoek", -35, 55), "drops"), "I just saw you fall": ("you", "tilt", "fall"),
@@ -170,6 +171,7 @@ def teller(t):
 # ---------- voorwerpen: genoemd = in beeld, OP dat moment ----------
 # woord -> (sprite, plek): "hand:<naam>", ("vloer", x), ("lucht", x, y), ("decor", box) = staat al in het decor (nagekeken in decors.jpg)
 DING = [
+ (r"\bcoffee\b", "koffie", ("val", 1075, 790)),   # 20 dec beeldcontrole: "your mom drops her coffee" -> je ziet de beker vallen
  (r"\bbanana", "banaan", ("vloer", 980)), (r"\bhis phone\b", "telefoon", "hand:dad"), (r"\bphone is somewhere\b", "telefoon", ("val", 1350, 250)), (r"(?<!his )(?<!no )\bphone\b(?! is somewhere)", "telefoon", "hand:you"), (r"\bcamera\b|\bfilm this\b", "camera", "hand:dad"),
  (r"\bpopcorn\b", "popcorn", "hand:sis"), (r"\bbikes?\b", "fiets", ("vloer", 430)), (r"\brocket", "raket", ("lucht", 1500, 520)),
  (r"\bflower pot\b", "bloempot", ("val", 700, 300)), (r"\bparachutes?\b", "parachute", ("lucht", 1000, 420)), (r"\bjetpack\b", "jetpack", ("lucht", 1400, 440)),
@@ -196,7 +198,7 @@ TEKST = [(r"\bDEATHS: ", None), (r"\bone million views\b", "1,000,000 VIEWS"), (
          (r"\bFive dollars\b", "$5"), (r"\btwenty three B\b", "SEAT 23B"), (r"\bTokyo\b", "TOKYO"), (r"\bTwenty bucks\b", "$20"), (r"\btwo hundred dollars\b", "$200"),
          (r"\bForty three dollars\b", "$43"), (r"\bone hundred thousand dollars\b", "$100,000"), (r"\bsave point\b", "SAVE POINT"), (r"\bRule number one\b", "RULE #1: NO WHEELS"),
          (r"\bthree hundred kilometers\b", "300 KM"), (r"\bTen million people\b", "10,000,000 WATCHING"), (r"\bSixty million views\b", "60,000,000 VIEWS"),
-         (r"\btwo hundred million kilometers\b", "200,000,000 KM")]   # 19 dec: YES OR NO? alleen via de eindvraag (stond er dubbel)
+         (r"\btwo hundred million kilometers\b", "200,000,000 KM"), (r"\bfall asleep on your desk\b", "ZZZ...")]   # 19 dec: YES OR NO? alleen via de eindvraag (stond er dubbel)
 HOOFDSTUK = [("Day one.", "DAY 1"), ("Day two.", "DAY 2"), ("Day three.", "DAY 3"), ("By the end of the week", "WEEK 1"), ("Week two", "WEEK 2"), ("Week three.", "WEEK 3"),
              ("February.", "FEBRUARY"), ("Then the biggest TV show", "FEBRUARY"), ("March.", "MARCH"), ("April.", "APRIL"), ("May.", "MAY"), ("June.", "JUNE"),
              ("So one night in July", "JULY"), ("August.", "AUGUST"), ("So in September", "SEPTEMBER"), ("October.", "OCTOBER"), ("November.", "NOVEMBER"),
@@ -213,6 +215,8 @@ for i, z in enumerate(Z):
             if sp_ not in DECORBOX.get(z[3], {}): continue
         eerste = m.group(0).split()[0]
         if z[2].startswith("You look at the banana peel") and sp_ == "banaan": plek = ("vloer", 1200)   # 19 dec: bij papa's voeten, hij raapt hem op
+        if sp_ == "banaan" and z[3] == "slaapkamer": continue
+        if sp_ == "raket" and z[2].startswith("It is not safe"): plek = ("vlucht",)   # 20 dec: raket gaat omhoog, draait om, crasht in de garage   # 20 dec beeldcontrole: "Downstairs, the banana peel" -> geen schil in de slaapkamer
         REGEL_DING.setdefault(i, []).append((sp_, plek, kw(i, eerste, -0.15), eerste))
     for pat, s_ in TEKST:
         m = re.search(pat, z[2])
@@ -263,6 +267,26 @@ def figuren(t, B, nu):
     if sp and not any(f["n"] == sp for f in uit): LAYOUT.add(f"spreker {sp} niet in scène {sc} (zin {i})")
     return uit, sp, i
 
+# 20 dec beeldcontrole: na het terugkomen in bed (dag 1-2, avond voor de lancering, terug van Mars) draag je je pyjama
+PYJAMA = dict(broek=(150, 195, 230), shirt=(150, 195, 230), haar=(60, 45, 40), kapsel="kort", polo=True)
+PYJAMA_ZINNEN = [(1, 21), (157, 158), (161, 163)]
+def in_pyjama(t):
+    return any(Z[a][0] - 0.6 <= t <= Z[b][1] + 0.8 for a, b in PYJAMA_ZINNEN)
+
+def slaapt(t):   # 20 dec: "you fall asleep on your desk" -> ogen dicht (+ ZZZ in beeld via TEKST)
+    for i, z in enumerate(Z):
+        if z[2].startswith("Week two, and you test it") and kw(i, "asleep", -0.1) <= t <= z[1] + 0.3: return True
+    return False
+
+def sprong(t):
+    for i, z in enumerate(Z):
+        if z[2].startswith("You fly over three buses"):
+            a, b = kw(i, "fly", -0.1), kw(i, "fourth", -0.05)
+            if a <= t < b:
+                g = (t - a) / (b - a); return 600 + 550 * g, -400 * math.sin(math.pi * min(1.0, g * 0.85)), True
+            if b <= t <= z[1] + 1.0: return 1150, 0, False
+    return None
+
 def teken_figuren(img, figs, t, sp):
     koppen = {}
     poef_nu = you_staat(t)[0] == "poef"   # 19 dec: halfdoorzichtige 'you' + wolk verwarren de figuurwachter bij anderen
@@ -274,6 +298,11 @@ def teken_figuren(img, figs, t, sp):
             if st == "val": rot = -85 * ps.ease(g); dy = 40 * g; geb = "val"
             if st == "poef": alfa = min(0.999, g * 1.6)   # 19 dec: tijdens het wolkje geen figuurwachter (wolk ligt bewust over je heen)
             if st == "er" and "tilt" in p: rot = -28 * math.sin(math.pi * p["tilt"]); dy = 25 * math.sin(math.pi * p["tilt"]); geb = "val"
+        sp_j = sprong(t) if n == "you" else None   # 20 dec beeldcontrole: "You fly over three buses" -> je vliegt echt over de bussen
+        if sp_j:
+            x, dy_j, fiets_ = sp_j; dy += dy_j
+            if fiets_:   # wielen op de grond (of in de lucht), jij staat op de trappers
+                fi = sprite("fiets", 300); img.paste(fi, (int(x - fi.width / 2), int(y + dy_j - fi.height + 15)), fi); dy -= fi.height * 0.45
         loopt = n == "you" and any(Z[k][2].startswith(("You walk into the kitchen", "You run up eight")) and Z[k][0] - 0.1 <= t <= Z[k][1] for k in range(len(Z)))
         if loopt: x = x - 260 + 260 * min(1, (t - Z[nu_i(t) or 0][0]) / 1.5); geb = "rennen"
         if sp is not None and sp != n: kijk = 0.9 if dict((q["n"], q["x"]) for q in figs).get(sp, x) > x else -0.9
@@ -282,17 +311,21 @@ def teken_figuren(img, figs, t, sp):
         bw, bh = int(560 * S), int(560 * S); ox, oy = int(x - bw / 2), int(y - bh + 40 * S)
         laag_k = Image.new("RGBA", (bw * SS, bh * SS), (0, 0, 0, 0)); d = ImageDraw.Draw(laag_k)
         emo_schrik = n == "you" and geb == "val" or (n == sp and geb in ("schrik", "armen-open"))
+        _kl_oud = ps.C["you"]
+        if n == "you" and in_pyjama(t): ps.C["you"] = PYJAMA   # 20 dec beeldcontrole: "in your pajamas" moet je ook zien
         hx, hy = ps.poppetje(d, n, x - ox, y - oy, s, t, loop=(t * 2.2) if geb == "rennen" else None, kijk=kijk, mond=luid(t, n),
-                             knipper=(t + hash(n) % 7 * 0.4) % 3.4 < 0.13, verbaasd=emo_schrik, gebaar=None if geb == "val" else geb)
+                             knipper=(t + hash(n) % 7 * 0.4) % 3.4 < 0.13 or (n == "you" and slaapt(t)), verbaasd=emo_schrik, gebaar=None if geb == "val" else geb)
+        _kl_pj = ps.C["you"]; ps.C["you"] = _kl_oud
         laag_k = laag_k.resize((bw, bh), Image.LANCZOS)
         if rot: laag_k = laag_k.rotate(rot, center=(bw / 2, bh - 40 * S), resample=Image.BICUBIC)
         if alfa < 1: a_ = laag_k.getchannel("A").point(lambda v: int(v * alfa)); laag_k.putalpha(a_)
         laag = Image.new("RGBA", (W, H), (0, 0, 0, 0)); laag.paste(laag_k, (ox, oy + int(dy)), laag_k)
         img.paste(laag, (0, 0), laag); hx += ox; hy += oy
+        if sp_j: hy += int(dy)   # teller blijft boven je hoofd tijdens de sprong
         koppen[n] = (hx, hy, S, x, y, s); GEB[n] = geb; GEZ[n] = (hx, hy + 60 * S, S)
         if not rot: WACHT.persoon(n, y, 306 * S)
         lijf = (x - 48 * S, y - 197 * S, x + 48 * S, y - 92 * S)
-        if not rot and alfa >= 1 and not poef_nu: FW.figuur(n, laag, (hx, hy + 60 * S, 60 * S), lijf, _handen(n, x, y, s, geb), kleur=ps.C[n]["shirt"], diepte=y)
+        if not rot and alfa >= 1 and not poef_nu: FW.figuur(n, laag, (hx, hy + 60 * S, 60 * S), lijf, _handen(n, x, y, s, geb), kleur=(_kl_pj if n == "you" else ps.C[n])["shirt"], diepte=y)
     return koppen
 
 # ---------- tekenwerk ----------
@@ -311,7 +344,7 @@ def sprite(n, breed):
     return SPR[k]
 BREED = {"banaan": 120, "telefoon": 60, "camera": 90, "popcorn": 80, "fiets": 260, "raket": 170, "bloempot": 110, "parachute": 260, "jetpack": 170,
          "auto": 380, "auto-zwart": 380, "kat": 130, "medaille": 110, "taart": 150, "sleutel": 150, "doos": 150, "kaartjes": 110, "lamp": 200, "podiumlamp": 190, "ijspegel": 120, "dienblad": 110,
-         "beer": 330, "marshmallow": 110, "vlag": 120, "steen": 150, "robot": 220, "melk": 60, "medicijn": 80, "kalkoen": 150}
+         "beer": 330, "marshmallow": 110, "vlag": 120, "steen": 150, "robot": 220, "melk": 60, "koffie": 70, "medicijn": 80, "kalkoen": 150}
 def ding(img, n, cx, voet, op, naam=None, hoek=0, punt=None):
     s_ = sprite(n, BREED.get(n, 120))
     if hoek: s_ = s_.rotate(hoek, expand=True, resample=Image.BICUBIC)
@@ -440,6 +473,14 @@ def frame(t):
             if plek.startswith("lhand"): hx, hy = _handen(n_, c[3], c[4], c[5], "wijslinks")[0][:2]
             box = ding(img, sp_, hx, hy + 30, "hand:" + n_, punt=(hx, hy)); FW.vast(n_, sp_, box, [(hx, hy)])
         elif plek[0] == "vloer": ding(img, sp_, plek[1], 985 - 12 * (1 - min(1, g)) * math.sin(min(1, g) * math.pi), "vloer")
+        elif plek[0] == "vlucht":
+            tt, tc = kw(ri, "turns"), kw(ri, "crashes", 0.3)
+            if t < tt: f = min(1, (t - t_) / max(0.1, tt - t_)); xv, yv, hk = 1500, 950 - 620 * ps.ease(f), 0
+            elif t < tc: f = (t - tt) / max(0.1, tc - tt); xv, yv, hk = 1500 + (420 - 1500) * f, 330 + 350 * f ** 4, 135 * min(1, f * 2.5)   # hoog over de hoofden, dan duiken
+            else:
+                if t - tc < 0.5: wolk(img, 420, 600, (t - tc) / 0.5, 110)
+                continue
+            ding(img, sp_, xv, yv, "beeld", hoek=hk)
         elif plek[0] == "lucht": ding(img, sp_, plek[1], plek[2] + 10 * math.sin(t * 2.5) + 160 * (1 - ps.ease(g)) * 0, "beeld")
         elif plek[0] == "val":
             yv = plek[2] + (900 - plek[2]) * min(1, g * g); ding(img, sp_, plek[1], yv, "beeld" if g < 1 else "vloer", hoek=-120 * min(1, g))
@@ -457,8 +498,8 @@ def frame(t):
             x = dict((p["n"], p["x"]) for p in figs)["you"]; wolk(img, x, Y0 - 230, (t - tp) / 0.5); STAAT.add("poef")
     for td, i in DOOD:
         if 0.45 <= t - td < 0.95 and "you" in dict((p["n"], 1) for p in figs):
-            x = dict((p["n"], p["x"]) for p in figs)["you"]; wolk(img, x + 120, Y0 - 120, (t - td - 0.45) / 0.5, 90)
-    if "you" in koppen and teller(t) is not None and sc not in ("slot",):
+            x = dict((p["n"], p["x"]) for p in figs)["you"]; sj = sprong(t); x = sj[0] if sj else x; wolk(img, x + 120, Y0 - 120, (t - td - 0.45) / 0.5, 90)
+    if "you" in koppen and teller(t) is not None and sc not in ("slot",) and not (sprong(t) or (0, 0, False))[2]:   # 20 dec: tijdens de sprong geen teller (viel boven uit beeld)
         c = koppen["you"]; teller_teken(img, c[0], c[1], c[2], teller(t))
     voor_camera = img
     CROP[0] = crop_bij(t); x0, y0, x1, y1 = CROP[0]; zm = W / (x1 - x0)
