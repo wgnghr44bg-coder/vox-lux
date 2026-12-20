@@ -91,14 +91,14 @@ def Zs(i): return Z[i][0] - 0.1
 # ---------- achtergronden + blokken (een blok = aaneengesloten regels in dezelfde scène) ----------
 WACHT = Scenewachter(HIER.parent / "achtergronden.json")
 BG = {}
-BED_BLAUW = {"vreemdekamer": ((760, 680, 1620, 930), "wit"), "tuinverkoop": ((1300, 560, 1820, 800), "oranje")}
+BED_BLAUW = {"vreemdekamer": ((760, 680, 1620, 930), "wit"), "tuinverkoop": ((1300, 560, 1820, 800), "oranje"), "halloween": ((700, 520, 1750, 900), "fel")}
 def bg(n):
     if n not in BG:
         im = Image.open(HIER / "afbeeldingen" / f"{n}.png").convert("RGB").resize((W, H), Image.LANCZOS)
         if n in BED_BLAUW:   # 20 dec beeldcontrole: "the bed is the same" -> jouw bed heeft overal dezelfde blauwe deken
             (x0, y0, x1, y1), soort = BED_BLAUW[n]; a_ = np.asarray(im).astype(np.float32); r_ = a_[y0:y1, x0:x1]
             R, G, B_ = r_[..., 0], r_[..., 1], r_[..., 2]
-            m = (np.minimum(np.minimum(R, G), B_) > 205) & (np.max(r_, axis=2) - np.min(r_, axis=2) < 30) if soort == "wit" else (R > 190) & (G > 120) & (G < R - 18) & (B_ < 175) & (R - B_ > 50)
+            m = (np.minimum(np.minimum(R, G), B_) > 205) & (np.max(r_, axis=2) - np.min(r_, axis=2) < 30) if soort == "wit" else ((R > 190) & (G > 120) & (G < R - 18) & (B_ < 175) & (R - B_ > 50) if soort == "oranje" else (R > 170) & (R - B_ > 120) & (G < R - 50))
             L = r_.mean(axis=2) / 255.0; nb = np.stack([L * 105, L * 165, L * 235], axis=2)
             r_[m] = nb[m]; a_[y0:y1, x0:x1] = r_; im = Image.fromarray(a_.clip(0, 255).astype(np.uint8))
         BG[n] = im
@@ -226,6 +226,7 @@ for i, z in enumerate(Z):
         eerste = m.group(0).split()[0]
         if z[2].startswith("You look at the banana peel") and sp_ == "banaan": plek = ("vloer", 1200)   # 19 dec: bij papa's voeten, hij raapt hem op
         if sp_ == "banaan" and z[3] == "slaapkamer": continue
+        if sp_ == "podiumlamp" and z[3] == "filmset": continue   # 20 dec: "the light was wrong" = belichting, geen vallende lamp voor je benen
         if sp_ == "raket" and z[2].startswith("It is not safe"): plek = ("vlucht",)   # 20 dec: raket gaat omhoog, draait om, crasht in de garage   # 20 dec beeldcontrole: "Downstairs, the banana peel" -> geen schil in de slaapkamer
         REGEL_DING.setdefault(i, []).append((sp_, plek, kw(i, eerste, -0.15), eerste))
     for pat, s_ in TEKST:
