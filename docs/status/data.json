@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20 18:03",
+ "bijgewerkt": "2026-12-20 18:33",
  "kanalen": {
   "weken": [
    {
@@ -1910,7 +1910,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "156 GB vrij"
+   "tekst": "160 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1925,7 +1925,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-20 18:03)"
+   "tekst": "draait nu (2026-12-20 18:33)"
   },
   {
    "naam": "Git",
@@ -1950,7 +1950,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 17:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 18:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1967,8 +1967,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-20 18:03",
-   "volgende": "2026-12-20 18:33"
+   "laatst": "2026-12-20 18:33",
+   "volgende": "2026-12-20 19:03"
   },
   "hype": {
    "aan": true,
@@ -1977,13 +1977,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-20 17:10",
-   "volgende": "2026-12-20 18:10"
+   "laatst": "2026-12-20 18:10",
+   "volgende": "2026-12-20 19:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-20 17:48",
-   "volgende": "2026-12-20 18:18"
+   "laatst": "2026-12-20 18:18",
+   "volgende": "2026-12-20 18:48"
   },
   "titels": {
    "aan": true,
@@ -2285,8 +2285,8 @@
   "geplande": 2,
   "runs": {
    "goed": 2,
-   "totaal": 14,
-   "procent": 14
+   "totaal": 13,
+   "procent": 15
   },
   "fouten": 2,
   "zelfcontrole": {
@@ -2314,10 +2314,10 @@
   "voortgang": null,
   "detail": "bezig",
   "taken": [
-   "stem inspreken (OmniVoice)",
-   "video samenvoegen (ffmpeg)",
    "video bouwen",
-   "beelden en geluid samenvoegen"
+   "beelden en geluid samenvoegen",
+   "video samenvoegen (ffmpeg)",
+   "stem inspreken (OmniVoice)"
   ],
   "eind": {
    "klaar": "2026-12-21 01:49",
@@ -2326,25 +2326,25 @@
  },
  "nu_bezig": [
   {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
-  },
-  {
-   "naam": "video samenvoegen (ffmpeg)",
-   "stap": -1
-  },
-  {
    "naam": "video bouwen",
    "stap": 4
   },
   {
    "naam": "beelden en geluid samenvoegen",
    "stap": 4
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
   }
  ],
  "videokaart": {
   "bezig_procent": 21,
-  "geheugen_mb": 4703,
+  "geheugen_mb": 4945,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2431,12 +2431,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-18 15:48",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
-   "fout": true,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-18 16:48",
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914 op bezig staat (taak 'Sleep Archives bewaker' ",
    "fout": true,
@@ -2503,6 +2497,12 @@
    "klaar": false
   },
   {
+   "tijd": "2026-12-20 18:18",
+   "tekst": "sitecontrole: opgelost: de keten maakt nog boeren-winter-1300, maar dat staat niet bij 'daarna' op de site",
+   "fout": false,
+   "klaar": false
+  },
+  {
    "tijd": "2026-12-20 19:30",
    "tekst": "Claude (sleep-archives-automaat-2): verbruik nieuw 41 % (5 uur), START. Schema nu di + za (eigenaar 20 dec); keten (routine_lokaal.kies) aangepast van di/do/zo naar di/za. Eerste open plek = di 22 dec",
    "fout": false,
@@ -2517,13 +2517,13 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-20 18:03",
+   "tijd": "2026-12-20 18:33",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-20 18:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 17:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-20 18:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 18:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4571,25 +4571,25 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-20 18:07",
+  "bijgewerkt": "2026-12-20 18:37",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 15200716,
-    "week": 127768934,
+    "5uur": 15613209,
+    "week": 128677121,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
-     "Sun 13-12": 7060718,
      "Wed 16-12": 6197929,
-     "Sun 20-12": 24281569,
+     "Sun 20-12": 25308519,
+     "Sun 13-12": 6941953,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 31464,
+    "stap_kost": 31369,
     "naam": "hoofd",
     "week_reset": ""
    },
