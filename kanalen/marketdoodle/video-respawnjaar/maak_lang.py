@@ -208,7 +208,7 @@ TEKST = [(r"\bDEATHS: ", None), (r"\bone million views\b", "1,000,000 VIEWS"), (
          (r"\bFive dollars\b", "$5"), (r"\btwenty three B\b", "SEAT 23B"), (r"\bTokyo\b", "TOKYO"), (r"\bTwenty bucks\b", "$20"), (r"\btwo hundred dollars\b", "$200"),
          (r"\bForty three dollars\b", "$43"), (r"\bone hundred thousand dollars\b", "$100,000"), (r"\bsave point\b", "SAVE POINT"), (r"\bRule number one\b", "RULE #1: NO WHEELS"),
          (r"\bthree hundred kilometers\b", "300 KM"), (r"\bTen million people\b", "10,000,000 WATCHING"), (r"\bSixty million views\b", "60,000,000 VIEWS"),
-         (r"\btwo hundred million kilometers\b", "200,000,000 KM"), (r"\bfall asleep on (?:your desk|the back seat)\b", "ZZZ..."), (r"\bsleep like a baby\b", "ZZZ...")]   # 19 dec: YES OR NO? alleen via de eindvraag (stond er dubbel)
+         (r"\btwo hundred million kilometers\b", "200,000,000 KM"), (r"\bfall asleep on (?:your desk|the back seat)\b", "ZZZ..."), (r"\bsleep like a baby\b", "ZZZ..."), (r"\bsleep in your own bed for fourteen\b", "ZZZ...")]   # 19 dec: YES OR NO? alleen via de eindvraag (stond er dubbel)
 HOOFDSTUK = [("Day one.", "DAY 1"), ("Day two.", "DAY 2"), ("Day three.", "DAY 3"), ("By the end of the week", "WEEK 1"), ("Week two", "WEEK 2"), ("Week three.", "WEEK 3"),
              ("February.", "FEBRUARY"), ("Then the biggest TV show", "FEBRUARY"), ("March.", "MARCH"), ("April.", "APRIL"), ("May.", "MAY"), ("June.", "JUNE"),
              ("So one night in July", "JULY"), ("August.", "AUGUST"), ("So in September", "SEPTEMBER"), ("October.", "OCTOBER"), ("November.", "NOVEMBER"),
@@ -283,6 +283,12 @@ PYJAMA_ZINNEN = [(1, 21), (157, 158), (161, 163)]
 def in_pyjama(t):
     return any(Z[a][0] - 0.6 <= t <= Z[b][1] + 0.8 for a, b in PYJAMA_ZINNEN)
 
+def op_dak(t):
+    for i, z in enumerate(Z):
+        if z[2].startswith("So one night in July"):
+            return blok(t)["sc"] == "dak" and kw(i, "roof", -0.3) <= t <= Z[i + 3][1] + 1.0
+    return False
+
 def schreeuwt(t):   # 20 dec: "The man screams. You scream." -> open mond, geschrokken
     for i, z in enumerate(Z):
         if z[2].startswith("The man screams") and z[0] - 0.1 <= t <= kw(i, "same", -0.2): return True
@@ -290,8 +296,9 @@ def schreeuwt(t):   # 20 dec: "The man screams. You scream." -> open mond, gesch
 
 def slaapt(t):   # 20 dec: "you fall asleep on your desk" -> ogen dicht (+ ZZZ in beeld via TEKST)
     for i, z in enumerate(Z):
-        if z[2].startswith(("Week two, and you test it", "You fall asleep on the back seat")) and kw(i, "asleep", -0.1) <= t <= (kw(i, "wake", -0.1) or z[1] + 0.3): return True
+        if z[2].startswith(("Week two, and you test it", "You fall asleep on the back seat")) and kw(i, "asleep", -0.1) <= t <= (kw(i, "wake", -0.1) if "wake" in z[2] else z[1] + 0.3): return True
         if z[2].startswith("You don't rob it") and kw(i, "lie", -0.1) <= t <= z[1] + 0.3: return True
+        if z[2].startswith("It takes you two days") and kw(i, "sleep", -0.1) <= t <= z[1] + 0.3: return True
     return False
 
 def sprong(t):
@@ -308,6 +315,7 @@ def teken_figuren(img, figs, t, sp):
     poef_nu = you_staat(t)[0] == "poef"   # 19 dec: halfdoorzichtige 'you' + wolk verwarren de figuurwachter bij anderen
     for p in figs:
         n = p["n"]; x = p["x"]; y = Y0; s = S0; geb = p["geb"]; rot = 0; dy = 0; alfa = 1.0
+        if op_dak(t): y = 585; s = S0 * 0.6; x = {"you": 820, "sis": 1120}.get(n, x)   # 20 dec: "you sit on the roof with your sister" -> echt op het dak
         if n == "you":
             st, g = you_staat(t)
             if st == "weg": continue
