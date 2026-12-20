@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20 01:33",
+ "bijgewerkt": "2026-12-20 02:03",
  "kanalen": {
   "weken": [
    {
@@ -2048,7 +2048,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-20 01:33)"
+   "tekst": "draait nu (2026-12-20 02:03)"
   },
   {
    "naam": "Git",
@@ -2068,7 +2068,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 00:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 01:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -2085,8 +2085,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-20 01:33",
-   "volgende": "2026-12-20 02:03"
+   "laatst": "2026-12-20 02:03",
+   "volgende": "2026-12-20 02:33"
   },
   "hype": {
    "aan": false,
@@ -2100,8 +2100,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-20 01:18",
-   "volgende": "2026-12-20 01:48"
+   "laatst": "2026-12-20 01:48",
+   "volgende": "2026-12-20 02:18"
   },
   "titels": {
    "aan": false,
@@ -2437,7 +2437,7 @@
  "nu_bezig": [],
  "videokaart": {
   "bezig_procent": 26,
-  "geheugen_mb": 900,
+  "geheugen_mb": 897,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2628,8 +2628,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-20 01:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 00:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-20 02:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 01:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4685,17 +4685,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-20 01:37",
+  "bijgewerkt": "2026-12-20 02:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 5711018,
-    "week": 121157881,
+    "5uur": 5407840,
+    "week": 121085247,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
      "Tue 15-12": 21354223,
-     "Sun 13-12": 23399445,
+     "Sun 13-12": 23326811,
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830,
