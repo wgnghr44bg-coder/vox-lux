@@ -255,7 +255,7 @@ def jouw_gebaar(n, t):
         return ("hoek", -20, 70)
     if n == "keuken": return ("hoek", -20, 100 + 40 * math.sin(t * 7))                     # gooit papier naar de berg
     if n == "tuin": return ("hoek", -20, 60)
-    if n == "straat": return "schrik" if T_LEAVES <= t else LAAG
+    if n == "straat": return LAAG   # 21 dec: schrik/armen-open vielen buiten beeld
     if n == "kamer":
         if Zs(I_NEE) <= t: return "hoofdhanden"
         return LAAG
