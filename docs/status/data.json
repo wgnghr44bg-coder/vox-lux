@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21 15:33",
+ "bijgewerkt": "2026-12-21 16:03",
  "kanalen": {
   "weken": [
    {
@@ -1903,7 +1903,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-21 15:33)"
+   "tekst": "draait nu (2026-12-21 16:03)"
   },
   {
    "naam": "Git",
@@ -1923,7 +1923,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 15:18: 4 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 15:48: 4 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1940,8 +1940,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-21 15:33",
-   "volgende": "2026-12-21 16:03"
+   "laatst": "2026-12-21 16:03",
+   "volgende": "2026-12-21 16:33"
   },
   "hype": {
    "aan": false,
@@ -1955,8 +1955,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-21 15:18",
-   "volgende": "2026-12-21 15:48"
+   "laatst": "2026-12-21 15:48",
+   "volgende": "2026-12-21 16:18"
   },
   "titels": {
    "aan": false,
@@ -2292,8 +2292,8 @@
    "video samenvoegen (ffmpeg)"
   ],
   "eind": {
-   "klaar": "2026-12-21 20:45",
-   "youtube": "2026-12-21 21:05"
+   "klaar": "2026-12-21 21:15",
+   "youtube": "2026-12-21 21:35"
   }
  },
  "nu_bezig": [
@@ -2311,8 +2311,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
-  "geheugen_mb": 682,
+  "bezig_procent": 23,
+  "geheugen_mb": 681,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2491,23 +2491,17 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-21 15:33",
+   "tijd": "2026-12-21 16:03",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-21 15:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:18: 4 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-21 16:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:48: 4 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-18 15:48",
-   "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-18 16:48",
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914 op bezig staat (taak 'Sleep Archives bewaker' ",
@@ -4508,35 +4502,35 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-21 15:34",
+  "bijgewerkt": "2026-12-21 16:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 5916249,
-    "week": 125542730,
+    "5uur": 5743801,
+    "week": 125055151,
     "per_dag": {
      "Fri 18-12": 0,
      "Tue 15-12": 21354223,
      "Sun 20-12": 39189514,
-     "Mon 21-12": 11502716,
+     "Mon 21-12": 11607578,
      "Wed 16-12": 6197929,
-     "Mon 14-12": 12049751,
+     "Mon 14-12": 11457310,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27484,
+    "stap_kost": 27460,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 8564044,
-    "week": 110539483,
+    "5uur": 7349089,
+    "week": 110366385,
     "per_dag": {
      "Thu 17-12": 30772688,
-     "Mon 14-12": 2712488,
+     "Mon 14-12": 2539390,
      "Fri 18-12": 13099244,
      "Wed 16-12": 20912240,
      "Tue 15-12": 18722165,
