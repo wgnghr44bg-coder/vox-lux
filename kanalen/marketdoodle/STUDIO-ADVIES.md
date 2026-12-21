@@ -50,10 +50,23 @@ In Chrome: `https://studio.youtube.com/channel/UCQJQ3KGKETU2NoR9O4q49hw?authuser
 
 **Beste nu:** What if (animatie) (short), daarna What if de wereld (short). **Zwakst:** What if (lang). Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
-**Plan nu:** elke Short draait om één game- of telefoonregel die in één zin en in beeld 1 duidelijk is (respawn, save/load, level-up, schermtijd, meldingen), eerste gevolg meteen in beeld, 35-42 s; de zaterdag-What If begint direct in het conflict en heeft één vraag in de titel.
+**Plan nu:** elke Short begint met het GEVOLG in beeld 1 (geen opzetzin) en stopt binnen 1 s na de twist (geen uitloop); onderwerp extreme uitdaging of superkracht/waarneming (zoals 'Understand Every Language', 76,6% bekeken), 35-40 s.
 (één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
 
-## Experiment deze week (2026-12-14)
+## Experiment deze week (2026-12-21)
+- **Wat:** strakke start en strak einde. Beeld 1 (0-1 s) = het gekste gevolg van de What If, al bezig, met de stem er meteen in (geen opzetzin "Imagine..."/"What if..." vóór het gevolg). Het einde valt binnen 1 s na de laatste twist/eindvraag: geen uitloop, geen outro-beeld.
+- **Waarom:** Ask Studio 21 dec ("one change"): bleef kijken zakte naar 53,7% (4 wk ervoor 62-70% bij de beste); Inventory Limit zakt van 100% op 0:06 naar 50% op 0:25; Every Language hield 63,7% tot 0:33 en viel weg bij de outro (0:34-0:42). Niche (Studio-uitschieters 30 d): extreme uitdagingen ("1,000-Pound Weights for 10 Years" 8,4M, "100x Gravity" 5,1M) en superkrachten/waarneming ("Understand Every Language" 3,1M).
+- **Hoe:** de automaat schrijft zin 1 als gevolg ("You wake up and understand every dog on the street") i.p.v. de vraag, toont dat gevolg in beeld 1, en knipt na de eindvraag binnen 1 s af (loop naar beeld 1). De regisseur kiest onderwerpen uit extreme uitdaging / superkracht / game-regel (zie Volgende onderwerpen).
+- **Meten op ma 28 dec:** gem. % bleef kijken (doel > 62%; deze week 53,7%) en gem. % bekeken (doel > 75%; deze week 62-77%), abonnees per short (deze week 1,0).
+- **Vorige (14 dec, alleen game/telefoonregel in 3 s): werkte niet duidelijk.** Maar 2 shorts: Inventory Limit (game) 1.300 views, 56,4%/50,8% bleef kijken, 62,1% bekeken; Every Language (geen game) hield beter vast (76,6% bekeken). Gem. 53,7% bleef kijken (doel 65%), +2 abo. Geschrapt als vaste eis; game-onderwerpen blijven wel toegestaan.
+
+## 2026-12-21 (wekelijkse ronde, automatisch via Ask Studio, account nieuw; Browser 5, authuser 2)
+- **7 d (13-19 dec) vs 4 wk:** Shorts 2 uploads, 2.717 views (engaged 1.420), 53,7% bleef kijken, gem. 29 s (69,5%), +2 abo; 4 wk ervoor 19 shorts, beste 4.950 views. Lang: 0 uploads in die 7 dagen (5 views).
+- **Werkte:** Every Language 76,6% bekeken, 63,7% tot 0:33. **Werkte niet:** Inventory Limit 62,1% bekeken, 50% op 0:25; outro's kosten kijkers in de laatste 5-8 s.
+- **Top 5 (Studio):** 1) eerste 3 s = het gevolg, geen opzet (doel 65%+ bleef kijken); 2) weer 4-5 shorts/week (NIET gedaan: eigenaar koos 20 dec 3 shorts ma/wo/vr + 1 lang zo); 3) geen trage outro; 4) lange video: één duidelijke inzet in titel/thumbnail (CTR 1,6-2,2%); 5) hoge inzet + herkenbaar (games, geld, geheime kennis).
+- **Tijd:** publiek actief doordeweeks 16-20 u en zo 15-20 u; 18:00 past.
+
+## Experiment vorige week (2026-12-14) – uitslag: werkte niet duidelijk (2 shorts, 53,7% bleef kijken)
 - **Wat:** alle Shorts van deze week (ma 14, wo 16, vr 18 dec) gaan over **één game-mechaniek of telefoon/tech-regel in het echte leven** (save/load, inventaris, level-up, respawn, schermtijd, meldingen, autocorrect), en die regel staat in **één korte zin + beeld binnen 3 s**. Geen regel met twee delen of een tweede regel na 5 s.
 - **Waarom:** Ask Studio 14 dec ("one change"): game + telefoon = 86% van de views en 15 van de 16 nieuwe abonnees. Respawned 4.956 views / 70,2% bleef kijken / 99,3% bekeken / +7 abo; $1 Billion in 24h (regel met 3 delen) -29,9 punt in 0-5 s, 55,0% bleef kijken; Battery zakte 0:05-0:08 bij de tweede regel.
 - **Hoe:** de regisseur kiest Doodle-onderwerpen alleen uit game/telefoon (zie "Volgende onderwerpen"); de automaat schrijft zin 1 = regel + eerste gevolg, toont dat gevolg in beeld 1 en voegt geen tweede regel toe. De kijkerstest vraagt: "is de regel na 3 s duidelijk?"
@@ -90,6 +103,7 @@ Rustige shorts met één doorlopende verhaallijn: Card Never Declined 1.632 view
 - **Titels/thumbnails:** lange video persoonlijk ("What If Everyone Made the Exact Same Salary?"); thumbnail "Same Salary" toonde 4x "$5,000" -> één groot contrast.
 
 ## Vaste lessen
+- **(Studio 21 dec) Geen outro na de eindvraag: knip binnen 1 s af.** Every Language hield 63,7% tot 0:33 en viel weg bij de outro (0:34-0:42); Inventory Limit 50% op 0:25.
 - **(Kijkerstest 16 dec) Bij een wending die op een regel steunt (autosave, één save-slot, enz.): noem die regel al in zin 1 en laat hem vóór de wending één keer zien.** Save/Load-short haalde 4x geen 8 (7/7/6/7): de kijker vond 'autosave'/'only one save' aan het eind een nieuwe regel; 'stuck forever' moet logisch volgen of weg.
 - **(Studio 14 dec) Eén regel, één zin, binnen 3 s; nooit een voorwaarde met meerdere delen of een tweede regel na 5 s.** $1 Billion: -29,9 punt in 0-5 s, 55,0% bleef kijken; Battery: daling 0:05-0:08 bij de tweede regel; Respawned (1 regel): 70,2% bleef kijken, 99,3% bekeken.
 - **(Studio 14 dec) Verzamelvideo's trekken niet: CTR 1,53%, 16,9% bekeken (kRq_1UpvVco).** Lange video = één What If-vraag, geen "16 Scenarios".
@@ -114,6 +128,10 @@ Rustige shorts met één doorlopende verhaallijn: Card Never Declined 1.632 view
 15. **Kijkerstest (7 dec, 6 rondes nodig): zeg concreet WAT je verliest ("the money and everything you bought", niet "lose it all"), laat een wending meteen kunnen (kraslot i.p.v. loterij) en stel de eindvraag over iets NIEUWS, niet over wat de held al heeft.** Billion-short: "Island or football club?" na het kopen van allebei = onduidelijk (7/10) -> "spend the new billion: volcano or submarine?" (8/10).
 
 ## Volgende onderwerpen (Studio)
+- (Studio 21 dec) What If You Could See Through Walls for a Day? (superkracht/waarneming, zoals Every Language)
+- (Studio 21 dec) What If You Grew Up in 10x Gravity? (extreme uitdaging, niche 5,1M)
+- (Studio 21 dec) What If You Had Infinite IQ for 24 Hours? (niche 3,3M)
+- (Studio 21 dec) What If You Carried 100 Pounds Everywhere for a Year? (extreme uitdaging, niche 8,4M)
 - **Ask Studio 14 dec (game/telefoon, experiment):** What If You Could Save and Load Your Life? 🎮 → What If Real Life Had an Inventory Limit? 🎒 → What If You Leveled Up Every Time You Did Chores? → What If Autocorrect Controlled What You Said Out Loud? 📱 → What If Every Notification Gave You an Electric Zap? (regisseur kiest; niet twee keer hetzelfde soort na elkaar).
 - **Ask Studio 8 dec (niet-geld, volgorde):** ~~What If You Respawned Every Time You Died? 🎮~~ (dagplan 8 dec) → ~~~~What If Everyone Could See Your Screen Time Above Your Head?~~ (gemaakt 9 dec 2026, nV7gkvVlwow)~~ (dagplan 9 dec, Ask Studio 9 dec nr. 1; titel 'What If Everyone Saw Your Screen Time? 📱') (Studio nr. 2, 'zichtbaar geheim' zoals Lie Detector 68,9%) → What If Life Had a Yearly Wrapped Recap For Everyone (niche 36x) → What If Your IQ Changed Based on What You Ate (IQ-niveau-shorts 6-91x) → What If One Immortal Predator Chased You Forever (immortal snail 26,5x; publiek zoekt 'shark'). Niet doen: Hear Thoughts (te dicht op Lie Detector), Never Stopped Snowing (zwakst).
 - ~~What If Your Phone Battery Was Your Life?~~ (gemaakt 6 dec 2026, wfX42-2utAM, regisseur-keus)

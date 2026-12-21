@@ -61,3 +61,21 @@ Taak `youtube-studio-ronde` (maandag 07:00): Ask Studio voor alle drie de kanale
 - TikTok (uit tiktok-cijfers 09:35, volgers niet uitgelezen): @marketdoodle geen nieuwe video sinds 2 dec (beste ooit: Card APPROVED 979); @theoddlittletowns 3 video's sinds 7 dec: 238 (Fortnite skin), 82, 59.
 - Gerelateerde video: doodle niets open; towns kan pas na verificatie, maar alle Towns-shorts hebben al een link in de beschrijving.
 - Niet gedaan deze run (verbruik sparen): opbouw-vergelijking met screenshots van toppers, TikTok-Inspiratie-ronde en klikwachter per video.
+
+## 2026-12-21 (account nieuw; groeicijfers uit groeibericht.py, "views erbij" = sinds 10 dec; Studio-cijfers = 7 d; focus 4 kanalen volgens weekschema 20 dec)
+
+| Datum | Kanaal | Abonnees | Views erbij / 7 d | Video's 7 d | Groei t.o.v. vorige week |
+|---|---|---|---|---|---|
+| 2026-12-21 | Market Doodle | 34 (+18 sinds nulmeting, +1 week) | +3.379 / Shorts 2.717 (7 d) | 2 | nee: ±1.360 per short (was ±2.440), bleef kijken 53,7% (64,5%), +2 abo (+16) |
+| 2026-12-21 | Sleep Archives | 28 (+3, +0) | +543 / 247 (7 d) | 2 | nee (2e week): views -57%, kijkuren 54,7 u (-50%), CTR 1,85% (2,77%); wel gem. kijkduur 30:59 (+17%) |
+| 2026-12-21 | Odd Little Towns | 32 (+32, +1) | +7.253 / 2.938 (7 d) | 2 | nee (2e week): 2.938 views (8.065), bleef kijken 62,9% (61,8%), +1 abo (+15) |
+| 2026-12-21 | Real Chaos Ranked | 3 (nieuw 19 dec) | 3.758 totaal | 5 | nieuw: 3 shorts 1.118-1.332 views, lang 40 views (CTR 2,39%) |
+
+- 2026-12-21 Market Doodle: gelukt (Browser 5, authuser 2). Vorig experiment (alleen game/telefoonregel) werkte niet duidelijk (2 shorts, 53,7% bleef kijken). Nieuw: gevolg in beeld 1 zonder opzetzin + geen outro (binnen 1 s na de twist afknippen); onderwerpen extreme uitdaging/superkracht. Studio wil 4-5 shorts/week: niet gedaan, weekschema eigenaar (3 shorts + 1 lang) gaat voor.
+- 2026-12-21 Sleep Archives: gelukt (Browser 5, authuser 3). Vorig experiment ("Life in" + silhouet) werkte niet (CTR 1,85%). 2 weken geen groei -> groter experiment: ander soort onderwerp "Life in [plaats] Before [beroemd moment]" (Troy/Hawaii klikten het best). Trenches-video (0,72% CTR in 12 u) na 48 u nieuwe titel (klikwachter). Ritme di + za 21:00 (eigenaar 20 dec) blijft.
+- 2026-12-21 Odd Little Towns: gelukt (Browser 5, authuser 4). Vorig experiment niet goed toegepast (1 feestdagregel, maar 2 van de 3 shorts). 2 weken minder views -> groter experiment: alle shorts "... except me" + game/escalerende regel, persoonlijk gevolg in 0-2 s, strikt 20:00. Nog NIET geverifieerd (Aanvullende functies "Geschikt", niet aangezet).
+- 2026-12-21 Real Chaos Ranked: gelukt (Browser 5, authuser 1), eerste ronde; nieuw advies-bestand kanalen/realchaos/STUDIO-ADVIES.md (recept verwijst ernaar). Eerste experiment: shorts 25-30 s, 3-4 s per plek, #1-flits in de eerste 2 s.
+- Gepauzeerd/gestopt, overgeslagen: Money Is Sneaky, History Was Rough, Old Night Sleep, How, TikTok-ronde.
+- Abonnees per 1.000 views (m7d, register): Sleep 5,2; Doodle ±1,7; Towns ±1,1; Chaos ±1 (3 abo / 3.800). Top voor kanaalgroei blijft Sleep.
+- Opvallend: deze week kwamen er minder video's uit dan gepland (Doodle 2 shorts, Towns 2 shorts, Doodle lang 13-19 dec 0) — Studio noemt dat bij beide als oorzaak van minder bereik.
+- Niet gedaan deze run (verbruik sparen, weeklimiet 67%): opbouw-vergelijking met screenshots van toppers, klikwachter per video. Gerelateerde video: Doodle Inventory Limit -> GTA 6 (fqN3ZBbJ_tM) gezet; Towns kan pas na verificatie (links staan in de beschrijvingen).

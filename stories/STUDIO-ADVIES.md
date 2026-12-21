@@ -44,10 +44,22 @@ In Chrome: `https://studio.youtube.com/channel/UCpZH0qpHIzdjZTJLeO47mvA` (28 nov
 
 **Beste nu:** History for sleep (lang), daarna Slaapverhalen geschiedenis (lang). **Zwakst:** Middeleeuwen voor het slapen. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
-**Plan nu:** terug naar "Life in [plaats], [jaartal]" in de titel; thumbnail met één warm lichtpunt PLUS één herkenbaar silhouet (schip, lantaarnstraat, tent, huis), helderder en meer contrast; eerste 5 min meteen rustige zintuiglijke details; do + zo 21:00.
+**Plan nu:** onderwerp = gewoon leven vlak VÓÓR een beroemd moment (zoals Troje vóór de oorlog, Hawaii vóór Pearl Harbor); titel 'Life in [plaats] Before [moment], [jaartal]', thumbnail helderder met meer contrast; di + za 21:00.
 (één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
 
-## Experiment deze week (2026-12-14)
+## Experiment deze week (2026-12-21) – GROTER (2 weken geen groei)
+- **Wat:** ander soort onderwerp: de volgende 2 slaapvideo's (di 22 + za 26 dec 21:00) gaan over **gewoon leven vlak vóór een beroemd moment** ("Life in Pompeii Before the Eruption, 79 AD", "Life on the Titanic the Night Before, 1912", "Life in Rome Before the Fall, 476 AD"). Titel: "Life in [plaats] Before [moment], [jaartal] | History for Sleep". Thumbnail: rustig, kaarslicht/warm licht, maar het onderwerp groter en met meer contrast (leesbaar op een klein scherm).
+- **Waarom:** Ask Studio 21 dec: CTR 1,85% (4 wk ervoor 3,39%), views -57%, kijkuren -50%, 0 abo; maar gem. kijkduur steeg naar 30:59 (was 26:23) — wie klikt, blijft. "Before the event"-onderwerpen scoorden het best: Troy Before the Trojan War 1.325 vertoningen + 15,7 kijkuren in 12 u; Hawaii Before Pearl Harbor 2,50% CTR. Trenches/Christmas Truce: 0,72% CTR in 12 u. Niche: History for sleep blijft de sterkste lange niche.
+- **Hoe:** keten/routine_lokaal kiest onderwerpen uit "Volgende onderwerpen" (bovenaan staan nu 'Before'-onderwerpen) en zet de titel in deze vorm; vertelling en geluid ongewijzigd (kijkduur is goed).
+- **Meten op ma 28 dec:** CTR na 48 u-7 d (doel >= 3%; deze week 1,85%) en kijkuren per week (deze week 54,7 u).
+- **Vorige (14 dec, terug naar "Life in" + lichtpunt met silhouet): werkte niet.** CTR 2,77% -> 1,85%; Trenches 0,72%. Studio zegt dat steeds "Life in..." de uploads op elkaar laat lijken; daarom nu "Life in" + een beroemd moment erachter (het deel dat wél klikte).
+- **Klikwachter:** Trenches/Christmas Truce (0,72% in 12 u) mag pas na 48 u een nieuwe titel; voorstel van Studio: "The Night the Guns Fell Silent in Flanders, 1914" of "Christmas Eve in No Man's Land, December 1914 | History for Sleep".
+
+## 2026-12-21 (wekelijkse ronde, automatisch via Ask Studio, account nieuw; Browser 5, authuser 3)
+- **7 d (14-20 dec) vs wk-gem. 4 wk:** vertoningen 3.848 vs 4.923 (-22%); CTR 1,85% vs 3,39%; views 247 vs 575 (-57%); kijkuren 54,7 vs 109,8 (-50%); gem. kijkduur 30:59 vs 26:23 (+17%); 0 abo.
+- **Top 5 (Studio):** 1) titels met sfeer/keerpunt i.p.v. steeds "Life in..."; 2) thumbnail meer contrast (kaarslicht houden); 3) meer "vóór de gebeurtenis" en oudheid; 4) 2 uur rustige vertelling NIET veranderen; 5) vaste avondtijd houden (Studio noemt do/zo; eigenaar koos 20 dec di + za 21:00, dat blijft).
+
+## Experiment vorige week (2026-12-14) – uitslag: werkte niet (CTR 1,85%)
 - **Wat:** de volgende 2 slaapvideo's (do 17 + zo 20 dec) krijgen weer de titel **"Life in [plaats], [jaartal] | History for Sleep"** en een thumbnail met **één warm lichtpunt rond één herkenbaar onderwerp/silhouet** (schip, lantaarnstraat, tent, huisje), iets helderder en met meer contrast dan nu, zodat hij naast andere video's (Voorgesteld) opvalt.
 - **Waarom:** Ask Studio 14 dec ("one change"): 62,8% van de vertoningen komt via Voorgesteld met CTR 2,25% (Bladeren 3,70%). Vertoningen zijn gezond (4.734), dus meer klikken is de snelste weg naar kijkuren en abonnees. "Life in"-titels deden het beter: Babylon 2,67%, Hawaii 2,50%; de korte titels van vorige week: Scott 1,47%, Christmas Eve 2,38%.
 - **Hoe:** keten/routine_lokaal maakt titel en thumbnail volgens dit blok (alleen titel/thumbnail; werking ongewijzigd). Begin van de vertelling: meteen rustige zintuiglijke details (geen aanloop).
@@ -75,6 +87,7 @@ In Chrome: `https://studio.youtube.com/channel/UCpZH0qpHIzdjZTJLeO47mvA` (28 nov
 - **Hawaii:** titel -> "Before the Morning of Pearl Harbor (1941) | Sleep History"; thumbnail warm schemerlandschap Oahu met havenlichten. (Niet zelf veranderd; na 72 u nog CTR < 2,5%: regisseur past titel aan via de API.)
 
 ## Vaste lessen
+- **(Studio 21 dec) Wie klikt, blijft: gem. kijkduur 30:59. Het probleem is alleen de klik (CTR 1,85%).** Vertelling en geluid niet veranderen; titel en thumbnail wel. 'Vóór een beroemd moment' (Troy, Hawaii 1941) klikte het best.
 - **(Studio 14 dec) "Life in [plaats], [jaartal]" blijft de titelvorm; korte gebeurtenis-titels zonder "Life in" scoorden lager.** Scott 1911 1,47%, Christmas Eve 1843 2,38% tegen Babylon 2,67%, Hawaii 2,50%. Thumbnail: lichtpunt mag, maar altijd met een herkenbaar silhouet.
 (bijgehouden door de Studio-ronde op maandag; de keten past ze toe bij onderwerp, titel, thumbnail en begin)
 1. **Titel: "Life in/A Year in [plaats], [jaartal] | History for Sleep".** Great Depression 1933 CTR 3,81%, Hindenburg 1937 3,19%; "Quiet WW2 Facts to Fall Asleep To" 0,50% (Studio 30 nov).
@@ -88,6 +101,10 @@ In Chrome: `https://studio.youtube.com/channel/UCpZH0qpHIzdjZTJLeO47mvA` (28 nov
 9. **Eerste 3 minuten: mensen, kou, vuur; geen wetenschappelijk bewijs (ijskernen, pollen), en het eerste beeld na 30-40 s wisselen.** Ice Age zakt op 1:11 naar 57,6%; 1,5 min hetzelfde mammoetbeeld (Studio 2 dec, regisseur).
 
 ## Volgende onderwerpen (Studio)
+- (Studio 21 dec) Life in Pompeii Before the Eruption, 79 AD
+- (Studio 21 dec) Life on the Titanic the Night Before, 1912
+- (Studio 21 dec) Life in Rome Before the Fall, 476 AD
+- (Studio 21 dec) Life in Constantinople Before the Siege, 1453
 De keten kiest hier bovenaan voor de volgende vrije zondag 21:00 (feestdagen en hype gaan voor).
 **Nieuw uit de ronde van 30 nov (bovenaan = eerst):**
 1. **A Winter in a Medieval Castle, 1650 | History for Sleep** (Kleine IJstijd, haardvuur, wandkleden tegen de tocht)

@@ -47,10 +47,24 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 
 **Beste nu:** In this town gekke regel (short), daarna In this town game-hype (short). **Zwakst:** Blokverhaal lang. Kies onderwerpen eerst uit de beste niches; de Studio-ronde zet dit om in Vaste lessen.
 
-**Plan nu:** ik-verteller (blijft); de regel komt uit games/popcultuur of alledaagse tech (telefoon, skins, consoles) en is in 2 s in één zin + beeld duidelijk, geen winter/feestdag; 48-55 s; slot = loop of twist.
+**Plan nu:** elke Short = 'In this town, everyone ... except me' met een game/Roblox-achtige regel die steeds erger wordt; het persoonlijke gevolg voor mij in de eerste 2 s, pas daarna de regel; precies 20:00; geen feestdagregel.
 (één regel voor het groeibericht; de Studio-ronde en de regisseur houden hem bij)
 
-## Experiment deze week (2026-12-14)
+## Experiment deze week (2026-12-21) – GROTER (2 weken minder views)
+- **Wat:** alle 3 Shorts (di 22, do 24, zo 27 dec 20:00) in de vorm **"In this town, everyone ... except me"** met een **game-achtige of steeds erger wordende regel** ("every step makes you twice as fast", "every hour the floor gets higher", "everyone respawns except me"). Zin 1 + beeld 1 = het persoonlijke gevolg voor mij ("I'm the only one who doesn't respawn"); de regel volgt in dezelfde zin, niet als aparte uitleg.
+- **Waarom:** Ask Studio 21 dec ("one change"): "... except me" + game-hook won steeds (GTA 6 except for me 8.808 views / +23 abo / 82,8% bleef kijken; nobody feels pain… except me 1.420 / 69,7% / 75,9% bekeken), de voorwaardelijke feestdagregel verloor (early presents make you shrink 1.254 / 56,4% / 52,7%, 0 abo; stake pas op 0:05-0:06). Niche-uitschieters: escalerende regels ("Every GO Makes You Run TWICE as Fast" 401k, 10,7x; "Don't Say WATER! The Flood Gets TWICE as Deep" 373k, 19,7x), except-me ("Nobody Can BREATHE, Except ME" 300k), game-crossovers (Roblox 726k).
+- **Hoe:** de regisseur kiest elke Towns-short in deze vorm (zie Volgende onderwerpen); de automaat zet het gevolg-voor-mij in 0-2 s, plant op 20:00 CET precies (16:00 UTC-shorts bleven op 3-4 views), houdt 48-55 s en elke 5-8 s wordt het erger.
+- **Meten op ma 28 dec:** gem. % bleef kijken (doel > 70%; deze week 62,9%), views per short (deze week ±1.340) en abonnees per short (deze week 0,5).
+- **Vorige (14 dec, regel uit games/popcultuur/tech in 2 s): niet goed toegepast, dus te weinig data.** Er kwamen maar 2 shorts; de ene was een feestdagregel (early presents, 56,4% bleef kijken), de andere geen game-regel (nobody feels pain, 69,7%). Wel bevestigd: feestdag/seizoen houdt slechter vast.
+- **Let op:** nog NIET geverifieerd (21 dec nagekeken: Aanvullende functies "Geschikt", niet aangezet) -> geen eigen thumbnails, lange video onder 15:00.
+
+## 2026-12-21 (wekelijkse ronde, automatisch via Ask Studio, account nieuw; Browser 5, authuser 4)
+- **7 d (14-20 dec) vs 4 wk:** 2 Shorts (gepland 3), 2.938 kanaalviews (2.877 Shorts, 61 lang), 17,1 kijkuren, 62,9% bleef kijken, gem. 30 s, +1 abo. 4 wk ervoor: 11 shorts + 1 lang, 16.922 views en +38 abo in de eerste 24 u.
+- **Regel onduidelijk (verhaalwachter):** early presents make you shrink: 4+ s voor de voorwaarde, persoonlijk gevolg ("I'm the size of a mug") pas op 0:05-0:06.
+- **Lange video:** 7 Odd Little Towns You Would Never Survive: CTR 2,08% op 4.701 vertoningen, gem. 1:08 (19%) -> titel/thumbnail en eerste minuut moeten scherper (thumbnail pas na verificatie).
+- **Top 5 (Studio):** 1) persoonlijk gevolg in 0-2 s, dan pas de regel; 2) "... except me" + popcultuur/game; 3) strikt 20:00 CET; 4) weer 3-4 shorts per week; 5) lange video scherpere titel + eerste 60 s.
+
+## Experiment vorige week (2026-12-14) – uitslag: niet goed toegepast (te weinig data)
 - **Wat:** de 3 Shorts van deze week (di 15, do 17, za 19 dec, 20:00) hebben een regel uit **games/popcultuur of alledaagse tech** (telefoon, skins, consoles, apps), die **binnen 2 s in één zin + beeld** duidelijk is, met een persoonlijk belang voor de ik-verteller. Geen winter-, sneeuw- of feestdagregel.
 - **Waarom:** Ask Studio 14 dec ("one change"): game/popcultuur en tech hielden >80% bekeken (Fortnite skin 83,6%; neighbor steals my battery 73,6% bleef kijken / 81,5%), seizoen/sneeuw bleef achter (sneeze 51,6% bekeken; freezes when it snows 54,9% bleef kijken; beide 59 s en -25 punt in 0-5 s). GTA 6 except for me (80,7% bleef kijken, +19 abo in 13 u) blijft de maatstaf.
 - **Hoe:** de regisseur kiest alleen onderwerpen uit games/popcultuur/tech (zie "Volgende onderwerpen"); de automaat zet de regel + het gevolg in zin 1 én in beeld 1 (getal/rekwisiet groot in beeld), en houdt de short op 48-55 s.
@@ -81,6 +95,8 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 - **Tijd:** advies di/do 20:00 staat klaar als volgend experiment (nu één ding tegelijk).
 
 ## Vaste lessen
+- **(Studio 21 dec) Persoonlijk gevolg eerst, regel daarna; geen voorwaarde met "if ... before ...".** early presents: gevolg pas op 0:05, 56,4% bleef kijken, 0 abo; nobody feels pain… except me: 69,7%.
+- **(Studio 21 dec) Alleen 20:00 CET.** Elke short met 1.200+ views ging om 20:00 online; shorts om 17:00 CET bleven op 3-4 views.
 - **(kijkerstest 19 dec) Een wens-regel met een tweede "stop"-regel en een "wie gaf mij het idee"-twist faalt in 50 s.** Kerstwens-short 3x 7/10: hoe een kaart een wens stopt, waarom de tegenstander zijn kaart nog had, en de onthulling "Gus told me" kwam uit het niets. Laat de tegenstander zijn truc al in zin 1-2 in beeld doen (hint), houd één regel zonder annuleer-mechaniek, en maak beide eindkeuzes even erg.
 - **(kijkerstest 17 dec) Een voorwerp dat de regel draagt (speld, kaart) hoort in zin 1, en elke klap die de ik-figuur voelt moet op het goede lichaamsdeel vallen.** Pijn-short: speld pas in zin 5 voelde als tweede regel (7/10); "kind springt van dak -> mijn neus" en "tegen een muur -> op mijn rug" klopten niet. Zin 1 = regel + voorwerp + gevolg voor mij; laat de tegenstander verdacht reageren ("he just smiled") in plaats van ook weg te rennen.
 - **(kijkerstest 15 dec) Een twist die draait om 'van wie is het voorwerp' (controller hoort bij een andere console) faalt in 55 s.** Console-short mislukte 3x op 7/10: 'its console' ging te snel, de ruil van controllers had geen geloofwaardige reden, en hoe de finale aan de overkant werkt bleef onduidelijk. Kies een regel waarvan het gevolg direct op de ik-figuur valt (geen eigendom/koppeling via een tweede voorwerp), laat de tegenstander zijn truc in beeld DOEN en zeggen, en vermijd 'lie'-regels (Vaste les 4).
@@ -129,6 +145,10 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 Let op: er bestaat al een klein kanaal "The Block Towns" ("In This World, EVERYTHING Is SQUISHY", 338k). Blijf herkenbaar met onze eigen verteller Leo, de teller boven de hoofden en de verborgen hint.
 
 ## Volgende onderwerpen (Studio)
+- (Studio 21 dec) In this town, everyone respawns… except me
+- (Studio 21 dec) In this town, every step makes you twice as fast… except me
+- (Studio 21 dec) In this town, the floor rises every hour… except under me
+- (Studio 21 dec) In this town, nobody can breathe underwater… except me
 - **Ask Studio 14 dec (game/popcultuur/tech, experiment):** In this town, your phone's screen time is your age → In this town, losing a game deletes one of your real memories → In this town, your console turns off when you lie → In this town, the last app you open at midnight becomes your job (regisseur kiest; ik-verteller, regel + gevolg in zin 1).
 **Regisseur 9 dec (Ask Studio):** 1) ~~In this town, my Minecraft hunger bar is real~~ (dagplan 9 dec 20:00); 2) In this town, my Spotify Wrapped plays out loud wherever I walk (sterke tweede, hype); 3-4) regendruppel-loterij en sneeuwpop zwakker (te 'whimsical', geen game/tech-haak).
 **Regisseur 1 dec (Ask Studio):** 1) ~~crush bij in slaap vallen~~ gepland wo 2 dec; 2) In this town, when it rains, every raindrop is a lottery ticket (goede tweede); 3) In this town, every streetlamp whispers your name after curfew (reserve, 30 nov niet gemaakt); 4) In this town, you can never say "I hate you" (minder: geen directe dreiging in beeld).
