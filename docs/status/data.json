@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21 06:33",
+ "bijgewerkt": "2026-12-21 07:03",
  "kanalen": {
   "weken": [
    {
@@ -1895,7 +1895,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-21 06:33)"
+   "tekst": "draait nu (2026-12-21 07:03)"
   },
   {
    "naam": "Git",
@@ -1915,7 +1915,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 06:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 06:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1932,8 +1932,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-21 06:33",
-   "volgende": "2026-12-21 07:03"
+   "laatst": "2026-12-21 07:03",
+   "volgende": "2026-12-21 07:33"
   },
   "hype": {
    "aan": false,
@@ -1947,8 +1947,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-21 06:18",
-   "volgende": "2026-12-21 06:48"
+   "laatst": "2026-12-21 06:48",
+   "volgende": "2026-12-21 07:18"
   },
   "titels": {
    "aan": false,
@@ -2005,7 +2005,7 @@
     "duur": "2:00:46",
     "privacy": "public",
     "publiceer": "2026-12-13T20:00:11Z",
-    "views": 144,
+    "views": 146,
     "verwerkt": "processed"
    },
    {
@@ -2284,8 +2284,8 @@
    "video samenvoegen (ffmpeg)"
   ],
   "eind": {
-   "klaar": "2026-12-21 11:45",
-   "youtube": "2026-12-21 12:05"
+   "klaar": "2026-12-21 12:15",
+   "youtube": "2026-12-21 12:35"
   }
  },
  "nu_bezig": [
@@ -2303,8 +2303,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 23,
-  "geheugen_mb": 210,
+  "bezig_procent": 27,
+  "geheugen_mb": 218,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2483,13 +2483,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-21 06:33",
+   "tijd": "2026-12-21 07:03",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-21 06:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 06:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-21 07:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 06:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4494,11 +4494,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-21 06:34",
+  "bijgewerkt": "2026-12-21 07:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 613050,
+    "5uur": 0,
     "week": 136229212,
     "per_dag": {
      "Fri 18-12": 0,
@@ -4518,8 +4518,8 @@
    },
    {
     "account": "oud",
-    "5uur": 8192596,
-    "week": 102017996,
+    "5uur": 8233658,
+    "week": 102801774,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Mon 14-12": 5759904,
@@ -4528,11 +4528,11 @@
      "Tue 15-12": 18722165,
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
-     "Mon 21-12": 9346780
+     "Mon 21-12": 10130558
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 32201,
+    "stap_kost": 31848,
     "naam": "oud",
     "week_reset": ""
    }
