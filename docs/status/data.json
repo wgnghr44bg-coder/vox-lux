@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21 02:03",
+ "bijgewerkt": "2026-12-21 02:33",
  "kanalen": {
   "weken": [
    {
@@ -1856,7 +1856,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "161 GB vrij"
+   "tekst": "160 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1871,7 +1871,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-21 02:03)"
+   "tekst": "draait nu (2026-12-21 02:33)"
   },
   {
    "naam": "Git",
@@ -1891,7 +1891,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 01:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 02:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1908,8 +1908,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-21 02:03",
-   "volgende": "2026-12-21 02:33"
+   "laatst": "2026-12-21 02:33",
+   "volgende": "2026-12-21 03:03"
   },
   "hype": {
    "aan": true,
@@ -1918,13 +1918,13 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-21 01:10",
-   "volgende": "2026-12-21 02:10"
+   "laatst": "2026-12-21 02:10",
+   "volgende": "2026-12-21 03:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-21 01:48",
-   "volgende": "2026-12-21 02:18"
+   "laatst": "2026-12-21 02:18",
+   "volgende": "2026-12-21 02:48"
   },
   "titels": {
    "aan": true,
@@ -1972,7 +1972,7 @@
     "duur": "1:53:06",
     "privacy": "public",
     "publiceer": "2026-12-17T20:00:06Z",
-    "views": 63,
+    "views": 66,
     "verwerkt": "processed"
    },
    {
@@ -2229,7 +2229,7 @@
    "totaal": 14,
    "procent": 14
   },
-  "fouten": 3,
+  "fouten": 2,
   "zelfcontrole": {
    "goed": 10,
    "totaal": 12
@@ -2256,13 +2256,12 @@
   "detail": "16mm-look",
   "taken": [
    "video bouwen",
-   "muziek maken (Audio Engine W3)",
-   "stem inspreken (OmniVoice)",
+   "beelden en geluid samenvoegen",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": {
-   "klaar": "2026-12-21 09:59",
-   "youtube": "2026-12-21 10:19"
+   "klaar": "2026-12-21 07:30",
+   "youtube": "2026-12-21 07:50"
   }
  },
  "nu_bezig": [
@@ -2271,12 +2270,8 @@
    "stap": 4
   },
   {
-   "naam": "muziek maken (Audio Engine W3)",
+   "naam": "beelden en geluid samenvoegen",
    "stap": 4
-  },
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
@@ -2284,8 +2279,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 21,
-  "geheugen_mb": 1268,
+  "bezig_procent": 35,
+  "geheugen_mb": 4540,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2373,12 +2368,6 @@
  "logboek": [
   {
    "tijd": "2026-12-18 22:10",
-   "tekst": "bewaker: keten gestart voor kerst-loopgraven-1914",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-18 22:10",
    "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken voor 2026-12-20 21:00 (eigen stem, nieuwe toon)",
    "fout": false,
    "klaar": false
@@ -2454,23 +2443,23 @@
    "tekst": "sitecontrole: NIET GOED: website is sinds 2026-12-21 00:03 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-21 02:18",
+   "tekst": "sitecontrole: opgelost: website is sinds 2026-12-21 00:03 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)",
+   "fout": false,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-21 01:48",
-   "tekst": "sitecontrole: NIET GOED: website is sinds 2026-12-21 00:03 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)",
-   "fout": true,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-21 02:03",
+   "tijd": "2026-12-21 02:33",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-21 02:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 01:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-21 02:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 02:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -2484,6 +2473,12 @@
   {
    "tijd": "2026-12-18 16:48",
    "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914 op bezig staat (taak 'Sleep Archives bewaker' ",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-21 01:48",
+   "tekst": "sitecontrole: NIET GOED: website is sinds 2026-12-21 00:03 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)",
    "fout": true,
    "klaar": false
   }
@@ -4469,11 +4464,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-21 02:06",
+  "bijgewerkt": "2026-12-21 02:37",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 5854669,
+    "5uur": 4394101,
     "week": 136229212,
     "per_dag": {
      "Fri 18-12": 0,
@@ -4487,14 +4482,14 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 30654,
+    "stap_kost": 30767,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 5538651,
-    "week": 94804892,
+    "5uur": 7377964,
+    "week": 96644206,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Mon 14-12": 5759904,
@@ -4503,11 +4498,11 @@
      "Tue 15-12": 18722165,
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
-     "Mon 21-12": 2133676
+     "Mon 21-12": 3972989
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 31116,
+    "stap_kost": 33085,
     "naam": "oud",
     "week_reset": ""
    }
