@@ -498,7 +498,7 @@ def frame(t):
         if t_b >= T_TWEE: ding(img, "sokken", POS["sokken_vloer"][0], POS["sokken_vloer"][1], 120, "vloer", naam="sokken-vloer"); STAAT.add("sokken")
     if n == "keuken": papierberg(img, t_b)
     if n == "tuin": tbox = toren(img, t_b); img = schaduw(img, tbox)   # 21 dec: schaduw op de grond, buurman blijft zichtbaar
-    if n == "straat": wagen(img, t_b); stoephoop(img)
+    if n == "straat": stoephoop(img); wagen(img, t_b)   # 21 dec: hoop staat verder weg, wagen ervoor
     if n == "slot": stapel(img, 790, 1560, t_b, Zs(I_SLOT), rijen=4, breed=150, naam="stapel", kl=(0, 2, 4, 5))
     figs = figuren(n, t_b)
     teken(img, figs, t_b, nu)
