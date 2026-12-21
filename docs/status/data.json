@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21 04:33",
+ "bijgewerkt": "2026-12-21 05:03",
  "kanalen": {
   "weken": [
    {
@@ -1605,7 +1605,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Video bouwen · 99%",
+    "detail": "Video bouwen",
     "soort": "nu"
    }
   ],
@@ -1880,7 +1880,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "155 GB vrij"
+   "tekst": "154 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1895,7 +1895,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-21 04:33)"
+   "tekst": "draait nu (2026-12-21 05:03)"
   },
   {
    "naam": "Git",
@@ -1915,7 +1915,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 04:18: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 04:48: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1932,8 +1932,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-21 04:33",
-   "volgende": "2026-12-21 05:03"
+   "laatst": "2026-12-21 05:03",
+   "volgende": "2026-12-21 05:33"
   },
   "hype": {
    "aan": false,
@@ -1947,8 +1947,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-21 04:18",
-   "volgende": "2026-12-21 04:48"
+   "laatst": "2026-12-21 04:48",
+   "volgende": "2026-12-21 05:18"
   },
   "titels": {
    "aan": false,
@@ -2276,16 +2276,16 @@
   "thumb": "thumbs/bethlehem.jpg",
   "stap": 4,
   "stapnaam": "Video bouwen",
-  "voortgang": 99,
-  "detail": "16mm-look",
+  "voortgang": null,
+  "detail": "bezig",
   "taken": [
    "video bouwen",
    "beelden en geluid samenvoegen",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": {
-   "klaar": "2026-12-21 09:42",
-   "youtube": "2026-12-21 10:02"
+   "klaar": "2026-12-21 10:15",
+   "youtube": "2026-12-21 10:35"
   }
  },
  "nu_bezig": [
@@ -2303,8 +2303,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 28,
-  "geheugen_mb": 448,
+  "bezig_procent": 27,
+  "geheugen_mb": 184,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2477,13 +2477,13 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-21 04:33",
+   "tijd": "2026-12-21 05:03",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-21 04:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 04:18: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-21 05:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 04:48: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4488,11 +4488,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-21 04:34",
+  "bijgewerkt": "2026-12-21 05:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 729341,
+    "5uur": 613050,
     "week": 136229212,
     "per_dag": {
      "Fri 18-12": 0,
@@ -4512,8 +4512,8 @@
    },
    {
     "account": "oud",
-    "5uur": 8205322,
-    "week": 100722850,
+    "5uur": 8682323,
+    "week": 101478436,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Mon 14-12": 5759904,
@@ -4522,11 +4522,11 @@
      "Tue 15-12": 18722165,
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
-     "Mon 21-12": 8051634
+     "Mon 21-12": 8807220
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 31736,
+    "stap_kost": 31969,
     "naam": "oud",
     "week_reset": ""
    }
