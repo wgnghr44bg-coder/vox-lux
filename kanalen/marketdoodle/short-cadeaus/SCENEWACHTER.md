@@ -1,4 +1,27 @@
 # Scènewachter
 
-**0 fouten**, 0 zelf aangepast.
+**0 fouten**, 23 zelf aangepast.
 
+- 0:00.2 **AANGEPAST** stapel (r-cad-slaap): stond niet op 'vloer' -> verschoven (+0, +448)
+- 0:00.2 **AANGEPAST** stapel (r-cad-slaap): stond niet op 'vloer' -> verschoven (+0, +293)
+- 0:00.2 **AANGEPAST** stapel (r-cad-slaap): stond niet op 'vloer' -> verschoven (+0, +154)
+- 0:00.2 **AANGEPAST** stapel (r-cad-slaap): stond niet op 'vloer' -> verschoven (+0, +91)
+- 0:00.3 **AANGEPAST** stapel (r-cad-slaap): stond niet op 'vloer' -> verschoven (+0, +32)
+- 0:24.3 **AANGEPAST** wagen (r-cad-straat): stond niet op 'weg' -> verschoven (-88, +0)
+- 0:24.4 **AANGEPAST** wagen (r-cad-straat): stond niet op 'weg' -> verschoven (-47, +0)
+- 0:27.7 **AANGEPAST** wagen (r-cad-straat): stond niet op 'weg' -> verschoven (-14, +0)
+- 0:27.7 **AANGEPAST** wagen (r-cad-straat): stond niet op 'weg' -> verschoven (-49, +0)
+- 0:27.7 **AANGEPAST** wagen (r-cad-straat): stond niet op 'weg' -> verschoven (-80, +0)
+- 0:27.8 **AANGEPAST** wagen (r-cad-straat): stond niet op 'weg' -> verschoven (-108, +0)
+- 0:27.8 **AANGEPAST** wagen (r-cad-straat): stond niet op 'weg' -> verschoven (-134, +0)
+- 0:27.8 **AANGEPAST** wagen (r-cad-straat): stond niet op 'weg' -> verschoven (-158, +0)
+- 0:27.9 **AANGEPAST** wagen (r-cad-straat): stond niet op 'weg' -> verschoven (-179, +0)
+- 0:27.9 **AANGEPAST** wagen (r-cad-straat): stond niet op 'weg' -> verschoven (-198, +0)
+- 0:27.9 **AANGEPAST** wagen (r-cad-straat): stond niet op 'weg' -> verschoven (-215, +0)
+- 0:28.0 **AANGEPAST** wagen (r-cad-straat): stond niet op 'weg' -> verschoven (-230, +0)
+- 0:28.0 **AANGEPAST** wagen (r-cad-straat): stond niet op 'weg' -> verschoven (-243, +0)
+- 0:28.0 **AANGEPAST** wagen (r-cad-straat): stond niet op 'weg' -> verschoven (-254, +0)
+- 0:28.1 **AANGEPAST** wagen (r-cad-straat): stond niet op 'weg' -> verschoven (-264, +0)
+- 0:35.4 **AANGEPAST** stapel (r-cad-kamer): stond niet op 'vloer' -> verschoven (+0, +303)
+- 0:35.4 **AANGEPAST** stapel (r-cad-kamer): stond niet op 'vloer' -> verschoven (+0, +153)
+- 0:35.5 **AANGEPAST** stapel (r-cad-kamer): stond niet op 'vloer' -> verschoven (+0, +20)
