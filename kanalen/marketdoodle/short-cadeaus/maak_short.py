@@ -197,7 +197,7 @@ I_TUIN, I_BUUR, I_STR, I_KERST, I_MERRY, I_NEE, I_SLOT = zi("By hour fifty"), zi
 def Zs(i): return Z[i][0] - 0.1
 T_OPEN1 = kw(I_OPEN, "open", -0.1); T_96 = kw(I_OPEN, "ninety", -0.2)
 T_SOK1 = kw(I_SOK, "socks", -0.25); T_TWEE = kw(I_SOK, "two", -0.1); T_SOK2 = kw(I_SOK, "socks", -0.25, n=2)
-T_ALARM = kw(I_WEK, "alarm", -0.2); T_UNWRAP = kw(I_WEK, "unwrap", -0.15)
+T_ALARM = kw(I_WEK, "alarm", -0.2); T_UNWRAP = kw(I_WEK, "unwrap", -0.15); T_UNWRAP2 = kw(I_MOM, "unwrap", -0.15)   # 21 dec: je pakt nog uit terwijl mama klaagt
 T_PAPIER = kw(I_KEUK, "paper", -0.2); T_FRIDGE = kw(I_DAD, "fridge", -0.3)
 T_TALLER = kw(I_TUIN, "taller", -0.3); T_SUN = kw(I_BUUR, "sun", -0.4)
 T_TRUCK = kw(I_STR, "truck", -0.3); T_LOOK = kw(I_STR, "look", -0.2); T_LEAVES = kw(I_STR, "leaves", -0.25)
@@ -269,7 +269,7 @@ def in_hand(n, t):
         if t < T_UNWRAP: return "sokken"
         return "cadeau"
     if n == "keuken": return "papier"
-    if n == "tuin": return "leeg1"
+    if n == "tuin": return "leeg2"
     return None
 def figuren(n, t):
     GROND.clear(); uit = []
@@ -277,13 +277,13 @@ def figuren(n, t):
         x, y = POS["mama_slaap"]; uit.append(("mom", x, y, schaal("slaap", "mom", y), "wijslinks", -0.5, None))
     if n == "keuken":
         g_d = "armen-open" if T_FRIDGE <= t else ("hoek", -20, 20)
-        uit.append(("dad", 860, 1690, schaal("keuken", "dad", 1690), g_d, 0.4, None))
+        uit.append(("dad", 780, 1690, schaal("keuken", "dad", 1690), g_d, 0.4, None))
     if n == "tuin":
         x, y = POS["buur"]; uit.append(("buur", x, y, schaal("tuin", "buur", y), "wijslinks" if Zs(I_BUUR) <= t else None, -0.5, None))
     if n == "kamer":
         g_m = ("hoek", -50, 16) if T_HANDS <= t else ("hoek", -16, 16)
         uit.append(("mom", 800, 1700, schaal("kamer", "mom", 1700), g_m, -0.5, None))
-    xy = {"slaap": 300, "keuken": 230, "tuin": 230, "straat": 900, "kamer": 290, "slot": 300}[n]
+    xy = {"slaap": 300, "keuken": 230, "tuin": 230, "straat": 800, "kamer": 290, "slot": 300}[n]
     uit.append(("you", xy, YY, schaal(BGN[n], "you", YY), jouw_gebaar(n, t), 0.4, None))
     return uit
 
@@ -397,6 +397,16 @@ def burst(img, x, y, t, t0, n=7, naam="papier-vlieg"):
         px = x + math.cos(a) * v * g; py = y + math.sin(a) * v * g + 900 * g * g
         s_ = sprite("papier", 70).rotate(400 * g + k * 50, expand=True); img.paste(s_, (int(px - s_.width / 2), int(py - s_.height / 2)), s_)
     STAAT.add(naam); STAAT.add("papier")
+def kerstboompje(img, x, vloer, h=300, b=150):
+    """21 dec: klein kerstboompje in de slaapkamer (tekstwachter: 'Christmas' moet je zien)"""
+    d = ImageDraw.Draw(img); d.rectangle((x - 16, vloer - 46, x + 16, vloer), fill=(120, 72, 40), outline=INK, width=5)
+    for k, (yb, br) in enumerate(((vloer - 40, b), (vloer - 40 - h * 0.28, b * 0.78), (vloer - 40 - h * 0.52, b * 0.55))):
+        top = yb - h * 0.42
+        d.polygon([(x - br / 2, yb), (x + br / 2, yb), (x, top)], fill=(40, 110, 70), outline=INK, width=5)
+    for (dx, dy, kl) in ((-30, -70, (240, 70, 70)), (25, -120, (255, 215, 80)), (-12, -175, (90, 170, 240)), (35, -60, (255, 215, 80))):
+        d.ellipse((x + dx - 9, vloer + dy - 9, x + dx + 9, vloer + dy + 9), fill=kl, outline=INK, width=3)
+    st = vloer - 40 - h * 0.52 - h * 0.42; d.regular_polygon((x, st, 22), 5, fill=(255, 215, 80), outline=INK)
+    WACHT.plaats("boom", (x - b / 2, st - 22, x + b / 2, vloer), op="vloer"); STAAT.add("boom")
 def wekker(img, t):
     x, y = POS["wekker"]; rinkel = T_ALARM <= t < Zs(I_MOM) + 0.5
     hoek = math.sin(t * 60) * 12 if rinkel else 0
@@ -449,7 +459,7 @@ def schaduw(img, tbox):
     """de toren houdt de zon tegen: schaduw over de buurman"""
     if tbox is None or tbox[1] > POS["dak_y"] - 30: return img
     m = Image.new("L", img.size, 0); d = ImageDraw.Draw(m); x0 = tbox[2] - 30; vloer = POS["toren"][1]
-    d.polygon([(x0, vloer - 40), (W, vloer - 520), (W, H), (x0 - 40, H)], fill=120)
+    d.polygon([(x0, vloer - 40), (W, vloer - 520), (W, H), (x0 - 40, H)], fill=70)
     from PIL import ImageFilter
     m = m.filter(ImageFilter.GaussianBlur(18)); STAAT.add("schaduw"); WACHT.plaats("schaduw", (x0, vloer - 520, W, H), op="beeld")
     return Image.composite(Image.new("RGB", img.size, (30, 40, 80)), img, m)
@@ -484,23 +494,23 @@ def frame(t):
     if n in ("kamer", "slot"): STAAT.add("boom")
     tbox = None
     if n == "slaap":
-        sx, sy = POS["stapel_slaap"]; stapel(img, sx, sy, t_b, 0.15, rijen=4, breed=120); wekker(img, t_b)
+        kerstboompje(img, 975, 1185, h=330); sx, sy = POS["stapel_slaap"]; stapel(img, sx, sy, t_b, 0.15, rijen=4, breed=120); wekker(img, t_b)
         if t_b >= T_TWEE: ding(img, "sokken", POS["sokken_vloer"][0], POS["sokken_vloer"][1], 120, "vloer", naam="sokken-vloer"); STAAT.add("sokken")
     if n == "keuken": papierberg(img, t_b)
     if n == "tuin": tbox = toren(img, t_b)
     if n == "straat": wagen(img, t_b); stoephoop(img)
-    if n == "slot": stapel(img, 760, 1560, t_b, Zs(I_SLOT), rijen=5, breed=150, naam="stapel")
+    if n == "slot": stapel(img, 790, 1560, t_b, Zs(I_SLOT), rijen=4, breed=150, naam="stapel")
     figs = figuren(n, t_b)
     teken(img, figs, t_b, nu)
     for naam, x, y, s, g, kijk_, loop in figs:
         if naam == "you":
             ih = in_hand(n, t_b)
-            if ih: vast_in(img, ih, "you", x, y, s, g, {"cadeau": 85, "sokken": 85, "papier": 60, "leeg1": 110}.get(ih, 70))
+            if ih: vast_in(img, ih, "you", x, y, s, g, {"cadeau": 85, "sokken": 85, "papier": 60, "leeg2": 110}.get(ih, 70))
             if ih == "cadeau": STAAT.add("cadeau")
             if ih == "sokken": STAAT.add("sokken")
             hx, hy = rhand("you", x, y, s, g) if g not in ("schrik", "hoofdhanden") else (x, y - 250 * s)
             if n == "slaap":
-                for t0 in (T_SOK1, T_SOK2, T_UNWRAP): burst(img, hx, hy, t_b, t0)
+                for t0 in (T_SOK1, T_SOK2, T_UNWRAP, T_UNWRAP2): burst(img, hx, hy, t_b, t0)
             if n == "keuken": gooi(img, hx, hy, t_b)
         if naam == "mom" and n == "kamer":
             vast_in(img, "cadeau", "mom", x, y, s, g, 85, links=True)
@@ -534,7 +544,7 @@ def geluid():
     ting = _fade(_drukste(_laad("ting"), 0.5)); pap = _fade(_drukste(_laad("papier"), 0.6)); klok = _fade(_drukste(_laad("klok"), 1.0))
     plof = _fade(_drukste(_laad("plof"), 0.4)); auto = _fade(_drukste(_laad("auto"), 1.5), 0.3)
     zet_(0.1, "ting", ting, 0.35, "hud")
-    for t0 in (T_SOK1, T_SOK2, T_UNWRAP): zet_(t0, "papier", pap, 0.4, "papier-vlieg")
+    for t0 in (T_SOK1, T_SOK2, T_UNWRAP, T_UNWRAP2): zet_(t0, "papier", pap, 0.4, "papier-vlieg")
     zet_(T_ALARM, "klok", klok, 0.35, "wekker")
     zet_(Zs(I_KEUK) + 0.5, "papier", pap, 0.3, "papierberg")
     zet_(T_TALLER, "plof", plof, 0.35, "toren")
