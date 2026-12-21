@@ -277,13 +277,13 @@ def figuren(n, t):
         x, y = POS["mama_slaap"]; uit.append(("mom", x, y, schaal("slaap", "mom", y), "wijslinks", -0.5, None))
     if n == "keuken":
         g_d = "armen-open" if T_FRIDGE <= t else ("hoek", -20, 20)
-        uit.append(("dad", 560, 1690, schaal("keuken", "dad", 1690), g_d, 0.4, None))
+        uit.append(("dad", 860, 1690, schaal("keuken", "dad", 1690), g_d, 0.4, None))
     if n == "tuin":
         x, y = POS["buur"]; uit.append(("buur", x, y, schaal("tuin", "buur", y), "wijslinks" if Zs(I_BUUR) <= t else None, -0.5, None))
     if n == "kamer":
         g_m = ("hoek", -50, 16) if T_HANDS <= t else ("hoek", -16, 16)
         uit.append(("mom", 800, 1700, schaal("kamer", "mom", 1700), g_m, -0.5, None))
-    xy = {"slaap": 300, "keuken": 230, "tuin": 230, "straat": 560, "kamer": 290, "slot": 300}[n]
+    xy = {"slaap": 300, "keuken": 230, "tuin": 230, "straat": 900, "kamer": 290, "slot": 300}[n]
     uit.append(("you", xy, YY, schaal(BGN[n], "you", YY), jouw_gebaar(n, t), 0.4, None))
     return uit
 
@@ -484,7 +484,7 @@ def frame(t):
     if n in ("kamer", "slot"): STAAT.add("boom")
     tbox = None
     if n == "slaap":
-        sx, sy = POS["stapel_slaap"]; stapel(img, sx, sy, t_b, 0.15, rijen=4, breed=140); wekker(img, t_b)
+        sx, sy = POS["stapel_slaap"]; stapel(img, sx, sy, t_b, 0.15, rijen=4, breed=120); wekker(img, t_b)
         if t_b >= T_TWEE: ding(img, "sokken", POS["sokken_vloer"][0], POS["sokken_vloer"][1], 120, "vloer", naam="sokken-vloer"); STAAT.add("sokken")
     if n == "keuken": papierberg(img, t_b)
     if n == "tuin": tbox = toren(img, t_b)
