@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21 00:03",
+ "bijgewerkt": "2026-12-21 02:03",
  "kanalen": {
   "weken": [
    {
@@ -1605,7 +1605,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Video bouwen · 90%",
+    "detail": "Video bouwen · 99%",
     "soort": "nu"
    }
   ],
@@ -1856,7 +1856,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "157 GB vrij"
+   "tekst": "161 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1871,7 +1871,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-21 00:03)"
+   "tekst": "draait nu (2026-12-21 02:03)"
   },
   {
    "naam": "Git",
@@ -1886,12 +1886,12 @@
   {
    "naam": "Stem en muziek (B1 + W3)",
    "ok": true,
-   "tekst": "B1 GOED: stem en muziek zijn hetzelfde als het vaste voorbeeld (nacht 2026-12-20)"
+   "tekst": "B1 GOED: stem en muziek zijn hetzelfde als het vaste voorbeeld (nacht 2026-12-21)"
   },
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 23:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 01:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1908,8 +1908,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-21 00:03",
-   "volgende": "2026-12-21 00:33"
+   "laatst": "2026-12-21 02:03",
+   "volgende": "2026-12-21 02:33"
   },
   "hype": {
    "aan": true,
@@ -1918,18 +1918,18 @@
   },
   "bewaker": {
    "aan": true,
-   "laatst": "2026-12-20 23:10",
-   "volgende": "2026-12-21 00:10"
+   "laatst": "2026-12-21 01:10",
+   "volgende": "2026-12-21 02:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-20 23:48",
-   "volgende": "2026-12-21 00:18"
+   "laatst": "2026-12-21 01:48",
+   "volgende": "2026-12-21 02:18"
   },
   "titels": {
    "aan": true,
-   "laatst": "2026-12-20 23:25",
-   "volgende": "2026-12-21 01:25"
+   "laatst": "2026-12-21 01:25",
+   "volgende": "2026-12-21 03:25"
   }
  },
  "kanaal": {
@@ -1963,7 +1963,7 @@
     "duur": "2:06:04",
     "privacy": "public",
     "publiceer": "2026-12-20T20:00:08Z",
-    "views": 1,
+    "views": 4,
     "verwerkt": "processed"
    },
    {
@@ -2226,10 +2226,10 @@
   "geplande": 1,
   "runs": {
    "goed": 2,
-   "totaal": 13,
-   "procent": 15
+   "totaal": 14,
+   "procent": 14
   },
-  "fouten": 2,
+  "fouten": 3,
   "zelfcontrole": {
    "goed": 10,
    "totaal": 12
@@ -2252,16 +2252,17 @@
   "thumb": "thumbs/bethlehem.jpg",
   "stap": 4,
   "stapnaam": "Video bouwen",
-  "voortgang": 90,
-  "detail": "beweging",
+  "voortgang": 99,
+  "detail": "16mm-look",
   "taken": [
    "video bouwen",
-   "beweging en hoofdstuktitels",
+   "muziek maken (Audio Engine W3)",
+   "stem inspreken (OmniVoice)",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": {
-   "klaar": "2026-12-21 01:44",
-   "youtube": "2026-12-21 02:04"
+   "klaar": "2026-12-21 09:59",
+   "youtube": "2026-12-21 10:19"
   }
  },
  "nu_bezig": [
@@ -2270,8 +2271,12 @@
    "stap": 4
   },
   {
-   "naam": "beweging en hoofdstuktitels",
+   "naam": "muziek maken (Audio Engine W3)",
    "stap": 4
+  },
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
   },
   {
    "naam": "video samenvoegen (ffmpeg)",
@@ -2279,8 +2284,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 26,
-  "geheugen_mb": 1206,
+  "bezig_procent": 21,
+  "geheugen_mb": 1268,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2367,12 +2372,6 @@
  ],
  "logboek": [
   {
-   "tijd": "2026-12-18 16:48",
-   "tekst": "sitecontrole: NIET GOED: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914 op bezig staat (taak 'Sleep Archives bewaker' ",
-   "fout": true,
-   "klaar": false
-  },
-  {
    "tijd": "2026-12-18 22:10",
    "tekst": "bewaker: keten gestart voor kerst-loopgraven-1914",
    "fout": false,
@@ -2449,27 +2448,33 @@
    "tekst": "Claude: bethlehem: alle 80 beelden zelf nagekeken: 52 afgekeurd (kerktorens, kruis op de tempel, smartphone in 067, gloeilamp, straatlantaarns, auto's, moderne huizen, fauteuils/stoelen in het veld) e",
    "fout": false,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-21 01:48",
+   "tekst": "sitecontrole: NIET GOED: website is sinds 2026-12-21 00:03 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-21 00:03",
+   "tijd": "2026-12-21 01:48",
+   "tekst": "sitecontrole: NIET GOED: website is sinds 2026-12-21 00:03 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-21 02:03",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-21 00:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 23:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-21 02:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 01:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-18 00:40",
-   "tekst": "routine-lokaal: kerst-loopgraven-1914: opnieuw maken GESTOPT (montage-controles niet goed); de oude versie blijft staan",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-18 15:48",
    "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
@@ -4310,20 +4315,8 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-20 23:25",
+  "bijgewerkt": "2026-12-21 01:25",
   "titels": [
-   {
-    "map": "pearl-harbor-1941",
-    "datum": "2026-12-06",
-    "titel": "Life in Hawaii Before Pearl Harbor, 1941 | History for Sleep",
-    "fouten": [],
-    "let_op": [],
-    "voorstel": "",
-    "waarom": "",
-    "youtube": "",
-    "concurrent": [],
-    "bekeken": ""
-   },
    {
     "map": "scott-antarctica-1912",
     "datum": "2026-12-10",
@@ -4476,12 +4469,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-21 00:04",
+  "bijgewerkt": "2026-12-21 02:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 12869364,
-    "week": 135616162,
+    "5uur": 5854669,
+    "week": 136229212,
     "per_dag": {
      "Fri 18-12": 0,
      "Mon 14-12": 33625899,
@@ -4489,18 +4482,19 @@
      "Sun 20-12": 39189514,
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
-     "Sat 19-12": 34042830
+     "Sat 19-12": 34042830,
+     "Mon 21-12": 613050
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 30307,
+    "stap_kost": 30654,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 3435374,
-    "week": 92701615,
+    "5uur": 5538651,
+    "week": 94804892,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Mon 14-12": 5759904,
@@ -4509,11 +4503,11 @@
      "Tue 15-12": 18722165,
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
-     "Mon 21-12": 30399
+     "Mon 21-12": 2133676
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29615,
+    "stap_kost": 31116,
     "naam": "oud",
     "week_reset": ""
    }
