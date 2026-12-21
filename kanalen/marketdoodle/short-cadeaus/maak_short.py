@@ -494,7 +494,7 @@ def frame(t):
     if n in ("kamer", "slot"): STAAT.add("boom")
     tbox = None
     if n == "slaap":
-        kerstboompje(img, 975, 1185, h=330); sx, sy = POS["stapel_slaap"]; stapel(img, sx, sy, t_b, 0.15, rijen=4, breed=120); wekker(img, t_b)
+        kerstboompje(img, 975, 1185, h=330); sx, sy = POS["stapel_slaap"]; stapel(img, sx, sy, t_b, 0.15, rijen=4, breed=120, kl=(0, 2, 4, 5)); wekker(img, t_b)
         if t_b >= T_TWEE: ding(img, "sokken", POS["sokken_vloer"][0], POS["sokken_vloer"][1], 120, "vloer", naam="sokken-vloer"); STAAT.add("sokken")
     if n == "keuken": papierberg(img, t_b)
     if n == "tuin": tbox = toren(img, t_b); img = schaduw(img, tbox)   # 21 dec: schaduw op de grond, buurman blijft zichtbaar
