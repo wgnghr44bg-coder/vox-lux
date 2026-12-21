@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21 03:03",
+ "bijgewerkt": "2026-12-21 04:33",
  "kanalen": {
   "weken": [
    {
@@ -1611,16 +1611,40 @@
   ],
   "daarna": [
    {
-    "wanneer": "na Bethlehem",
-    "wat": "A Winter in a Medieval Village, 1300 | History for Sleep",
-    "map": "boeren-winter-1300",
-    "detail": "keten maakt de video voor do 31-12 21:00"
+    "wanneer": "di 22-12 09:00 (routine staat UIT)",
+    "wat": "Vrije plek: de routine kiest een populair onderwerp",
+    "map": "",
+    "detail": "routine maakt de video voor za 26-12 21:00"
    },
    {
-    "wanneer": "na Boeren",
+    "wanneer": "do 24-12 09:00 (routine staat UIT)",
+    "wat": "Vrije plek: de routine kiest een populair onderwerp",
+    "map": "",
+    "detail": "routine maakt de video voor za 2-1 21:00"
+   },
+   {
+    "wanneer": "zo 27-12 09:00 (routine staat UIT)",
     "wat": "Life Aboard the Mary Celeste, November 1872 | History for Sleep",
     "map": "mary-celeste-1872",
-    "detail": "keten maakt de video voor zo 3-1 21:00"
+    "detail": "routine maakt de video voor zo 3-1 21:00"
+   },
+   {
+    "wanneer": "di 29-12 09:00 (routine staat UIT)",
+    "wat": "Life in Rome When Caesar Ruled, 44 BC | History for Sleep",
+    "map": "rome-44-vc",
+    "detail": "routine maakt de video voor do 7-1 21:00"
+   },
+   {
+    "wanneer": "do 31-12 09:00 (routine staat UIT)",
+    "wat": "Vrije plek: de routine kiest een populair onderwerp",
+    "map": "",
+    "detail": "routine maakt de video voor za 9-1 21:00"
+   },
+   {
+    "wanneer": "zo 3-1 09:00 (routine staat UIT)",
+    "wat": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
+    "map": "dansplaag-1518",
+    "detail": "routine maakt de video voor zo 10-1 21:00"
    }
   ],
   "publicaties": [
@@ -1871,7 +1895,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-21 03:03)"
+   "tekst": "draait nu (2026-12-21 04:33)"
   },
   {
    "naam": "Git",
@@ -1891,7 +1915,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 02:48: 2 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 04:18: 2 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1902,40 +1926,40 @@
    "volgende": "2026-12-24 09:00"
   },
   "scriptgenerator": {
-   "aan": true,
+   "aan": false,
    "laatst": "2026-11-09 06:00",
    "volgende": "2026-12-21 06:00"
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-21 03:03",
-   "volgende": "2026-12-21 03:33"
+   "laatst": "2026-12-21 04:33",
+   "volgende": "2026-12-21 05:03"
   },
   "hype": {
-   "aan": true,
+   "aan": false,
    "laatst": "2026-12-19 08:30",
    "volgende": "2026-12-21 08:30"
   },
   "bewaker": {
-   "aan": true,
-   "laatst": "2026-12-21 02:10",
-   "volgende": "2026-12-21 03:10"
+   "aan": false,
+   "laatst": "2026-12-21 04:10",
+   "volgende": "2026-12-21 05:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-21 02:48",
-   "volgende": "2026-12-21 03:18"
+   "laatst": "2026-12-21 04:18",
+   "volgende": "2026-12-21 04:48"
   },
   "titels": {
-   "aan": true,
-   "laatst": "2026-12-21 01:25",
-   "volgende": "2026-12-21 03:25"
+   "aan": false,
+   "laatst": "2026-12-21 03:25",
+   "volgende": "2026-12-21 05:25"
   }
  },
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 28,
-  "views_totaal": 5402,
+  "views_totaal": 5409,
   "video_aantal": 24,
   "week": {
    "views": 216,
@@ -1963,7 +1987,7 @@
     "duur": "2:06:04",
     "privacy": "public",
     "publiceer": "2026-12-20T20:00:08Z",
-    "views": 4,
+    "views": 5,
     "verwerkt": "processed"
    },
    {
@@ -2257,12 +2281,11 @@
   "taken": [
    "video bouwen",
    "beelden en geluid samenvoegen",
-   "video samenvoegen (ffmpeg)",
-   "stem inspreken (OmniVoice)"
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": {
-   "klaar": "2026-12-21 08:04",
-   "youtube": "2026-12-21 08:24"
+   "klaar": "2026-12-21 09:42",
+   "youtube": "2026-12-21 10:02"
   }
  },
  "nu_bezig": [
@@ -2277,15 +2300,11 @@
   {
    "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
-  },
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 95,
-  "geheugen_mb": 7738,
+  "bezig_procent": 28,
+  "geheugen_mb": 448,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2458,13 +2477,13 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-21 03:03",
+   "tijd": "2026-12-21 04:33",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-21 03:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 02:48: 2 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-21 04:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 04:18: 2 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4315,7 +4334,7 @@
   ]
  },
  "titels": {
-  "bijgewerkt": "2026-12-21 01:25",
+  "bijgewerkt": "2026-12-21 03:25",
   "titels": [
    {
     "map": "scott-antarctica-1912",
@@ -4469,11 +4488,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-21 03:08",
+  "bijgewerkt": "2026-12-21 04:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2600836,
+    "5uur": 729341,
     "week": 136229212,
     "per_dag": {
      "Fri 18-12": 0,
@@ -4487,14 +4506,14 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 31022,
+    "stap_kost": 31075,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 8546380,
-    "week": 97812622,
+    "5uur": 8205322,
+    "week": 100722850,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Mon 14-12": 5759904,
@@ -4503,11 +4522,11 @@
      "Tue 15-12": 18722165,
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
-     "Mon 21-12": 5141405
+     "Mon 21-12": 8051634
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 32496,
+    "stap_kost": 31736,
     "naam": "oud",
     "week_reset": ""
    }
