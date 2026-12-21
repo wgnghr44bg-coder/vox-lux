@@ -255,7 +255,7 @@ def jouw_gebaar(n, t):
         return ("hoek", -20, 70)
     if n == "keuken": return ("hoek", -20, 100 + 40 * math.sin(t * 7))                     # gooit papier naar de berg
     if n == "tuin": return ("hoek", -20, 60)
-    if n == "straat": return "armen-open" if T_LEAVES <= t else LAAG
+    if n == "straat": return "schrik" if T_LEAVES <= t else LAAG
     if n == "kamer":
         if Zs(I_NEE) <= t: return "hoofdhanden"
         return LAAG
@@ -277,7 +277,7 @@ def figuren(n, t):
         x, y = POS["mama_slaap"]; uit.append(("mom", x, y, schaal("slaap", "mom", y), "wijslinks", -0.5, None))
     if n == "keuken":
         g_d = "armen-open" if T_FRIDGE <= t else ("hoek", -20, 20)
-        uit.append(("dad", 780, 1690, schaal("keuken", "dad", 1690), g_d, 0.4, None))
+        uit.append(("dad", 700, 1690, schaal("keuken", "dad", 1690), g_d, 0.4, None))
     if n == "tuin":
         x, y = POS["buur"]; uit.append(("buur", x, y, schaal("tuin", "buur", y), "wijslinks" if Zs(I_BUUR) <= t else None, -0.5, None))
     if n == "kamer":
@@ -370,14 +370,14 @@ def naamlabel(img, naam, t):
 
 
 # ---------- scène-tekeningen ----------
-def stapel(img, cx, vloer, t, t0, rijen=4, breed=150, op="vloer", naam="stapel"):
+def stapel(img, cx, vloer, t, t0, rijen=4, breed=150, op="vloer", naam="stapel", kl=None):
     """berg dichte cadeaus (piramide); bij t0 regenen ze één voor één naar beneden"""
     rng = np.random.default_rng(int(cx)); k = 0; alle = []
     for r in range(rijen):
         n_ = rijen - r
         for q in range(n_):
             x = cx + (q - (n_ - 1) / 2) * breed * 0.92 + rng.uniform(-12, 12); y = vloer - r * breed * 0.78
-            alle.append((x, y, k % len(DOOSKL), rng.uniform(-8, 8))); k += 1
+            alle.append((x, y, (kl[k % len(kl)] if kl else k % len(DOOSKL)), rng.uniform(-8, 8))); k += 1
     box_tot = None
     for i, (x, y, kk, hoek) in enumerate(alle):
         ts = t0 + i * 0.09; g = (t - ts) / 0.35
@@ -449,7 +449,7 @@ def toren(img, t):
     box = None
     for i in range(k):
         x = tx + math.sin(t * 2.4) * i * 2.2 + (12 if i % 2 else -12); y = vloer - i * stap
-        s_ = sprite(f"leeg{i % len(DOOSKL)}", 190); b = (x - s_.width / 2, y - s_.height, x + s_.width / 2, y)
+        s_ = sprite(f"leeg{(0, 2, 4, 5)[i % 4]}", 190); b = (x - s_.width / 2, y - s_.height, x + s_.width / 2, y)
         img.paste(s_, (int(b[0]), int(b[1])), s_); box = b if box is None else (min(box[0], b[0]), min(box[1], b[1]), max(box[2], b[2]), max(box[3], b[3]))
     if box:
         WACHT.plaats("toren", box, op="gazon"); STAAT.add("toren")
@@ -497,9 +497,9 @@ def frame(t):
         kerstboompje(img, 975, 1185, h=330); sx, sy = POS["stapel_slaap"]; stapel(img, sx, sy, t_b, 0.15, rijen=4, breed=120); wekker(img, t_b)
         if t_b >= T_TWEE: ding(img, "sokken", POS["sokken_vloer"][0], POS["sokken_vloer"][1], 120, "vloer", naam="sokken-vloer"); STAAT.add("sokken")
     if n == "keuken": papierberg(img, t_b)
-    if n == "tuin": tbox = toren(img, t_b)
+    if n == "tuin": tbox = toren(img, t_b); img = schaduw(img, tbox)   # 21 dec: schaduw op de grond, buurman blijft zichtbaar
     if n == "straat": wagen(img, t_b); stoephoop(img)
-    if n == "slot": stapel(img, 790, 1560, t_b, Zs(I_SLOT), rijen=4, breed=150, naam="stapel")
+    if n == "slot": stapel(img, 790, 1560, t_b, Zs(I_SLOT), rijen=4, breed=150, naam="stapel", kl=(0, 2, 4, 5))
     figs = figuren(n, t_b)
     teken(img, figs, t_b, nu)
     for naam, x, y, s, g, kijk_, loop in figs:
@@ -515,7 +515,6 @@ def frame(t):
         if naam == "mom" and n == "kamer":
             vast_in(img, "cadeau", "mom", x, y, s, g, 85, links=True)
             if t_b >= T_HANDS: STAAT.add("mom-geeft")
-    if n == "tuin": img = schaduw(img, tbox)
     voor_camera = img
     img = cam(img, t); FW.einde(voor_camera, CROP[0], bg(bgn))
     LABELS.clear(); cx0, cy0, cx1, cy1 = CROP[0]; zm_ = W / (cx1 - cx0)
