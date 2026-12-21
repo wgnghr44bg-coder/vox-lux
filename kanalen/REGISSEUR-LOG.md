@@ -4,6 +4,15 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 
 
 
+## 2026-12-21 07:42-08:00 (account nieuw, -2-taak; claim DOEN; verbruik nieuw 3% 5 uur / 65% week (reset 26 dec 11:00); oud week vernieuwd 20 dec 22:00)
+- **Market Doodle:** lang Respawned -h_cYr8A8nI 17:00 (ingepland) + short 18:00 "What If You Opened One Present Every Hour Until Christmas?" (Ask Studio koos hem; 35-38 s; Inventory Limit 1.326 views maar 50,8% bleef kijken, dus regel + chaos in zin 1).
+- **Real Chaos Ranked:** short 19:00 8nv75qDfkaE ingepland (API goed). Automaat maakt wo 23 dec lang + short.
+- **Odd Little Towns:** niets vandaag; di 22 dec short 20:00 (account oud).
+- **Sleep Archives:** niets vandaag; Bethlehem voor di 22 dec 21:00 nog niet geüpload -> bewaken. Gettysburg staat nog op zo 27 dec (past niet in di/za; laten staan of naar za 26/di 29 verschuiven door de Sleep-automaat).
+- **Ask Studio:** alleen Market Doodle (Browser 5, authuser=2). Andere kanalen maken vandaag niets.
+- **Controles (API, 4 kanalen, laatste 4 dagen):** alles op het goede kanaal, titels zonder #, 4-5 hashtags, thumbnails aanwezig, geen dubbele. Geen zwakke video's (Doodle 1.320, Towns 1.256/1.513, Chaos shorts 1.1-1.3k; Chaos lang sheHWrKLeRE 38 in <1 d, nieuw kanaal).
+- **Verbruik:** ruim genoeg, niets overgeslagen.
+
 ## 2026-12-18 07:30-08:10 (account oud, terminal)
 - **Verbruik:** niet te lezen in de terminal. Account oud liep do 17 dec 23:00 tegen de 5-uurslimiet (Old Night Sleep-automaat stopte meteen). History Was Rough en Money Is Sneaky op pauze, TikTok op pauze.
 - **Market Doodle:** short 16:30 "What If Real Life Had an Inventory Limit?" (experiment game-regel + kerst-cadeaus). Vrijdag-run: eerste echte lange What If "What If You Respawned for a Whole Year?" voor za 17:00. Wo 16 dec Save/Load-short kwam NIET online (kijkerstest 7/7/6/7).
