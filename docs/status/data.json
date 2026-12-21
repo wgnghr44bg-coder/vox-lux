@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21 09:33",
+ "bijgewerkt": "2026-12-21 10:03",
  "kanalen": {
   "weken": [
    {
@@ -1895,7 +1895,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-21 09:33)"
+   "tekst": "draait nu (2026-12-21 10:03)"
   },
   {
    "naam": "Git",
@@ -1915,7 +1915,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 09:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 09:48: 4 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1932,8 +1932,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-21 09:33",
-   "volgende": "2026-12-21 10:03"
+   "laatst": "2026-12-21 10:03",
+   "volgende": "2026-12-21 10:33"
   },
   "hype": {
    "aan": false,
@@ -1947,8 +1947,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-21 09:18",
-   "volgende": "2026-12-21 09:48"
+   "laatst": "2026-12-21 09:48",
+   "volgende": "2026-12-21 10:18"
   },
   "titels": {
    "aan": false,
@@ -2250,8 +2250,8 @@
   "geplande": 1,
   "runs": {
    "goed": 2,
-   "totaal": 15,
-   "procent": 13
+   "totaal": 16,
+   "procent": 12
   },
   "fouten": 3,
   "zelfcontrole": {
@@ -2284,8 +2284,8 @@
    "video samenvoegen (ffmpeg)"
   ],
   "eind": {
-   "klaar": "2026-12-21 14:45",
-   "youtube": "2026-12-21 15:05"
+   "klaar": "2026-12-21 15:15",
+   "youtube": "2026-12-21 15:35"
   }
  },
  "nu_bezig": [
@@ -2304,7 +2304,7 @@
  ],
  "videokaart": {
   "bezig_procent": 24,
-  "geheugen_mb": 349,
+  "geheugen_mb": 350,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2392,12 +2392,6 @@
  "logboek": [
   {
    "tijd": "2026-12-18 22:18",
-   "tekst": "sitecontrole: opgelost: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
-   "fout": false,
-   "klaar": false
-  },
-  {
-   "tijd": "2026-12-18 22:18",
    "tekst": "sitecontrole: opgelost: al ruim een uur draait er geen keten, terwijl bethlehem, blackbeard-1718, boeren-winter-1300, dallas-1963, kerst-loopgraven-1914 op bezig staat (taak 'Sleep Archives bewaker' k",
    "fout": false,
    "klaar": false
@@ -2473,23 +2467,29 @@
    "tekst": "sitecontrole: NIET GOED: de keten maakt nog boeren-winter-1300, maar dat staat niet bij 'daarna' op de site",
    "fout": true,
    "klaar": false
+  },
+  {
+   "tijd": "2026-12-21 09:48",
+   "tekst": "sitecontrole: NIET GOED: bethlehem moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-20, routine-lokaal) (Clau)",
+   "fout": true,
+   "klaar": false
   }
  ],
  "fouten": [
   {
-   "tijd": "2026-12-21 05:18",
-   "tekst": "sitecontrole: NIET GOED: de keten maakt nog boeren-winter-1300, maar dat staat niet bij 'daarna' op de site",
+   "tijd": "2026-12-21 09:48",
+   "tekst": "sitecontrole: NIET GOED: bethlehem moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-20, routine-lokaal) (Clau)",
    "fout": true,
    "klaar": false
   },
   {
-   "tijd": "2026-12-21 09:33",
+   "tijd": "2026-12-21 10:03",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-21 09:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 09:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-21 10:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 09:48: 4 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -2509,6 +2509,12 @@
   {
    "tijd": "2026-12-21 01:48",
    "tekst": "sitecontrole: NIET GOED: website is sinds 2026-12-21 00:03 niet bijgewerkt (taak 'Sleep Archives dashboard' kijken)",
+   "fout": true,
+   "klaar": false
+  },
+  {
+   "tijd": "2026-12-21 05:18",
+   "tekst": "sitecontrole: NIET GOED: de keten maakt nog boeren-winter-1300, maar dat staat niet bij 'daarna' op de site",
    "fout": true,
    "klaar": false
   }
@@ -4494,35 +4500,35 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-21 09:34",
+  "bijgewerkt": "2026-12-21 10:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3129864,
-    "week": 134531990,
+    "5uur": 4771921,
+    "week": 132914859,
     "per_dag": {
      "Fri 18-12": 0,
-     "Mon 14-12": 28798812,
+     "Mon 14-12": 25539625,
      "Tue 15-12": 21354223,
      "Sun 20-12": 39189514,
-     "Mon 21-12": 3742914,
+     "Mon 21-12": 5384971,
      "Wed 16-12": 6197929,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 30412,
+    "stap_kost": 29900,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 4110890,
-    "week": 103546352,
+    "5uur": 3394416,
+    "week": 103441028,
     "per_dag": {
      "Thu 17-12": 30772688,
-     "Mon 14-12": 4472517,
+     "Mon 14-12": 4367193,
      "Fri 18-12": 13099244,
      "Wed 16-12": 20912240,
      "Tue 15-12": 18722165,
