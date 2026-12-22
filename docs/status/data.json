@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-22 23:33",
+ "bijgewerkt": "2026-12-23 00:03",
  "kanalen": {
   "weken": [
    {
@@ -1657,14 +1657,6 @@
   ],
   "publicaties": [
    {
-    "datum": "2026-12-22",
-    "dag": "di",
-    "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
-    "map": "bethlehem",
-    "stand": "pauze (eigenaar 22 dec 2026: \"Zet sleep op pauze\"; montage g",
-    "kleur": "zacht"
-   },
-   {
     "datum": "2026-12-26",
     "dag": "za",
     "titel": "—",
@@ -1732,21 +1724,8 @@
   "routine_aan": false
  },
  "scripts": {
-  "klaar_tot": "",
+  "klaar_tot": "2027-01-10",
   "rij": [
-   {
-    "datum": "2026-12-22",
-    "titel": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
-    "map": "bethlehem",
-    "klaar": false,
-    "stand": "nog in de oude opbouw, moet omgebouwd",
-    "controle": "GOED",
-    "flesch": null,
-    "niveau": null,
-    "leesbaar": null,
-    "toon": null,
-    "afspraken": []
-   },
    {
     "datum": "2026-12-27",
     "titel": "Life in Gettysburg, July 1863 | History for Sleep",
@@ -1888,7 +1867,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "96 GB vrij"
+   "tekst": "94 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1903,17 +1882,12 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-22 23:33)"
+   "tekst": "draait nu (2026-12-23 00:03)"
   },
   {
    "naam": "Git",
    "ok": true,
    "tekst": "alles gepusht"
-  },
-  {
-   "naam": "Video 2026-12-22 (bethlehem)",
-   "ok": false,
-   "tekst": "nog NIET op YouTube (minder dan 2 dagen tot publicatie)"
   },
   {
    "naam": "Stem en muziek (B1 + W3)",
@@ -1923,7 +1897,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 23:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 23:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1940,8 +1914,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-22 23:33",
-   "volgende": "2026-12-23 00:03"
+   "laatst": "2026-12-23 00:03",
+   "volgende": "2026-12-23 00:33"
   },
   "hype": {
    "aan": false,
@@ -1955,8 +1929,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-22 23:18",
-   "volgende": "2026-12-22 23:48"
+   "laatst": "2026-12-22 23:48",
+   "volgende": "2026-12-23 00:18"
   },
   "titels": {
    "aan": false,
@@ -1970,13 +1944,13 @@
   "views_totaal": 5430,
   "video_aantal": 24,
   "week": {
-   "views": 171,
-   "uren": 50,
+   "views": 147,
+   "uren": 47,
    "abonnees": 0
   },
   "vorige_week": {
-   "views": 481,
-   "uren": 73,
+   "views": 459,
+   "uren": 74,
    "abonnees": 1
   },
   "recent": [
@@ -2022,7 +1996,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 242,
+    "views": 247,
     "verwerkt": "processed"
    },
    {
@@ -2072,11 +2046,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-24",
-    "views": 147,
-    "abonnees": 0
-   },
    {
     "dag": "2026-11-25",
     "views": 125,
@@ -2209,14 +2178,14 @@
    }
   ],
   "maand": {
-   "views": 1928,
-   "uren": 364,
+   "views": 1781,
+   "uren": 343,
    "abonnees": 5
   },
   "vorige_maand": {
-   "views": 2456,
-   "uren": 505,
-   "abonnees": 13
+   "views": 2396,
+   "uren": 476,
+   "abonnees": 11
   },
   "jaar": {
    "views": 6102,
@@ -2228,8 +2197,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 912,
-    "uren": 162
+    "views": 788,
+    "uren": 141
    },
    {
     "id": "9MScU0VBy30",
@@ -2253,10 +2222,10 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 12.2,
+   "tempo_uren_per_dag": 11.1,
    "tempo_abonnees_per_dag": 0.18,
-   "datum_uren": "2027-08-12",
-   "datum_abonnees": "2041-11-17"
+   "datum_uren": "2027-09-06",
+   "datum_abonnees": "2041-11-18"
   }
  },
  "kpi": {
@@ -2266,10 +2235,10 @@
    "totaal": 17,
    "procent": 12
   },
-  "fouten": 3,
+  "fouten": 2,
   "zelfcontrole": {
    "goed": 10,
-   "totaal": 12
+   "totaal": 11
   }
  },
  "stappen": [
@@ -2303,8 +2272,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 99,
-  "geheugen_mb": 7868,
+  "bezig_procent": 27,
+  "geheugen_mb": 557,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2347,12 +2316,6 @@
  "gpu_slot": true,
  "week": [
   {
-   "datum": "2026-12-22",
-   "plek": false,
-   "video": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
-   "soort": "pauze"
-  },
-  {
    "datum": "2026-12-23",
    "plek": false,
    "video": "",
@@ -2384,6 +2347,12 @@
   },
   {
    "datum": "2026-12-28",
+   "plek": false,
+   "video": "",
+   "soort": ""
+  },
+  {
+   "datum": "2026-12-29",
    "plek": false,
    "video": "",
    "soort": ""
@@ -2483,13 +2452,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-22 23:33",
-   "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
-   "fout": true
-  },
-  {
-   "tijd": "2026-12-22 23:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 23:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-23 00:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 23:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -2697,16 +2661,7 @@
    "soort": "pauze",
    "id": "",
    "afspeellijst": "oudheid",
-   "opening": "onderwerp",
-   "stappen": [
-    true,
-    true,
-    true,
-    true,
-    false
-   ],
-   "gereed": 80,
-   "thumb": "thumbs/bethlehem.jpg"
+   "opening": "onderwerp"
   },
   {
    "map": "blackbeard-1718",
@@ -4506,45 +4461,44 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-22 23:35",
+  "bijgewerkt": "2026-12-23 00:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 5539770,
-    "week": 120028831,
+    "5uur": 5537529,
+    "week": 120019261,
     "per_dag": {
      "Fri 18-12": 0,
      "Sun 20-12": 39189514,
      "Mon 21-12": 17971239,
      "Wed 16-12": 6197929,
-     "Tue 22-12": 21302518,
+     "Tue 22-12": 21411982,
      "Thu 17-12": 1205768,
-     "Sat 19-12": 34042830,
-     "Tue 15-12": 119033
+     "Sat 19-12": 34042830
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27689,
+    "stap_kost": 26015,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 11977262,
-    "week": 132051390,
+    "5uur": 12752595,
+    "week": 133880975,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Fri 18-12": 13099244,
      "Wed 16-12": 20912240,
-     "Tue 22-12": 31432555,
+     "Tue 22-12": 33436130,
      "Sat 19-12": 0,
-     "Tue 15-12": 378579,
      "Sun 20-12": 3404975,
-     "Mon 21-12": 32051111
+     "Mon 21-12": 32051111,
+     "Wed 23-12": 204588
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28510,
+    "stap_kost": 28974,
     "naam": "oud",
     "week_reset": ""
    }
