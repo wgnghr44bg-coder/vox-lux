@@ -3,6 +3,12 @@
 Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan in PLANNING-AUTOMAAT.md, controle van de uploads.
 
 
+## 2026-12-22 07:42-08:05 (account nieuw, -2-taak; claim DOEN; verbruik nieuw 6% 5 uur / 81% week (reset za 26 dec 11:00); oud: stand van 19 dec, week vernieuwd 20 dec 22:00)
+- **Sleep Archives:** Bethlehem (vanavond 21:00) is gemonteerd en QC goedgekeurd, maar NIET geüpload (make_video.py hangt sinds 21 dec 02:06). Bewaker start pas om 22:00 -> in het dagplan als `uitgesteld` (prio 1) zodat de verbruik-wachter sleep-archives-automaat-2 start voor upload om 21:00.
+- **Odd Little Towns:** short 20:00 "In this town, if you're awake on Christmas Eve, you become an elf" (kerst + HYPE-NU A regel-dorpen 112k/u). Account oud.
+- **Market Doodle / Real Chaos:** niets vandaag. Wo 23 dec Chaos lang zOCb4_fJfHc staat al ingepland (API goed).
+- **Ask Studio:** overgeslagen om weekverbruik te sparen (nieuw 81%, 4 dagen tot reset; alleen Towns maakt vandaag iets).
+- **Controles (API, 4 kanalen):** alles op het goede kanaal, titels zonder #, 4-5 hashtags, geen dubbele. Geen zwakke video's in het 24-72 u-venster (Doodle shorts 1,2-1,3k, Towns 1,3-1,5k, Chaos shorts 1,1-1,3k). Chaos short 8nv75qDfkaE (11 in 12 u) en Doodle lang -h_cYr8A8nI (0 in 15 u) morgen nakijken.
 
 ## 2026-12-21 07:42-08:00 (account nieuw, -2-taak; claim DOEN; verbruik nieuw 3% 5 uur / 65% week (reset 26 dec 11:00); oud week vernieuwd 20 dec 22:00)
 - **Market Doodle:** lang Respawned -h_cYr8A8nI 17:00 (ingepland) + short 18:00 "What If You Opened One Present Every Hour Until Christmas?" (Ask Studio koos hem; 35-38 s; Inventory Limit 1.326 views maar 50,8% bleef kijken, dus regel + chaos in zin 1).
