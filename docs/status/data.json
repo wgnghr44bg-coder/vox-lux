@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-22 14:33",
+ "bijgewerkt": "2026-12-22 15:03",
  "kanalen": {
   "weken": [
    {
@@ -1613,7 +1613,7 @@
    {
     "wat": "A Quiet Night in Bethlehem, 4 BC | History for Sleep",
     "map": "bethlehem",
-    "detail": "Video bouwen · 12%",
+    "detail": "Video bouwen · 74%",
     "soort": "nu"
    }
   ],
@@ -1903,7 +1903,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-22 14:33)"
+   "tekst": "draait nu (2026-12-22 15:03)"
   },
   {
    "naam": "Git",
@@ -1923,7 +1923,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 14:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 14:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1940,8 +1940,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-22 14:33",
-   "volgende": "2026-12-22 15:03"
+   "laatst": "2026-12-22 15:03",
+   "volgende": "2026-12-22 15:33"
   },
   "hype": {
    "aan": false,
@@ -1955,8 +1955,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-22 14:18",
-   "volgende": "2026-12-22 14:48"
+   "laatst": "2026-12-22 14:48",
+   "volgende": "2026-12-22 15:18"
   },
   "titels": {
    "aan": false,
@@ -2284,15 +2284,15 @@
   "thumb": "thumbs/bethlehem.jpg",
   "stap": 4,
   "stapnaam": "Video bouwen",
-  "voortgang": 12,
+  "voortgang": 74,
   "detail": "beweging",
   "taken": [
    "beweging en hoofdstuktitels",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": {
-   "klaar": "2026-12-22 16:50",
-   "youtube": "2026-12-22 17:10"
+   "klaar": "2026-12-22 16:29",
+   "youtube": "2026-12-22 16:49"
   }
  },
  "nu_bezig": [
@@ -2307,7 +2307,7 @@
  ],
  "videokaart": {
   "bezig_procent": 24,
-  "geheugen_mb": 433,
+  "geheugen_mb": 428,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2480,13 +2480,13 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-22 14:33",
+   "tijd": "2026-12-22 15:03",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-22 14:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 14:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-22 15:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 14:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4491,37 +4491,37 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-22 14:34",
+  "bijgewerkt": "2026-12-22 15:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3721165,
-    "week": 127989631,
+    "5uur": 3715455,
+    "week": 127258741,
     "per_dag": {
      "Fri 18-12": 0,
      "Sun 20-12": 39189514,
      "Mon 21-12": 17971239,
      "Wed 16-12": 6197929,
-     "Tue 15-12": 15203823,
-     "Tue 22-12": 14178529,
+     "Tue 15-12": 14348709,
+     "Tue 22-12": 14302753,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27073,
+    "stap_kost": 26843,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
     "5uur": 3490518,
-    "week": 134241212,
+    "week": 132856671,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Fri 18-12": 13099244,
      "Wed 16-12": 20912240,
-     "Tue 15-12": 15783833,
+     "Tue 15-12": 14399292,
      "Tue 22-12": 18217122,
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
@@ -4529,7 +4529,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27914,
+    "stap_kost": 27822,
     "naam": "oud",
     "week_reset": ""
    }
