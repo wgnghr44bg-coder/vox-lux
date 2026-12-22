@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-22 12:03",
+ "bijgewerkt": "2026-12-22 12:33",
  "kanalen": {
   "weken": [
    {
@@ -1903,7 +1903,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-22 12:03)"
+   "tekst": "draait nu (2026-12-22 12:33)"
   },
   {
    "naam": "Git",
@@ -1923,7 +1923,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 11:48: 4 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 12:18: 4 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1940,8 +1940,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-22 12:03",
-   "volgende": "2026-12-22 12:33"
+   "laatst": "2026-12-22 12:33",
+   "volgende": "2026-12-22 13:03"
   },
   "hype": {
    "aan": false,
@@ -1951,12 +1951,12 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-21 04:10",
-   "volgende": "2026-12-22 12:10"
+   "volgende": "2026-12-22 13:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-22 11:48",
-   "volgende": "2026-12-22 12:18"
+   "laatst": "2026-12-22 12:18",
+   "volgende": "2026-12-22 12:48"
   },
   "titels": {
    "aan": false,
@@ -2022,7 +2022,7 @@
     "duur": "2:02:43",
     "privacy": "public",
     "publiceer": "2026-12-10T20:00:20Z",
-    "views": 240,
+    "views": 241,
     "verwerkt": "processed"
    },
    {
@@ -2294,8 +2294,8 @@
    "stem inspreken (OmniVoice)"
   ],
   "eind": {
-   "klaar": "2026-12-22 13:31",
-   "youtube": "2026-12-22 13:51"
+   "klaar": "2026-12-22 14:04",
+   "youtube": "2026-12-22 14:24"
   }
  },
  "nu_bezig": [
@@ -2321,8 +2321,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 100,
-  "geheugen_mb": 7953,
+  "bezig_procent": 99,
+  "geheugen_mb": 7925,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2495,13 +2495,13 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-22 12:03",
+   "tijd": "2026-12-22 12:33",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-22 12:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 11:48: 4 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-22 12:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 12:18: 4 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4506,45 +4506,45 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-22 12:05",
+  "bijgewerkt": "2026-12-22 12:35",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3810193,
-    "week": 129576344,
+    "5uur": 3779601,
+    "week": 129561055,
     "per_dag": {
      "Fri 18-12": 0,
      "Sun 20-12": 39189514,
      "Mon 21-12": 17971239,
      "Wed 16-12": 6197929,
-     "Tue 15-12": 19113396,
-     "Tue 22-12": 11855668,
+     "Tue 15-12": 18977564,
+     "Tue 22-12": 11976211,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26491,
+    "stap_kost": 26868,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 486671,
-    "week": 132742207,
+    "5uur": 632358,
+    "week": 132775320,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Fri 18-12": 13099244,
      "Wed 16-12": 20912240,
-     "Tue 15-12": 17288674,
+     "Tue 15-12": 17176101,
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
      "Mon 21-12": 32051111,
-     "Tue 22-12": 15213276
+     "Tue 22-12": 15358962
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28959,
+    "stap_kost": 28775,
     "naam": "oud",
     "week_reset": ""
    }
