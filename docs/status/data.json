@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-22 08:33",
+ "bijgewerkt": "2026-12-22 09:03",
  "kanalen": {
   "weken": [
    {
@@ -1619,37 +1619,37 @@
   ],
   "daarna": [
    {
-    "wanneer": "di 22-12 09:00 (routine staat UIT)",
+    "wanneer": "do 24-12 09:00 (routine staat UIT)",
     "wat": "Vrije plek: de routine kiest een populair onderwerp",
     "map": "",
     "detail": "routine maakt de video voor za 26-12 21:00"
    },
    {
-    "wanneer": "do 24-12 09:00 (routine staat UIT)",
+    "wanneer": "zo 27-12 09:00 (routine staat UIT)",
     "wat": "Vrije plek: de routine kiest een populair onderwerp",
     "map": "",
     "detail": "routine maakt de video voor za 2-1 21:00"
    },
    {
-    "wanneer": "zo 27-12 09:00 (routine staat UIT)",
+    "wanneer": "di 29-12 09:00 (routine staat UIT)",
     "wat": "Life Aboard the Mary Celeste, November 1872 | History for Sleep",
     "map": "mary-celeste-1872",
     "detail": "routine maakt de video voor zo 3-1 21:00"
    },
    {
-    "wanneer": "di 29-12 09:00 (routine staat UIT)",
+    "wanneer": "do 31-12 09:00 (routine staat UIT)",
     "wat": "Life in Rome When Caesar Ruled, 44 BC | History for Sleep",
     "map": "rome-44-vc",
     "detail": "routine maakt de video voor do 7-1 21:00"
    },
    {
-    "wanneer": "do 31-12 09:00 (routine staat UIT)",
+    "wanneer": "zo 3-1 09:00 (routine staat UIT)",
     "wat": "Vrije plek: de routine kiest een populair onderwerp",
     "map": "",
     "detail": "routine maakt de video voor za 9-1 21:00"
    },
    {
-    "wanneer": "zo 3-1 09:00 (routine staat UIT)",
+    "wanneer": "di 5-1 09:00 (routine staat UIT)",
     "wat": "Life in Strasbourg Before the Dancing Plague, 1518 | History for Sleep",
     "map": "dansplaag-1518",
     "detail": "routine maakt de video voor zo 10-1 21:00"
@@ -1903,7 +1903,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-22 08:33)"
+   "tekst": "draait nu (2026-12-22 09:03)"
   },
   {
    "naam": "Git",
@@ -1923,7 +1923,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 08:18: 4 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 08:48: 4 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1940,8 +1940,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-22 08:33",
-   "volgende": "2026-12-22 09:03"
+   "laatst": "2026-12-22 09:03",
+   "volgende": "2026-12-22 09:33"
   },
   "hype": {
    "aan": false,
@@ -1955,8 +1955,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-22 08:18",
-   "volgende": "2026-12-22 08:48"
+   "laatst": "2026-12-22 08:48",
+   "volgende": "2026-12-22 09:18"
   },
   "titels": {
    "aan": false,
@@ -2004,7 +2004,7 @@
     "duur": "1:53:06",
     "privacy": "public",
     "publiceer": "2026-12-17T20:00:06Z",
-    "views": 70,
+    "views": 71,
     "verwerkt": "processed"
    },
    {
@@ -2292,8 +2292,8 @@
    "video samenvoegen (ffmpeg)"
   ],
   "eind": {
-   "klaar": "2026-12-22 13:45",
-   "youtube": "2026-12-22 14:05"
+   "klaar": "2026-12-22 14:15",
+   "youtube": "2026-12-22 14:35"
   }
  },
  "nu_bezig": [
@@ -2312,7 +2312,7 @@
  ],
  "videokaart": {
   "bezig_procent": 22,
-  "geheugen_mb": 998,
+  "geheugen_mb": 945,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2485,13 +2485,13 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-22 08:33",
+   "tijd": "2026-12-22 09:03",
    "tekst": "Zelfcontrole: Video 2026-12-22 (bethlehem): nog NIET op YouTube (minder dan 2 dagen tot publicatie)",
    "fout": true
   },
   {
-   "tijd": "2026-12-22 08:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 08:18: 4 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-22 09:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 08:48: 4 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4496,37 +4496,37 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-22 08:37",
+  "bijgewerkt": "2026-12-22 09:07",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3141103,
-    "week": 129082048,
+    "5uur": 3260082,
+    "week": 128847058,
     "per_dag": {
      "Fri 18-12": 0,
-     "Tue 15-12": 20590734,
+     "Tue 15-12": 20236765,
      "Sun 20-12": 39189514,
      "Mon 21-12": 17971239,
      "Wed 16-12": 6197929,
-     "Tue 22-12": 9884034,
+     "Tue 22-12": 10003013,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26111,
+    "stap_kost": 26019,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 5725877,
-    "week": 133169569,
+    "5uur": 3797584,
+    "week": 133043513,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Fri 18-12": 13099244,
      "Wed 16-12": 20912240,
-     "Tue 15-12": 18202707,
+     "Tue 15-12": 18076652,
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
      "Mon 21-12": 32051111,
