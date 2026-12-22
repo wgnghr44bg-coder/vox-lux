@@ -95,6 +95,7 @@ Studio: `https://studio.youtube.com/channel/UC1FZwpXXLvvg0OY3Dak9KXQ?authuser=4`
 - **Tijd:** advies di/do 20:00 staat klaar als volgend experiment (nu één ding tegelijk).
 
 ## Vaste lessen
+- **(kijkerstest 22 dec) Bij een 'vervang'-twist (iemand komt vrij als jij zijn plek inneemt) moet de tegenstander zijn truc én zijn reden hardop krijgen, en de eindkeuze de prijs voor mij noemen.** Elf-short: r1/r2 7/10 ('waarom belt Finn?', 'take his place' kwam als tweede regel, 'stay awake and set him free' verborg dat ik dan de elf word). Goed (8/10): 'ringing the bell to keep me awake', 'If I take his place tonight, he finally gets to go home', 'or stay awake, and become the elf myself?'. Zeg ook dat de verandering geleidelijk gaat als het beeld dat toont.
 - **(Studio 21 dec) Persoonlijk gevolg eerst, regel daarna; geen voorwaarde met "if ... before ...".** early presents: gevolg pas op 0:05, 56,4% bleef kijken, 0 abo; nobody feels pain… except me: 69,7%.
 - **(Studio 21 dec) Alleen 20:00 CET.** Elke short met 1.200+ views ging om 20:00 online; shorts om 17:00 CET bleven op 3-4 views.
 - **(kijkerstest 19 dec) Een wens-regel met een tweede "stop"-regel en een "wie gaf mij het idee"-twist faalt in 50 s.** Kerstwens-short 3x 7/10: hoe een kaart een wens stopt, waarom de tegenstander zijn kaart nog had, en de onthulling "Gus told me" kwam uit het niets. Laat de tegenstander zijn truc al in zin 1-2 in beeld doen (hint), houd één regel zonder annuleer-mechaniek, en maak beide eindkeuzes even erg.
