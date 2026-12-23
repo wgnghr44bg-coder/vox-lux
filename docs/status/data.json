@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-23 09:03",
+ "bijgewerkt": "2026-12-23 10:03",
  "kanalen": {
   "weken": [
    {
@@ -1613,7 +1613,7 @@
    {
     "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
     "map": "blackbeard-1718",
-    "detail": "Beelden maken · 99%",
+    "detail": "",
     "soort": "nu"
    }
   ],
@@ -1867,7 +1867,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "66 GB vrij"
+   "tekst": "72 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1882,7 +1882,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-23 09:03)"
+   "tekst": "draait nu (2026-12-23 10:03)"
   },
   {
    "naam": "Git",
@@ -1897,7 +1897,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 08:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 09:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1914,8 +1914,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-23 09:03",
-   "volgende": "2026-12-23 09:33"
+   "laatst": "2026-12-23 10:03",
+   "volgende": "2026-12-23 10:33"
   },
   "hype": {
    "aan": false,
@@ -1925,17 +1925,17 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-21 04:10",
-   "volgende": "2026-12-23 09:10"
+   "volgende": "2026-12-23 10:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-23 08:48",
-   "volgende": "2026-12-23 09:18"
+   "laatst": "2026-12-23 09:48",
+   "volgende": "2026-12-23 10:18"
   },
   "titels": {
    "aan": false,
    "laatst": "2026-12-21 03:25",
-   "volgende": "2026-12-23 09:25"
+   "volgende": "2026-12-23 11:25"
   }
  },
  "kanaal": {
@@ -2250,35 +2250,35 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 2,
+ "stap": -1,
  "huidig": {
   "map": "blackbeard-1718",
   "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
   "datum": "2027-08-14",
   "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 2,
-  "stapnaam": "Beelden maken",
-  "voortgang": 99,
-  "detail": "84 van 84 beelden",
+  "stap": -1,
+  "stapnaam": "",
+  "voortgang": null,
+  "detail": "",
   "taken": [
-   "beelden maken (ComfyUI)",
-   "stem inspreken (OmniVoice)"
+   "stem inspreken (OmniVoice)",
+   "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
  "nu_bezig": [
   {
-   "naam": "beelden maken (ComfyUI)",
-   "stap": 2
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
   },
   {
-   "naam": "stem inspreken (OmniVoice)",
+   "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
   }
  ],
  "videokaart": {
   "bezig_procent": 26,
-  "geheugen_mb": 3642,
+  "geheugen_mb": 465,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2457,13 +2457,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-23 09:03",
+   "tijd": "2026-12-23 10:03",
    "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   },
   {
-   "tijd": "2026-12-23 09:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 08:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-23 10:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 09:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4471,45 +4471,45 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-23 09:06",
+  "bijgewerkt": "2026-12-23 10:07",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 3819191,
-    "week": 121838800,
+    "5uur": 7738084,
+    "week": 125252630,
     "per_dag": {
-     "Wed 23-12": 3819191,
+     "Wed 23-12": 7738084,
      "Fri 18-12": 0,
      "Sun 20-12": 39189514,
      "Mon 21-12": 17971239,
-     "Wed 16-12": 4198277,
+     "Wed 16-12": 3693213,
      "Tue 22-12": 21411982,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24883,
+    "stap_kost": 26480,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 5040455,
-    "week": 138244645,
+    "5uur": 7348545,
+    "week": 140181792,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Fri 18-12": 13099244,
-     "Wed 16-12": 15857611,
+     "Wed 16-12": 15486668,
      "Tue 22-12": 33436130,
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
      "Mon 21-12": 32051111,
-     "Wed 23-12": 9622887
+     "Wed 23-12": 11930977
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29269,
+    "stap_kost": 29377,
     "naam": "oud",
     "week_reset": ""
    }
