@@ -203,3 +203,10 @@ Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan
 - **Controles (API, 6 kanalen):** uploads van 14-17 dec op het goede kanaal, titels zonder #, beschrijvingen kort met 4-5 hashtags, thumbnails aanwezig, geen dubbele. Geen zwakke video's in het 24-72 u-venster. Towns aOR-H90xpGM privé = bewust (zee v1). AI-label niet leesbaar via API (bekend).
 - 2026-12-19 (eigenaar): Sleep Archives = hoofdkanaal, 3x per week di/do/zo 21:00. Market Doodle + Odd Little Towns alleen nog shorts (geen lange). Old Night Sleep op pauze. History + Money op pauze tot 26 dec, dan kiezen (gladiator vs pay later) welk kanaal het tweede lange-video-kanaal wordt. Geen shorts voor Sleep.
 - 2026-12-19 ±19:00 (eigenaar: 'Zet even alles op pauze'): 26 pc-taken uit (lijst kanalen/PAUZE-TAKEN.txt) + alle app-taken uit. Al ingepland op YouTube blijft staan: Towns g7sbQbo9DWU vandaag 20:00, Sleep CGyoZM4T6fc zo 20 dec 21:00. Online-melder en niet-video taken blijven aan.
+
+## 2026-12-23 (wo, account nieuw)
+- **Market Doodle:** short 18:00 "What If It Was -40° on Christmas Morning?" (kerst over 2 d + kou-hype: '-40° heater' 52k/u). Inventory Limit ECumV5EsLYI 1.326 in 48 u, 62% bekeken, ret 3 s 91% (normaal).
+- **Real Chaos Ranked:** lang zOCb4_fJfHc 17:00 + short X9BGC0ieFZU 19:00 al ingepland (22 dec). Vr 25 short nog te maken.
+- **Sleep / Odd Little Towns:** niets vandaag (ritme). Bethlehem naar za 26 dec (motion.py-fout bij 100 min).
+- **Ask Studio:** overgeslagen (weekverbruik nieuw 88%, reset za 26 dec 11:00; oud niet gemeten sinds 19 dec, week vernieuwd 20 dec -> oud moet de grote runs van do-za doen).
+- **Controles:** HYPE-NU.md en VIDEOREGISTER vandaag ververst (video_analyse.py gaf aan het eind een print-fout met emoji in cp1252, meting wel opgeslagen). Uploads 21-22 dec nog geen 48 u-cijfers; geen uitgebreide API-controle gedaan (budget).
