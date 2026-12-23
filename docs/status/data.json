@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-23 03:33",
+ "bijgewerkt": "2026-12-23 04:03",
  "kanalen": {
   "weken": [
    {
@@ -1882,7 +1882,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-23 03:33)"
+   "tekst": "draait nu (2026-12-23 04:03)"
   },
   {
    "naam": "Git",
@@ -1897,7 +1897,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 03:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 03:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1914,8 +1914,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-23 03:33",
-   "volgende": "2026-12-23 04:03"
+   "laatst": "2026-12-23 04:03",
+   "volgende": "2026-12-23 04:33"
   },
   "hype": {
    "aan": false,
@@ -1929,8 +1929,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-23 03:18",
-   "volgende": "2026-12-23 03:48"
+   "laatst": "2026-12-23 03:48",
+   "volgende": "2026-12-23 04:18"
   },
   "titels": {
    "aan": false,
@@ -2445,8 +2445,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-23 03:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 03:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-23 04:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 03:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4454,11 +4454,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-23 03:34",
+  "bijgewerkt": "2026-12-23 04:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 333396,
+    "5uur": 213304,
     "week": 120019261,
     "per_dag": {
      "Fri 18-12": 0,
@@ -4477,7 +4477,7 @@
    },
    {
     "account": "oud",
-    "5uur": 10161659,
+    "5uur": 8235709,
     "week": 137580033,
     "per_dag": {
      "Thu 17-12": 30772688,
@@ -4491,7 +4491,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29430,
+    "stap_kost": 29334,
     "naam": "oud",
     "week_reset": ""
    }
