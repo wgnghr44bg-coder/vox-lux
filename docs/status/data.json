@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-23 05:33",
+ "bijgewerkt": "2026-12-23 06:03",
  "kanalen": {
   "weken": [
    {
@@ -1882,7 +1882,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-23 05:33)"
+   "tekst": "draait nu (2026-12-23 06:03)"
   },
   {
    "naam": "Git",
@@ -1897,7 +1897,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 05:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 05:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1910,12 +1910,12 @@
   "scriptgenerator": {
    "aan": false,
    "laatst": "2026-11-09 06:00",
-   "volgende": "2026-12-23 06:00"
+   "volgende": "2026-12-24 06:00"
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-23 05:33",
-   "volgende": "2026-12-23 06:03"
+   "laatst": "2026-12-23 06:03",
+   "volgende": "2026-12-23 06:33"
   },
   "hype": {
    "aan": false,
@@ -1929,8 +1929,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-23 05:18",
-   "volgende": "2026-12-23 05:48"
+   "laatst": "2026-12-23 05:48",
+   "volgende": "2026-12-23 06:18"
   },
   "titels": {
    "aan": false,
@@ -2265,7 +2265,7 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 23,
+  "bezig_procent": 22,
   "geheugen_mb": 357,
   "totaal_mb": 8192
  },
@@ -2445,8 +2445,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-23 05:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 05:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-23 06:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 05:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4454,7 +4454,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-23 05:34",
+  "bijgewerkt": "2026-12-23 06:04",
   "accounts": [
    {
     "account": "hoofd",
@@ -4477,7 +4477,7 @@
    },
    {
     "account": "oud",
-    "5uur": 3298655,
+    "5uur": 1727293,
     "week": 136909597,
     "per_dag": {
      "Thu 17-12": 30772688,
@@ -4491,7 +4491,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29112,
+    "stap_kost": 29361,
     "naam": "oud",
     "week_reset": ""
    }
