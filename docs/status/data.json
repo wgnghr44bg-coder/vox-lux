@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-23 08:03",
+ "bijgewerkt": "2026-12-23 08:33",
  "kanalen": {
   "weken": [
    {
@@ -1867,7 +1867,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "83 GB vrij"
+   "tekst": "80 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1882,7 +1882,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-23 08:03)"
+   "tekst": "draait nu (2026-12-23 08:33)"
   },
   {
    "naam": "Git",
@@ -1897,7 +1897,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 07:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 08:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1914,23 +1914,23 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-23 08:03",
-   "volgende": "2026-12-23 08:33"
+   "laatst": "2026-12-23 08:33",
+   "volgende": "2026-12-23 09:03"
   },
   "hype": {
    "aan": false,
    "laatst": "2026-12-19 08:30",
-   "volgende": "2026-12-23 08:30"
+   "volgende": "2026-12-24 08:30"
   },
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-21 04:10",
-   "volgende": "2026-12-23 08:10"
+   "volgende": "2026-12-23 09:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-23 07:48",
-   "volgende": "2026-12-23 08:18"
+   "laatst": "2026-12-23 08:18",
+   "volgende": "2026-12-23 08:48"
   },
   "titels": {
    "aan": false,
@@ -2260,13 +2260,20 @@
   "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [],
+  "taken": [
+   "stem inspreken (OmniVoice)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  }
+ ],
  "videokaart": {
-  "bezig_procent": 23,
-  "geheugen_mb": 538,
+  "bezig_procent": 59,
+  "geheugen_mb": 4778,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2445,8 +2452,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-23 08:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 07:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-23 08:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 08:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4454,45 +4461,45 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-23 08:05",
+  "bijgewerkt": "2026-12-23 08:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2030449,
-    "week": 121015949,
+    "5uur": 2740543,
+    "week": 121040931,
     "per_dag": {
+     "Wed 23-12": 2740543,
      "Fri 18-12": 0,
      "Sun 20-12": 39189514,
      "Mon 21-12": 17971239,
-     "Wed 16-12": 5164168,
+     "Wed 16-12": 4479056,
      "Tue 22-12": 21411982,
      "Thu 17-12": 1205768,
-     "Sat 19-12": 34042830,
-     "Wed 23-12": 2030449
+     "Sat 19-12": 34042830
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 24676,
+    "stap_kost": 24815,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 2034120,
-    "week": 136803237,
+    "5uur": 3297836,
+    "week": 137009790,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Fri 18-12": 13099244,
-     "Wed 16-12": 17422539,
+     "Wed 16-12": 16365376,
      "Tue 22-12": 33436130,
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
      "Mon 21-12": 32051111,
-     "Wed 23-12": 6616552
+     "Wed 23-12": 7880268
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28747,
+    "stap_kost": 28902,
     "naam": "oud",
     "week_reset": ""
    }
