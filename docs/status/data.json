@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-23 04:33",
+ "bijgewerkt": "2026-12-23 05:03",
  "kanalen": {
   "weken": [
    {
@@ -1882,7 +1882,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-23 04:33)"
+   "tekst": "draait nu (2026-12-23 05:03)"
   },
   {
    "naam": "Git",
@@ -1897,7 +1897,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 04:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 04:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1914,8 +1914,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-23 04:33",
-   "volgende": "2026-12-23 05:03"
+   "laatst": "2026-12-23 05:03",
+   "volgende": "2026-12-23 05:33"
   },
   "hype": {
    "aan": false,
@@ -1929,8 +1929,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-23 04:18",
-   "volgende": "2026-12-23 04:48"
+   "laatst": "2026-12-23 04:48",
+   "volgende": "2026-12-23 05:18"
   },
   "titels": {
    "aan": false,
@@ -2445,8 +2445,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-23 04:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 04:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-23 05:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 04:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4454,11 +4454,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-23 04:34",
+  "bijgewerkt": "2026-12-23 05:04",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 109463,
+    "5uur": 0,
     "week": 120019261,
     "per_dag": {
      "Fri 18-12": 0,
@@ -4477,12 +4477,12 @@
    },
    {
     "account": "oud",
-    "5uur": 6620862,
-    "week": 136988375,
+    "5uur": 4377844,
+    "week": 136909597,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Fri 18-12": 13099244,
-     "Wed 16-12": 19641796,
+     "Wed 16-12": 19563018,
      "Tue 22-12": 33436130,
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
@@ -4491,7 +4491,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28882,
+    "stap_kost": 28911,
     "naam": "oud",
     "week_reset": ""
    }
