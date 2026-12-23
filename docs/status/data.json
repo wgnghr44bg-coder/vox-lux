@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-23 05:03",
+ "bijgewerkt": "2026-12-23 05:33",
  "kanalen": {
   "weken": [
    {
@@ -1882,7 +1882,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-23 05:03)"
+   "tekst": "draait nu (2026-12-23 05:33)"
   },
   {
    "naam": "Git",
@@ -1897,7 +1897,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 04:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 05:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1914,8 +1914,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-23 05:03",
-   "volgende": "2026-12-23 05:33"
+   "laatst": "2026-12-23 05:33",
+   "volgende": "2026-12-23 06:03"
   },
   "hype": {
    "aan": false,
@@ -1925,23 +1925,23 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-21 04:10",
-   "volgende": "2026-12-23 05:10"
+   "volgende": "2026-12-23 06:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-23 04:48",
-   "volgende": "2026-12-23 05:18"
+   "laatst": "2026-12-23 05:18",
+   "volgende": "2026-12-23 05:48"
   },
   "titels": {
    "aan": false,
    "laatst": "2026-12-21 03:25",
-   "volgende": "2026-12-23 05:25"
+   "volgende": "2026-12-23 07:25"
   }
  },
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 28,
-  "views_totaal": 5430,
+  "views_totaal": 5437,
   "video_aantal": 24,
   "week": {
    "views": 147,
@@ -2445,8 +2445,8 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-23 05:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 04:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-23 05:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 05:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4454,7 +4454,7 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-23 05:04",
+  "bijgewerkt": "2026-12-23 05:34",
   "accounts": [
    {
     "account": "hoofd",
@@ -4477,7 +4477,7 @@
    },
    {
     "account": "oud",
-    "5uur": 4377844,
+    "5uur": 3298655,
     "week": 136909597,
     "per_dag": {
      "Thu 17-12": 30772688,
@@ -4491,7 +4491,7 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28911,
+    "stap_kost": 29112,
     "naam": "oud",
     "week_reset": ""
    }
