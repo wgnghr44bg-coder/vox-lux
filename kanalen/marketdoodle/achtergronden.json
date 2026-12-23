@@ -3010,5 +3010,108 @@
    "k": 1.01,
    "_uitleg": "21 dec 2026, cadeaus-short: maat zoals short-inventaris; decor nagekeken 12:50"
   }
+ },
+ "r-kou-veranda": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1380,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 950,
+   "k": 1.01,
+   "_uitleg": "23 dec 2026, kou-short: maat zoals short-cadeaus; decor nagekeken"
+  }
+ },
+ "r-kou-oprit": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1200,
+    1920
+   ],
+   "oprit": [
+    0,
+    1080,
+    1200,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 950,
+   "k": 1.01,
+   "_uitleg": "23 dec 2026, kou-short: maat zoals short-cadeaus; decor nagekeken"
+  }
+ },
+ "r-kou-tuin": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1100,
+    1920
+   ],
+   "gazon": [
+    0,
+    1080,
+    1100,
+    1350
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 950,
+   "k": 1.01,
+   "_uitleg": "23 dec 2026, kou-short: maat zoals short-cadeaus; decor nagekeken"
+  }
+ },
+ "r-kou-dak": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1100,
+    1920
+   ],
+   "dak": [
+    0,
+    1080,
+    1100,
+    1500
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 950,
+   "k": 1.01,
+   "_uitleg": "23 dec 2026, kou-short: maat zoals short-cadeaus; decor nagekeken"
+  }
+ },
+ "r-kou-kamer": {
+  "vlakken": {
+   "vloer": [
+    0,
+    1080,
+    1160,
+    1920
+   ]
+  },
+  "muur": [],
+  "meubels": {},
+  "maat": {
+   "horizon": 950,
+   "k": 1.01,
+   "_uitleg": "23 dec 2026, kou-short: maat zoals short-cadeaus; decor nagekeken"
+  }
  }
 }
