@@ -26,11 +26,13 @@ def frame(t):
     if n in ("kamer", "slot"):
         vuur(img, t_b); bx_, bvl = POS["bord"]; bord(img, bx_, bvl, vol=t_b < T_ATE)
         if n == "kamer" or t_b >= T_ZAK: zak(img, POS["zak"][0], POS["zak"][1], t_b)
+        if n == "kamer" and t_b < Zs(I_SLOT): gedachte(img, t_b)
+    if n in ("veranda", "oprit", "dak"): sneeuwval(img, t_b, n=55)   # 23 dec: poort BEWEGING (meer beweging in beeld)
     figs = figuren(n, t_b)
     teken(img, figs, t_b, nu)
     for naam, x, y, s, g, kijk_, loop in figs:
         if naam == "you" and n == "veranda":
-            if t_b < T_GOOI + 0.4:
+            if t_b < Zs(I_COOL):   # 23 dec: mok blijft in de hand tot het eind van zin 1 (momentwachter)
                 vast_in(img, "mok", "you", x, y, s, g, 70); STAAT.add("mok")
                 hx, hy = rhand("you", x, y, s, g); stoom(img, hx, hy - 50, t_b)
             hx, hy = rhand("you", x, y, s, ("hoek", -20, 150))

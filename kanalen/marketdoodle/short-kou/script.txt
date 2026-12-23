@@ -1,7 +1,7 @@
 # What If It Was -40° on Christmas Morning? (23 dec 2026, automaat-2 account NIEUW). Kerst over 2 dagen + winterkou-hype (IFclock -40° heater 3,4 mln).
 # veranda (heet water wordt sneeuw) -> oprit (auto in een ijsblok, papa) -> achtertuin (kerstboom in een ijsklont)
 # -> dak (Santa's slee vastgevroren, Santa wil een föhn) -> wending: Santa komt door de schoorsteen naar binnen, eet alle koekjes, blijft tot de lente
-# -> slot: WOULD YOU LET SANTA STAY? + loop naar "Christmas morning".
+# -> slot: LET SANTA STAY OR SEND HIM OUTSIDE? (23 dec: 'outside' = loop naar zin 1) + loop naar "Christmas morning".
 N|veranda|Christmas morning, it's minus forty, and the hot water you throw outside turns to snow.
 YOU|veranda|Whoa, cool!
 N|oprit|Dad tries to start the car, but the whole car is frozen inside a block of ice.
@@ -11,5 +11,6 @@ N|dak|Up on the roof, even Santa's sleigh is frozen solid.
 SANTA|dak|Does anybody here have a hair dryer?
 N|kamer|So Santa climbs down the chimney and warms up in front of your fireplace.
 MOM|kamer|He ate all the cookies!
-N|kamer|His sleigh won't thaw until spring, so Santa is moving in.
-N|slot|Would you let Santa stay?
+N|kamer|His sleigh won't thaw until spring.
+N|kamer|So Santa is moving in.
+N|slot|Would you let Santa stay, or send him back outside?
