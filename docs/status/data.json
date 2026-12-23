@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-23 23:33",
+ "bijgewerkt": "2026-12-24 00:03",
  "kanalen": {
   "weken": [
    {
@@ -1891,7 +1891,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-23 23:33)"
+   "tekst": "draait nu (2026-12-24 00:03)"
   },
   {
    "naam": "Git",
@@ -1906,7 +1906,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 23:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 23:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1923,8 +1923,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-23 23:33",
-   "volgende": "2026-12-24 00:03"
+   "laatst": "2026-12-24 00:03",
+   "volgende": "2026-12-24 00:33"
   },
   "hype": {
    "aan": false,
@@ -1938,8 +1938,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-23 23:18",
-   "volgende": "2026-12-23 23:48"
+   "laatst": "2026-12-23 23:48",
+   "volgende": "2026-12-24 00:18"
   },
   "titels": {
    "aan": false,
@@ -1953,13 +1953,13 @@
   "views_totaal": 5439,
   "video_aantal": 24,
   "week": {
-   "views": 154,
-   "uren": 47,
+   "views": 109,
+   "uren": 46,
    "abonnees": 0
   },
   "vorige_week": {
-   "views": 459,
-   "uren": 74,
+   "views": 475,
+   "uren": 89,
    "abonnees": 1
   },
   "recent": [
@@ -2055,11 +2055,6 @@
    }
   ],
   "dagen": [
-   {
-    "dag": "2026-11-25",
-    "views": 125,
-    "abonnees": 0
-   },
    {
     "dag": "2026-11-26",
     "views": 147,
@@ -2192,13 +2187,13 @@
    }
   ],
   "maand": {
-   "views": 1788,
-   "uren": 343,
+   "views": 1663,
+   "uren": 311,
    "abonnees": 5
   },
   "vorige_maand": {
-   "views": 2396,
-   "uren": 476,
+   "views": 2470,
+   "uren": 470,
    "abonnees": 11
   },
   "jaar": {
@@ -2211,8 +2206,8 @@
     "id": "_duWLxwIEss",
     "titel": "Life Aboard the Mayflower, 1620 | History for Sleep",
     "duur": "2:03:36",
-    "views": 788,
-    "uren": 141
+    "views": 680,
+    "uren": 112
    },
    {
     "id": "9MScU0VBy30",
@@ -2236,10 +2231,10 @@
    "abonnees_doel": 1000,
    "eerste_uren": "2026-09-18",
    "valt_eruit_vanaf": "2027-09-18",
-   "tempo_uren_per_dag": 11.1,
+   "tempo_uren_per_dag": 10.5,
    "tempo_abonnees_per_dag": 0.18,
-   "datum_uren": "2027-09-06",
-   "datum_abonnees": "2041-11-18"
+   "datum_uren": "2027-09-22",
+   "datum_abonnees": "2041-11-19"
   }
  },
  "kpi": {
@@ -2286,7 +2281,7 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 25,
+  "bezig_procent": 29,
   "geheugen_mb": 887,
   "totaal_mb": 8192
  },
@@ -2330,12 +2325,6 @@
  "gpu_slot": true,
  "week": [
   {
-   "datum": "2026-12-23",
-   "plek": false,
-   "video": "",
-   "soort": ""
-  },
-  {
    "datum": "2026-12-24",
    "plek": false,
    "video": "",
@@ -2367,6 +2356,12 @@
   },
   {
    "datum": "2026-12-29",
+   "plek": false,
+   "video": "",
+   "soort": ""
+  },
+  {
+   "datum": "2026-12-30",
    "plek": false,
    "video": "",
    "soort": ""
@@ -2466,13 +2461,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-23 23:33",
+   "tijd": "2026-12-24 00:03",
    "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   },
   {
-   "tijd": "2026-12-23 23:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 23:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-24 00:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 23:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4480,32 +4475,31 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-23 23:35",
+  "bijgewerkt": "2026-12-24 00:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1249804,
-    "week": 131989548,
+    "5uur": 1240085,
+    "week": 132043866,
     "per_dag": {
-     "Wed 23-12": 18119996,
+     "Wed 23-12": 18222534,
      "Fri 18-12": 0,
      "Sun 20-12": 39189514,
      "Mon 21-12": 17971239,
      "Tue 22-12": 21411982,
      "Thu 17-12": 1205768,
-     "Wed 16-12": 48221,
      "Sat 19-12": 34042830
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28982,
+    "stap_kost": 28971,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 4672873,
-    "week": 141917187,
+    "5uur": 5908515,
+    "week": 143261128,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Fri 18-12": 13099244,
@@ -4513,11 +4507,12 @@
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
      "Mon 21-12": 32051111,
-     "Wed 23-12": 29153041
+     "Wed 23-12": 29988528,
+     "Thu 24-12": 508453
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 31267,
+    "stap_kost": 31134,
     "naam": "oud",
     "week_reset": ""
    }
