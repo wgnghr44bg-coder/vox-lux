@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-23 10:03",
+ "bijgewerkt": "2026-12-23 10:33",
  "kanalen": {
   "weken": [
    {
@@ -1882,7 +1882,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-23 10:03)"
+   "tekst": "draait nu (2026-12-23 10:33)"
   },
   {
    "naam": "Git",
@@ -1897,7 +1897,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 09:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 10:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1914,8 +1914,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-23 10:03",
-   "volgende": "2026-12-23 10:33"
+   "laatst": "2026-12-23 10:33",
+   "volgende": "2026-12-23 11:03"
   },
   "hype": {
    "aan": false,
@@ -1925,12 +1925,12 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-21 04:10",
-   "volgende": "2026-12-23 10:10"
+   "volgende": "2026-12-23 11:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-23 09:48",
-   "volgende": "2026-12-23 10:18"
+   "laatst": "2026-12-23 10:18",
+   "volgende": "2026-12-23 10:48"
   },
   "titels": {
    "aan": false,
@@ -2277,8 +2277,8 @@
   }
  ],
  "videokaart": {
-  "bezig_procent": 26,
-  "geheugen_mb": 465,
+  "bezig_procent": 31,
+  "geheugen_mb": 466,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2457,13 +2457,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-23 10:03",
+   "tijd": "2026-12-23 10:33",
    "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   },
   {
-   "tijd": "2026-12-23 10:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 09:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-23 10:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 10:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4471,45 +4471,45 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-23 10:07",
+  "bijgewerkt": "2026-12-23 10:36",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 7738084,
-    "week": 125252630,
+    "5uur": 8532271,
+    "week": 125920408,
     "per_dag": {
-     "Wed 23-12": 7738084,
+     "Wed 23-12": 8532271,
      "Fri 18-12": 0,
      "Sun 20-12": 39189514,
      "Mon 21-12": 17971239,
-     "Wed 16-12": 3693213,
+     "Wed 16-12": 3566804,
      "Tue 22-12": 21411982,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 26480,
+    "stap_kost": 26721,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 7348545,
-    "week": 140181792,
+    "5uur": 8389473,
+    "week": 140931423,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Fri 18-12": 13099244,
-     "Wed 16-12": 15486668,
+     "Wed 16-12": 15195371,
      "Tue 22-12": 33436130,
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
      "Mon 21-12": 32051111,
-     "Wed 23-12": 11930977
+     "Wed 23-12": 12971906
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29377,
+    "stap_kost": 29554,
     "naam": "oud",
     "week_reset": ""
    }
