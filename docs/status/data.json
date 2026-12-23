@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-23 11:03",
+ "bijgewerkt": "2026-12-23 11:33",
  "kanalen": {
   "weken": [
    {
@@ -44,7 +44,16 @@
      },
      {
       "datum": "2026-12-23",
-      "items": []
+      "items": [
+       {
+        "kanaal": "Market Doodle",
+        "datum": "2026-12-23",
+        "tijd": "18:00",
+        "titel": "What If It Was -40° on Christmas Morning? 🥶",
+        "stand": "gepland",
+        "youtube": "0sgTsfkZJgU"
+       }
+      ]
      },
      {
       "datum": "2026-12-24",
@@ -1867,7 +1876,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "73 GB vrij"
+   "tekst": "72 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1882,7 +1891,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-23 11:03)"
+   "tekst": "draait nu (2026-12-23 11:33)"
   },
   {
    "naam": "Git",
@@ -1897,7 +1906,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 10:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 11:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1914,8 +1923,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-23 11:03",
-   "volgende": "2026-12-23 11:33"
+   "laatst": "2026-12-23 11:33",
+   "volgende": "2026-12-23 12:03"
   },
   "hype": {
    "aan": false,
@@ -1925,17 +1934,17 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-21 04:10",
-   "volgende": "2026-12-23 11:10"
+   "volgende": "2026-12-23 12:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-23 10:48",
-   "volgende": "2026-12-23 11:18"
+   "laatst": "2026-12-23 11:18",
+   "volgende": "2026-12-23 11:48"
   },
   "titels": {
    "aan": false,
    "laatst": "2026-12-21 03:25",
-   "volgende": "2026-12-23 11:25"
+   "volgende": "2026-12-23 13:25"
   }
  },
  "kanaal": {
@@ -2261,16 +2270,11 @@
   "voortgang": null,
   "detail": "",
   "taken": [
-   "stem inspreken (OmniVoice)",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
  "nu_bezig": [
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
-  },
   {
    "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
@@ -2278,7 +2282,7 @@
  ],
  "videokaart": {
   "bezig_procent": 22,
-  "geheugen_mb": 444,
+  "geheugen_mb": 471,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2457,13 +2461,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-23 11:03",
+   "tijd": "2026-12-23 11:33",
    "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   },
   {
-   "tijd": "2026-12-23 11:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 10:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-23 11:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 11:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4471,45 +4475,45 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-23 11:05",
+  "bijgewerkt": "2026-12-23 11:37",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 9470442,
-    "week": 126736016,
+    "5uur": 11566967,
+    "week": 128717565,
     "per_dag": {
-     "Wed 23-12": 9470442,
+     "Wed 23-12": 11566967,
      "Fri 18-12": 0,
      "Sun 20-12": 39189514,
      "Mon 21-12": 17971239,
-     "Wed 16-12": 3444241,
+     "Wed 16-12": 3329265,
      "Tue 22-12": 21411982,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 27126,
+    "stap_kost": 27805,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 9033390,
-    "week": 141357566,
+    "5uur": 9340368,
+    "week": 141550434,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Fri 18-12": 13099244,
-     "Wed 16-12": 14977597,
+     "Wed 16-12": 14863487,
      "Tue 22-12": 33436130,
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
      "Mon 21-12": 32051111,
-     "Wed 23-12": 13615823
+     "Wed 23-12": 13922800
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29656,
+    "stap_kost": 29828,
     "naam": "oud",
     "week_reset": ""
    }
