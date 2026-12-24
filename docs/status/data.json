@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-24 05:03",
+ "bijgewerkt": "2026-12-24 05:33",
  "kanalen": {
   "weken": [
    {
@@ -1891,7 +1891,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-24 05:03)"
+   "tekst": "draait nu (2026-12-24 05:33)"
   },
   {
    "naam": "Git",
@@ -1906,7 +1906,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 04:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 05:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1923,8 +1923,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-24 05:03",
-   "volgende": "2026-12-24 05:33"
+   "laatst": "2026-12-24 05:33",
+   "volgende": "2026-12-24 06:03"
   },
   "hype": {
    "aan": false,
@@ -1934,17 +1934,17 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-21 04:10",
-   "volgende": "2026-12-24 05:10"
+   "volgende": "2026-12-24 06:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-24 04:48",
-   "volgende": "2026-12-24 05:18"
+   "laatst": "2026-12-24 05:18",
+   "volgende": "2026-12-24 05:48"
   },
   "titels": {
    "aan": false,
    "laatst": "2026-12-21 03:25",
-   "volgende": "2026-12-24 05:25"
+   "volgende": "2026-12-24 07:25"
   }
  },
  "kanaal": {
@@ -2274,7 +2274,7 @@
  },
  "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 26,
+  "bezig_procent": 25,
   "geheugen_mb": 824,
   "totaal_mb": 8192
  },
@@ -2454,23 +2454,17 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-24 05:03",
+   "tijd": "2026-12-24 05:33",
    "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   },
   {
-   "tijd": "2026-12-24 05:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 04:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-24 05:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 05:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-21 05:18",
-   "tekst": "sitecontrole: NIET GOED: de keten maakt nog boeren-winter-1300, maar dat staat niet bij 'daarna' op de site",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-21 09:48",
    "tekst": "sitecontrole: NIET GOED: bethlehem moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-20, routine-lokaal) (Clau)",
@@ -4462,11 +4456,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-24 05:04",
+  "bijgewerkt": "2026-12-24 05:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1141418,
+    "5uur": 235618,
     "week": 133185284,
     "per_dag": {
      "Wed 23-12": 18222534,
@@ -4486,10 +4480,10 @@
    },
    {
     "account": "oud",
-    "5uur": 1700437,
-    "week": 143727972,
+    "5uur": 778896,
+    "week": 142941135,
     "per_dag": {
-     "Thu 17-12": 29586934,
+     "Thu 17-12": 28800096,
      "Fri 18-12": 13099244,
      "Tue 22-12": 33436130,
      "Sat 19-12": 0,
