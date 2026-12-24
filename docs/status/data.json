@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-24 00:33",
+ "bijgewerkt": "2026-12-24 01:03",
  "kanalen": {
   "weken": [
    {
@@ -1622,7 +1622,7 @@
    {
     "wat": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
     "map": "blackbeard-1718",
-    "detail": "YouTube upload",
+    "detail": "",
     "soort": "nu"
    }
   ],
@@ -1876,7 +1876,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": true,
-   "tekst": "36 GB vrij"
+   "tekst": "32 GB vrij"
   },
   {
    "naam": "Taak 'routine'",
@@ -1891,7 +1891,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-24 00:33)"
+   "tekst": "draait nu (2026-12-24 01:03)"
   },
   {
    "naam": "Git",
@@ -1901,12 +1901,12 @@
   {
    "naam": "Stem en muziek (B1 + W3)",
    "ok": true,
-   "tekst": "B1 GOED: stem en muziek zijn hetzelfde als het vaste voorbeeld (nacht 2026-12-23)"
+   "tekst": "B1 GOED: stem en muziek zijn hetzelfde als het vaste voorbeeld"
   },
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 00:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 00:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1923,8 +1923,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-24 00:33",
-   "volgende": "2026-12-24 01:03"
+   "laatst": "2026-12-24 01:03",
+   "volgende": "2026-12-24 01:33"
   },
   "hype": {
    "aan": false,
@@ -1938,8 +1938,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-24 00:18",
-   "volgende": "2026-12-24 00:48"
+   "laatst": "2026-12-24 00:48",
+   "volgende": "2026-12-24 01:18"
   },
   "titels": {
    "aan": false,
@@ -2259,35 +2259,23 @@
   "Controles",
   "YouTube upload"
  ],
- "stap": 6,
+ "stap": -1,
  "huidig": {
   "map": "blackbeard-1718",
   "titel": "Life Aboard Blackbeard's Pirate Ship, 1718 | History for Sleep",
   "datum": "2027-08-14",
   "thumb": "thumbs/blackbeard-1718.jpg",
-  "stap": 6,
-  "stapnaam": "YouTube upload",
+  "stap": -1,
+  "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [
-   "uploaden",
-   "stem inspreken (OmniVoice)"
-  ],
+  "taken": [],
   "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "uploaden",
-   "stap": 6
-  },
-  {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 40,
-  "geheugen_mb": 1778,
+  "bezig_procent": 26,
+  "geheugen_mb": 842,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2466,13 +2454,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-24 00:33",
+   "tijd": "2026-12-24 01:03",
    "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   },
   {
-   "tijd": "2026-12-24 00:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 00:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-24 01:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 00:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4480,12 +4468,12 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-24 00:35",
+  "bijgewerkt": "2026-12-24 01:05",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2127045,
-    "week": 133041086,
+    "5uur": 2157247,
+    "week": 133185284,
     "per_dag": {
      "Wed 23-12": 18222534,
      "Fri 18-12": 0,
@@ -4494,18 +4482,18 @@
      "Tue 22-12": 21411982,
      "Thu 17-12": 1205768,
      "Sat 19-12": 34042830,
-     "Thu 24-12": 997219
+     "Thu 24-12": 1141418
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 29569,
+    "stap_kost": 29563,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 6870850,
-    "week": 144223463,
+    "5uur": 7561113,
+    "week": 144913726,
     "per_dag": {
      "Thu 17-12": 30772688,
      "Fri 18-12": 13099244,
@@ -4514,11 +4502,11 @@
      "Sun 20-12": 3404975,
      "Mon 21-12": 32051111,
      "Wed 23-12": 29988528,
-     "Thu 24-12": 1470788
+     "Thu 24-12": 2161051
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 30676,
+    "stap_kost": 30294,
     "naam": "oud",
     "week_reset": ""
    }
