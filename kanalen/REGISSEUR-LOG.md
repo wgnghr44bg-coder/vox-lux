@@ -3,6 +3,13 @@
 Taak `kanalen-regisseur` (dagelijks 07:30): hype, Ask Studio per kanaal, dagplan in PLANNING-AUTOMAAT.md, controle van de uploads.
 
 
+## 2026-12-24 07:43 (account nieuw, -2-taak; claim DOEN; verbruik nieuw 2% 5 uur / 96% week (reset za 26 dec 11:00); oud: stand van 19 dec, week vernieuwd 20 dec 22:00)
+- **Odd Little Towns:** short 20:00 "In this town, if your Christmas lights go out, your house forgets you" (kerstavond + HYPE-NU A regel-dorpen 106k/u). Account oud.
+- **Real Chaos Ranked:** lange K9-video voor za 26 17:00 voorbereiden + vr 25 short (alleen met verbruik; liefst account oud).
+- **Sleep Archives:** niets vandaag; Bethlehem za 26 wacht op motion.py-fix + eigenaar-pauze.
+- **Market Doodle:** niets vandaag (vr 25 short, zo 27 lang).
+- **Ask Studio + uitgebreide API-controles:** overgeslagen om het laatste weekverbruik (96%) te sparen; volgende run inhalen.
+
 ## 2026-12-22 07:42-08:05 (account nieuw, -2-taak; claim DOEN; verbruik nieuw 6% 5 uur / 81% week (reset za 26 dec 11:00); oud: stand van 19 dec, week vernieuwd 20 dec 22:00)
 - **Sleep Archives:** Bethlehem (vanavond 21:00) is gemonteerd en QC goedgekeurd, maar NIET geüpload (make_video.py hangt sinds 21 dec 02:06). Bewaker start pas om 22:00 -> in het dagplan als `uitgesteld` (prio 1) zodat de verbruik-wachter sleep-archives-automaat-2 start voor upload om 21:00.
 - **Odd Little Towns:** short 20:00 "In this town, if you're awake on Christmas Eve, you become an elf" (kerst + HYPE-NU A regel-dorpen 112k/u). Account oud.

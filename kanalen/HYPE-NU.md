@@ -1,4 +1,4 @@
-# Hype nu - 2026-12-23 07:43
+# Hype nu - 2026-12-24 07:43
 
 Gemaakt door tools/hype_nu.py (elke dag 07:00). De regisseur, de Doodle- en de Towns-automaat kiezen hieruit; zet in de planning de reden: welke video (weergaven per uur) of welke datum.
 
@@ -10,60 +10,60 @@ Bekijk de bovenste video's: titel, eerste 2 seconden, opbouw. Neem het onderwerp
 
 | per uur | weergaven | leeftijd | kanaal (abonnees) | titel |
 |---|---|---|---|---|
-| 336k | 3.4M | 0.4 d | Insane (403k) | [What if the Jupiter Incident Was Just a DREAM? ❤️‍🩹🎄](https://youtu.be/FHLQF9qh14U) |
-| 131k | 15.5M | 4.9 d | Abhay Create (4.5M) | [What if i am god !](https://youtu.be/f3liRF6BB8w) |
-| 122k | 8.2M | 2.8 d | snipy (5k) | [What If a Jumbo Jet Were 10× Bigger? ✈️](https://youtu.be/sbLAZzhqHaI) |
-| 95k | 8.9M | 3.9 d | Sumiit Facts (37k) | [What If Two Bullets Collide Head-On Inside The Barrel😱 #shorts #facts](https://youtu.be/zN3jWGp7rhY) |
-| 86k | 13.6M | 6.6 d | noobDad Roblox (132k) | [What If You Could Walk Through WALLS in Steal an Egg?👻😱 #roblox #stealanegg #usa](https://youtu.be/cXkO3d16f4A) |
-| 52k | 3.4M | 2.7 d | IFclock (3k) | [What If You Kicked Out Your Only Heater at -40°? 🥶🔥 #WhatIf](https://youtu.be/WWmWRI0HLjM) |
-| 43k | 4.0M | 3.9 d | Professor Tomcatt (2k) | [What If You Feed Grass to a Lion?🦁](https://youtu.be/svn-0V2o5Q0) |
-| 39k | 3.5M | 3.8 d | Prof. Gizzard (24k) | [What If You Were Born As Doctor Doom?! 🎭👑 #shorts](https://youtu.be/q6BoftlkM8M) |
+| 420k | 21.6M | 2.1 d | Simply Wordless (35k) | [What If You Were the Only One Who Looked Up?](https://youtu.be/Grp0cPUgx88) |
+| 114k | 17.9M | 6.5 d | Probably Approved (11k) | [What If You Dropped a Blue Whale in the Desert?](https://youtu.be/BoQJ7-Y1sS4) |
+| 114k | 16.3M | 5.9 d | Abhay Create (4.5M) | [What if i am god !](https://youtu.be/f3liRF6BB8w) |
+| 103k | 3.1M | 1.2 d | Tungsten (3k) | [What If a Plane Had 300 Floors?](https://youtu.be/7-rDVO3ZkN8) |
+| 96k | 8.7M | 3.8 d | snipy (5k) | [What If a Jumbo Jet Were 10× Bigger? ✈️](https://youtu.be/sbLAZzhqHaI) |
+| 87k | 3.6M | 1.7 d | Marvelord (782k) | [WHAT IF Avengers: Secret Wars Begins Like This? 🔥 #shorts #marvel #avengers #doomsday #secretwars](https://youtu.be/s5GTy2K0cg8) |
+| 76k | 8.9M | 4.9 d | Sumiit Facts (37k) | [What If Two Bullets Collide Head-On Inside The Barrel😱 #shorts #facts](https://youtu.be/zN3jWGp7rhY) |
+| 75k | 3.6M | 2.0 d | Casual Football (1k) | [What If You Assisted Ronaldo's 1,000th Goal?](https://youtu.be/_27d_OaiUJs) |
 
 ### Odd Little Towns
 
 | per uur | weergaven | leeftijd | kanaal (abonnees) | titel |
 |---|---|---|---|---|
-| 982k | 72.0M | 3.1 d | Usama Sisverse (56k) | [Grandma Dive In Lake / Hot Summer Night 🔥 #short #ghibili #shortvideo](https://youtu.be/oRaVfDdhLyw) |
-| 116k | 10.4M | 3.7 d | Harika souls (8k) | [Not Everyone Deserves Your Kindness 💔 /  #animation #animatedshorts #moralstory #shorts](https://youtu.be/GJuVuhP7EvI) |
-| 105k | 6.1M | 2.4 d | R4W4Z (40k) | [In this town if Papa frita stop singing!... 👀](https://youtu.be/2eiYB5IrANE) |
-| 75k | 2.6M | 1.4 d | EVPanimations (120k) | [In This Town, Patrick VS Papa Fritas 💀 #papafrita #patrick #inthistown #robloxanimation #fyp #memes](https://youtu.be/S00kIqVcl-M) |
-| 60k | 8.3M | 5.8 d | NamanRenders (166k) | [Badri ek saal baad ghar lauta... aur uska sabse pakka dost use dekh ke bhaag gaya. Kyun? 🥺 PART 3](https://youtu.be/e-Sru3xSXlo) |
-| 55k | 6.5M | 5.0 d | madeforus (10k) | [Be kind for no reason #shorts #kindness #animation](https://youtu.be/6EmhzBBKM00) |
-| 48k | 3.1M | 2.7 d | NICKLOOK (498k) | [A FATHER WORKS HARD TO PROTECT HIS FAMILY! ❤️](https://youtu.be/v7HF4j5bcxU) |
-| 45k | 4.8M | 4.4 d | Lore Pocket (18k) | [In this town, everyone has to keep me alive. / No Pain Feeler Guy Part 2](https://youtu.be/_mTcTFzqZGI) |
+| 251k | 13.1M | 2.2 d | Jimmy the Saul (13k) | [Its story begins with Hanuman, a bridge, and a pebble. 🐿️🌊](https://youtu.be/G9QbTleckSY) |
+| 110k | 15.4M | 5.9 d | Ghibli speaks official (19k) | [रात के अंधेरे में घर के बाहर आ गया बाघ 😱🐅 / परिवार के साथ क्या हुआ?2d Ghibli animation#shorts#viral](https://youtu.be/I60PBKt88ow) |
+| 106k | 3.7M | 1.4 d | EVPanimations (126k) | [In This Town, Papa Fritas Takes Over 💀 #shorts #papafrita #patrick #inthistown #animation #roblox](https://youtu.be/HZmRpUNRl_c) |
+| 92k | 10.4M | 4.7 d | Harika souls (8k) | [Not Everyone Deserves Your Kindness 💔 /  #animation #animatedshorts #moralstory #shorts](https://youtu.be/GJuVuhP7EvI) |
+| 77k | 6.3M | 3.4 d | R4W4Z (41k) | [In this town if Papa frita stop singing!... 👀](https://youtu.be/2eiYB5IrANE) |
+| 66k | 2.6M | 1.7 d | Tiny_Noob (6k) | [In this town no body allowed to sing Papa frita song👀](https://youtu.be/Zy-jdOOfI9o) |
+| 58k | 8.0M | 5.7 d | X1 Thinker (9k) | [THE DOOR 🥺 #anmation](https://youtu.be/slSe8aSnvrM) |
+| 55k | 2.9M | 2.2 d | TZ ANUP (32k) | [#animatedstory](https://youtu.be/qWYB94lbwng) |
 
 ### Sleep Archives
 
 | per uur | weergaven | leeftijd | kanaal (abonnees) | titel |
 |---|---|---|---|---|
-| 350 | 26k | 3.0 d | Just a Rock Compilations (5k) | [1 Hour of Animated History to Fall Asleep to [NO AI]](https://youtu.be/4KrA0L2aGTM) |
-| 301 | 9k | 1.2 d | Dozing Dragon Sleep Stories (192k) | [Who Was Gandalf? Sleepy Middle Earth Lore & History Explained](https://youtu.be/KyPT4tLtQMU) |
-| 244 | 20k | 3.3 d | Sleepless Historian (720k) | [Before Central Heating, How Did Americans Survive Freezing Winters? / Boring History For Sleep](https://youtu.be/rtRyCyYmZAI) |
-| 218 | 29k | 5.6 d | Roki Explains (11k) | [Literally Everything About Rocks And Minerals Explained Slowly (For Sleep)](https://youtu.be/Z-8hevPGKn4) |
-| 200 | 11k | 2.3 d | Night Hangar (2k) | [B-24 Liberator: The Forgotten Bomber / WW2 History for Sleep](https://youtu.be/-5ZTV_611P4) |
-| 182 | 23k | 5.3 d | Sleepless Historian (720k) | [These are the most mysterious cults of the MEDIEVAL world / Boring History For Sleep](https://youtu.be/dYi_58-PXS4) |
-| 154 | 18k | 4.8 d | The American Years (2k) | [Why Did So Many American Couples Sleep in Separate Twin Beds？](https://youtu.be/7M5tkPM2jGs) |
-| 153 | 9k | 2.4 d | Stephen Dalton's Humorously Dull History for Sleep (14k) | [8 Hours of Ridiculous History of Getting Dressed… Laugh Yourself to Sleep](https://youtu.be/s1t39waRMkk) |
+| 3k | 349k | 5.5 d | Lucy Worsley's Channel (58k) | [What Tudors Did at 1am (It Wasn't Sleeping)](https://youtu.be/bIBcLiOhRYQ) |
+| 302 | 3k | 0.4 d | Stephen Dalton's Humorously Dull History for Sleep (14k) | [Medieval Life: Even Going to Bed Was Hard Work / Funny History for Sleep](https://youtu.be/vGghj70bANc) |
+| 295 | 24k | 3.4 d | Sleepy Mystery Channel (34k) | [Learn About Mythical Creatures As You Drift Off To Sleep](https://youtu.be/ISdiUhHfrWQ) |
+| 280 | 15k | 2.2 d | Dozing Dragon Sleep Stories (192k) | [Who Was Gandalf? Sleepy Middle Earth Lore & History Explained](https://youtu.be/KyPT4tLtQMU) |
+| 243 | 10k | 1.8 d | md nur 84x (2k) | [ Listen Before You Sleep! The Untold History of 4,014 Years Ago / Abu Toha Muhammad Adnan 2026 ](https://youtu.be/tmiiQOhuF-U) |
+| 238 | 16k | 2.8 d | The  Stairwell (63) | [How Did Ancient Humans Sleep Through Freezing Nights?](https://youtu.be/1cqztXauDtQ) |
+| 228 | 36k | 6.6 d | Roki Explains (11k) | [Literally Everything About Rocks And Minerals Explained Slowly (For Sleep)](https://youtu.be/Z-8hevPGKn4) |
+| 201 | 21k | 4.3 d | Sleepless Historian (720k) | [Before Central Heating, How Did Americans Survive Freezing Winters? / Boring History For Sleep](https://youtu.be/rtRyCyYmZAI) |
 
 ## B. Waar praat iedereen over (YouTube Trending VS)
 
 Zoek hier het onderwerp van deze week (game, film, serie, nieuws) en maak er onze eigen vorm van.
 
-**Alles:** Sean Rii - Meme Tonight (Official Music Video) (486k) · The Legend of Zelda – Official Trailer (10.9M) · ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film (2.7M) · Hollow Knight: Silksong - Steelslayer Teaser (215k) · The Backrooms Threshold… (322k) · VonOff1700 - Rn (Official Video) (132k) · AVENGERS DOOMSDAY Deleted Scenes / Original Version / RussoCut Breakdo (599k) · TUESDAY NIGHT STREAM (703k) · SIETE (334k)
+**Alles:** Travis Scott - Burn This Shit Down (from GTAVI: The Album) (2.0M) · The Legend of Zelda – Official Trailer (14.6M) · Chasing My Monkey Friends Around as a Monkey (1.2M) · Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 20 (1.2M) · ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7 (5.2M) · Sean Rii - Meme Tonight (Official Music Video) (532k) · Hollow Knight: Silksong - Steelslayer Teaser (4.3M) · Ruining a youtuber SMP with an AI Data Center (1.2M) · Happier (921k)
 
-**Gaming:** The Legend of Zelda (Movie) Direct 12.22.2026 (4.1M) · The Backrooms Threshold… (322k) · TUESDAY NIGHT STREAM (703k) · We Survived GILLA VR In GTA 5... (566k) · I will fulfill every promise I’ve made. (250k) · Minecraft Speedrunner VS 6 Hunters FINALE REMATCH (5.3M) · VENOM REWORK TRAILER + SHOWCASE / Blox Fruits (5.7M) · Fat Chance We Actually Beat This Game (1.9M) · I'M A MUSHROOM / Mycelarium (2.6M)
+**Gaming:** Chasing My Monkey Friends Around as a Monkey (1.2M) · Ruining a youtuber SMP with an AI Data Center (1.2M) · WILD WEDNESDAY STREAM (853k) · Stockfish Has Fallen. Chess is Finished. (1.4M) · SIDEMEN AMONG US DOOMSDAY (1.0M) · FREE FARM PASS! Already Have It? Get 3 FREE Crates! (3.0M) · Goo Goo GaGa (374k) · HE ATE THEM CHAPTER 3... (599k) · Hollow Knight: Silksong - Steelslayer Teaser (4.3M)
 
-**Entertainment:** Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳 (96.3M) · Lewis Pullman Proves He's Worthy of Thor's Hammer 😭 (32.6M) · do you make the team? 😭 #crosscountry #trackandfield #running #coach # (66.1M) · Guess The Flag (223.9M) · Merry Christmas 🎄🎅🏼 #funny #fyp #christmas (45.4M) · She took him everything #funny #familyguy #foryou #viral (14.7M) · Kai Cenat Lamborghini Got Hit By Kids On An E-Bike! 😳💀 (10.8M) · My little frog🤣 #prank #funny #comedy #reels #husbandwife #humor (6.7M) · Kai Cenat CAUGHT Santa With the GIFTS! 😂🎅 (21.0M) · Gotta teach em young 💔 (25.9M)
+**Entertainment:** Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳 (100.2M) · 😂😂😂😂😂😂 (13.3M) · Send This To A Friend 🎄💥 (13.1M) · Lewis Pullman Proves He's Worthy of Thor's Hammer 😭 (33.0M) · She took him everything #funny #familyguy #foryou #viral (25.2M) · Kai Cenat Lamborghini Got Hit By Kids On An E-Bike! 😳💀 (15.4M) · do you make the team? 😭 #crosscountry #trackandfield #running #coach # (70.0M) · We Wrapped Grandma's Own Stuff as Christmas Gifts 😭🎁 (5.6M) · Guess The Flag (234.0M) · Mom Doing Elf On The Shelf vs. Dad Doing Elf On The Shelf #comedy (5.9M)
 
-**Film:** Lewis Pullman Proves He's Worthy of Thor's Hammer 😭 (32.6M) · She took him everything #funny #familyguy #foryou #viral (14.7M) · Kai Cenat CAUGHT Santa With the GIFTS! 😂🎅 (21.0M) · He Let Her Paint It 🥹 (26.2M) · That smart trade was a massive win 😭🥀 (21.8M) · Macaulay Culkin Couldn't Watch His Stunt Double Take Another Hit 😂 (15.7M) · Generational lock in🙏 (35.8M) · She won’t do this again 🤣 #youtubeshorts (15.5M) · I know he giggled to himself when he picked that out 😅 (7.4M) · Movie Extras Who Ruined Scenes (Part 2) (16.0M)
+**Film:** Lewis Pullman Proves He's Worthy of Thor's Hammer 😭 (33.0M) · She took him everything #funny #familyguy #foryou #viral (25.2M) · Mom Doing Elf On The Shelf vs. Dad Doing Elf On The Shelf #comedy (5.9M) · Kai Cenat CAUGHT Santa With the GIFTS! 😂🎅 (23.9M) · He Let Her Paint It 🥹 (32.7M) · That smart trade was a massive win 😭🥀 (23.7M) · I know he giggled to himself when he picked that out 😅 (9.6M) · Does Doomsday have an after-credits scene? #shorts (7.0M) · She won’t do this again 🤣 #youtubeshorts (18.8M) · Patrick Jane 191 IQ The Mentalist #shorts #edit #patrickjane #fyp #tvs (9.5M)
 
 ## C. Kalender komende 21 dagen (logisch nadenken: wat zoeken mensen rond deze datum?)
 
-- **over 1 d** (Thu 24 Dec) Kerstbestand in de loopgraven, 112 jaar geleden (gebeurtenissen)
-- **over 2 d** (Fri 25 Dec) Film Werwulf (Robert Eggers, middeleeuws Engeland) (films)
-- **over 2 d** (Fri 25 Dec) Kerstmis (feestdagen)
-- **over 2 d** (Fri 25 Dec) Kerstmis: geboorte in Bethlehem (gebeurtenissen)
-- **over 9 d** (Fri 01 Jan) Nieuwjaar (feestdagen)
+- **over 0 d** (Thu 24 Dec) Kerstbestand in de loopgraven, 112 jaar geleden (gebeurtenissen)
+- **over 1 d** (Fri 25 Dec) Film Werwulf (Robert Eggers, middeleeuws Engeland) (films)
+- **over 1 d** (Fri 25 Dec) Kerstmis (feestdagen)
+- **over 1 d** (Fri 25 Dec) Kerstmis: geboorte in Bethlehem (gebeurtenissen)
+- **over 8 d** (Fri 01 Jan) Nieuwjaar (feestdagen)
 
 Seizoen: kies ook wat bij de tijd van het jaar past (bv. december: kerst, cadeaus, sneeuw, oud en nieuw, Wrapped/jaaroverzicht).
 
