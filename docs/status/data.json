@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-24 16:03",
+ "bijgewerkt": "2026-12-24 16:33",
  "kanalen": {
   "weken": [
    {
@@ -1876,7 +1876,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "20 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "18 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1891,7 +1891,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-24 16:03)"
+   "tekst": "draait nu (2026-12-24 16:33)"
   },
   {
    "naam": "Git",
@@ -1906,7 +1906,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 15:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 16:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1923,8 +1923,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-24 16:03",
-   "volgende": "2026-12-24 16:33"
+   "laatst": "2026-12-24 16:33",
+   "volgende": "2026-12-24 17:03"
   },
   "hype": {
    "aan": false,
@@ -1934,12 +1934,12 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-21 04:10",
-   "volgende": "2026-12-24 16:10"
+   "volgende": "2026-12-24 17:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-24 15:48",
-   "volgende": "2026-12-24 16:18"
+   "laatst": "2026-12-24 16:18",
+   "volgende": "2026-12-24 16:48"
   },
   "titels": {
    "aan": false,
@@ -1950,7 +1950,7 @@
  "kanaal": {
   "naam": "Sleep Archives",
   "abonnees": 28,
-  "views_totaal": 5445,
+  "views_totaal": 5456,
   "video_aantal": 24,
   "week": {
    "views": 109,
@@ -2269,20 +2269,13 @@
   "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [
-   "video samenvoegen (ffmpeg)"
-  ],
+  "taken": [],
   "eind": null
  },
- "nu_bezig": [
-  {
-   "naam": "video samenvoegen (ffmpeg)",
-   "stap": -1
-  }
- ],
+ "nu_bezig": [],
  "videokaart": {
-  "bezig_procent": 22,
-  "geheugen_mb": 869,
+  "bezig_procent": 25,
+  "geheugen_mb": 773,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2455,18 +2448,18 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-24 16:03",
+   "tijd": "2026-12-24 16:33",
    "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   },
   {
-   "tijd": "2026-12-24 16:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 20 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-24 16:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 18 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-24 16:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 15:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-24 16:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 16:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4462,17 +4455,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-24 16:10",
+  "bijgewerkt": "2026-12-24 16:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 5299317,
-    "week": 140249208,
+    "5uur": 4858255,
+    "week": 140394642,
     "per_dag": {
      "Wed 23-12": 18222534,
      "Fri 18-12": 0,
      "Sun 20-12": 39189514,
-     "Thu 24-12": 9411109,
+     "Thu 24-12": 9556543,
      "Mon 21-12": 17971239,
      "Tue 22-12": 21411982,
      "Sat 19-12": 34042830,
@@ -4480,27 +4473,27 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25821,
+    "stap_kost": 25908,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 11617357,
-    "week": 144146339,
+    "5uur": 11210864,
+    "week": 143569738,
     "per_dag": {
-     "Thu 17-12": 12667185,
+     "Thu 17-12": 11776854,
      "Fri 18-12": 13099244,
      "Tue 22-12": 33436130,
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
      "Mon 21-12": 32051111,
      "Wed 23-12": 29988528,
-     "Thu 24-12": 19499167
+     "Thu 24-12": 19812897
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 30963,
+    "stap_kost": 30877,
     "naam": "oud",
     "week_reset": ""
    }
