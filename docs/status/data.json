@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-24 09:33",
+ "bijgewerkt": "2026-12-24 10:03",
  "kanalen": {
   "weken": [
    {
@@ -1876,7 +1876,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "26 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "11 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1891,7 +1891,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-24 09:33)"
+   "tekst": "draait nu (2026-12-24 10:03)"
   },
   {
    "naam": "Git",
@@ -1906,7 +1906,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 09:18: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 09:48: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1923,8 +1923,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-24 09:33",
-   "volgende": "2026-12-24 10:03"
+   "laatst": "2026-12-24 10:03",
+   "volgende": "2026-12-24 10:33"
   },
   "hype": {
    "aan": false,
@@ -1938,8 +1938,8 @@
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-24 09:18",
-   "volgende": "2026-12-24 09:48"
+   "laatst": "2026-12-24 09:48",
+   "volgende": "2026-12-24 10:18"
   },
   "titels": {
    "aan": false,
@@ -2041,7 +2041,7 @@
     "duur": "2:10:23",
     "privacy": "public",
     "publiceer": "2026-11-17T20:00:19Z",
-    "views": 97,
+    "views": 98,
     "verwerkt": "processed"
    },
    {
@@ -2270,24 +2270,19 @@
   "voortgang": null,
   "detail": "",
   "taken": [
-   "stem inspreken (OmniVoice)",
    "video samenvoegen (ffmpeg)"
   ],
   "eind": null
  },
  "nu_bezig": [
   {
-   "naam": "stem inspreken (OmniVoice)",
-   "stap": -1
-  },
-  {
    "naam": "video samenvoegen (ffmpeg)",
    "stap": -1
   }
  ],
  "videokaart": {
-  "bezig_procent": 71,
-  "geheugen_mb": 5078,
+  "bezig_procent": 36,
+  "geheugen_mb": 732,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2460,28 +2455,22 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-24 09:33",
+   "tijd": "2026-12-24 10:03",
    "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   },
   {
-   "tijd": "2026-12-24 09:33",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 26 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-24 10:03",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 11 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-24 09:33",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 09:18: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-24 10:03",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 09:48: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
  "opgelost": [
-  {
-   "tijd": "2026-12-21 09:48",
-   "tekst": "sitecontrole: NIET GOED: bethlehem moet over 35 uur online, maar is nog niet klaar (bezig (2026-12-20, routine-lokaal) (Clau)",
-   "fout": true,
-   "klaar": false
-  },
   {
    "tijd": "2026-12-22 15:18",
    "tekst": "sitecontrole: NIET GOED: site zegt dat bethlehem nu gemaakt wordt, maar er draait geen keten",
@@ -4473,45 +4462,45 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-24 09:35",
+  "bijgewerkt": "2026-12-24 10:06",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 2597510,
-    "week": 135169398,
+    "5uur": 2717800,
+    "week": 135149037,
     "per_dag": {
      "Wed 23-12": 18222534,
      "Fri 18-12": 0,
      "Sun 20-12": 39189514,
      "Mon 21-12": 17971239,
      "Tue 22-12": 21411982,
-     "Thu 24-12": 3738927,
+     "Thu 24-12": 3859217,
      "Sat 19-12": 34042830,
-     "Thu 17-12": 592372
+     "Thu 17-12": 451721
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 28128,
+    "stap_kost": 28347,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 1861671,
-    "week": 138122568,
+    "5uur": 3987058,
+    "week": 138716374,
     "per_dag": {
-     "Thu 17-12": 22119859,
+     "Thu 17-12": 20588278,
      "Fri 18-12": 13099244,
      "Tue 22-12": 33436130,
      "Sat 19-12": 0,
      "Sun 20-12": 3404975,
      "Mon 21-12": 32051111,
      "Wed 23-12": 29988528,
-     "Thu 24-12": 4022722
+     "Thu 24-12": 6148109
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 30394,
+    "stap_kost": 30875,
     "naam": "oud",
     "week_reset": ""
    }
