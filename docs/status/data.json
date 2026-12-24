@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-24 20:03",
+ "bijgewerkt": "2026-12-24 20:33",
  "kanalen": {
   "weken": [
    {
@@ -1876,7 +1876,7 @@
   {
    "naam": "Schijfruimte C:",
    "ok": false,
-   "tekst": "16 GB vrij (te weinig voor een video, ± 30 GB nodig)"
+   "tekst": "15 GB vrij (te weinig voor een video, ± 30 GB nodig)"
   },
   {
    "naam": "Taak 'routine'",
@@ -1891,7 +1891,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-24 20:03)"
+   "tekst": "draait nu (2026-12-24 20:33)"
   },
   {
    "naam": "Git",
@@ -1906,7 +1906,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 19:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 20:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1923,8 +1923,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-24 20:03",
-   "volgende": "2026-12-24 20:33"
+   "laatst": "2026-12-24 20:33",
+   "volgende": "2026-12-24 21:03"
   },
   "hype": {
    "aan": false,
@@ -1934,12 +1934,12 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-21 04:10",
-   "volgende": "2026-12-24 20:10"
+   "volgende": "2026-12-24 21:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-24 19:48",
-   "volgende": "2026-12-24 20:18"
+   "laatst": "2026-12-24 20:18",
+   "volgende": "2026-12-24 20:48"
   },
   "titels": {
    "aan": false,
@@ -2269,13 +2269,25 @@
   "stapnaam": "",
   "voortgang": null,
   "detail": "",
-  "taken": [],
+  "taken": [
+   "stem inspreken (OmniVoice)",
+   "video samenvoegen (ffmpeg)"
+  ],
   "eind": null
  },
- "nu_bezig": [],
+ "nu_bezig": [
+  {
+   "naam": "stem inspreken (OmniVoice)",
+   "stap": -1
+  },
+  {
+   "naam": "video samenvoegen (ffmpeg)",
+   "stap": -1
+  }
+ ],
  "videokaart": {
   "bezig_procent": 25,
-  "geheugen_mb": 775,
+  "geheugen_mb": 800,
   "totaal_mb": 8192
  },
  "programmas": [
@@ -2448,18 +2460,18 @@
  ],
  "fouten": [
   {
-   "tijd": "2026-12-24 20:03",
+   "tijd": "2026-12-24 20:33",
    "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   },
   {
-   "tijd": "2026-12-24 20:03",
-   "tekst": "Zelfcontrole: Schijfruimte C:: 16 GB vrij (te weinig voor een video, ± 30 GB nodig)",
+   "tijd": "2026-12-24 20:33",
+   "tekst": "Zelfcontrole: Schijfruimte C:: 15 GB vrij (te weinig voor een video, ± 30 GB nodig)",
    "fout": true
   },
   {
-   "tijd": "2026-12-24 20:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 19:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-24 20:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 20:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4461,17 +4473,17 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-24 20:04",
+  "bijgewerkt": "2026-12-24 20:37",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 5202694,
-    "week": 142275433,
+    "5uur": 5080975,
+    "week": 142386168,
     "per_dag": {
      "Wed 23-12": 18222534,
      "Fri 18-12": 0,
      "Sun 20-12": 39189514,
-     "Thu 24-12": 11437334,
+     "Thu 24-12": 11548069,
      "Mon 21-12": 17971239,
      "Tue 22-12": 21411982,
      "Sat 19-12": 34042830,
@@ -4479,27 +4491,27 @@
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 25467,
+    "stap_kost": 25533,
     "naam": "hoofd",
     "week_reset": ""
    },
    {
     "account": "oud",
-    "5uur": 9182234,
-    "week": 144893564,
+    "5uur": 7490263,
+    "week": 142734299,
     "per_dag": {
      "Fri 18-12": 13099244,
      "Tue 22-12": 33436130,
      "Sat 19-12": 0,
-     "Thu 17-12": 7504909,
+     "Thu 17-12": 4968629,
      "Sun 20-12": 3404975,
      "Mon 21-12": 32051111,
      "Wed 23-12": 29988528,
-     "Thu 24-12": 25408668
+     "Thu 24-12": 25785683
     },
     "script_kost": 0,
     "metingen": 0,
-    "stap_kost": 31342,
+    "stap_kost": 31092,
     "naam": "oud",
     "week_reset": ""
    }
