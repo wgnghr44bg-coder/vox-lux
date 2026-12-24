@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-24 04:03",
+ "bijgewerkt": "2026-12-24 04:33",
  "kanalen": {
   "weken": [
    {
@@ -1891,7 +1891,7 @@
   {
    "naam": "Taak 'dashboard'",
    "ok": true,
-   "tekst": "draait nu (2026-12-24 04:03)"
+   "tekst": "draait nu (2026-12-24 04:33)"
   },
   {
    "naam": "Git",
@@ -1906,7 +1906,7 @@
   {
    "naam": "Sitecontrole",
    "ok": false,
-   "tekst": "laatste ronde 03:48: 3 ding(en) klopt niet, zie meldingen"
+   "tekst": "laatste ronde 04:18: 3 ding(en) klopt niet, zie meldingen"
   }
  ],
  "automatisering": false,
@@ -1923,8 +1923,8 @@
   },
   "dashboard": {
    "aan": true,
-   "laatst": "2026-12-24 04:03",
-   "volgende": "2026-12-24 04:33"
+   "laatst": "2026-12-24 04:33",
+   "volgende": "2026-12-24 05:03"
   },
   "hype": {
    "aan": false,
@@ -1934,12 +1934,12 @@
   "bewaker": {
    "aan": false,
    "laatst": "2026-12-21 04:10",
-   "volgende": "2026-12-24 04:10"
+   "volgende": "2026-12-24 05:10"
   },
   "sitecontrole": {
    "aan": true,
-   "laatst": "2026-12-24 03:48",
-   "volgende": "2026-12-24 04:18"
+   "laatst": "2026-12-24 04:18",
+   "volgende": "2026-12-24 04:48"
   },
   "titels": {
    "aan": false,
@@ -2050,7 +2050,7 @@
     "duur": "2:04:50",
     "privacy": "public",
     "publiceer": "2026-11-14T20:00:16Z",
-    "views": 36,
+    "views": 38,
     "verwerkt": "processed"
    }
   ],
@@ -2454,13 +2454,13 @@
    "klaar": false
   },
   {
-   "tijd": "2026-12-24 04:03",
+   "tijd": "2026-12-24 04:33",
    "tekst": "Zelfcontrole: ComfyUI (beelden): staat uit (de routine start hem zelf)",
    "fout": true
   },
   {
-   "tijd": "2026-12-24 04:03",
-   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 03:48: 3 ding(en) klopt niet, zie meldingen",
+   "tijd": "2026-12-24 04:33",
+   "tekst": "Zelfcontrole: Sitecontrole: laatste ronde 04:18: 3 ding(en) klopt niet, zie meldingen",
    "fout": true
   }
  ],
@@ -4462,11 +4462,11 @@
   "model": "niet nodig"
  },
  "claude": {
-  "bijgewerkt": "2026-12-24 04:04",
+  "bijgewerkt": "2026-12-24 04:34",
   "accounts": [
    {
     "account": "hoofd",
-    "5uur": 1341963,
+    "5uur": 1243956,
     "week": 133185284,
     "per_dag": {
      "Wed 23-12": 18222534,
@@ -4486,10 +4486,10 @@
    },
    {
     "account": "oud",
-    "5uur": 4506760,
-    "week": 144913726,
+    "5uur": 2996539,
+    "week": 144493708,
     "per_dag": {
-     "Thu 17-12": 30772688,
+     "Thu 17-12": 30352670,
      "Fri 18-12": 13099244,
      "Tue 22-12": 33436130,
      "Sat 19-12": 0,
